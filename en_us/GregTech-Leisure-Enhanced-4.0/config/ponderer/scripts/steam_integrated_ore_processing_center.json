@@ -1,0 +1,266 @@
+{
+  "id": "ponderer:steam_integrated_ore_processing_center",
+  "items": [
+    "gtl_extend:steam_integrated_ore_processing_center"
+  ],
+  "title": {
+    "zh_cn": "新场景 - steam_integrated_ore_processing_center",
+    "en_us": "New Scene - steam_integrated_ore_processing_center"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "场景 1",
+        "en_us": "Scene 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:zqkc",
+          "scale": 0.3,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 100,
+          "text": {
+            "zh_cn": "蒸汽OP 在前期就可以制作并且使用的矿物处理工厂",
+            "en_us": "Steam OP: an ore processing plant you can build and use in the early game"
+          },
+          "point": [
+            12.5,
+            1.5,
+            0.0
+          ],
+          "color": "green",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:me_dual_hatch_stock_part_machine",
+          "blockPos": [
+            10,
+            1,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 100,
+          "text": {
+            "zh_cn": "用库存输入总成输入水 选择2号电路",
+            "en_us": "Supply water using a Stocking Input Bus/Hatch and select circuit 2"
+          },
+          "point": [
+            10.5,
+            1.5,
+            0.0
+          ],
+          "color": "blue",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:tag_filter_me_stock_bus_part_machine",
+          "blockPos": [
+            11,
+            1,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 100,
+          "text": {
+            "zh_cn": "用标签库存输入总成输入矿石或者粗矿的通配符",
+            "en_us": "Use a Tag Stocking Input Bus with a wildcard for ores or raw ores"
+          },
+          "point": [
+            11.5,
+            1.5,
+            0.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:steam_input_hatch",
+          "blockPos": [
+            21,
+            1,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 100,
+          "text": {
+            "zh_cn": "蒸汽输入仓放这里",
+            "en_us": "Place the Steam Input Hatch here"
+          },
+          "point": [
+            21.5,
+            1.5,
+            0.0
+          ],
+          "color": "blue",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": 90.0
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "gtmthings:me_export_buffer",
+          "blockProperties": {
+            "facing": "east"
+          },
+          "blockPos": [
+            22,
+            1,
+            3
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 100,
+          "text": {
+            "zh_cn": "输出口只能放置在这一侧",
+            "en_us": "Outputs can only be placed on this side"
+          },
+          "point": [
+            23.0,
+            1.5,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": -90.0
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "这里别忘了放水 可以用冰然后打破",
+            "en_us": "Do not forget to place water here; you can place ice and break it"
+          },
+          "point": [
+            5.5,
+            2.5,
+            18.0
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "还有这里",
+            "en_us": "And here too"
+          },
+          "point": [
+            5.5,
+            2.5,
+            24.0
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 100,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": 230.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "这里有3个消声仓 别忘了",
+            "en_us": "There are 3 Muffler Hatches here, do not forget"
+          },
+          "point": [
+            6.5,
+            12.0,
+            31.5
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        }
+      ]
+    }
+  ]
+}

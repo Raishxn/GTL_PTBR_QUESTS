@@ -1,0 +1,1470 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "65B7D8575F62632F"
+	group: "68CBF1606D696C68"
+	icon: "gtceu:hv_electric_motor"
+	id: "65B7D8575F62632F"
+	images: [
+		{
+			click: "#0752A7F2C67CDF76"
+			height: 4.58d
+			hover: ["quest.gtl_enhancedcore.guide.model.hv"]
+			image: "item:gtceu:desulfurizer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.58d
+			x: 10.4641d
+			y: -4.5081d
+		}
+		{
+			click: "#4302F67F2B0B22D0"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.4302f67f2b0b22d0"]
+			image: "item:minecraft:ender_eye"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.25d
+			x: -10.189d
+			y: -5.856d
+		}
+		{
+			click: "#5E9EA7E22BE663AF"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.5e9ea7e22be663af"]
+			image: "item:gtceu:cleaning_maintenance_hatch"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1d
+			x: -4.5791d
+			y: -5.856d
+		}
+		{
+			click: "#0752A7F2C67CDF76"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.0752a7f2c67cdf76"]
+			image: "item:gtceu:desulfurizer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 10.4641d
+			y: -7.8205d
+		}
+		{
+			click: "#29450DC426C4E2D6"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.29450dc426c4e2d6"]
+			image: "item:gtceu:large_chemical_reactor"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: -7.2391d
+			y: 2.814d
+		}
+		{
+			click: "#1C320B245EAC8D14"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.1c320b245eac8d14"]
+			image: "item:gtceu:micro_processor_computer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.05d
+			x: -2.4991d
+			y: -0.306d
+		}
+		{
+			click: "#0931ECBAAD9252C7"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.0931ecbaad9252c7"]
+			image: "item:kubejs:disabled_rocket_tier_1"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 2.8409d
+			y: 2.814d
+		}
+		{
+			click: "#6C41B053B31153E2"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.6c41b053b31153e2"]
+			image: "item:minecraft:clock"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.43d
+			x: -11.039d
+			y: 2.814d
+		}
+		{
+			height: 0.76d
+			image: "item:gtceu:nickel_dust"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 5.8609d
+			y: -7.856d
+		}
+		{
+			height: 0.76d
+			image: "item:gtceu:titanium_ingot"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 11.711d
+			y: 1.084d
+		}
+	]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:7940cfd732610594"
+			reveal_on_hover: 1b
+			source: "q:6f85ab2294da3310"
+		}
+		{
+			dependency: "q:27197a71e630966"
+			reveal_on_hover: 1b
+			source: "q:2610283e00ec04e4"
+		}
+		{
+			dependency: "q:1a48d2db936ff632"
+			reveal_on_hover: 1b
+			source: "q:33b057d830449c50"
+		}
+		{
+			dependency: "q:42e88fc72902fc0b"
+			reveal_on_hover: 1b
+			source: "q:3249900dd92ca69e"
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2C75EB0628CB491A"
+				"242AFA510EC14878"
+			]
+			description: ["§fInstale na Fábrica Integrada uma §bescotilha de manutenção de sala limpa§f\n§fantes de fazer o Mainframe de Microprocessador.", "§fMonte o freezer a vácuo antes da viagem à Lua; você precisará dele para o titânio."]
+			icon: "kubejs:hv_universal_circuit"
+			id: "1A48D2DB936FF632"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EF35EC85605602D"
+				item: "gtl_enhancedcore:assembly_manager"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "2F52039C169285CF"
+				title: "HV"
+				type: "checkmark"
+			}]
+			title: "Alta Tensão · HV"
+			x: -11.7072d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fComprima pó de gema de volta em gemas. Clique com o botão direito com um martelo de forja para silenciá-la.", "§cEvite baús cheios. Os dados armazenados podem ser lidos incorretamente."]
+			id: "58936CEB6176A18B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E0838EEE472F554"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "456C48E25C1F5649"
+				item: "gtceu:implosion_compressor"
+				type: "item"
+			}]
+			x: -11.7072d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fReserve folhas de plástico para o próximo lote de placas impressas."]
+			id: "5EECD56BF0EC1539"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "57F8326FBE7A9BD0"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5009E0AA80514313"
+				item: "gtceu:plastic_circuit_board"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fVoltou dos nanocircuitos? Processe bauxita bruta para obter gálio.", "§fPasse o cursor sobre um item e pressione §bA§f para favoritá-lo no JEI."]
+			id: "157A951DA379C259"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22590F01A2B5B20C"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "00D5736963F13047"
+					item: "gtceu:smd_resistor"
+					type: "item"
+				}
+				{
+					id: "444F63C98C574053"
+					item: "gtceu:smd_capacitor"
+					type: "item"
+				}
+				{
+					id: "7CAE6607D1EA81D0"
+					item: "gtceu:smd_diode"
+					type: "item"
+				}
+				{
+					id: "4DDE442739B2FDC1"
+					item: "gtceu:smd_inductor"
+					type: "item"
+				}
+				{
+					id: "0CDB1B3E7BB73C38"
+					item: "gtceu:smd_transistor"
+					type: "item"
+				}
+			]
+			title: "Componentes SMD"
+			x: -11.7072d
+			y: -3.849d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			dependency_requirement: "one_completed"
+			description: ["§fPolitetrafluoretileno aparece como §bPTFE§f nas receitas. Guarde um lote para o Grande Reator Químico."]
+			id: "11186961491B1773"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50D9BD8E2FED65CF"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E80F0C58C4A3699"
+				item: "gtceu:polytetrafluoroethylene_ingot"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["11186961491B1773"]
+			description: ["§fUsa apenas §bBlocos de Bobina de Cuproníquel§f e faz overclock sem perdas;\nconfira no JEI o circuito para receitas químicas avançadas."]
+			id: "29450DC426C4E2D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50F14222E01C7EAC"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "42EC7CCD50B1D828"
+				item: "gtceu:large_chemical_reactor"
+				type: "item"
+			}]
+			x: -7.2431d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fGuarde algumas pérolas para Olhos do Ender antes de fabricar sensores."]
+			id: "4302F67F2B0B22D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "775860DEC4147D06"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "009EE8D1C5AC4CBD"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fCorte §bLPIC§f desta vez. As escotilhas de energia MV usaram ULPIC."]
+			id: "0BE334D9B0575DCD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4987CEA2B2050E6C"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4394414AFDD8E56B"
+				item: "gtceu:lpic_wafer"
+				type: "item"
+			}]
+			x: -6.8391d
+			y: -5.856d
+		}
+		{
+			dependencies: ["4302F67F2B0B22D0"]
+			description: ["§fUse este par para a escotilha de sala limpa e o terminal adaptativo."]
+			id: "26FA6E064EF9FF5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16C2721F050EF032"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1A199FD6643AADF7"
+					item: "gtceu:hv_emitter"
+					type: "item"
+				}
+				{
+					id: "49F6D41F68C1CA45"
+					item: "gtceu:hv_sensor"
+					type: "item"
+				}
+			]
+			title: "Sensor e Emissor HV"
+			x: -7.7491d
+			y: -3.846d
+		}
+		{
+			dependencies: ["26FA6E064EF9FF5B"]
+			description: ["§fEsta escotilha fornece condições de sala limpa a qualquer máquina que aceite escotilha de manutenção.\nConcluir esta missão desbloqueia o Quiz das Escotilhas abaixo.", "§fReceitas estéreis e de limpeza absoluta exigem suas respectivas escotilhas."]
+			id: "5E9EA7E22BE663AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3AAB5D8903AA730D"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			subtitle: "Também cuida da manutenção"
+			tasks: [{
+				id: "0106634910539280"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			x: -5.532d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fInstale uma escotilha de manutenção de sala limpa na Fábrica Integrada e mude para o modo cortadora;\n§fágua comum já basta para cortar wafers LPIC."]
+			id: "676D1982102F4E79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73D294571F48A5E9"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B2D53D953086706"
+				item: "gtceu:lpic_chip"
+				type: "item"
+			}]
+			x: -3.5604d
+			y: -3.849d
+		}
+		{
+			dependencies: [
+				"676D1982102F4E79"
+				"242AFA510EC14878"
+			]
+			description: ["§fAtualize primeiro as máquinas que mais gastam energia. O terminal adaptativo economiza voltas pela fábrica depois."]
+			id: "75DAAFAD21F1451C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4BA99C2D7D2D3D75"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "14FEB5E23CFFB069"
+				item: "gtmadvancedhatch:hv_2a_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "Escotilha de Energia de Rede §6HV§r"
+			x: -1.5888d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5EECD56BF0EC1539"]
+			description: ["§fImprima a §bPlaca de Circuito Impressa de Plástico§f,\n§fe depois envie-a para um montador de circuitos."]
+			id: "0243CEA5EE705EB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "147065FBB37624B6"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0843D22E4B02D63E"
+				item: "gtceu:plastic_printed_circuit_board"
+				type: "item"
+			}]
+			x: -7.5036d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["0243CEA5EE705EB0"]
+			dependency_requirement: "one_started"
+			description: ["§fA receita padrão faz §b2 Microprocessadores§f por lote;\na receita SoC faz quatro, mas consome muito mais energia;\nconfira o suprimento da fábrica primeiro.", "§fConfira também os chips NAND e microchips nos níveis mais baixos."]
+			id: "3FCF807491579B94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62693CFE4D386654"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1259CD7048B5DE84"
+				item: "gtceu:micro_processor"
+				type: "item"
+			}]
+			x: -5.532d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["3FCF807491579B94"]
+			description: ["§fOs processadores devem ser montados em clusters antes de fazer um supercomputador;\n§fveja no JEI quantos são necessários."]
+			id: "18CA398800CC2E1B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68D0EF3FC6EEA6B9"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C8B079C13E74751"
+				item: "gtceu:micro_processor_assembly"
+				type: "item"
+			}]
+			x: -3.5604d
+			y: -1.9055d
+		}
+		{
+			dependencies: [
+				"18CA398800CC2E1B"
+				"5E9EA7E22BE663AF"
+			]
+			description: ["§fEquipe a fábrica integrada com uma §bescotilha de sala limpa§f e selecione montagem de circuitos."]
+			id: "1C320B245EAC8D14"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B1C840CF7158D92"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "759C0F5C1FCC6D04"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			x: -1.5888d
+			y: -1.9055d
+		}
+		{
+			dependencies: [
+				"1C320B245EAC8D14"
+				"31B5C9A6F8FB0BA2"
+			]
+			description: ["§fCada mainframe usa supercomputadores e chips de RAM;\n§fprepare o suficiente conforme mostrado no JEI."]
+			id: "3461BF0D74E5E8DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4785F0739BD9FEF4"
+				item: "gtceu:osmium_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4C4E9514C39EE1F0"
+				item: "gtceu:micro_processor_mainframe"
+				type: "item"
+			}]
+			x: 0.3828d
+			y: -3.849d
+		}
+		{
+			dependencies: ["1C320B245EAC8D14"]
+			description: ["§fEste é o último circuito de controle. Níveis mais altos dependem de processadores."]
+			id: "7940CFD732610594"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F569A837DBC3D5A"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "6DF561795A593EDB"
+				item: "kubejs:ultima_control_circuit"
+				type: "item"
+			}]
+			x: 0.3828d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fDeixe um baú vazio para a pescaria acumular peixes com o tempo."]
+			id: "6F85AB2294DA3310"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "02DA5E6725FF070A"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0E4B176D3DF3D8F5"
+				item: "gtceu:fishing_ground"
+				type: "item"
+			}]
+			x: -3.8022d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fEsta máquina só aceita §6Blocos de Bobina de Kanthal§f.\nNão insira os §bBlocos de Bobina de Nicromo§f destinados às melhorias do alto-forno."]
+			id: "0752A7F2C67CDF76"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			subtitle: "Dessulfurização em uma etapa"
+			tasks: [{
+				id: "44035FCFBB02978D"
+				item: "gtceu:desulfurizer"
+				type: "item"
+			}]
+			x: -1.3091d
+			y: 1.124d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fColoque uma escotilha de saída por camada a partir da segunda camada;\ndeixe uma camada para cada produto.", "§fUm conjunto de saída ME vai na base e permite deixar a torre mais baixa.", "§fArmazene cada produto separadamente para que um tanque de subproduto cheio não trave a coluna."]
+			id: "2EAAF5A6510D0EFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BAC2973956359FC"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1A9ABA22BF878A3D"
+					item: "gtceu:distillation_tower"
+					type: "item"
+				}
+				{
+					id: "466980CCE6FBFDF7"
+					item: "gtceu:cracker"
+					type: "item"
+				}
+				{
+					id: "44B80ADCCEE1ECE4"
+					item: "gtceu:pyrolyse_oven"
+					type: "item"
+				}
+			]
+			title: "Destilação e craqueamento"
+			x: 0.2526d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fEnvie lingotes quentes do alto-forno para o freezer a vácuo. O banho químico não resfria os lingotes posteriores."]
+			id: "027197A71E630966"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32C398A7D50E0057"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "67020EF8AE962E62"
+				item: "gtceu:vacuum_freezer"
+				type: "item"
+			}]
+			x: 2.3544d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fPara o supercondutor HV comum, procure cuprato de mercúrio, bário e cálcio."]
+			id: "46BFDB71190C1F49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21D42C7B4D0E84C3"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			subtitle: "Condutor HV econômico"
+			tasks: [{
+				id: "7DDB9B944116C1C1"
+				item: "gtceu:vibrant_alloy_ingot"
+				type: "item"
+			}]
+			x: 2.3544d
+			y: -3.849d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fGuarde o hélio e o argônio. Metais posteriores os usam como gases de proteção."]
+			icon: "gtceu:liquid_air_bucket"
+			id: "2610283E00EC04E4"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31410A08F07C9CC3"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:liquid_air"
+					id: "4AF3EAA0AB1BC1AA"
+					type: "fluid"
+				}
+				{
+					id: "0135636FD4A429AA"
+					item: "gtceu:liquid_air_bucket"
+					type: "item"
+				}
+			]
+			title: "Ar líquido"
+			x: 2.3609d
+			y: -7.856d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fPrepare os materiais para cada §bBloco de Bobina de Nicromo§f pelo JEI,\ne troque o conjunto inteiro de uma vez."]
+			id: "6843AB3573F42310"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4521C94E7C8BF69B"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "07F31D51E577D06C"
+				item: "gtceu:nichrome_ingot"
+				type: "item"
+			}]
+			x: 4.326d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["6843AB3573F42310"]
+			description: ["§fOs §bBlocos de Bobina de Kanthal§f retirados do alto-forno\nservem no dessulfurizador."]
+			id: "42E88FC72902FC0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C2BC13971660863"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "25491710B97DE83B"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			title: "Bobinas de nicromo"
+			x: 6.2976d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["74D9136DE32F9129"]
+			description: ["§f§bCarcaças de Máquina EV§f precisam de cabos de alumínio e polietileno;\nveja a receita no JEI."]
+			id: "1EC6366E9611F2AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "797DDD6D591D0FFA"
+				item: "gtceu:osmium_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "0B078D6B5E8ADED5"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			x: 8.2692d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fEste foguete não voa. Resgate os §bfragmentos da Lua§f e passe-os em um coletor para obter rutilo."]
+			icon: {
+				Count: 1
+				id: "kubejs:disabled_rocket_tier_1"
+				tag: { }
+			}
+			id: "0931ECBAAD9252C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "31586B20B8D96BB5"
+				item: "gtlcore:world_fragments_moon"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A00D926C53F953B"
+				item: {
+					Count: 1
+					id: "kubejs:disabled_rocket_tier_1"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Foguete nível 1"
+			x: 2.3544d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["0931ECBAAD9252C7"]
+			description: ["§fProcesse o rutilo em tetracloreto de titânio primeiro."]
+			id: "360787FE602FBF66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2E4680FA75010FFB"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FE53B164E07E8FA"
+				item: "gtceu:rutile_dust"
+				type: "item"
+			}]
+			x: 4.326d
+			y: 1.0825d
+		}
+		{
+			dependencies: [
+				"027197A71E630966"
+				"360787FE602FBF66"
+			]
+			description: ["§fProduza lingotes de titânio quentes a partir de tetracloreto de titânio,\n§fresfrie-os em um congelador a vácuo e depois dobre em placas."]
+			id: "74D9136DE32F9129"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11EC0893B4B00754"
+				item: "gtceu:nano_saber"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "18D78F45AECF373E"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			x: 6.2976d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fColoque um §bCristal do End§f acima do §bRessonador de Cristal do End HV§f; ele não é consumido.\nCapacidade nominal de 64 A em HV, bem acima dos níveis inferiores."]
+			id: "33B057D830449C50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "2B82484BABA9D124"
+				item: "minecraft:end_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C26202B6950F6F0"
+				item: "gtl_enhancedcore:hv_crystal_resonator"
+				type: "item"
+			}]
+			x: -11.7391d
+			y: -7.856d
+		}
+		{
+			dependencies: ["26FA6E064EF9FF5B"]
+			description: ["§fDefina uma frequência e registre sua digital no terminal,\n§fdepois clique com o botão esquerdo nele usando um pendrive de configuração de rede para parear.", "§fApós parear, coloque Escotilhas de Energia da Rede compatíveis;\n§bEscotilhas de Energia da Rede Adaptativas§f vinculadas\nsincronizam tensão e amperagem automaticamente.", "§fSe trocar escotilhas ou redes, basta parear novamente."]
+			icon: "gtmadvancedhatch:adaptive_net_energy_terminal"
+			id: "54B19A2CBD34CB97"
+			min_width: 250
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27C3E734EA055094"
+				item: {
+					Count: 1
+					id: "gtmadvancedhatch:net_data_stick"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "72640FE79F149B44"
+				item: "gtmadvancedhatch:adaptive_net_energy_terminal"
+				type: "item"
+			}]
+			title: "Terminal de energia adaptativo"
+			x: -8.1591d
+			y: -7.856d
+		}
+		{
+			dependencies: [
+				"75DAAFAD21F1451C"
+				"42E88FC72902FC0B"
+			]
+			description: ["§fMantenha o cartão de configuração de rede vinculado no seu inventário.\nUma §bEscotilha de Energia da Rede Adaptativa§f colocada vai captar essa frequência."]
+			id: "3249900DD92CA69E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "38ECCC9007867CC5"
+				item: "gtmadvancedhatch:adaptive_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "Escotilha de Energia da Rede Adaptativa"
+			x: -1.5191d
+			y: -7.856d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fQuatro perguntas de escolha única. O cronômetro de §6três minutos§f começa ao clicar e inclui o tempo de leitura.", "§fCada pergunta permite apenas uma tentativa. Resposta errada ou tempo esgotado faz perder a recompensa de pontuação perfeita.", "§fComece somente quando estiver pronto."]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "6C41B053B31153E2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "464526990AD89B1A"
+				item: {
+					Count: 1
+					id: "minecraft:paper"
+					tag: {
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"Cartão de Exame\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "115B22C9B397E881"
+				item: { Count: 16, id: "gtceu:cleaning_maintenance_hatch" }
+				type: "item"
+			}]
+			title: "Quiz de manutenção"
+			x: -11.039d
+			y: 4.674d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fA. Escotilha de manutenção estéril"]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:cleaning_configuration_maintenance_hatch"
+			id: "1D20243A62E68499"
+			incompatible: [
+				"7FF1F735FF45A608"
+				"0B34ACA2402A0058"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "436D0FD40631FDA5"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Pergunta 1 · A"
+			x: -5.0856d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fB. Escotilha de manutenção de sala limpa"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7FF1F735FF45A608"
+			incompatible: [
+				"1D20243A62E68499"
+				"0B34ACA2402A0058"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "1B2ECC522EACA2A8"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Pergunta 1 · B"
+			x: -3.0768d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["41DF2F11B50D215C"]
+			description: ["§fPerfeito! Resgate seu prêmio antes que o tempo acabe.", "§fA escotilha adaptativa fornece ambas as condições de gravidade e todos os graus de sala limpa."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
+			id: "4E5AA22F3C3B4A51"
+			incompatible: [
+				"3C4A8E129BB1855D"
+				"228C153CC7079886"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 128
+					id: "38CB8B04F0BB7363"
+					item: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "16A49F8E64B23BFC"
+					item: "gtl_enhancedcore:adaptive_maintenance_hatch"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				id: "57D69B2AC51AEFF8"
+				title: "Recompensa"
+				type: "checkmark"
+			}]
+			title: "Quatro de quatro"
+			x: -11.039d
+			y: 6.614d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fC. Escotilha de manutenção de gravidade zero"]
+			hide_until_deps_complete: true
+			icon: "gtceu:auto_configuration_maintenance_hatch"
+			id: "0B34ACA2402A0058"
+			incompatible: [
+				"1D20243A62E68499"
+				"7FF1F735FF45A608"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "6EAA7B5889C14A4B"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Pergunta 1 · C"
+			x: -5.0856d
+			y: 7.981d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fD. Escotilha de manutenção de alta gravidade"]
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_maintenance_hatch"
+			id: "4D2D733A89405697"
+			incompatible: [
+				"1D20243A62E68499"
+				"7FF1F735FF45A608"
+				"0B34ACA2402A0058"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5F775603DFC59C2C"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Questão 1 · D"
+			x: -3.0768d
+			y: 7.981d
+		}
+		{
+			dependencies: [
+				"0B34ACA2402A0058"
+				"7FF1F735FF45A608"
+				"4D2D733A89405697"
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"4B50C879B044D374"
+				"6628385026F4B686"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+			]
+			dependency_requirement: "one_completed"
+			description: ["§fIsso encerra a tentativa, mas há um prêmio de consolação.", "§7Confira as condições da receita da próxima vez que instalar uma escotilha."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:cleaning_maintenance_hatch"
+			id: "3C4A8E129BB1855D"
+			incompatible: ["4E5AA22F3C3B4A51"]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 128
+				id: "16257AE7B6006EE0"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				id: "04D6BD5714F306E9"
+				title: "Recompensa"
+				type: "checkmark"
+			}]
+			title: "Quase lá"
+			x: -8.949d
+			y: 6.614d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fA. Escotilha de manutenção configurável"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7FCCB498E4C0FD04"
+			incompatible: [
+				"7F954101EBB387D4"
+				"768283F86ADDF8E8"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "37C72A4B9C55530B"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Pergunta 2 · A"
+			x: -0.1938d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fB. Escotilha de manutenção automática configurável"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7F954101EBB387D4"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"768283F86ADDF8E8"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5CF99E7DE3ABEF8A"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Pergunta 2 · B"
+			x: 1.815d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fC. Escotilha de manutenção de gravidade"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "768283F86ADDF8E8"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "7ECB579F0B71009A"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Pergunta 2 · C"
+			x: -0.1938d
+			y: 7.981d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fD. Escotilha de manutenção de sala limpa"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "4B50C879B044D374"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"768283F86ADDF8E8"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "43541281BDC5AA70"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Questão 2 · D"
+			x: 1.815d
+			y: 7.981d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fA. Escotilha de manutenção estéril"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "6628385026F4B686"
+			incompatible: [
+				"49888F4FF504A796"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "07A97DD978FF1405"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Pergunta 3 · A"
+			x: 4.698d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fB. Escotilha de manutenção absolutamente limpa"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "49888F4FF504A796"
+			incompatible: [
+				"6628385026F4B686"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "613560704EFE96A4"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Questão 3 · B"
+			x: 6.7068d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fC. Escotilha de manutenção de alta gravidade"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "1FB02DDE8D7FF6D4"
+			incompatible: [
+				"6628385026F4B686"
+				"49888F4FF504A796"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "22EE672C93C1DA35"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Pergunta 3 · C"
+			x: 4.698d
+			y: 7.981d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fD. Escotilha de manutenção de sala limpa"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "62B500DFE9BD61F7"
+			incompatible: [
+				"6628385026F4B686"
+				"49888F4FF504A796"
+				"1FB02DDE8D7FF6D4"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "55DE56C82084EA46"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Pergunta 3 · D"
+			x: 6.7068d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fA. Esperar a máquina mudar de ideia."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "02806A301FD57BC4"
+			incompatible: [
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "76D01D49A0E50FDE"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Pergunta 4 · A"
+			x: 9.5899d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fB. Instale dois controladores de gravidade e configure um para cada condição."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "2636E56373D232F3"
+			incompatible: [
+				"02806A301FD57BC4"
+				"5DD9242438F6E9AA"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "335400B91BEC03FE"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Pergunta 4 · B"
+			x: 11.5986d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fC. Começar com gravidade zero e trocar na metade."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "5DD9242438F6E9AA"
+			incompatible: [
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "03AFDCD9A2178F04"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Pergunta 4 · C"
+			x: 9.5899d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fD. Construir em gravidade zero e fornecer alta gravidade com uma escotilha."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "41DF2F11B50D215C"
+			incompatible: [
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5D154A64D50B488E"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Questão 4 · D"
+			x: 11.5986d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6C41B053B31153E2"]
+			description: ["§fQual escotilha fornece as condições para produção biológica?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "06D09E8BC43510E8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [
+				{
+					id: "4162AAD6D450A82F"
+					title: "Pergunta 1"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "0294DF2CEA23BB07"
+					item: {
+						Count: 1
+						id: "minecraft:paper"
+						tag: {
+							RepairCost: 0
+							display: {
+								Name: "{\"text\":\"Cartão de Exame\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Pergunta 1 · Biologia"
+			x: -4.0812d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["1D20243A62E68499"]
+			description: ["§fQual escotilha permite ajustar a gravidade manualmente?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "2A7F74D29E912B5E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "05E351121E513ABE"
+				title: "Pergunta 2"
+				type: "checkmark"
+			}]
+			title: "Pergunta 2 · Gravidade"
+			x: 0.8106d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["768283F86ADDF8E8"]
+			description: ["§fQual grau de escotilha é necessário para a linha eco em UEV?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "7C620702BAD41178"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "18925EF144CC4BCE"
+				title: "Pergunta 3"
+				type: "checkmark"
+			}]
+			title: "Pergunta 3 · Eco"
+			x: 5.7024d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["49888F4FF504A796"]
+			description: ["§fSem a escotilha adaptativa, como atender a dois requisitos de gravidade ao mesmo tempo?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "6BC7FCCE9104490D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "421D16CDB0C183A6"
+				title: "Pergunta 4"
+				type: "checkmark"
+			}]
+			title: "Pergunta 4 · Duas gravidades"
+			x: 10.5942d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fVocê tem §e180 segundos§f desde o início.", "§7Ainda aqui? O relógio está correndo."]
+			hide_until_deps_complete: true
+			id: "0360318478BF8B97"
+			incompatible: ["4E5AA22F3C3B4A51"]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			tasks: [{
+				elapsedTime: 180L
+				id: "228C153CC7079886"
+				type: "questsadditions:time"
+			}]
+			title: "Tempo restante"
+			x: -8.949d
+			y: 4.674d
+		}
+	]
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.hv\",\"fallback\":\"Tier 3 · HV\"}"]
+	title: "Alta Tensão · HV"
+}

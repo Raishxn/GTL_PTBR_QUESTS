@@ -1,0 +1,1261 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_13"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_wfv"
+	id: "4B5878BF7B7C20E6"
+	order_index: 28
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B58A95952974374"]
+			description: ["Na Plataforma de Testes de Manutenção do Mundo da equipe, coloque o Portador de Modelo de Mundo e o Nó Adaptador de Carga de Megaestrutura como ferramental. Insira conjuntos de ancoragem de Soulium, enxames nano auto-organizados controlados, placas de Soulium e meio de estabilização mundial.", "Ao produzir a amostra, a equipe recebe simultaneamente o registro \"Sustentação do Mundo\"."]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5A173AE878AE95"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cada lote produz 4 amostras de engenharia"
+			tasks: [{
+				consume_items: false
+				id: "4B54C2D13D82DA40"
+				item: "hk3gtl:world_maintenance_specimen"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_world_maintenance"]
+				type: "item"
+			}]
+			title: "Operação do Protótipo de Sustentação do Mundo"
+			x: 30.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5750C272E75E18"
+				"4B5FC4B53A78C492"
+				"4B5266CE4AF9372D"
+				"4B563C2684E9ADDF"
+			]
+			description: ["Envie os quatro compósitos (condução, confinamento, reconstrução e cognição) junto com Casings IRV ao equipamento de pré-fabricação. Colete componentes pré-fabricados, aparas e refrigerante quente, e salve esse registro real de pré-fabricação para seguir para a pesquisa de métodos de aceitação de engenharia."]
+			icon: "hk3gtl:wonder_prefabricated_component"
+			id: "4B52CD74565E718E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte os quatro compósitos em módulos pré-fabricados universais"
+			tasks: [{
+				consume_items: false
+				id: "4B596DD146B3BBAB"
+				item: "hk3gtl:wonder_prefabricated_component"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_prefabrication"]
+				type: "item"
+			}]
+			title: "Pré-Fabricação de Componentes de Maravilha"
+			x: 50.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5BD6FAD33255FB"
+				"4B5D34D3CE84E89A"
+			]
+			description: ["Após concluir as pesquisas de materiais de maravilhas da civilização e aplicações do núcleo do Trovão, insira substratos de dados, amostras de manutenção e carcaças IRV. Use materiais eletromagnéticos polarizados e nós de transmissão de força como gabaritos para produzir o compósito condutor, coletando aparas e meio de manutenção usado."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5750C272E75E18"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte a amostra de sustentação ao ramal condutor de energia"
+			tasks: [{
+				consume_items: false
+				id: "4B57DAE19ED3A9DD"
+				item: "hk3gtl:conducting_composite"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_composite_conducting"]
+				type: "item"
+			}]
+			title: "Compósito Condutor de Energia de Alta Dimensão"
+			x: 34.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5D34D3CE84E89A"]
+			description: ["Use o Núcleo de Restrição Réplica e os nós de transferência de força como ferramentas para processar substratos de dados, amostras de sustentação e carcaças IRV. Você obtém o compósito de restrição e coleta separadamente aparas e meio de sustentação gasto."]
+			icon: "hk3gtl:confining_composite"
+			id: "4B5FC4B53A78C492"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Estabeleça uma linha dedicada de compósito para fins de restrição"
+			tasks: [{
+				consume_items: false
+				id: "4B525D9D4BC63CF4"
+				item: "hk3gtl:confining_composite"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_composite_confining"]
+				type: "item"
+			}]
+			title: "Compósito de Restrição de Alta Dimensão"
+			x: 38.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5DA6E64F338B10"
+				"4B5D34D3CE84E89A"
+			]
+			description: ["Usando o Núcleo da Razão Réplica e o Nó de Transferência de Força como gabaritos, combine o Substrato de Dados, a Amostra de Sustentação e a Carcaça IRV em Compósito Reconstruído. Guarde o comprovante real de produção para seguir com a pré-fabricação e a engenharia."]
+			icon: "hk3gtl:reconstructing_composite"
+			id: "4B5266CE4AF9372D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare compósito especializado para fins de reconstrução"
+			tasks: [{
+				consume_items: false
+				id: "4B51AE64AB9066F1"
+				item: "hk3gtl:reconstructing_composite"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_composite_reconstructing"]
+				type: "item"
+			}]
+			title: "Compósito de Reconstrução de Alta Dimensão"
+			x: 42.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5B5795A0A0443D"
+				"4B5D34D3CE84E89A"
+			]
+			description: ["Use o Núcleo da Corrupção Réplica e o nó de transferência de carga como ferramental para preparar o compósito cognitivo. Colete retalhos e meio gasto; reúna os quatro tipos de compósitos antes de avançar para a pré-fabricação geral."]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B5C61FAC45F68A8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare um material independente para engenharia cognitiva"
+			tasks: [{
+				consume_items: false
+				id: "4B57CDAAA5272BB3"
+				item: "hk3gtl:cognitive_composite"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_composite_cognitive"]
+				type: "item"
+			}]
+			title: "Compósito Cognitivo de Alta Dimensão"
+			x: 46.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5750C272E75E18"
+				"4B5CDCC7C5310141"
+			]
+			description: ["Processe o compósito condutor de energia, o substrato de dados e o fio fino de nióbio-titânio no equipamento de despacho energético. O Núcleo Réplica do Trovão e a pilha retificadora permanecem como ferramental; colete o material polarizado e o refrigerante quente."]
+			icon: "hk3gtl:polarized_electromagnetic_material"
+			id: "4B54648CE5DE4B8D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Processe o compósito condutor em material eletromagnético polarizado"
+			tasks: [{
+				consume_items: false
+				id: "4B5AD609E3354A91"
+				item: "hk3gtl:polarized_electromagnetic_material"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_dispatch_conductor"]
+				type: "item"
+			}]
+			title: "Preparação de Condutor para Despacho Energético"
+			x: 54.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B50F2B1C6384AFB"]
+			description: ["Na primeira construção, defina o Circuito Programável 16 no Centro de Usinagem de Precisão de Aço-Alma e use carcaças IWV para fazer a carcaça inicial da plataforma.", "Depois que a plataforma gerar amostras de engenharia de sustentação do mundo, pesquise Materiais de Maravilha da Civilização e passe para a receita em massa de fibra de gradiente."]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B50F00E0E9881D7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Construa primeiro a Plataforma de Teste de Sustentação de Mundo"
+			tasks: [{
+				consume_items: false
+				id: "4B5B59F15FF2C8B2"
+				item: "hk3gtl:voltage_machine_casing_iwv"
+				type: "item"
+			}]
+			title: "De IWV para WFV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B5E50CE2001967B"]
+			description: ["Prepare um novo revestimento dielétrico sobre o filme dielétrico da plataforma anterior, incorporando Material de Fibra Gradiente Estrutural como material estrutural dessa camada. Substratos, wafers e componentes de interface posteriores usarão esse material."]
+			icon: "hk3gtl:civilization_endurance_dielectric_film"
+			id: "4B591FF9F0BA958C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Aplique camadas de isolamento na nova superfície de trabalho"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B505B0B3E8BBFE6"
+				item: "hk3gtl:civilization_endurance_dielectric_film"
+				type: "item"
+			}]
+			title: "Filme de Isolamento Dielétrico de Continuidade da Civilização"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B591FF9F0BA958C"
+				"4B583DDDF7D38C97"
+			]
+			description: ["Preserve as unidades de conexão da malha de interconexão da plataforma anterior e derive os ramos desta plataforma com novos condutores. Envie o resultado para as etapas de substrato, matriz funcional e encapsulamento de CPU."]
+			icon: "hk3gtl:civilization_endurance_interconnect_mesh"
+			id: "4B528B3F652C9A4A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Derive um ramo independente para o caminho de configuração"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B539878BF28078F"
+				item: "hk3gtl:civilization_endurance_interconnect_mesh"
+				type: "item"
+			}]
+			title: "Malha de Interconexão Direcionada de Continuidade da Civilização"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["O substrato da plataforma anterior sustenta a base estrutural e a placa impressa mantém as interfaces antigas. Lamine ambos junto ao filme dielétrico e à malha de interconexão desta plataforma para obter o substrato exigido na revelação seguinte."]
+			icon: "hk3gtl:civilization_endurance_circuit_substrate"
+			id: "4B5E704DD09737B9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Lamine a base junto com a interface legada"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5D63B6054F2176"
+				item: "hk3gtl:civilization_endurance_circuit_substrate"
+				type: "item"
+			}]
+			title: "Substrato de Circuito de Continuidade da Civilização"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B5E704DD09737B9"]
+			description: ["Envie o substrato laminado à etapa de lixiviação química para fabricar a placa de circuito impresso de Continuidade da Civilização. O condicionador residual sai por uma porta separada rumo à linha de regeneração existente."]
+			icon: "hk3gtl:civilization_endurance_printed_circuit_board"
+			id: "4B510BEB9E372C04"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Revele as trilhas do circuito no novo substrato"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B58A694CDAA04D9"
+				item: "hk3gtl:civilization_endurance_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Placa de Circuito Impresso de Continuidade da Civilização"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B591FF9F0BA958C"]
+			description: ["Use o die lógico de topologia imaginária como elemento de leitura para formar uma nova zona de trabalho funcional na superfície epitaxial. Os wafers prontos seguem para exposição lógica e impressão de RAM."]
+			icon: "hk3gtl:civilization_endurance_epitaxial_wafer"
+			id: "4B59601EAB9F4F32"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Permita que a pastilha lógica antiga leia a nova área de trabalho"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B54F932645A182E"
+				item: "hk3gtl:civilization_endurance_epitaxial_wafer"
+				type: "item"
+			}]
+			title: "Wafer Epitaxial de Continuidade da Civilização"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B59601EAB9F4F32"]
+			description: ["Exponha o wafer epitaxial com a máscara de litografia de circuitos e envie o wafer lógico para corte. A máscara permanece na máquina para os próximos lotes."]
+			icon: "hk3gtl:civilization_endurance_logic_wafer"
+			id: "4B5B1D7C445D5D2E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use máscaras para definir os padrões lógicos"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B518CE71B545CCE"
+				item: "hk3gtl:civilization_endurance_logic_wafer"
+				type: "item"
+			}]
+			title: "Wafer Lógico de Continuidade da Civilização"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B5B1D7C445D5D2E"]
+			description: ["Corte o wafer lógico para obter o Die Lógico de Continuidade da Civilização. Retorne o Refrigerante Industrial Honkai quente gerado no corte para a linha de condicionamento de refrigerante existente."]
+			icon: "hk3gtl:civilization_endurance_logic_die"
+			id: "4B51F5B52E20A7A5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Corte o wafer em pastilhas prontas para encapsulamento"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5AD0B0E3BB91C2"
+				item: "hk3gtl:civilization_endurance_logic_die"
+				type: "item"
+			}]
+			title: "Pastilha Lógica de Continuidade da Civilização"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B59601EAB9F4F32"]
+			description: ["Lamine o wafer de RAM de Topologia Imaginária com o wafer epitaxial de Continuidade Civilizacional. A matriz de memória original continua em uso, enquanto o novo wafer e filme dielétrico assumem a leitura e o isolamento desta plataforma."]
+			icon: "hk3gtl:civilization_endurance_ram_wafer"
+			id: "4B554A2D53390BB3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve a matriz de memória e refaça as camadas de leitura e isolamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5DC145F9AB38BE"
+				item: "hk3gtl:civilization_endurance_ram_wafer"
+				type: "item"
+			}]
+			title: "Wafer de RAM de Continuidade da Civilização"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B554A2D53390BB3"]
+			description: ["Corte o wafer RAM em chips individuais para abastecer o encapsulamento da CPU e a montagem final. Conecte uma saída de fluido dissipador de calor na estação de corte."]
+			icon: "hk3gtl:civilization_endurance_ram_chip"
+			id: "4B515B42A5B15ED3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Forneça pastilhas separadas para a CPU e o armazenamento compartilhado"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5D978E968DE50A"
+				item: "hk3gtl:civilization_endurance_ram_chip"
+				type: "item"
+			}]
+			title: "Chip de RAM de Continuidade da Civilização"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["Adicione a camada dielétrica e os materiais de interconexão desta plataforma ao capacitor anterior para fabricar o Capacitor SMD de Continuidade da Civilização. Ele será encapsulado depois com os outros quatro tipos de dispositivos em uma matriz funcional."]
+			icon: "hk3gtl:civilization_endurance_smd_capacitor"
+			id: "4B5BB0371B42F85B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Armazene carga elétrica para alimentação local"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B57A37851E6A97C"
+				item: "hk3gtl:civilization_endurance_smd_capacitor"
+				type: "item"
+			}]
+			title: "Capacitor SMD de Continuidade da Civilização"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["Preserve a função elétrica do diodo anterior e adicione as camadas funcionais e conexões exigidas pela plataforma de Continuidade da Civilização. A saída abastece a matriz funcional SMD."]
+			icon: "hk3gtl:civilization_endurance_smd_diode"
+			id: "4B50D9163D37EA1A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Integre dispositivos condutores unidirecionais à nova plataforma"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B536A20FC93423B"
+				item: "hk3gtl:civilization_endurance_smd_diode"
+				type: "item"
+			}]
+			title: "Diodo SMD de Continuidade da Civilização"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["Monte o resistor anterior junto com o material principal e as camadas funcionais desta plataforma. Com este lote de resistores pronto, a matriz funcional SMD terá todas as cinco classes de componentes."]
+			icon: "hk3gtl:civilization_endurance_smd_resistor"
+			id: "4B57E6802B71011C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Forneça elementos resistivos para o novo circuito"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5B410C33F95B92"
+				item: "hk3gtl:civilization_endurance_smd_resistor"
+				type: "item"
+			}]
+			title: "Resistor SMD de Continuidade da Civilização"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["Conclua o encapsulamento desta plataforma sobre o transistor do estágio anterior e envie-o para a linha de montagem da Matriz Funcional SMD de Continuidade da Civilização."]
+			icon: "hk3gtl:civilization_endurance_smd_transistor"
+			id: "4B53461957C95D2E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare componentes para circuitos de chaveamento e amplificação"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5527BC1A2D7ADE"
+				item: "hk3gtl:civilization_endurance_smd_transistor"
+				type: "item"
+			}]
+			title: "Transistor SMD de Continuidade da Civilização"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B528B3F652C9A4A"]
+			description: ["Mantenha a seção funcional do indutor anterior e adicione os materiais de conexão e encapsulamento desta plataforma. Todos os cinco dispositivos SMD estão prontos aqui para seguir ao encapsulamento da matriz funcional."]
+			icon: "hk3gtl:civilization_endurance_smd_inductor"
+			id: "4B5D5EE113BA6278"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare indutores para circuitos de alimentação e sinal"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5B9C04E343C4D9"
+				item: "hk3gtl:civilization_endurance_smd_inductor"
+				type: "item"
+			}]
+			title: "Indutor SMD de Continuidade da Civilização"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510BEB9E372C04"
+				"4B5BB0371B42F85B"
+				"4B50D9163D37EA1A"
+				"4B57E6802B71011C"
+				"4B53461957C95D2E"
+				"4B5D5EE113BA6278"
+			]
+			description: ["Monte capacitores, diodos, resistores, transistores e indutores no substrato de circuito impresso conforme a receita e conecte-os à malha de interconexão direcional. A matriz funcional cuida dos circuitos locais próximos ao chip."]
+			icon: "hk3gtl:civilization_endurance_smd_array"
+			id: "4B585951EDE64C1B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte os cinco tipos de componentes na mesma placa portadora"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5E24608F2CBE26"
+				item: "hk3gtl:civilization_endurance_smd_array"
+				type: "item"
+			}]
+			title: "Matriz Funcional SMD de Continuidade da Civilização"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B51F5B52E20A7A5"
+				"4B515B42A5B15ED3"
+				"4B585951EDE64C1B"
+			]
+			description: ["Encapsule a CPU de Topologia Imaginária, o novo die lógico, o chip de RAM e a matriz funcional como CPU de Continuidade Civilizacional. A RAM adicional inserida na montagem final atua como memória compartilhada entre chiplets."]
+			icon: "hk3gtl:civilization_endurance_cpu"
+			id: "4B5C12E8A340718A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Encapsule a pastilha, o cache e a alimentação local em conjunto"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5063E18201D401"
+				item: "hk3gtl:civilization_endurance_cpu"
+				type: "item"
+			}]
+			title: "CPU de Continuidade da Civilização"
+			x: 42.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B510BEB9E372C04"]
+			description: ["Conecte a placa traseira Tecelão-de-Fronteiras multiaxial, a PCB de Continuidade da Civilização e a fibra em gradiente em uma placa de roteamento. As interfaces anteriores permanecem como dois domínios de entrada; os circuitos e atuadores seguintes consomem a placa pronta diretamente."]
+			icon: "hk3gtl:world_topology_routing_tile"
+			id: "4B531BD31DF7D0DE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Defina caminhos de conexão para operações de configuração"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B52834405226331"
+				item: "hk3gtl:world_topology_routing_tile"
+				type: "item"
+			}]
+			title: "Lâmina de Roteamento de Topologia de Formação do Mundo"
+			x: 38.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5C12E8A340718A"
+				"4B531BD31DF7D0DE"
+				"4B58EE50644340CB"
+			]
+			description: ["Encapsule CPU, RAM e clock em um núcleo de checkpoint independente para migrar e restaurar o estado do processo. A computação de trabalho do circuito final ainda é feita pelos núcleos computacionais adicionados na montagem final."]
+			icon: "hk3gtl:civilization_state_checkpoint_core"
+			id: "4B57D01EDBC1C4E4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Salve o estado do processo e os resultados de verificação"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5E66CF703FED22"
+				item: "hk3gtl:civilization_state_checkpoint_core"
+				type: "item"
+			}]
+			title: "Núcleo de Checkpoint de Estado da Civilização"
+			x: 46.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B57D01EDBC1C4E4"
+				"4B558B4335018F20"
+			]
+			description: ["Adicione um mecanismo configurador de trajeto em gradiente sobre o conjunto de suporte anterior. Monte primeiro o cabeçote atuador antes de instalá-lo em motores, pistões, bombas e braços robóticos deste estágio."]
+			icon: "hk3gtl:gradient_path_formation_head"
+			id: "4B556E81648CE5E5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Posicione e opere ao longo do caminho especificado"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5CA52FD8C3FD3D"
+				item: "hk3gtl:gradient_path_formation_head"
+				type: "item"
+			}]
+			title: "Cabeçote de Execução de Configuração por Caminho Gradiente"
+			x: 50.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B58EE50644340CB"
+				"4B5E50CE2001967B"
+			]
+			description: ["Mantenha os canais do estágio anterior e monte o circuito de isolamento escalonado usando novos trechos de tubo e divisórias. Conclua a vedação hermética e colete o refrigerante industrial Honkai quente gerado no teste."]
+			icon: "hk3gtl:staged_leak_isolation_valve"
+			id: "4B5E6B8B68D9B5DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Isole o circuito de alimentação em seções e reserve drenagem"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B571B0B2731038A"
+				item: "hk3gtl:staged_leak_isolation_valve"
+				type: "item"
+			}]
+			title: "Válvula de Isolamento de Vazamento Escalonada"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B54209CEAB87ACB"
+				"4B57D01EDBC1C4E4"
+				"4B5E6B8B68D9B5DA"
+				"4B558B4335018F20"
+			]
+			description: ["Componentes principais: Supercomputador de Reconstrução Causal × 2.", "Materiais auxiliares: Chip de RAM de Continuidade Civilizacional × 512, CPU de Continuidade Civilizacional × 32, Placa de Material de Fibra Gradiente Estrutural × 128, Interposer de Fita Condutora Direcional × 16.", "Uso: Fabricação do Conjunto de Isolamento de Estresse Térmico Zonal, Montagem Final do Controlador do Reator Supremo de Energia Honkai."]
+			icon: "hk3gtl:causal_reconstruction_processor_mainframe"
+			id: "4B59E2A5B60BA9E8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia IWV · WFV:C21"
+			tasks: [{
+				consume_items: false
+				id: "4B5AEFA1DD154BD0"
+				item: "hk3gtl:causal_reconstruction_processor_mainframe"
+				type: "item"
+			}]
+			title: "Mainframe de Processador de Reconstrução Causal"
+			x: 54.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B589A4490F6D4F2"
+				"4B57D01EDBC1C4E4"
+				"4B5E6B8B68D9B5DA"
+				"4B558B4335018F20"
+			]
+			description: ["Componentes principais: Conjunto do Processador de Trama Mundial × 2.", "Materiais auxiliares: Chip de RAM de Continuidade da Civilização × 256, Fio Fino Compósito de Material de Fibra de Gradiente Estrutural × 512, Chip de Mapeamento de Reconstrução × 8.", "Uso: Montagem final do Mainframe do Processador de Trama Mundial."]
+			icon: "hk3gtl:world_weaving_computer"
+			id: "4B56F3B0A5BF4A8C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Energia IWV · WFV:C22"
+			tasks: [{
+				consume_items: false
+				id: "4B5ACD2C4E8EE8DB"
+				item: "hk3gtl:world_weaving_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Tecitura do Mundo"
+			x: 54.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B57E56EA35B69F4"
+				"4B57D01EDBC1C4E4"
+				"4B5E6B8B68D9B5DA"
+				"4B558B4335018F20"
+			]
+			description: ["Componentes principais: Processador de Cálculo de Ordem Final × 2.", "Materiais complementares: Chip RAM de Continuidade da Civilização × 128, Chapa de Fibra em Gradiente Estrutural × 64, Placa Traseira Tecelão-de-Fronteiras Multiaxial × 4.", "Uso: Montagem final do Supercomputador de Cálculo de Sequência Final."]
+			icon: "hk3gtl:terminal_computation_assembly"
+			id: "4B59DB139B2F5210"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Alimentação IWV · WFV:C23"
+			tasks: [{
+				consume_items: false
+				id: "4B5EB8CEC9BCE706"
+				item: "hk3gtl:terminal_computation_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Cálculo da Sequência Final"
+			x: 50.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B57D01EDBC1C4E4"
+				"4B5E6B8B68D9B5DA"
+				"4B558B4335018F20"
+			]
+			description: ["Componentes principais: Mainframe de Processador de Reconstrução Imaginária × 2.", "Materiais complementares: Wafer de RAM de Continuidade da Civilização × 128, CPU de Continuidade da Civilização × 8, Die Lógico de Sobrevivência da Civilização × 32.", "Uso: montagem integrada do Motor Elétrico WFV, montagem integrada do Pistão Elétrico WFV."]
+			icon: "hk3gtl:wfv_processor"
+			id: "4B51716ACB713DCE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Energia IWV · WFV:C24"
+			tasks: [{
+				consume_items: false
+				id: "4B557715F5575871"
+				item: "hk3gtl:wfv_processor"
+				type: "item"
+			}]
+			title: "Processador de Continuidade da Civilização"
+			x: 46.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B556E81648CE5E5"
+				"4B51716ACB713DCE"
+			]
+			description: ["Componentes principais: Motor Elétrico IWV × 2, Processador de Continuidade Civilizacional × 2.", "Materiais auxiliares: Válvula de Isolamento de Vazamento em Estágios × 4, Fio Fino Composto de Fibra de Gradiente Estrutural de Mundo × 512, Haste de Fibra de Gradiente Estrutural de Mundo × 32, Anel de Fibra de Gradiente Estrutural de Mundo × 32.", "Uso: Montagem Integrada do Pistão Elétrico WFV, Montagem Integrada da Bomba Elétrica WFV."]
+			icon: "hk3gtl:electric_motor_wfv"
+			id: "4B588D52C7941E89"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IWV · WFV:C25"
+			tasks: [{
+				consume_items: false
+				id: "4B5208E39917BAEB"
+				item: "hk3gtl:electric_motor_wfv"
+				type: "item"
+			}]
+			title: "Motor Elétrico WFV"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B588D52C7941E89"]
+			description: ["Componentes principais: Processador de Continuidade da Civilização × 2, Motor Elétrico WFV × 1.", "Materiais auxiliares: Válvula de Isolamento de Vazamento Escalonada × 4, Haste de Fibra de Gradiente Estrutural × 32, Placa de Fibra de Gradiente Estrutural × 32, Anel de Fibra de Gradiente Estrutural × 32.", "Uso: Montagem Integrada do Braço Robótico WFV, Montagem Integrada do Pistão Elétrico WSV."]
+			icon: "hk3gtl:electric_piston_wfv"
+			id: "4B5A4E71F28E7D7B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IWV · WFV:C26"
+			tasks: [{
+				consume_items: false
+				id: "4B54A9CD0DA3B9B5"
+				item: "hk3gtl:electric_piston_wfv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico WFV"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B588D52C7941E89"]
+			description: ["Componentes principais: Bomba Elétrica IWV × 2, Processador de Continuidade Civilizacional × 2, Motor Elétrico WFV × 1.", "Materiais auxiliares: Núcleo de Checkpoint de Estado da Civilização × 2, Placa de Material de Fibra de Gradiente Estrutural × 32, Anel de Material de Fibra de Gradiente Estrutural × 64, Folha de Material de Fibra de Gradiente Estrutural × 256.", "Uso: Montagem integrada da Bomba Elétrica WSV e fabricação do Conjunto de Isolamento de Tensão Térmica Zonal."]
+			icon: "hk3gtl:electric_pump_wfv"
+			id: "4B549F522A6157BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IWV · WFV:C27"
+			tasks: [{
+				consume_items: false
+				id: "4B5B10190AEF5AF7"
+				item: "hk3gtl:electric_pump_wfv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica WFV"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B585480E9BCC91D"
+				"4B588D52C7941E89"
+			]
+			description: ["Componentes principais: Módulo de Esteira Transportadora IWV × 2, Processador de Continuidade da Civilização × 2, Motor Elétrico WFV × 2.", "Materiais auxiliares: Folha de Roteamento Topológico de Construção de Mundo × 4, Núcleo de Ponto de Verificação de Estado Civilizacional × 2, Placa de Material de Fibra Gradiente Estrutural × 32, Folha de Material de Fibra Gradiente Estrutural × 256.", "Uso: Montagem Integrada do Módulo de Esteira WSV."]
+			icon: "hk3gtl:conveyor_module_wfv"
+			id: "4B5E9F7D1509AD77"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IWV · WFV:C28"
+			tasks: [{
+				consume_items: false
+				id: "4B54CAC5354C2DFC"
+				item: "hk3gtl:conveyor_module_wfv"
+				type: "item"
+			}]
+			title: "Módulo de Esteira WFV"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5A4E71F28E7D7B"]
+			description: ["Componentes principais: Braço Robótico IWV × 2, Processador de Continuidade Civilizacional × 2, Motor Elétrico WFV × 2.", "Materiais complementares: Núcleo de Checkpoint de Estado da Civilização × 4, Placa de Roteamento Topológico Estrutural × 8, Estrutura de Fibra em Gradiente Estrutural × 8, Barra de Fibra em Gradiente Estrutural × 32.", "Uso: Montagem integrada do Braço Robótico WSV e montagem final do controlador do Reator Honkai Supremo."]
+			icon: "hk3gtl:robot_arm_wfv"
+			id: "4B5E853D08F25D97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IWV · WFV:C29"
+			tasks: [{
+				consume_items: false
+				id: "4B51753CC7E4C5B6"
+				item: "hk3gtl:robot_arm_wfv"
+				type: "item"
+			}]
+			title: "Braço Robótico WFV"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B51716ACB713DCE"]
+			description: ["Componentes principais: Sensor IWV × 2, Processador de Continuidade da Civilização × 2.", "Materiais auxiliares: Válvula de Isolamento de Vazamento em Estágios × 4, Placa de Fibra de Gradiente Estrutural de Mundo × 32, Anel de Fibra de Gradiente Estrutural de Mundo × 32, Folha de Fibra de Gradiente Estrutural de Mundo × 256.", "Uso: Montagem Integrada de Gerador de Campo de Força WFV, Montagem Integrada de Sensor WSV."]
+			icon: "hk3gtl:sensor_wfv"
+			id: "4B56743739F941C6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IWV · WFV:C30"
+			tasks: [{
+				consume_items: false
+				id: "4B51DBE455E6F34B"
+				item: "hk3gtl:sensor_wfv"
+				type: "item"
+			}]
+			title: "Sensor WFV"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B51716ACB713DCE"]
+			description: ["Componentes principais: Emissor IWV × 2, Processador de Continuidade Civilizacional × 2.", "Materiais auxiliares: Núcleo de Checkpoint de Estado da Civilização × 4, Válvula de Isolamento de Vazamento em Estágios × 4, Haste de Material de Fibra de Gradiente Estrutural × 32, Fio Fino Compósito de Material de Fibra de Gradiente Estrutural × 256.", "Uso: Montagem integrada do Gerador de Campo WFV e do Emissor WSV."]
+			icon: "hk3gtl:emitter_wfv"
+			id: "4B5C9068264A5507"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentação IWV · WFV:C31"
+			tasks: [{
+				consume_items: false
+				id: "4B5853ECFA749B45"
+				item: "hk3gtl:emitter_wfv"
+				type: "item"
+			}]
+			title: "Emissor WFV"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B56743739F941C6"
+				"4B5C9068264A5507"
+			]
+			description: ["Componentes principais: Gerador de Campo IWV × 2, Processador de Continuidade da Civilização × 2, Emissor WFV × 4, Sensor WFV × 2.", "Materiais auxiliares: Válvula de Isolamento de Vazamento Escalonada × 8, Armação de Material de Fibra Gradiente Estrutural × 16, Fio Fino Composto de Material de Fibra Gradiente Estrutural × 1024, Folha de Material de Fibra Gradiente Estrutural × 512.", "Uso: Montagem Integrada de Gerador de Campo de Força WSV, fabricação de Conjunto de Isolamento de Tensão Térmica por Zonas."]
+			icon: "hk3gtl:field_generator_wfv"
+			id: "4B5189A9A37FFDAE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IWV · WFV:C32"
+			tasks: [{
+				consume_items: false
+				id: "4B50B6E50F6B3509"
+				item: "hk3gtl:field_generator_wfv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força WFV"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5793B57FF95411"]
+			description: ["Produza o Espaçador com Compósito Multiaxial Tecelão de Mundos. As fibras contínuas posteriores são dimensionadas por seções conforme esses espaçamentos, e o espaçador é consumido junto com o material final."]
+			icon: "hk3gtl:gradient_fiber_sizing_sleeve"
+			id: "4B5DB4D4BB321C46"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Divida as fibras contínuas em zonas de tratamento"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B57770C2B1F35E1"
+				item: "hk3gtl:gradient_fiber_sizing_sleeve"
+				type: "item"
+			}]
+			title: "Luva Espaçadora de Fibra Gradiente"
+			x: 30.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5793B57FF95411"]
+			description: ["Prepare o banho de engomagem com fluido carreador novo e aditivos sólidos para alimentar a pultrusão, o tratamento de gradiente e a disposição estrutural."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B523CE7A995B4FF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare solução de tratamento fresca para o primeiro lote de fibras"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B575B3BA508589B"
+				tags: ["hk3gtl_quest_wfv_n02"]
+				title: "Conclua um lote: Banho de Engomagem de Fibra em Gradiente"
+				type: "custom"
+			}]
+			title: "Banho de Engomagem de Fibra Gradiente"
+			x: 34.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B5DB4D4BB321C46"
+				"4B523CE7A995B4FF"
+			]
+			description: ["Transforme a matriz multiaxial Tecemundo em suporte e faça pultrusão com o núcleo de fibra contínua para formar o feixe. Após obter a fibra reforçada sólida, aplique o tratamento em gradiente."]
+			icon: "hk3gtl:worldforming_gradient_fiber_stage_1"
+			id: "4B54B15FA4260C5F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro puxe o feixe contínuo de fibras"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F1108DD6F1001"
+				item: "hk3gtl:worldforming_gradient_fiber_stage_1"
+				type: "item"
+			}]
+			title: "Fibra de Reforço Sólida"
+			x: 38.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B54B15FA4260C5F"]
+			description: ["Processe as fibras contínuas nos trechos demarcados pelas buchas espaçadoras, adicionando partículas moduladoras de contorno de grão e material interfacial para obter a fibra tratada com gradiente medido."]
+			icon: "hk3gtl:worldforming_gradient_fiber_stage_2"
+			id: "4B57DFA6F5D538B4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Aplique engomagem graduada entre as luvas espaçadoras"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B56BC18682EA6EB"
+				item: "hk3gtl:worldforming_gradient_fiber_stage_2"
+				type: "item"
+			}]
+			title: "Tratamento de Gradiente Zoneado"
+			x: 42.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B57DFA6F5D538B4"]
+			description: ["Disponha as fibras tratadas conforme o padrão, adicione feixes no eixo Z para ligar as camadas e use buchas espaçadoras para manter o afastamento, obtendo o bloco bruto de laminação conformada."]
+			icon: "hk3gtl:worldforming_gradient_fiber_stage_3"
+			id: "4B55BC5B3A2076F1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Faça as conexões intercamadas atravessarem as zonas de laminação"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B57EF3F8213F6F4"
+				item: "hk3gtl:worldforming_gradient_fiber_stage_3"
+				type: "item"
+			}]
+			title: "Laminação de Configuração de Fibra Gradiente"
+			x: 46.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B55BC5B3A2076F1"]
+			description: ["Sele as extremidades e bordas do tarugo de conformação, depois resfrie e dimensione. O Tarugo Padrão resultante é processado em placas, hastes, estruturas, anéis, folhas e fios finos compostos."]
+			icon: "hk3gtl:worldforming_gradient_fiber_billet"
+			id: "4B56476707608210"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele as extremidades preservando o zoneamento gradiente"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F0CE534B43EEC"
+				item: "hk3gtl:worldforming_gradient_fiber_billet"
+				type: "item"
+			}]
+			title: "Tarugo Padrão de Fibra Gradiente de Formação do Mundo"
+			x: 50.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B56476707608210"]
+			description: ["Aplique resina e deposite fibras com espaçamento controlado em diferentes zonas da superfície para produzir placas de Material de Fibra Gradiente Estrutural. O suporte e o material de interface do nível anterior permanecem no produto final."]
+			icon: "hk3gtl:worldforming_gradient_fiber_plate"
+			id: "4B52DF9964ED8F7C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disponha as fibras gradientes na superfície da placa por seção"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AD4EFD637BC36"
+				item: "hk3gtl:worldforming_gradient_fiber_plate"
+				type: "item"
+			}]
+			title: "Placa de Fibra Gradiente Zoneada"
+			x: 54.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B56476707608210"]
+			description: ["Disponha as fibras em gradiente ao longo do eixo da haste e fixe o feixe com luvas espaçadoras nas extremidades para produzir Hastes de Fibra de Gradiente."]
+			icon: "hk3gtl:worldforming_gradient_fiber_rod"
+			id: "4B5AF78C0F07FAC8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Organize fibras gradientes ao longo do eixo da haste"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B56B6528174A548"
+				item: "hk3gtl:worldforming_gradient_fiber_rod"
+				type: "item"
+			}]
+			title: "Haste de Fibra Gradiente de Espaçamento Fixo"
+			x: 54.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5AF78C0F07FAC8"]
+			description: ["Preserve o núcleo contínuo da viga e aplique camadas de transição gradual nos nós estruturais para fabricar a estrutura de fibra em gradiente."]
+			icon: "hk3gtl:worldforming_gradient_fiber_frame"
+			id: "4B558B4335018F20"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Faça a transição camada por camada nos nós"
+			tasks: [{
+				consume_items: false
+				id: "4B57E87B952ED07E"
+				item: "hk3gtl:worldforming_gradient_fiber_frame"
+				type: "item"
+			}]
+			title: "Estrutura de Fibra de Nós Gradientes"
+			x: 50.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5AF78C0F07FAC8"]
+			description: ["Enrole as fibras circunferencialmente com transição gradual camada por camada nas juntas para formar o anel de gradiente de conexão."]
+			icon: "hk3gtl:worldforming_gradient_fiber_ring"
+			id: "4B58EE50644340CB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Aplique engomagem por zonas ao longo da circunferência"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5DE0500289FB59"
+				item: "hk3gtl:worldforming_gradient_fiber_ring"
+				type: "item"
+			}]
+			title: "Anel Gradiente de Enrolamento Direcional"
+			x: 46.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B52DF9964ED8F7C"]
+			description: ["Distribua as fitas de microfibra já cortadas em zonas sobre a folha fina, preservando o gradiente e a selagem de bordas de cada região para formar a folha em gradiente."]
+			icon: "hk3gtl:worldforming_gradient_fiber_foil"
+			id: "4B5E50CE2001967B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disponha a fita de microfibra cortada em uma camada fina"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B50AC143557ECF0"
+				item: "hk3gtl:worldforming_gradient_fiber_foil"
+				type: "item"
+			}]
+			title: "Folha Gradiente de Engomagem Segmentada"
+			x: 42.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5AF78C0F07FAC8"]
+			description: ["Aplique engomagem segmentada e fibras contínuas ao longo do núcleo do fio, sele as bordas e fixe as pontas para formar o fio fino compósito."]
+			icon: "hk3gtl:worldforming_gradient_fiber_fine_wire"
+			id: "4B583DDDF7D38C97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mantenha o núcleo contínuo e fixe as extremidades"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B53025B09A6C950"
+				item: "hk3gtl:worldforming_gradient_fiber_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Fibra de Espaçamento Fixo"
+			x: 38.0d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"4B5B07B90B75E8EC"
+				"4B50F2B1C6384AFB"
+			]
+			description: ["Primeira construção: após concluir \"Teste de Sustentação de Mundo\", defina o Circuito Programável 16 no Centro de Usinagem de Precisão de Aço-Alma. Troque 4 Blocos de Máquina IWV e auxiliares da linha IWV por 1 Bloco de Máquina WFV para a Plataforma de Testes de Sustentação de Mundo.", "Produção em massa: após concluir «Materiais de Maravilhas da Civilização» e «Resolução de Coordenadas de Universos-Bolha», passe a usar placas, estruturas e anéis de fibra em gradiente. Cada bloco exige apenas 1 bloco de máquina IWV e o tempo base cai pela metade."]
+			icon: "hk3gtl:voltage_machine_casing_wfv"
+			id: "4B580FDD510DA71E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A primeira construção usa 4 Casings IWV por bloco; a produção em massa usa apenas 1"
+			tasks: [{
+				consume_items: false
+				id: "4B5F1DF3D6C7D8E4"
+				item: "hk3gtl:voltage_machine_casing_wfv"
+				type: "item"
+			}]
+			title: "Carcaça de Máquina WFV"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B580FDD510DA71E"
+				"4B5793B57FF95411"
+			]
+			description: ["Desmonte a carcaça camada por camada para recuperar metade das chapas, estruturas e anéis de fibra em gradiente intactos. Partes danificadas vão para sucata triada; peças funcionais dedicadas e encapsulantes são consumidos na desmontagem."]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B592BD1312EA808"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recicle carcaças IWV intactas"
+			tasks: [{
+				consume_items: false
+				id: "4B573554D6997260"
+				item: "hk3gtl:voltage_machine_casing_iwv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wfv_n14"]
+				type: "item"
+			}]
+			title: "Desmonte a Carcaça de Máquina WFV"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5793B57FF95411"]
+			description: ["Elua a sucata de fibra de gradiente com solvente de processo de Aço da Alma e centrifugue. A fração recuperada volta a virar fibra de reforço sólida. Colete o solvente gasto separadamente e envie o quarto restante de rejeitos para solidificação."]
+			icon: "hk3gtl:worldforming_gradient_fiber_recovered_fraction"
+			id: "4B5146703249C567"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "75% recuperado, 25% solidificado"
+			tasks: [{
+				consume_items: false
+				id: "4B57A52F9B381E2C"
+				item: "hk3gtl:worldforming_gradient_fiber_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wfv_n15"]
+				type: "item"
+			}]
+			title: "Separação de Resíduos de Fibra Gradiente de Formação do Mundo"
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B5DB4D4BB321C46"
+				"4B523CE7A995B4FF"
+			]
+			description: ["Componentes recuperados substituem apenas parte do material principal; reponha material novo conforme a receita e mantenha a dose total de auxiliares funcionais. Etapa seguinte: tratamento em gradiente zonal, laminação espaçada e corte na medida."]
+			icon: "hk3gtl:worldforming_gradient_fiber_stage_1"
+			id: "4B5B9063E57084C5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fibras de reforço físicas podem ser refeitas com a fração recuperada"
+			tasks: [{
+				consume_items: false
+				id: "4B5E41BBC6DCA326"
+				item: "hk3gtl:worldforming_gradient_fiber_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wfv_n16"]
+				type: "item"
+			}]
+			title: "Reconstrua a fibra de reforço sólida"
+			x: 8.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5793B57FF95411"]
+			description: ["Solidifique os rejeitos separados em cinzas, utilizáveis como cinzas comuns. Envie a parte recuperável separadamente para refazer fibras de reforço físicas."]
+			icon: "gtceu:ash_dust"
+			id: "4B5A3B7B349E75BF"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Processe apenas os rejeitos de fibra em gradiente não reconstruíveis"
+			tasks: [{
+				consume_items: false
+				id: "4B584C6D92028B4F"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wfv_n17"]
+				type: "item"
+			}]
+			title: "Contenção de Rejeitos de Fibra Gradiente de Formação do Mundo"
+			x: 12.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B53368AA813BE19"
+				"4B58094B09D418D5"
+			]
+			description: ["Monte o nó de transferência de carga de megaestrutura nos equipamentos existentes. Conecte primeiro vigas, âncoras e interfaces substituíveis antes de destiná-lo à fabricação dos controladores de manutenção mundial e megaestruturas."]
+			icon: "hk3gtl:structural_load_transfer_node"
+			id: "4B56C50E895C73C6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte vigas, âncoras e interfaces de troca em nós estruturais"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5615B0F3B75A2F"
+				item: "hk3gtl:structural_load_transfer_node"
+				type: "item"
+			}]
+			title: "Nó de Transferência de Carga de Megaestrutura"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5B07B90B75E8EC"
+				"4B5944B034A510E0"
+				"4B50F2B1C6384AFB"
+				"4B56C50E895C73C6"
+			]
+			description: ["Após concluir RN-WME, conecte as interfaces de carga e fluxo de energia da peça de teste com os componentes dedicados para montar o controlador da plataforma.", "Os primeiros invólucros são feitos no Centro de Usinagem de Precisão de Aço da Alma com o Circuito Programado 16, sem precisar pesquisar \"Materiais de Maravilha da Civilização\" antes."]
+			icon: "hk3gtl:i37_world_maintenance_trial_platform"
+			id: "4B58A95952974374"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O revestimento externo da plataforma usa Blocos de Carcaça WFV"
+			tasks: [{
+				consume_items: false
+				id: "4B59C4248C38ED66"
+				item: "hk3gtl:i37_world_maintenance_trial_platform"
+				type: "item"
+			}]
+			title: "Controlador da Plataforma de Teste de Sustentação do Mundo"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5793B57FF95411"]
+			description: ["Conclua a pesquisa RN-WMS, fabrique primeiro os componentes de alimentação dedicados e depois monte o controlador do Centro de Síntese de Materiais de Maravilhas da Civilização. Mantenha separadas as interfaces de alimentação dos quatro grupos de materiais."]
+			icon: "hk3gtl:i40_civilization_wonder_material_synthesis_center"
+			id: "4B5D34D3CE84E89A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alimente separadamente as quatro séries de materiais funcionais"
+			tasks: [{
+				consume_items: false
+				id: "4B5F5EAB04531841"
+				item: "hk3gtl:i40_civilization_wonder_material_synthesis_center"
+				type: "item"
+			}]
+			title: "Controlador do Centro de Síntese de Materiais Maravilha da Civilização"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5418002D905162"]
+			description: ["Após concluir a pesquisa RN-WPF, fabrique o controlador da Fábrica de Pré-Fabricação de Componentes de Maravilhas. Concluída a fábrica, o controlador principal da primeira Maravilha será fabricado nela."]
+			icon: "hk3gtl:i42_wonder_component_prefabrication_factory"
+			id: "4B563C2684E9ADDF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare interfaces de posicionamento e carga para pré-fabricados de megaestrutura"
+			tasks: [{
+				consume_items: false
+				id: "4B569981C02941EC"
+				item: "hk3gtl:i42_wonder_component_prefabrication_factory"
+				type: "item"
+			}]
+			title: "Controlador da Fábrica de Pré-Fabricação de Componentes de Maravilha"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B52CD74565E718E"]
+			description: ["Envio para inspeção: Amostra de Engenharia de Manutenção do Mundo × 1 (devolvida) e Papel × 2. A amostra de referência é reutilizável.", "Valide o método de aceitação com padrões conhecidos para garantir que distingue peças aprovadas e reprovadas. Após a pesquisa, você poderá construir o Centro de Aceitação de Engenharia da Civilização; os resultados de cada maravilha ainda devem ser aprovados separadamente.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5D42853DBE1968"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CEE · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado nº 7 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:world_maintenance_specimen"
+				id: "4B5244CE407F4FC8"
+				tags: ["hk3gtl_quest_rn_cee"]
+				title: "Concluir o Método de Aceitação de Engenharia da Civilização"
+				type: "custom"
+			}]
+			title: "Método de Aceitação de Engenharia da Civilização"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B5A173AE878AE95"]
+			description: ["Envio para inspeção: Amostra de Engenharia de Manutenção do Mundo × 1 (devolvida) e Papel × 2. A amostra de referência é reutilizável.", "Sua equipe deve primeiro concluir uma sustentação de mundo na Plataforma de Testes de Sustentação de Mundo e depois enviar a amostra de engenharia para inspeção. Coloque a Amostra Padrão de Energia Honkai no slot de ferramenta. Após a pesquisa, você pode produzir materiais de megaestrutura para a primeira maravilha no Centro de Síntese de Materiais de Maravilhas da Civilização.", "Custo da pesquisa: 5380 Pontos de Pesquisa, ou Circuito IWV × 8 e Placa de Neutrônio × 120 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 3.360 ticks, 33.776.997.205.278.720 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B5793B57FF95411"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WMS · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado 6 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:civilization_singularity"
+				id: "4B58A1F33D3C2C30"
+				tags: ["hk3gtl_quest_rn_wms"]
+				title: "Concluir os Materiais Maravilha da Civilização"
+				type: "custom"
+			}]
+			title: "Materiais Maravilha da Civilização"
+			x: 4.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B5C61FAC45F68A8"]
+			description: ["Envio para inspeção: Compósito Condutor de Energia de Alta Dimensão × 1 (devolvido) e Papel × 2. A amostra de referência é reutilizável.", "Colete amostras dos lotes do Centro de Síntese de Materiais de Maravilhas da Civilização e inspecione interfaces, tolerâncias e capacidade de carga. Os corpos de prova servem apenas para inspeção. Após a pesquisa, você poderá fabricar todas as séries de pré-fabricados na Fábrica de Pré-Fabricação de Componentes de Maravilha.", "Custo da pesquisa: 5380 Pontos de Pesquisa, ou Circuito IWV × 8 e Placa de Neutrônio × 120 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 3.360 ticks, 33.776.997.205.278.720 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:extreme_casting_material"
+			id: "4B5418002D905162"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WPF · Laboratório de Engenharia Reversa de Legado · Circuito Programado nº 17 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:extreme_casting_material"
+				id: "4B543BBCB8E79D3B"
+				tags: ["hk3gtl_quest_rn_wpf"]
+				title: "Concluir a Pré-Fabricação de Componentes de Maravilha"
+				type: "custom"
+			}]
+			title: "Pré-Fabricação de Componentes de Maravilha"
+			x: 8.0d
+			y: 42.0d
+		}
+	]
+	subtitle: ["Tier27-WFV"]
+	title: "Tensão de Formação do Mundo WFV"
+}

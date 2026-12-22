@@ -1,0 +1,469 @@
+{
+  "id": "ponderer:data_bank",
+  "items": [
+    "gtceu:data_bank"
+  ],
+  "title": {
+    "zh_cn": "新场景 - data_bank",
+    "en_us": "Nova Cena - data_bank",
+    "pt_br": "Nova Cena - data_bank"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "场景 1",
+        "en_us": "Cena 1",
+        "pt_br": "Cena 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:sjk",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "数据库 为多方块结构提供研究数据的一个机器",
+            "en_us": "Banco de Dados: máquina que fornece dados de pesquisa para estruturas multibloco",
+            "pt_br": "Banco de Dados: máquina que fornece dados de pesquisa para estruturas multibloco"
+          },
+          "point": [
+            0.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "需要使用闪存连接多方块结构才可以使用",
+            "en_us": "Requer um Drive Flash para conectar às estruturas multibloco antes de usar",
+            "pt_br": "Requer um Drive Flash para conectar às estruturas multibloco antes de usar"
+          },
+          "point": [
+            0.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtmadvancedhatch:lv_2a_net_energy_input_hatch",
+          "blockProperties": {
+            "server_tick": "true",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},energyContainer:{energyStored:0L,isDistinct:0b},paintingColor:-1,workingEnabled:1b}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "gtmadvancedhatch:lv_2a_net_energy_input_hatch",
+          "blockProperties": {
+            "server_tick": "true",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            3
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},energyContainer:{energyStored:0L,isDistinct:0b},paintingColor:-1,workingEnabled:1b}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "idle",
+          "duration": 30,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "能源仓放置位置",
+            "en_us": "Posição da Escotilha de Energia",
+            "pt_br": "Posição da Escotilha de Energia"
+          },
+          "point": [
+            0.0,
+            0.5,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "能源仓放置位置",
+            "en_us": "Posição da Escotilha de Energia",
+            "pt_br": "Posição da Escotilha de Energia"
+          },
+          "point": [
+            0.0,
+            0.5,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:auto_maintenance_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            2
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "维护仓放置位置",
+            "en_us": "Posição da Escotilha de Manutenção",
+            "pt_br": "Posição da Escotilha de Manutenção"
+          },
+          "point": [
+            0.0,
+            0.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:creative_data_access_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},importItems:{isDistinct:0b,storage:{Items:[],Size:0}},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:wireless_data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            3
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "上面可以放置连接方块 光学数据源仓",
+            "en_us": "Acima você pode colocar blocos conectores ou Escotilha-Fonte de Dados Ópticos",
+            "pt_br": "Acima você pode colocar blocos conectores ou Escotilha-Fonte de Dados Ópticos"
+          },
+          "point": [
+            1.5,
+            3.0,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "或者创造模式数据访问仓",
+            "en_us": "ou Escotilha de Acesso a Dados Criativa",
+            "pt_br": "ou Escotilha de Acesso a Dados Criativa"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "或者无线光学数据源仓",
+            "en_us": "ou Escotilha-Fonte de Dados Ópticos Sem Fio",
+            "pt_br": "ou Escotilha-Fonte de Dados Ópticos Sem Fio"
+          },
+          "point": [
+            1.5,
+            3.0,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "type": "text",
+          "duration": 120,
+          "text": {
+            "zh_cn": "注意 创造模式数据访问仓属于功能仓室 必须与光学数据源仓/无线光学数据源仓搭配使用",
+            "en_us": "Atenção: a Escotilha de Acesso a Dados Criativa é funcional e deve ser usada junto com uma Escotilha-Fonte Óptica ou Sem Fio",
+            "pt_br": "Atenção: a Escotilha de Acesso a Dados Criativa é funcional e deve ser usada junto com uma Escotilha-Fonte Óptica ou Sem Fio"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 120
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:high_power_casing",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "blockPos2": [
+            1,
+            2,
+            3
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "如果你没有创造模式数据访问仓",
+            "en_us": "Se você não tiver uma Escotilha de Acesso a Dados Criativa",
+            "pt_br": "Se você não tiver uma Escotilha de Acesso a Dados Criativa"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 20,
+          "degrees": 80.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:advanced_data_access_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "east"
+          },
+          "blockPos": [
+            2,
+            2,
+            3
+          ],
+          "blockPos2": [
+            2,
+            0,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},importItems:{isDistinct:0b,storage:{Items:[],Size:16}},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "后面就需要全部替换为高级数据访问仓",
+            "en_us": "mais adiante precisará substituir todas por Escotilhas de Acesso a Dados Avançadas",
+            "pt_br": "mais adiante precisará substituir todas por Escotilhas de Acesso a Dados Avançadas"
+          },
+          "point": [
+            3.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "然后把你在研究站研究出的数据放入里面",
+            "en_us": "então coloque os dados pesquisados na Estação de Pesquisa dentro dela",
+            "pt_br": "então coloque os dados pesquisados na Estação de Pesquisa dentro dela"
+          },
+          "point": [
+            3.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 20,
+          "degrees": -90.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:wireless_data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "然后用闪存把无线光学数据源仓与无线光学数据靶仓连接",
+            "en_us": "depois use um Drive Flash para ligar a Escotilha-Fonte Óptica Sem Fio à Escotilha-Alvo",
+            "pt_br": "depois use um Drive Flash para ligar a Escotilha-Fonte Óptica Sem Fio à Escotilha-Alvo"
+          },
+          "point": [
+            1.5,
+            3.0,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        }
+      ]
+    }
+  ]
+}

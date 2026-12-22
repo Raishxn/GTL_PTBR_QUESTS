@@ -1,0 +1,993 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_06"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_qcv"
+	id: "4B515114941CD050"
+	order_index: 21
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B531C5843C8CA9D"]
+			description: ["A micrograde condutora precisa receber revestimento dielétrico criogênico antes do encapsulamento isolado. As placas, estruturas e anéis produzidos servem para reformar carcaças QSV.", "A Torre de Coleta Nível 3 deste capítulo é voltada para Energia Honkai Gasosa, então o detector também precisa ser trocado para o Nível 3."]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B5A4EE36C5768ED"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Microgrades coerentes e encapsulamento criogênico"
+			tasks: [{
+				consume_items: false
+				id: "4B590A81896539BC"
+				item: "hk3gtl:voltage_machine_casing_qsv"
+				type: "item"
+			}]
+			title: "De QSV para QCV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5CF6430127290A"
+				"4B54610F11B937EC"
+				"4B59AFFCBEEBAFF8"
+			]
+			description: ["Fabrique a grade de caminho óptico sobre a interface anterior, deixando janelas alinháveis. Os sinais de referência e de trabalho entram no módulo decodificador seguinte por seus respectivos caminhos ópticos."]
+			icon: "hk3gtl:interferometric_path_router"
+			id: "4B5F27DFD542861F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Organize caminhos ópticos de comprimento igual e janelas de alinhamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5FD6931665DA56"
+				item: "hk3gtl:interferometric_path_router"
+				type: "item"
+			}]
+			title: "Chip de Roteamento de Caminho Óptico de Interferência"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5F27DFD542861F"
+				"4B5BC89DB94CBBA1"
+				"4B5FB4B284823B4C"
+			]
+			description: ["Conecte a pastilha de roteamento às peças locais de computação, memória e temporização para selar o Módulo Decodificador de Diferença de Fase. Circuitos e atuadores posteriores leem desvios de fase por ele."]
+			icon: "hk3gtl:phase_difference_decoder"
+			id: "4B560E71B07461A1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leia a diferença do caminho óptico e desdobre a mudança de fase"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5E95434497E6CE"
+				item: "hk3gtl:phase_difference_decoder"
+				type: "item"
+			}]
+			title: "Módulo Decodificador de Diferença de Fase"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B52A38ECBBC7D1B"
+				"4B5A550E2AF96DEE"
+			]
+			description: ["Adicione codificação óptica por grade e atuadores em malha fechada ao suporte do nível anterior para formar um pacote de acionamento independente."]
+			icon: "hk3gtl:optical_encoder_drive_pack"
+			id: "4B51D710544E9513"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use as leituras da grade óptica no posicionamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5C65BBAA6995FD"
+				item: "hk3gtl:optical_encoder_drive_pack"
+				type: "item"
+			}]
+			title: "Pacote de Acionamento em Malha Fechada de Grade Óptica"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5BC89DB94CBBA1"
+				"4B5CF6430127290A"
+				"4B545B327CB61E76"
+			]
+			description: ["Adicione um ramo de retorno independente e uma divisória à tubulação anterior. Sele as conexões herméticas para fornecer canais de controle térmico adequados aos circuitos e atuadores."]
+			icon: "hk3gtl:vacuum_return_flow_manifold"
+			id: "4B578111155CA2B0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Isolar o refluxo e manter a temperatura uniforme e hermética"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5CA62F434F0B03"
+				item: "hk3gtl:vacuum_return_flow_manifold"
+				type: "item"
+			}]
+			title: "Coletor de Isolamento de Retorno a Vácuo"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+				"4B50F0CCA9C3439A"
+			]
+			description: ["Componentes principais: Supercomputador Ressonante Honkai × 2.", "Materiais auxiliares: Chip de RAM de Coerência Quântica × 512, CPU de Coerência Quântica × 32, Placa de Material de Grade de Interconexão Coerente × 128, Matriz de Sintonia Ressonante Acusto-Óptica × 16.", "Uso: Fabricação do Conjunto Receptor em Quadratura de Fase, Montagem Final do Controlador da Matriz de Observação de Anomalias Quânticas."]
+			icon: "hk3gtl:honkai_resonance_processor_mainframe"
+			id: "4B5193E0D06811F7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Hiperespacial · Alimentação QSV · QCV:C05"
+			tasks: [{
+				consume_items: false
+				id: "4B5C4E52F21F4DFC"
+				item: "hk3gtl:honkai_resonance_processor_mainframe"
+				type: "item"
+			}]
+			title: "Mainframe do Processador de Ressonância de Energia Honkai QCV"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+				"4B5448698C68C1AF"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Ponte Quântica × 2.", "Materiais auxiliares: Chip de RAM de Coerência Quântica × 256, Fio Fino Compósito de Material de Grade de Interconexão Coerente × 512, Barramento Óptico Diferencial Hermético × 8.", "Uso: Montagem final do Mainframe do Processador de Ponte Quântica."]
+			icon: "hk3gtl:quantum_bridge_computer"
+			id: "4B5FD77A9DD44CF7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Energia QSV · QCV:C06"
+			tasks: [{
+				consume_items: false
+				id: "4B599B2FDFA485D3"
+				item: "hk3gtl:quantum_bridge_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Ponte Quântica QCV"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+			]
+			description: ["Componentes principais: Processador de Coerência Quântica × 2.", "Materiais complementares: Chip RAM Coerente Quântico × 128, Chapa de Material de Grade de Interconexão Coerente × 64, Soquete Quântico Blindado a Vácuo × 4.", "Uso: Montagem integrada do Motor Elétrico QCV e do Pistão Elétrico QCV."]
+			icon: "hk3gtl:qcv_assembly"
+			id: "4B512C65CEF4309B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Alimentação QSV · QCV:C07"
+			tasks: [{
+				consume_items: false
+				id: "4B53D41D0D7716A5"
+				item: "hk3gtl:qcv_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Coerência Quântica QCV"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+			]
+			description: ["Componentes principais: Processador de Coerência Quântica × 2.", "Materiais auxiliares: Wafer de RAM de Coerência Quântica × 128, CPU de Coerência Quântica × 8, Die Lógico de Coerência Quântica × 32.", "Uso: Montagem final do Conjunto de Processador de Interferência Quântica."]
+			icon: "hk3gtl:quantum_interference_processor"
+			id: "4B520FFA3A70A471"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Energia QSV · QCV:C08"
+			tasks: [{
+				consume_items: false
+				id: "4B5C00D925CF6E80"
+				item: "hk3gtl:quantum_interference_processor"
+				type: "item"
+			}]
+			title: "Processador de Interferência Quântica QCV"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B51D710544E9513"
+				"4B512C65CEF4309B"
+				"4B540596FFF57D7E"
+			]
+			description: ["Componentes principais: Motor Elétrico QSV × 2, Conjunto do Processador de Coerência Quântica × 2.", "Materiais auxiliares: Coletor de Isolamento de Refluxo a Vácuo × 4, Fio Fino Composto de Material de Grade de Interconexão Coerente × 512, Haste de Material de Grade de Interconexão Coerente × 32, Anel de Material de Grade de Interconexão Coerente × 32.", "Uso: Montagem Integrada do Pistão Elétrico QCV, Montagem Integrada da Bomba Elétrica QCV."]
+			icon: "hk3gtl:electric_motor_qcv"
+			id: "4B510190BA9A5D97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B56FF42AC39B6F7"
+				item: "hk3gtl:electric_motor_qcv"
+				type: "item"
+			}]
+			title: "Motor Elétrico QCV"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B56A2D62637B307"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Coerência Quântica × 2, Motor Elétrico QCV × 1.", "Materiais complementares: Coletor de Isolamento de Retorno a Vácuo × 4, Barra de Material de Grade de Interconexão Coerente × 32, Placa de Material de Grade de Interconexão Coerente × 32, Anel de Material de Grade de Interconexão Coerente × 32.", "Uso: Montagem Integrada de Braço Robótico QCV, Montagem Integrada de Pistão Elétrico QEV."]
+			icon: "hk3gtl:electric_piston_qcv"
+			id: "4B55A44A3D4741F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B58E8875AA6379C"
+				item: "hk3gtl:electric_piston_qcv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico QCV"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B540D45EA680892"
+			]
+			description: ["Componentes principais: Bomba Elétrica QSV × 2, Conjunto de Processador de Coerência Quântica × 2, Motor Elétrico QCV × 1.", "Materiais auxiliares: Módulo Decodificador de Diferença de Fase × 2, Placa de Material de Grade de Interconexão Coerente × 32, Anel de Material de Grade de Interconexão Coerente × 64, Folha de Material de Grade de Interconexão Coerente × 256.", "Uso: Montagem Integrada da Bomba Elétrica QEV, Fabricação do Conjunto Receptor em Quadratura de Fase."]
+			icon: "hk3gtl:electric_pump_qcv"
+			id: "4B57494A173A8C55"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B5299EC958CDC0C"
+				item: "hk3gtl:electric_pump_qcv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica QCV"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B55D47F3B4611E4"
+			]
+			description: ["Componentes principais: Módulo Esteira QSV × 2, Conjunto Processador de Coerência Quântica × 2, Motor Elétrico QCV × 2.", "Materiais complementares: Placa de Roteamento de Caminho Óptico Interferométrico × 4, Módulo Decodificador de Diferença de Fase × 2, Chapa de Material de Grade de Interconexão Coerente × 32, Folha de Material de Grade de Interconexão Coerente × 256.", "Uso: Montagem Integrada do Módulo Transportador QEV."]
+			icon: "hk3gtl:conveyor_module_qcv"
+			id: "4B510E092A9EA041"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B5DC7F96F1A9305"
+				item: "hk3gtl:conveyor_module_qcv"
+				type: "item"
+			}]
+			title: "Módulo Transportador QCV"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B55A44A3D4741F4"
+				"4B5A4C311E407536"
+			]
+			description: ["Componentes principais: Braço Robótico QSV × 2, Conjunto do Processador de Coerência Quântica × 2, Motor Elétrico QCV × 2.", "Materiais auxiliares: Módulo Decodificador de Diferença de Fase × 4, Folha de Roteamento de Caminho Óptico Interferométrico × 8, Armação de Material de Grade de Interconexão Coerente × 8, Barra de Material de Grade de Interconexão Coerente × 32.", "Uso: Montagem Integrada de Braço Robótico QEV, montagem final do Controlador da Matriz de Observação de Anomalias Quânticas."]
+			icon: "hk3gtl:robot_arm_qcv"
+			id: "4B50C62B53949BDD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B59594949AA6B83"
+				item: "hk3gtl:robot_arm_qcv"
+				type: "item"
+			}]
+			title: "Braço Robótico QCV"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B512C65CEF4309B"
+				"4B5DBB54FFD6AAAB"
+			]
+			description: ["Componentes principais: Sensor QSV × 2, Conjunto Processador de Coerência Quântica × 2.", "Materiais complementares: Coletor de Isolamento de Retorno a Vácuo × 4, Placa de Material de Grade de Interconexão Coerente × 32, Anel de Material de Grade de Interconexão Coerente × 32, Folha de Material de Grade de Interconexão Coerente × 256.", "Uso: montagem integrada do Gerador de Campo QCV, montagem integrada do Sensor QEV."]
+			icon: "hk3gtl:sensor_qcv"
+			id: "4B5934F5CF3D7D6B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B5B1C126FE609C9"
+				item: "hk3gtl:sensor_qcv"
+				type: "item"
+			}]
+			title: "Sensor QCV"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B512C65CEF4309B"
+				"4B59BB6EDF618991"
+			]
+			description: ["Componentes principais: Emissor QSV × 2, Conjunto de Processador Coerente Quântico × 2.", "Materiais auxiliares: Módulo Decodificador de Diferença de Fase × 4, Coletor de Isolamento de Refluxo a Vácuo × 4, Haste de Material de Grade de Interconexão Coerente × 32, Fio Fino Composto de Material de Grade de Interconexão Coerente × 256.", "Uso: Montagem Integrada de Gerador de Campo QCV, Montagem Integrada de Emissor QEV."]
+			icon: "hk3gtl:emitter_qcv"
+			id: "4B5CE40EEEBE5CBD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B56175A8B4353A1"
+				item: "hk3gtl:emitter_qcv"
+				type: "item"
+			}]
+			title: "Emissor QCV"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5934F5CF3D7D6B"
+				"4B5CE40EEEBE5CBD"
+				"4B51555675FC5DC0"
+			]
+			description: ["Componentes principais: Gerador de Campo QSV × 2, Conjunto de Processador de Coerência Quântica × 2, Emissor QCV × 4, Sensor QCV × 2.", "Materiais complementares: Coletor de Isolamento de Refluxo a Vácuo × 8, Estrutura de Material de Grade de Interconexão Coerente × 16, Fio Fino Composto de Material de Grade de Interconexão Coerente × 1024, Folha de Material de Grade de Interconexão Coerente × 512.", "Uso: Montagem Integrada do Gerador de Campo QEV, fabricação do Conjunto Receptor de Fase Ortogonal."]
+			icon: "hk3gtl:field_generator_qcv"
+			id: "4B54A60A7117D269"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia QSV · QCV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B53954CC3037FE1"
+				item: "hk3gtl:field_generator_qcv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força QCV"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+				"4B5012D169BAEF41"
+			]
+			description: ["Fabrique espaçadores independentes com materiais do estágio anterior. Eles são consumidos na etapa do material principal para manter o espaçamento fixo entre as microgrades."]
+			icon: "hk3gtl:phase_matched_mesh_spacer"
+			id: "4B5E91E8EB7C1BE8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro fixe o espaçamento entre os guias adjacentes"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59592FE1BBC3A1"
+				item: "hk3gtl:phase_matched_mesh_spacer"
+				type: "item"
+			}]
+			title: "Espaçador de Microrrede de Casamento de Fase"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Prepare o líquido de infiltração com material novo para uso na interface da micrograde. Conecte separadamente a entrada e o dreno antes de iniciar o revestimento contínuo."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5CA675A5D88771"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare novo fluido para microporos e revestimento dielétrico"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B530938400DA574"
+				tags: ["hk3gtl_quest_qcv_n02"]
+				title: "Concluir 1 lote: Líquido de Impregnação de Micrograde Criogênica"
+				type: "custom"
+			}]
+			title: "Fluido de Impregnação de Microrrede Criogênica"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5E91E8EB7C1BE8"]
+			description: ["Use a matriz laminada QSV completa como suporte estrutural, alinhando e ligando as trilhas guia uma a uma. Os espaçadores fixam a distância antes do processamento da camada dielétrica criogênica."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_1"
+			id: "4B58F3AE0A156170"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Organize condutores independentes no substrato laminado"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F3C8F6750345C"
+				item: "hk3gtl:coherent_interconnect_grid_stage_1"
+				type: "item"
+			}]
+			title: "Microrrede Condutora Coerente"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5CA675A5D88771"
+				"4B58F3AE0A156170"
+			]
+			description: ["Trate os microporos da micrograde e conclua o revestimento dielétrico e a laminação. Colete separadamente os gases liberados, o líquido residual de processo e o fluido portador de interface gasto."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_2"
+			id: "4B52D241D26A10D2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro molhe os microporos e depois aplique a película isolante"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55DE9BC185E438"
+				item: "hk3gtl:coherent_interconnect_grid_stage_2"
+				type: "item"
+			}]
+			title: "Peça Bruta de Revestimento Dielétrico Criogênico"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B52D241D26A10D2"]
+			description: ["Conecte a matriz passante independente e a blindagem particionada para encapsular a micrograde condutora. Mantenha todas as trilhas separadas após o encapsulamento e conclua com resfriamento lento e dimensionamento."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_3"
+			id: "4B5EA01A941CA282"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cada partição mantém suas próprias conexões passantes"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55EAF2ADDBDA78"
+				item: "hk3gtl:coherent_interconnect_grid_stage_3"
+				type: "item"
+			}]
+			title: "Peça Bruta de Grade de Encapsulamento Isolado"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5EA01A941CA282"]
+			description: ["Resfrie lentamente o bloco bruto da grade, reforce-o e sele as extremidades cortadas na medida. O bloco bruto padrão segue para seis formatos de engenharia, enquanto o refrigerante quente é direcionado para tratamento."]
+			icon: "hk3gtl:coherent_interconnect_grid_billet"
+			id: "4B506BABD8501C6F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Verifique as extremidades, conclua o resfriamento lento e o corte no comprimento"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5844B6DACA9C6E"
+				item: "hk3gtl:coherent_interconnect_grid_billet"
+				type: "item"
+			}]
+			title: "Peça Bruta Padrão de Material de Grade de Interconexão Coerente"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B506BABD8501C6F"]
+			description: ["Prense o tarugo padrão e conecte o reforço traseiro e os contatos independentes. A superfície mantém trilhas paralelas para uso em carcaças e estruturas de plataforma."]
+			icon: "hk3gtl:coherent_interconnect_grid_plate"
+			id: "4B5C19467E9C025E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Microrredes lado a lado que retêm a superfície do painel"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5D5B6A33B2BF51"
+				item: "hk3gtl:coherent_interconnect_grid_plate"
+				type: "item"
+			}]
+			title: "Placa de Material de Grade de Interconexão Coerente"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B506BABD8501C6F"
+				"4B55AA0198FA5388"
+			]
+			description: ["Combine o tarugo padrão com a haste do estágio anterior, dispondo a micrograde axialmente com isolamento externo. Estruturas, anéis e fios finos continuam sendo usinados a partir daqui."]
+			icon: "hk3gtl:coherent_interconnect_grid_rod"
+			id: "4B50A4D83DED0382"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mantenha guias passantes ao longo do núcleo da haste"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A9370475589F5"
+				item: "hk3gtl:coherent_interconnect_grid_rod"
+				type: "item"
+			}]
+			title: "Haste de Material de Grade de Interconexão Coerente"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Conecte as barras à armação do estágio anterior e instale matrizes passantes nas juntas de canto. Deixe a armação completa suportar a carga enquanto mantém cada guia independente."]
+			icon: "hk3gtl:coherent_interconnect_grid_frame"
+			id: "4B52A38ECBBC7D1B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "As juntas de canto também devem ter aberturas passantes independentes"
+			tasks: [{
+				consume_items: false
+				id: "4B5A07DE878DF16D"
+				item: "hk3gtl:coherent_interconnect_grid_frame"
+				type: "item"
+			}]
+			title: "Estrutura de Material de Grade de Interconexão Coerente"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B5451646EFDB638"
+			]
+			description: ["Distribua trilhas condutoras independentes ao longo do anel de interface, separando-as com espaçadores e camadas dielétricas. Após concluir os contatos, envie para a montagem da carcaça."]
+			icon: "hk3gtl:coherent_interconnect_grid_ring"
+			id: "4B5BC89DB94CBBA1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Anéis separados por espaçamento radial"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A1C4EB8A1376E"
+				item: "hk3gtl:coherent_interconnect_grid_ring"
+				type: "item"
+			}]
+			title: "Anel de Material de Grade de Interconexão Coerente"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C19467E9C025E"
+				"4B59C3326165143C"
+			]
+			description: ["Lamine e reduza a espessura do filme isolante junto com as folhas de micrograde, mantendo janelas de conexão onde necessário. A folha fina segue para encapsulamento e interconexões."]
+			icon: "hk3gtl:coherent_interconnect_grid_foil"
+			id: "4B5CF6430127290A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe a janela de conexão aberta após a laminação"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5497E05B2CE572"
+				item: "hk3gtl:coherent_interconnect_grid_foil"
+				type: "item"
+			}]
+			title: "Folha de Material de Grade de Interconexão Coerente"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B599500704705FB"
+			]
+			description: ["Mantenha o condutor metálico contínuo e adicione uma fina micrograde com isolamento independente. Isso produz fio fino composto pronto para a montagem de componentes posteriores."]
+			icon: "hk3gtl:coherent_interconnect_grid_fine_wire"
+			id: "4B54610F11B937EC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fornece isolamento de derivação em torno do núcleo metálico"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5230AC85B87518"
+				item: "hk3gtl:coherent_interconnect_grid_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Material de Grade de Interconexão Coerente"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C19467E9C025E"
+				"4B52A38ECBBC7D1B"
+				"4B5BC89DB94CBBA1"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Reúna as chapas, estruturas e anéis desta tier e monte-os sobre um Bloco Mecânico QSV intacto. Sele todos os canais e interfaces criogênicas para obter as primeiras carcaças QCV."]
+			icon: "hk3gtl:voltage_machine_casing_qcv"
+			id: "4B5216D08D96321D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Instale a estrutura da microrrede na carcaça QSV completa"
+			tasks: [{
+				consume_items: false
+				id: "4B50B7D17E0F8FE0"
+				item: "hk3gtl:voltage_machine_casing_qcv"
+				type: "item"
+			}]
+			title: "Primeiro Lote de Carcaças de Máquina QCV"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5216D08D96321D"]
+			description: ["Extraia o núcleo QSV intacto e recupere placas, estruturas e anéis reutilizáveis deste nível. O restante vira sucata classificada para separação quantitativa."]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B55EA59B981CD84"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere o núcleo do estágio anterior e parte da camada externa"
+			tasks: [{
+				consume_items: false
+				id: "4B5589C8DB455F1C"
+				item: "hk3gtl:voltage_machine_casing_qsv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n14"]
+				type: "item"
+			}]
+			title: "Desmontagem em Camadas da Carcaça QCV"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Trate o refugo triado em solvente de processo e depois centrifugue para separar a fração recuperável do rejeito não recuperável. Os dois fluxos seguem respectivamente para reconstrução e solidificação."]
+			icon: "hk3gtl:coherent_interconnect_grid_recovered_fraction"
+			id: "4B5E9A5DC86C96FB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Elua os depósitos aderidos e separe o corpo principal utilizável"
+			tasks: [{
+				consume_items: false
+				id: "4B59F203A7D9CB88"
+				item: "hk3gtl:coherent_interconnect_grid_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n15"]
+				type: "item"
+			}]
+			title: "Separação de Resíduos Classificados QCV"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E91E8EB7C1BE8"]
+			description: ["Misture o corpo recuperado com matriz fresca do estágio anterior e reaplique espaçadores, trilhas e demais auxiliares funcionais. Reconstrua a micrograde condutora e volte ao revestimento, encapsulamento e dimensionamento."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_1"
+			id: "4B5DA535DF89269D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reprocessamento de microrredes condutoras"
+			tasks: [{
+				consume_items: false
+				id: "4B52E55325AC1F3D"
+				item: "hk3gtl:coherent_interconnect_grid_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n16"]
+				type: "item"
+			}]
+			title: "Reconstrução por Reposição de Componentes Reciclados QCV"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Sele os rejeitos em resíduo inerte e extraia as cinzas para concluir o tratamento final desta fração de material de grade."]
+			icon: "gtceu:ash_dust"
+			id: "4B56218873596DA3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Acabar com o processamento de materiais não recicláveis"
+			tasks: [{
+				consume_items: false
+				id: "4B51901E4A971BA2"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n17"]
+				type: "item"
+			}]
+			title: "Solidificação de Rejeitos QCV"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5B95EB3F6F296A"
+				"4B540D45EA680892"
+				"4B51555675FC5DC0"
+			]
+			description: ["Primeiro fabrique o coletor de isolamento nos equipamentos existentes, equipado com conexões de desvio e medição. Os equipamentos posteriores de liberação por mudança de fase usam essa tubulação dedicada."]
+			icon: "hk3gtl:cryogenic_pressure_header"
+			id: "4B5F972343DAAF05"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separe os ramos quentes e frios da diferença de pressão de mudança de fase"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B507F0F0680CB46"
+				item: "hk3gtl:cryogenic_pressure_header"
+				type: "item"
+			}]
+			title: "Coletor Principal de Isolamento de Pressão Diferencial Criogênico"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B50866329B1DB0E"
+				"4B5F972343DAAF05"
+				"4B5A4C311E407536"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Conclua a pesquisa de engenharia de mudança de fase e monte o controlador do Liberador de Energia. Use o coletor de isolamento para gerenciar o diferencial de pressão e o fluxo na transição gás-sólido."]
+			icon: "hk3gtl:i23_honkai_phase_transition_generator"
+			id: "4B5E7CF4C392AABC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte condições de mudança de fase a equipamentos independentes"
+			tasks: [{
+				consume_items: false
+				id: "4B5D2FBF76D06864"
+				item: "hk3gtl:i23_honkai_phase_transition_generator"
+				type: "item"
+			}]
+			title: "Máquina de Liberação por Transição de Fase de Energia Honkai"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5F116FA97D7110"
+				"4B5F972343DAAF05"
+				"4B5A4C311E407536"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Após concluir a pesquisa correspondente, reúna o coletor dedicado e os componentes de engenharia do estágio anterior para fabricar o controlador do Centro de Montagem e avançar para a montagem de precisão das Chaves Divinas."]
+			icon: "hk3gtl:i33_imitation_divine_key_assembly_center"
+			id: "4B5B36362C6BF5DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare equipamentos de montagem para réplicas de núcleos e componentes de Soulsteel"
+			tasks: [{
+				consume_items: false
+				id: "4B5FB7BFB5CD343C"
+				item: "hk3gtl:i33_imitation_divine_key_assembly_center"
+				type: "item"
+			}]
+			title: "Centro de Montagem de Chave Divina Réplica"
+			x: 50.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B535AC10CB8CB3B"]
+			description: ["Após concluir as pesquisas relacionadas ao Cosmic Juggernaut, fabrique o controlador do sinalizador e conecte os componentes de engenharia exigidos para a sincronização de coordenadas."]
+			icon: "hk3gtl:i44_imitation_thousand_realms_beacon"
+			id: "4B57D65F2C2B4B06"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Configure beacons independentes para sincronização de coordenadas"
+			tasks: [{
+				consume_items: false
+				id: "4B53AFB9425F344D"
+				item: "hk3gtl:i44_imitation_thousand_realms_beacon"
+				type: "item"
+			}]
+			title: "Réplica da Juggernaut Cósmica · Farol"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B535AC10CB8CB3B"]
+			description: ["Fabrique o controlador do Trem Estacionário, reúna os componentes de acoplamento espacial e posicionamento de retorno e continue preparando as instalações de engenharia do Cosmic Juggernaut."]
+			icon: "hk3gtl:i45_imitation_thousand_realms_train"
+			id: "4B5A3E4A2B3E1509"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o enlace espacial e o posicionamento de retorno"
+			tasks: [{
+				consume_items: false
+				id: "4B5E59A71D4F54C2"
+				item: "hk3gtl:i45_imitation_thousand_realms_train"
+				type: "item"
+			}]
+			title: "Réplica da Juggernaut Cósmica · Trem"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5D74C9ED85BF0E"
+				"4B5B95EB3F6F296A"
+				"4B540D45EA680892"
+				"4B51555675FC5DC0"
+				"4B56099C65254689"
+			]
+			description: ["Use o detector completo do estágio anterior junto com os componentes desta etapa para fabricar o detector gasoso. Conclua o detector antes de montar a Torre de Coleta de Nível 3."]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5814457AA6BFBC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Continue a atualizar os recursos de amostragem da detecção de estado sólido"
+			tasks: [{
+				consume_items: false
+				id: "4B5A1C71083B7E80"
+				item: "hk3gtl:gaseous_honkai_detector"
+				type: "item"
+			}]
+			title: "Detector de Energia Honkai Gasosa Nível III"
+			x: 42.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5814457AA6BFBC"
+				"4B5F972343DAAF05"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Instale a Sonda Gasosa concluída no controlador da Torre de Coleta Nível 3 para continuar coletando Energia Honkai gasosa."]
+			icon: "hk3gtl:i01_3_honkai_collection_tower"
+			id: "4B5351CD3A7AF772"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Estabelecer uma linha de produção independente para coleta de gases"
+			tasks: [{
+				consume_items: false
+				id: "4B5CE7D47E2F1D62"
+				item: "hk3gtl:i01_3_honkai_collection_tower"
+				type: "item"
+			}]
+			title: "Torre de Coleta de Energia Honkai Tier 3"
+			x: 54.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5F2FBB98E65C9E"]
+			description: ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Controle o aquecimento e reteste a resposta térmica do cristal de teste. O cristal é consumido ou selado; o Núcleo Réplica da Chama definitivo deve ser fabricado à parte e pode ser usado para aquecimento de metais especiais.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:imitation_flame_core"
+			id: "4B59EE579EB6CE9A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-FCA · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 2 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:imitation_flame_core"
+				id: "4B559152F70FDE72"
+				tags: ["hk3gtl_quest_rn_fca"]
+				title: "Conclua a Réplica do Núcleo de Chama"
+				type: "custom"
+			}]
+			title: "Réplica do Núcleo de Chama"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5D74C9ED85BF0E"]
+			description: ["Enviar para inspeção: Filtro de Gás de Processo Esgotado × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Inicie com gás fresco e compare entrada, exaustão e resíduo de filtragem do mesmo lote. Após a pesquisa, você poderá purificar por tipo de gás e reutilizar meios filtrantes na Torre de Regeneração de Meio Estabilizador; gases e líquidos usam receitas separadas.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:process_gas_filter"
+			id: "4B528AA97B0DF3A7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GPR · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 30 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:process_gas_filter"
+				id: "4B541EC17E442C80"
+				tags: ["hk3gtl_quest_rn_gpr"]
+				title: "Conclua a purificação de gases de processo heterogêneos"
+				type: "custom"
+			}]
+			title: "Purificação de Gases de Processo Heterogêneos"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B544DD9CC0A571D"]
+			description: ["Inspeção: Conjunto de Ancoragem de Aço-Alma × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Use registros de coleta líquida e sólida para comparar a resposta da amostra em campo confinado. O experimento mede apenas resposta; energia Honkai gasosa exige a torre de Nível 3 e o detector gasoso desbloqueados pela pesquisa.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5D74C9ED85BF0E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GSC · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programável 2 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:gaseous_honkai_detector"
+				id: "4B5A3D3173B11772"
+				tags: ["hk3gtl_quest_rn_gsc"]
+				title: "Conclua a coleta de Energia Honkai gasosa"
+				type: "custom"
+			}]
+			title: "Coleta de Energia Honkai Gasosa"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5F2FBB98E65C9E"]
+			description: ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Registre a resposta do cristal de teste durante o resfriamento e o reaquecimento e confira o consumo de fluido refrigerante por lote. Após a pesquisa, será possível usar o Núcleo do Gelo Réplica para resfriar metais especiais.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:imitation_ice_core"
+			id: "4B54533414333ADC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ICA · Matriz de Análise Espectral de Amostras Honkai · Circuito Programado 3 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:imitation_ice_core"
+				id: "4B581CD48F2AF075"
+				tags: ["hk3gtl_quest_rn_ica"]
+				title: "Conclua a Réplica do Núcleo de Gelo"
+				type: "custom"
+			}]
+			title: "Réplica do Núcleo de Gelo"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5D74C9ED85BF0E"]
+			description: ["Enviar para inspeção: Cartucho de Filtro de Gás de Processo × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Meça a perda energética durante a mudança de fase da amostra gasosa selada. A energia do teste não retorna à rede. Após a pesquisa, o Liberador por Mudança de Fase poderá executar conversão gás-sólido e medição de perdas.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B50866329B1DB0E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-PCE · Matriz de Análise Espectroscópica de Amostras Honkai · Circuito Programado nº 29 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B560E4BF3C43852"
+				tags: ["hk3gtl_quest_rn_pce"]
+				title: "Conclua o projeto de liberação de energia por mudança de fase"
+				type: "custom"
+			}]
+			title: "Engenharia de Liberação de Energia por Mudança de Fase"
+			x: 20.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Aplique o pulso especificado e meça a resposta de saída. O teste consome energia normalmente. Após a pesquisa, libera o Núcleo de Trovão Réplica e o Módulo de Processo Eletromagnético.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:imitation_thunder_core"
+			id: "4B524978C39A250C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-TCA · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 9 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:imitation_thunder_core"
+				id: "4B5868B66D7CD30B"
+				tags: ["hk3gtl_quest_rn_tca"]
+				title: "Conclua a Réplica do Núcleo de Trovão"
+				type: "custom"
+			}]
+			title: "Réplica do Núcleo de Trovão"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5D74C9ED85BF0E"
+			]
+			description: ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Meça o diferencial de pressão e a vazão, registrando separadamente a quantidade recuperada e a perda do meio de teste. Após a pesquisa, você poderá fabricar o Núcleo do Vento Imitado e módulos de processo de fluido ideal.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:imitation_wind_core"
+			id: "4B55C2FACF1A9B92"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WCA · Matriz de Análise Espectral de Amostras Honkai · Circuito Programado nº 10 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:imitation_wind_core"
+				id: "4B52A21B8C56836C"
+				tags: ["hk3gtl_quest_rn_wca"]
+				title: "Conclua a Réplica do Núcleo de Vento"
+				type: "custom"
+			}]
+			title: "Réplica do Núcleo de Vento"
+			x: 24.0d
+			y: 32.0d
+		}
+	]
+	subtitle: ["Tier20-QCV"]
+	title: "Tensão de Coerência QCV"
+}

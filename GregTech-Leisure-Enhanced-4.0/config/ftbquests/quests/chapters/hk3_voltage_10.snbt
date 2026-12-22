@@ -1,0 +1,910 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_10"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_icv"
+	id: "4B5379E2B2734D84"
+	order_index: 25
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B5B197DD2CD1C96"]
+			description: ["Primeiro prenda o núcleo metálico por crimpagem ao suporte cerâmico, depois impregne e encapsule. Os condutores dentro da faixa condutora de energia devem ser contínuos e as interfaces devem permanecer isoladas.", "Na primeira construção de um universo-bolha simulado, a Semente de Matéria do Mundo pode ser fabricada diretamente, sem precisar reciclar um universo-bolha antes."]
+			icon: "hk3gtl:voltage_machine_casing_imv"
+			id: "4B5BB0BBF3239167"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bandas Condutoras e Bolhas de Mundo Simuladas"
+			tasks: [{
+				consume_items: false
+				id: "4B576A1B5915B426"
+				item: "hk3gtl:voltage_machine_casing_imv"
+				type: "item"
+			}]
+			title: "De IMV para ICV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5CDD530DF0530D"
+				"4B5E95308F894527"
+				"4B53C6CE36D51EBD"
+			]
+			description: ["Conecte as placas, folhas e fios finos condutores de energia deste nível ao chip de interface de fase imaginária. O interposer estabelece interconexões direcionais e isolamento reverso para cada ramal, abastecendo a montagem final dos circuitos ICV."]
+			icon: "hk3gtl:directional_energy_band_interposer"
+			id: "4B55FA9B6755D3AE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Organize interfaces independentes ao longo da banda de energia de condução"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B58C7BF45D11508"
+				item: "hk3gtl:directional_energy_band_interposer"
+				type: "item"
+			}]
+			title: "Interpositor de Banda Guia de Energia Direcional"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B55FA9B6755D3AE"
+				"4B5DE43995DE47BB"
+				"4B56A2A62D5DD2F1"
+			]
+			description: ["Conecte o Núcleo de Protocolo de Transferência de Fase ao novo interposer e encapsule CPU, RAM e clock locais. O núcleo de escalonamento guarda a ordem das tarefas e as confirmações de estado."]
+			icon: "hk3gtl:causal_order_dispatch_core"
+			id: "4B501A170CE69C4C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mantenha as atualizações de status em uma ordem clara"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B55B783730098B9"
+				item: "hk3gtl:causal_order_dispatch_core"
+				type: "item"
+			}]
+			title: "Núcleo de Escalonamento em Ordem Causal"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B54BDB7E73E5568"
+				"4B526888442D8B32"
+			]
+			description: ["Mantenha o suporte do invólucro de isolamento de fase original e adicione barras condutoras de energia, anéis e núcleo de escalonamento. O bloco servo cuida do posicionamento e do isolamento elétrico do novo ramo."]
+			icon: "hk3gtl:energy_isolated_servo_block"
+			id: "4B5D8F353CB429BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fixe o ramal direcionador de energia ao suporte de isolamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B50DA779931DBEC"
+				item: "hk3gtl:energy_isolated_servo_block"
+				type: "item"
+			}]
+			title: "Bloco Servo de Isolamento de Guia de Energia"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5DE43995DE47BB"
+				"4B5CDD530DF0530D"
+				"4B5271D0B2788189"
+			]
+			description: ["Expanda o bloco frio regenerativo anterior adicionando tubulações e divisórias da banda condutora. A placa fria mantém fluxos de alimentação e retorno independentes, com isolamento de sinal nas juntas."]
+			icon: "hk3gtl:counterflow_isolation_coldplate"
+			id: "4B5516FD206DEE91"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separe a direção da troca de calor do canal de sinal"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5B26433084A301"
+				item: "hk3gtl:counterflow_isolation_coldplate"
+				type: "item"
+			}]
+			title: "Placa Fria de Isolamento de Contrafluxo"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+				"4B5880F608778EC5"
+			]
+			description: ["Use dois Supercomputadores de Ancoragem de Emaranhamento como unidades de cálculo, ligando o interposer direcional, o núcleo de despacho e a placa fria de contrafluxo. Cada interface atualiza seu estado na ordem confirmada."]
+			icon: "hk3gtl:entanglement_anchor_processor_mainframe"
+			id: "4B5FF4F0C65CED8B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Configure o computador de ancoragem como um mainframe independente"
+			tasks: [{
+				consume_items: false
+				id: "4B5DA46E5C0F8600"
+				item: "hk3gtl:entanglement_anchor_processor_mainframe"
+				type: "item"
+			}]
+			title: "Mainframe do Processador de Ancoragem de Emaranhamento"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+				"4B5F0E553E48D54F"
+			]
+			description: ["Interligue conjuntos completos do estágio anterior em um supercomputador, adicionando interconexões condutoras de energia e RAM compartilhada deste estágio. O núcleo escalonador gerencia as interfaces enquanto as unidades anteriores executam a carga de trabalho."]
+			icon: "hk3gtl:imaginary_anchoring_computer"
+			id: "4B53A7CC1286325B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expanda a computação compartilhada com ancoragem imaginária"
+			tasks: [{
+				consume_items: false
+				id: "4B55E2E155A79EB0"
+				item: "hk3gtl:imaginary_anchoring_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Ancoragem Imaginária"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+			]
+			description: ["Instale o interposer direcional e a placa fria de contrafluxo fora do processador completo anterior. A estrutura da banda condutora une as unidades, e o conjunto segue para atuadores ICV."]
+			icon: "hk3gtl:icv_assembly"
+			id: "4B504A00AE9D3080"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte unidades de computação com interfaces direcionais de guia de energia"
+			tasks: [{
+				consume_items: false
+				id: "4B54A9D8055579BC"
+				item: "hk3gtl:icv_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Reconstrução Imaginária"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+			]
+			description: ["Combine o processador anterior com as unidades de leitura, escalonamento e memória compartilhada desta tier para fabricar o Processador de Reconstrução Causal. Após confirmar o estado de entrada, repasse ao próximo estágio de cálculo."]
+			icon: "hk3gtl:causal_reconstruction_processor"
+			id: "4B52BA4C892CF039"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe os cálculos multi-interface serem executados sequencialmente"
+			tasks: [{
+				consume_items: false
+				id: "4B52C6C36D70CB86"
+				item: "hk3gtl:causal_reconstruction_processor"
+				type: "item"
+			}]
+			title: "Processador de Reconstrução Causal"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5D8F353CB429BB"
+				"4B504A00AE9D3080"
+				"4B508A428D36AFE9"
+			]
+			description: ["Componentes principais: Motor Elétrico IMV × 2, Conjunto de Processador de Reconstrução Imaginária × 2.", "Materiais auxiliares: Placa Fria de Isolamento de Contrafluxo × 4, Fio Fino Compósito de Faixa Condutora de Energia de Acoplamento Imaginário × 512, Haste de Faixa Condutora de Energia de Acoplamento Imaginário × 32, Anel de Faixa Condutora de Energia de Acoplamento Imaginário × 32.", "Uso: Montagem Integrada de Pistão Elétrico ICV, Montagem Integrada de Bomba Elétrica ICV."]
+			icon: "hk3gtl:electric_motor_icv"
+			id: "4B5ADBC654FD075A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IMV · ICV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B58732ADF9C1A86"
+				item: "hk3gtl:electric_motor_icv"
+				type: "item"
+			}]
+			title: "Motor Elétrico ICV"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B53243A2A319FF7"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Reconstrução Imaginária × 2, Motor Elétrico ICV × 1.", "Materiais auxiliares: Placa Fria de Isolamento em Contrafluxo × 4, Haste de Faixa Condutora de Energia com Acoplamento Imaginário × 32, Placa de Faixa Condutora de Energia com Acoplamento Imaginário × 32, Anel de Faixa Condutora de Energia com Acoplamento Imaginário × 32.", "Uso: Montagem integrada do Braço Robótico ICV e do Pistão Elétrico IRV."]
+			icon: "hk3gtl:electric_piston_icv"
+			id: "4B5BA315DA657B47"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5DC98F87BAF443"
+				item: "hk3gtl:electric_piston_icv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico ICV"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B5D969F4892DC6A"
+			]
+			description: ["Componentes principais: Bomba Elétrica IMV × 2, Conjunto de Processador de Reconstrução Imaginária × 2, Motor Elétrico ICV × 1.", "Materiais auxiliares: Núcleo de Escalonamento de Ordem Causal × 2, Placa de Faixa Condutora de Energia de Acoplamento Imaginário × 32, Anel de Faixa Condutora de Energia de Acoplamento Imaginário × 64, Folha de Faixa Condutora de Energia de Acoplamento Imaginário × 256.", "Uso: Montagem Integrada da Bomba Elétrica IRV, fabricação do Ressonador de Referência Imaginária."]
+			icon: "hk3gtl:electric_pump_icv"
+			id: "4B5D193DE5C2E2BD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IMV · ICV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B55F3D2215D8711"
+				item: "hk3gtl:electric_pump_icv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica ICV"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B5C7D9B868E9219"
+			]
+			description: ["Componentes principais: Módulo de Esteira Transportadora IMV × 2, Conjunto de Processador de Reconstrução Imaginária × 2, Motor Elétrico ICV × 2.", "Materiais complementares: Interpositor de Faixa Condutora Direcional × 4, Núcleo Escalonador de Ordem Causal × 2, Placa de Faixa Condutora de Energia Acoplada ao Imaginário × 32, Folha de Faixa Condutora de Energia Acoplada ao Imaginário × 256.", "Uso: Montagem Integrada do Módulo Transportador IRV."]
+			icon: "hk3gtl:conveyor_module_icv"
+			id: "4B50E9A4DA5B625B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B5DF185EA14075A"
+				item: "hk3gtl:conveyor_module_icv"
+				type: "item"
+			}]
+			title: "Módulo Transportador ICV"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5BA315DA657B47"
+				"4B5A9A6838F5C653"
+			]
+			description: ["Componentes principais: Braço Robótico IMV × 2, Conjunto Processador de Reconstrução Imaginária × 2, Motor Elétrico ICV × 2.", "Materiais auxiliares: Núcleo Escalonador de Ordem Causal × 4, Interposer de Fita Condutora Direcional × 8, Armação de Fita Condutora de Energia Acoplada Imaginária × 8, Barra de Fita Condutora de Energia Acoplada Imaginária × 32.", "Uso: Montagem Integrada do Braço Robótico IRV, Montagem Final do Controlador da Matriz de Observação da Árvore Imaginária."]
+			icon: "hk3gtl:robot_arm_icv"
+			id: "4B53BF5C8FB823E3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B52F6989C8767D5"
+				item: "hk3gtl:robot_arm_icv"
+				type: "item"
+			}]
+			title: "Braço Robótico ICV"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B504A00AE9D3080"
+				"4B5BAD20ECD3657C"
+			]
+			description: ["Componentes principais: Sensor IMV × 2, Conjunto de Processador de Reconstrução Imaginária × 2.", "Materiais auxiliares: Placa Fria de Isolamento em Contrafluxo × 4, Placa de Banda Condutora Acoplada Imaginária × 32, Anel de Banda Condutora Acoplada Imaginária × 32, Folha de Banda Condutora Acoplada Imaginária × 256.", "Uso: Montagem Integrada de Gerador de Campo de Força ICV, Montagem Integrada de Sensor IRV."]
+			icon: "hk3gtl:sensor_icv"
+			id: "4B5ABFDF19A0A33D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B56D781F1C99521"
+				item: "hk3gtl:sensor_icv"
+				type: "item"
+			}]
+			title: "Sensor ICV"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B504A00AE9D3080"
+				"4B5397FCABDA9FE8"
+			]
+			description: ["Componentes principais: Emissor IMV × 2, Conjunto do Processador de Reconstrução Imaginária × 2.", "Materiais auxiliares: Núcleo de Escalonamento de Ordem Causal × 4, Placa Fria de Isolamento de Contrafluxo × 4, Haste de Faixa Condutora de Energia de Acoplamento Imaginário × 32, Fio Fino Compósito de Faixa Condutora de Energia de Acoplamento Imaginário × 256.", "Uso: Montagem Integrada do Gerador de Campo ICV, Montagem Integrada do Emissor IRV."]
+			icon: "hk3gtl:emitter_icv"
+			id: "4B5DFDB2A827F525"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B5E5022AA9A386A"
+				item: "hk3gtl:emitter_icv"
+				type: "item"
+			}]
+			title: "Emissor ICV"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ABFDF19A0A33D"
+				"4B5DFDB2A827F525"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Componentes principais: Gerador de Campo de Força IMV × 2, Conjunto Processador de Reconstrução Imaginária × 2, Emissor ICV × 4, Sensor ICV × 2.", "Materiais complementares: Placa Fria de Isolamento de Contrafluxo × 8, Conjunto de Estrutura de Faixa Condutora de Energia Acoplada ao Imaginário × 16, Fio Fino Composto de Faixa Condutora de Energia Acoplada ao Imaginário × 1024, Folha de Faixa Condutora de Energia Acoplada ao Imaginário × 512.", "Uso: Montagem Integrada do Gerador de Campo IRV, fabricação do Ressonador de Referência Imaginária."]
+			icon: "hk3gtl:field_generator_icv"
+			id: "4B5F472E0F24ECF5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IMV · ICV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B53D025D120A452"
+				item: "hk3gtl:field_generator_icv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força ICV"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B5B0B519F2E3201"]
+			description: ["Combine placas cerâmicas anteriores com fio metálico fino contínuo para fazer a Fita de Acoplamento Gradiente. Ela faz a transição de impedância nas juntas do material principal e é consumida durante a usinagem."]
+			icon: "hk3gtl:impedance_graded_coupling_ribbon"
+			id: "4B59F1515A7F1C7E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe o condutor contínuo conectar-se suavemente à interface cerâmica"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B577580529D68DD"
+				item: "hk3gtl:impedance_graded_coupling_ribbon"
+				type: "item"
+			}]
+			title: "Tira de Acoplamento de Impedância Gradual"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Prepare o gel casador de impedância com fluido carreador novo e adicione os componentes dispersantes condutivos e cerâmicos. O gel abastece a impregnação de interfaces e etapas seguintes de moldagem."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B53DABD20AC907D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gel fresco está disponível para produção do primeiro lote"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B58B24DB62CD081"
+				tags: ["hk3gtl_quest_icv_n02"]
+				title: "Conclua um lote: Gel de Acoplamento por Casamento de Impedância"
+				type: "custom"
+			}]
+			title: "Gel de Acoplamento de Casamento de Impedância"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B59F1515A7F1C7E"]
+			description: ["Corte o tarugo cerâmico anterior como suporte e una por pressão o núcleo metálico contínuo à fita em gradiente para formar a fita-base de alta condutividade. O condutor permanece contínuo ao longo da fita."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+			id: "4B5FEEEA13A1DA50"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prenda o condutor no suporte de cerâmica"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5894F6CB594978"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+				type: "item"
+			}]
+			title: "Fita Base de Alta Condutividade"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B53DABD20AC907D"
+				"4B5FEEEA13A1DA50"
+				"4B5313D7F4421690"
+			]
+			description: ["Impregne a fita-base com gel de acoplamento para criar uma interface em gradiente entre o condutor metálico e a fina camada cerâmica. A junta tratada dissipa o calor concentrado nos pontos de contato."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_2"
+			id: "4B567969DB9D02CE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Unindo metais e cerâmicas em camadas"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55E2465BFDE324"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_2"
+				type: "item"
+			}]
+			title: "Fita Impregnada de Cerâmica Multi-Interface"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B567969DB9D02CE"]
+			description: ["Adicione filme dielétrico e camada de encapsulamento à fita impregnada e aplique tratamento criogênico. Os condutores contínuos permanecem no interior, enquanto canais adjacentes são separados por camadas isolantes."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_3"
+			id: "4B5EDED160AC4051"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Canais Paralelos de Guia de Energia com Encapsulamento Criogênico"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52AC74A38D18FF"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_3"
+				type: "item"
+			}]
+			title: "Fita de Encapsulamento Isolante Criogênica"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5EDED160AC4051"]
+			description: ["Dimensione a fita encapsulada e adicione a fita de acoplamento gradiente e a camada de contato metálico. É daqui que o Tarugo Padrão recebe seu caminho condutor contínuo e superfície de junção."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_billet"
+			id: "4B57B96C2D71AE48"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Trate separadamente a superfície de equalização de corrente da junta"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B51B15B9D400907"
+				item: "hk3gtl:imaginary_coupled_energy_band_billet"
+				type: "item"
+			}]
+			title: "Peça Bruta Padrão de Banda Guia de Energia de Acoplamento Imaginário"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B57B96C2D71AE48"]
+			description: ["Una o corpo condutor de energia à placa traseira anterior, mantendo os condutores internos contínuos, e conecte a interface de superfície com uma camada de transição gradual. O produto pronto atende carcaças ICV e módulos eletrônicos."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_plate"
+			id: "4B59F40187D45DFA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Combine camada por camada as superfícies de contato da placa guia de energia"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5192F0B2301267"
+				item: "hk3gtl:imaginary_coupled_energy_band_plate"
+				type: "item"
+			}]
+			title: "Placa de Banda Guia de Energia de Acoplamento Imaginário"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57B96C2D71AE48"
+				"4B551135A9953520"
+			]
+			description: ["Disponha condutores contínuos ao longo do núcleo da barra anterior e adicione fitas de derivação em gradiente e filme isolante por fora. A barra serve de insumo para estruturas, anéis e fios finos."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_rod"
+			id: "4B556778AEBFB12D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe o fio central da haste guia de energia passar pelo conector"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B574BF76E57EB07"
+				item: "hk3gtl:imaginary_coupled_energy_band_rod"
+				type: "item"
+			}]
+			title: "Haste de Banda Guia de Energia de Acoplamento Imaginário"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B510189BD9FF3DE"
+			]
+			description: ["Una as hastes condutoras de energia à estrutura anterior, levando cada viga separadamente até nós de canto dedicados. A estrutura resultante vai para Carcaças ICV e suportes de circuitos."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_frame"
+			id: "4B54BDB7E73E5568"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Trate a equalização de corrente nos cantos da estrutura"
+			tasks: [{
+				consume_items: false
+				id: "4B5B60132E64D90F"
+				item: "hk3gtl:imaginary_coupled_energy_band_frame"
+				type: "item"
+			}]
+			title: "Componentes de Estrutura de Banda Guia de Energia de Acoplamento Imaginário"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B53DA1823327C30"
+			]
+			description: ["Envolva a haste condutora e conecte a boca do anel com portas em gradiente antes de encapsular. O anel condutor oferece um caminho circunferencial contínuo para juntas e carcaças."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_ring"
+			id: "4B5DE43995DE47BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Faça uma sobreposição de gradiente para um loop fechado"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B547EA7DA58F63C"
+				item: "hk3gtl:imaginary_coupled_energy_band_ring"
+				type: "item"
+			}]
+			title: "Anel de Banda Condutora de Acoplamento Imaginário"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B59F40187D45DFA"]
+			description: ["Aplique a fita condutora em gradiente sobre a folha fina anterior, deixando janelas condutoras nas posições de interface. A folha pronta é usada em encapsulamento eletrônico e interfaces criogênicas."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_foil"
+			id: "4B5CDD530DF0530D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve as trilhas condutoras e áreas isolantes na folha fina"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B58181D1E8ECE6F"
+				item: "hk3gtl:imaginary_coupled_energy_band_foil"
+				type: "item"
+			}]
+			title: "Folha de Banda Condutora de Acoplamento Imaginário"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B5E86444626FE39"
+			]
+			description: ["Aplique a fita gradiente e a fina isolação cerâmica ao longo do núcleo metálico existente. O núcleo contínuo conduz a corrente, enquanto as camadas externas cuidam da transição de interface e do isolamento de ramais."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_fine_wire"
+			id: "4B5E95308F894527"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mantenha o fio condutor fino contínuo"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5D018A6129491F"
+				item: "hk3gtl:imaginary_coupled_energy_band_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Banda Condutora de Acoplamento Imaginário"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B59F40187D45DFA"
+				"4B54BDB7E73E5568"
+				"4B5DE43995DE47BB"
+				"4B5B197DD2CD1C96"
+			]
+			description: ["Instale as placas, estruturas e anéis deste estágio sobre um Bloco de Carcaça IMV completo, completando portas, blindagem e vedação. O primeiro lote de carcaças segue a rota em etapas da faixa condutora contínua."]
+			icon: "hk3gtl:voltage_machine_casing_icv"
+			id: "4B56262CD0FE0662"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Instale os contatos condutores de energia na carcaça ICV"
+			tasks: [{
+				consume_items: false
+				id: "4B5073C98C0C7DD8"
+				item: "hk3gtl:voltage_machine_casing_icv"
+				type: "item"
+			}]
+			title: "Carcaça de Máquina ICV"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B56262CD0FE0662"]
+			description: ["Retire o núcleo IMV e parte das chapas, estruturas e anéis condutores intactos; o restante vai para sucata triada. As portas dedicadas e camadas finas são consumidas na desmontagem."]
+			icon: "hk3gtl:voltage_machine_casing_imv"
+			id: "4B5BC3A92825FB02"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere as peças intactas das carcaças ICV desativadas"
+			tasks: [{
+				consume_items: false
+				id: "4B5B616F12CA2621"
+				item: "hk3gtl:voltage_machine_casing_imv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n14"]
+				type: "item"
+			}]
+			title: "Desmontagem em Camadas da Carcaça ICV"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Elua primeiro os contaminantes aderidos e depois centrifugue para separar três quartos de material recuperável de um quarto de rejeitos. Envie a fração recuperada de volta ao preparo da faixa base de alta condutividade."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_recovered_fraction"
+			id: "4B5EE51F503A4F6B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separe os componentes condutores reconstruíveis do material triado"
+			tasks: [{
+				consume_items: false
+				id: "4B5577D57FB352C6"
+				item: "hk3gtl:imaginary_coupled_energy_band_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n15"]
+				type: "item"
+			}]
+			title: "Componentes Recuperados de Banda Condutora de Acoplamento Imaginário"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B59F1515A7F1C7E"]
+			description: ["Deixe a fração reciclada cobrir metade do insumo principal, adicionando normalmente o restante em material novo e auxiliares funcionais. A fita refeita continua passando por impregnação, encapsulamento criogênico e calibração dos conectores."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+			id: "4B591435EBAD80F6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Re-crimpe a fita-base usando os componentes recuperados"
+			tasks: [{
+				consume_items: false
+				id: "4B54F484AC9B0810"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n16"]
+				type: "item"
+			}]
+			title: "Refabricação de Material Reciclado ICV"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Encapsule o rejeito irrecuperável em resíduo de concreto para encerrar a reciclagem dessa parcela de fitas condutoras. O produto preserva os usos comuns das cinzas."]
+			icon: "gtceu:ash_dust"
+			id: "4B55598C6C1A9970"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Solidifique os rejeitos inutilizáveis da banda condutora de energia"
+			tasks: [{
+				consume_items: false
+				id: "4B5DD5C19387EE51"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n17"]
+				type: "item"
+			}]
+			title: "Solidificação de Rejeitos ICV"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Monte o material principal anterior e o suporte físico da semente no Cartucho de Rede e conecte a interface de isolamento. O cartucho atende às instalações de Sementes de Matéria Mundial e construção simulada."]
+			icon: "hk3gtl:seeded_world_lattice_cartridge"
+			id: "4B5C9B61E9F3F834"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro fabrique o suporte da semente e o invólucro de isolamento"
+			tasks: [{
+				consume_items: false
+				id: "4B525BA9A4950E61"
+				item: "hk3gtl:seeded_world_lattice_cartridge"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_f01"]
+				type: "item"
+			}]
+			title: "Cápsula de Rede Cristalina do Mundo-Semente"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5A9A6838F5C653"
+				"4B5B509C3E1D5776"
+				"4B5B197DD2CD1C96"
+			]
+			description: ["Monte o controlador usando o cartucho de semente físico e os componentes de contorno inicial. Construções futuras usarão sementes de matéria fabricadas à parte; comece com materiais inteiramente novos."]
+			icon: "hk3gtl:i29_simulated_world_bubble_synthesizer"
+			id: "4B5CB701BE9957C3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Instale o controlador de construção para o primeiro Mundo-Bolha simulado"
+			tasks: [{
+				consume_items: false
+				id: "4B5A89D01D25FEC3"
+				item: "hk3gtl:i29_simulated_world_bubble_synthesizer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k29"]
+				type: "item"
+			}]
+			title: "Construtor de Mundo-Bolha Simulado"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E2A17490F6E44"]
+			description: ["Instale as interfaces de contenção, reposição e troca térmica do controlador de estabilização simulada. Depois que o construtor gera o estado simulado inicial, o processo de estabilização continua por aqui."]
+			icon: "hk3gtl:i30_simulated_world_bubble_stabilizer"
+			id: "4B50C16AC50F4768"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte as restrições e o suprimento ao Mundo-Bolha simulado"
+			tasks: [{
+				consume_items: false
+				id: "4B51073FFE683BA8"
+				item: "hk3gtl:i30_simulated_world_bubble_stabilizer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k30"]
+				type: "item"
+			}]
+			title: "Controlador de Estabilidade de Mundo-Bolha Simulado"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B59EB10C899A33B"]
+			description: ["Faça a montagem final da unidade de encerramento, recuperação de sementes e interface de isolamento da Recicladora de Encerramento Simulado. Bolhas simuladas seguem registro próprio, separado dos registros de Universos-Bolha reais."]
+			icon: "hk3gtl:i31_simulated_world_bubble_termination_reclaimer"
+			id: "4B5318E2082C834E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o encerramento da simulação e o tratamento do fluxo residual"
+			tasks: [{
+				consume_items: false
+				id: "4B52A83D4D67F9A3"
+				item: "hk3gtl:i31_simulated_world_bubble_termination_reclaimer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k31"]
+				type: "item"
+			}]
+			title: "Máquina de Terminação e Recuperação de Mundo-Bolha Simulado"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5AC8840C9BC9EB"]
+			description: ["Monte o controlador de rotas multialvo e retransmissão de missões autônomas. O dispositivo de alvo único anterior já executa missões; a estação de retransmissão cuida da coordenação multialvo posterior."]
+			icon: "hk3gtl:i39_unmanned_cross_boundary_route_relay"
+			id: "4B55DE40DABD7BDD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte as missões não tripuladas de múltiplos alvos à estação retransmissora"
+			tasks: [{
+				consume_items: false
+				id: "4B57750C74C7822F"
+				item: "hk3gtl:i39_unmanned_cross_boundary_route_relay"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k39"]
+				type: "item"
+			}]
+			title: "Estação Retransmissora de Rota Interdimensional Não Tripulada"
+			x: 46.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5A9A6838F5C653"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Monte o estojo de rede cristalina, o cristal Honkai e as peças estruturais anteriores para formar a Semente de Matéria do Mundo. A primeira semente sai de uma linha dedicada e depois segue para o Construtor de Universos-Bolha Simulados."]
+			icon: "hk3gtl:world_matter_seed"
+			id: "4B5F0E90DB9EEA8C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use substrato fresco para criar a primeira semente material"
+			tasks: [{
+				consume_items: false
+				id: "4B5EFADCD16B2466"
+				item: "hk3gtl:world_matter_seed"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_g05"]
+				type: "item"
+			}]
+			title: "Semente Material do Mundo"
+			x: 50.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5B5795A0A0443D"
+				"4B5CA50A7DDB3C98"
+			]
+			description: ["Usando um lote de origem cuja coleta líquida já foi concluída, execute um cálculo de passos fixos no Laboratório de Engenharia Reversa. Salve a semente, passos, resultado e estado de parada, depois envie o resultado à condição de verificação independente."]
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B52E449306ED7FC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Execute 4.096 etapas de cálculo a partir de lotes reais de coleta"
+			tasks: [{
+				consume_items: false
+				id: "4B560E7FA8F5596C"
+				item: "hk3gtl:analyzed_honkai_sample"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_bounded_computation"]
+				type: "item"
+			}]
+			title: "Cálculo de Etapas Finitas"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Teste o resultado da computação e o comando de parada com entrada fixa, registrando consumo elétrico e saída. Após uma parada normal, pesquise o Núcleo Réplica da Corrupção; veja os efeitos de pesquisa e aceleração na descrição da máquina.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:imitation_corruption_core"
+			id: "4B5B5795A0A0443D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ECA · Matriz de Análise Espectral de Amostras Honkai · Circuito Programado nº 6 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:imitation_corruption_core"
+				id: "4B5C79C2674FFC63"
+				tags: ["hk3gtl_quest_rn_eca"]
+				title: "Concluir o Núcleo de Corrupção Imitado"
+				type: "custom"
+			}]
+			title: "Núcleo de Corrupção Imitado"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5B5795A0A0443D"]
+			description: ["Conclua a ECA primeiro, deixando prontos o núcleo de erosão, a malha de controle CPT e o resultado de cálculo comum. Compare resultado, tempo e condições de parada entre o cálculo comum e o assistido pelo núcleo na mesma tarefa.", "O experimento apenas deixa registros e não devolve pontos de pesquisa. O módulo de erosão desbloqueado acelera a pesquisa; a geração de pontos é contabilizada à parte.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:research_point_computer"
+			id: "4B5BE09A16080469"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ERM · Instituto de Reconstrução de Matéria"
+			tasks: [{
+				icon: "hk3gtl:research_point_computer"
+				id: "4B5823F48E9645F3"
+				tags: ["hk3gtl_quest_rn_erm"]
+				title: "Concluir a Otimização de Cálculo Controlado"
+				type: "custom"
+			}]
+			title: "Otimização de Cálculo Controlado"
+			x: 34.0d
+			y: 26.0d
+		}
+	]
+	subtitle: ["Tier24-ICV"]
+	title: "Tensão de Acoplamento ICV"
+}

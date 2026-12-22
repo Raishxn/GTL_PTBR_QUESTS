@@ -1,0 +1,454 @@
+{
+  "id": "ponderer:data_bank",
+  "items": [
+    "gtceu:data_bank"
+  ],
+  "title": {
+    "zh_cn": "新场景 - data_bank",
+    "en_us": "New Scene - data_bank"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "场景 1",
+        "en_us": "Scene 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:sjk",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "数据库 为多方块结构提供研究数据的一个机器",
+            "en_us": "Data Bank: a machine that supplies research data to multiblock structures"
+          },
+          "point": [
+            0.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "需要使用闪存连接多方块结构才可以使用",
+            "en_us": "Requires connecting to multiblock structures with a Flash Drive before use"
+          },
+          "point": [
+            0.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtmadvancedhatch:lv_2a_net_energy_input_hatch",
+          "blockProperties": {
+            "server_tick": "true",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},energyContainer:{energyStored:0L,isDistinct:0b},paintingColor:-1,workingEnabled:1b}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "gtmadvancedhatch:lv_2a_net_energy_input_hatch",
+          "blockProperties": {
+            "server_tick": "true",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            3
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},energyContainer:{energyStored:0L,isDistinct:0b},paintingColor:-1,workingEnabled:1b}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "idle",
+          "duration": 30,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "能源仓放置位置",
+            "en_us": "Energy Hatch placement"
+          },
+          "point": [
+            0.0,
+            0.5,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "能源仓放置位置",
+            "en_us": "Energy Hatch placement"
+          },
+          "point": [
+            0.0,
+            0.5,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:auto_maintenance_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            2
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "维护仓放置位置",
+            "en_us": "Maintenance Hatch placement"
+          },
+          "point": [
+            0.0,
+            0.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:creative_data_access_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},importItems:{isDistinct:0b,storage:{Items:[],Size:0}},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:wireless_data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            3
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "上面可以放置连接方块 光学数据源仓",
+            "en_us": "Above you can place connector blocks or an Optical Data Source Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "或者创造模式数据访问仓",
+            "en_us": "or a Creative Data Access Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "或者无线光学数据源仓",
+            "en_us": "or a Wireless Optical Data Source Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "type": "text",
+          "duration": 120,
+          "text": {
+            "zh_cn": "注意 创造模式数据访问仓属于功能仓室 必须与光学数据源仓/无线光学数据源仓搭配使用",
+            "en_us": "Note: the Creative Data Access Hatch must be paired with an Optical or Wireless Optical Data Source Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 120
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:high_power_casing",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "blockPos2": [
+            1,
+            2,
+            3
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "如果你没有创造模式数据访问仓",
+            "en_us": "If you do not have a Creative Data Access Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 20,
+          "degrees": 80.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:advanced_data_access_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "east"
+          },
+          "blockPos": [
+            2,
+            2,
+            3
+          ],
+          "blockPos2": [
+            2,
+            0,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},importItems:{isDistinct:0b,storage:{Items:[],Size:16}},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "后面就需要全部替换为高级数据访问仓",
+            "en_us": "later you will need to replace them all with Advanced Data Access Hatches"
+          },
+          "point": [
+            3.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "然后把你在研究站研究出的数据放入里面",
+            "en_us": "then place the data researched in the Research Station inside"
+          },
+          "point": [
+            3.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 20,
+          "degrees": -90.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:wireless_data_transmitter_hatch",
+          "blockProperties": {
+            "server_tick": "false",
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "nbt": "{ForgeCaps:{},cover:{},paintingColor:-1}",
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "然后用闪存把无线光学数据源仓与无线光学数据靶仓连接",
+            "en_us": "then use a Flash Drive to link the Wireless Optical Data Source Hatch to the Target Hatch"
+          },
+          "point": [
+            1.5,
+            3.0,
+            1.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_15"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_civ"
+	id: "4B5A7F0760EDDB2A"
+	order_index: 30
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B586D17875499F0"]
+			description: ["Produza os quatro módulos separadamente e depois monte-os sobre a placa traseira isolada para co-cura. Ao montar carcaças CIV, mantenha portas independentes para todos os quatro sistemas.", "A revisão de relatórios conflitantes e as pesquisas de maravilhas usam registros operacionais anteriores; preserve relatórios de diferentes origens."]
+			icon: "hk3gtl:voltage_machine_casing_wsv"
+			id: "4B5DC75B96526111"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montagem conjunta dos quatro sistemas: Condução de Energia, Restrição, Reconstrução e Cognição"
+			tasks: [{
+				consume_items: false
+				id: "4B52786F32408A41"
+				item: "hk3gtl:voltage_machine_casing_wsv"
+				type: "item"
+			}]
+			title: "De WSV para CIV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5DCD37A1A4F6E4"
+				"4B52C7B2C8A73F92"
+				"4B58558AF88A1976"
+			]
+			description: ["Monte as interfaces do nível anterior com o Material-base Unificado de Quatro Sistemas Civilizacionais em um backplane interconectado. Os quatro sistemas conectam-se por suas próprias portas; os circuitos e atuadores seguintes entram com o backplane inteiro."]
+			icon: "hk3gtl:quadrisystem_interoperability_backplane"
+			id: "4B58A59D17904637"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve portas independentes para os quatro sistemas"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5DE98196D58242"
+				item: "hk3gtl:quadrisystem_interoperability_backplane"
+				type: "item"
+			}]
+			title: "Backplane de Interoperabilidade de Quatro Sistemas"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B58A59D17904637"
+				"4B54D6847FD5957F"
+				"4B5949A42E56A093"
+			]
+			description: ["Monte computação, memória e clock locais no Coordenador de Estado para alinhar e confirmar o estado entre os quatro sistemas. Os mainframes que fazem o cálculo de trabalho são fornecidos à parte na montagem final."]
+			icon: "hk3gtl:quadrisystem_state_reconciler"
+			id: "4B5191B649C767F6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alinhe os sinais de estado e confirmação de cada sistema"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B540EBE2A0C7C0D"
+				item: "hk3gtl:quadrisystem_state_reconciler"
+				type: "item"
+			}]
+			title: "Coordenador de Estado de Quatro Sistemas"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5191B649C767F6"
+				"4B510892DE6F743E"
+				"4B525BAF22D76495"
+			]
+			description: ["Monte o mecanismo de intertravamento por domínio no suporte anterior, levando as condições dos quatro sistemas a um único núcleo atuador. A peça pronta entra nos componentes de movimento e transporte deste nível."]
+			icon: "hk3gtl:domain_interlocked_manipulator_core"
+			id: "4B5CCF2A903FF555"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conclua o intertravamento entre domínios antes de iniciar operações mecânicas"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5DC2E2DE669B78"
+				item: "hk3gtl:domain_interlocked_manipulator_core"
+				type: "item"
+			}]
+			title: "Núcleo de Operação com Intertravamento por Domínio"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B54D6847FD5957F"
+				"4B5DCD37A1A4F6E4"
+				"4B5EAB5D0766FEF5"
+			]
+			description: ["Monte quatro interfaces independentes de troca térmica no Hub de Troca de Calor, preservando os circuitos de ida e volta de cada sistema. Descarregue separadamente o refrigerante quente gerado na montagem hermética."]
+			icon: "hk3gtl:quadrisystem_thermal_exchange_hub"
+			id: "4B52162F5A7D0B45"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Derive separadamente quatro circuitos de troca térmica"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5ACBC1EDC96332"
+				item: "hk3gtl:quadrisystem_thermal_exchange_hub"
+				type: "item"
+			}]
+			title: "Central de Troca Térmica de Quatro Sistemas"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5191B649C767F6"
+				"4B52162F5A7D0B45"
+				"4B510892DE6F743E"
+				"4B5F2E4515DC981D"
+			]
+			description: ["Componentes principais: Supercomputador de Cálculo de Ordem Final × 2.", "Materiais complementares: Wafer de RAM de Continuidade da Civilização × 512, CPU de Continuidade da Civilização × 32, Placa de Material-Base Unificado dos Quatro Sistemas da Civilização × 128, Placa Traseira Worldweave Multiaxial × 16.", "Uso: fabricação da Cápsula de Interface de Serviço Substituível e do controlador principal da Herrscher da Senciência · Miríade de Fenômenos · Matriz de Consenso da Civilização."]
+			icon: "hk3gtl:terminal_computation_processor_mainframe"
+			id: "4B59451C718B1F9B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia WSV · CIV:C05"
+			tasks: [{
+				consume_items: false
+				id: "4B5971B79C005A47"
+				item: "hk3gtl:terminal_computation_processor_mainframe"
+				type: "item"
+			}]
+			title: "Mainframe de Processador de Cálculo da Sequência Final"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5191B649C767F6"
+				"4B52162F5A7D0B45"
+				"4B510892DE6F743E"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Continuidade da Civilização × 2.", "Materiais auxiliares: Chip de RAM de Continuidade da Civilização × 256, Fio Fino Compósito de Material Base Unificado dos Quatro Sistemas da Civilização × 512, Chip de Roteamento Topológico Estrutural × 8.", "Uso: Montagem Integrada do Motor Elétrico CIV, Montagem Integrada do Pistão Elétrico CIV."]
+			icon: "hk3gtl:civ_computer"
+			id: "4B5A1B643F27B96F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem de Circuitos · Alimentação WSV · CIV:C06"
+			tasks: [{
+				consume_items: false
+				id: "4B5C1953329673DE"
+				item: "hk3gtl:civ_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Continuidade da Civilização"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5CCF2A903FF555"
+				"4B5A1B643F27B96F"
+				"4B55C1E63A21B3A4"
+			]
+			description: ["Componentes principais: Motor Elétrico WSV × 2, Supercomputador de Continuidade da Civilização × 2.", "Materiais complementares: Hub de Troca de Calor de Quatro Sistemas × 4, Fio Fino Composto de Material-Mãe Unificado de Quatro Sistemas da Civilização × 512, Barra de Material-Mãe Unificado de Quatro Sistemas da Civilização × 32, Anel de Material-Mãe Unificado de Quatro Sistemas da Civilização × 32.", "Uso: Montagem integrada do Pistão Elétrico CIV e da Bomba Elétrica CIV."]
+			icon: "hk3gtl:electric_motor_civ"
+			id: "4B55115F4A7426F9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentação WSV · CIV:C07"
+			tasks: [{
+				consume_items: false
+				id: "4B57399DFE96293A"
+				item: "hk3gtl:electric_motor_civ"
+				type: "item"
+			}]
+			title: "Motor Elétrico CIV"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55115F4A7426F9"
+				"4B55FCCCC9EE2F63"
+			]
+			description: ["Componentes principais: Supercomputador de Continuidade Civilizacional × 2, Motor Elétrico CIV × 1.", "Materiais auxiliares: Núcleo Trocador de Calor de Quatro Sistemas × 4, Haste de Matriz Integrada de Quatro Sistemas da Civilização × 32, Placa de Matriz Integrada de Quatro Sistemas da Civilização × 32, Anel de Matriz Integrada de Quatro Sistemas da Civilização × 32.", "Uso: Montagem Integrada de Braço Robótico CIV, Montagem Integrada de Pistão Elétrico CEV."]
+			icon: "hk3gtl:electric_piston_civ"
+			id: "4B5D45371582EB09"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia WSV · CIV:C08"
+			tasks: [{
+				consume_items: false
+				id: "4B572A45C9519A5E"
+				item: "hk3gtl:electric_piston_civ"
+				type: "item"
+			}]
+			title: "Pistão Elétrico CIV"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55115F4A7426F9"
+				"4B5A9C26C12082CA"
+			]
+			description: ["Componentes principais: Bomba Elétrica WSV × 2, Supercomputador de Continuidade da Civilização × 2, Motor Elétrico CIV × 1.", "Materiais auxiliares: Coordenador de Estado de Quatro Sistemas × 2, Placa de Material-base Unificado de Quatro Sistemas Civilizacionais × 32, Anel de Material-base Unificado de Quatro Sistemas Civilizacionais × 64, Folha de Material-base Unificado de Quatro Sistemas Civilizacionais × 256.", "Uso: montagem integrada da Bomba Elétrica CEV, fabricação da Baia de Interface de Serviço Substituível."]
+			icon: "hk3gtl:electric_pump_civ"
+			id: "4B5681A8C14DB9E0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia WSV · CIV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B529E6F52FB0BAD"
+				item: "hk3gtl:electric_pump_civ"
+				type: "item"
+			}]
+			title: "Bomba Elétrica CIV"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55115F4A7426F9"
+				"4B5564A4DB90FCDB"
+			]
+			description: ["Componentes principais: Módulo de Esteira WSV × 2, Supercomputador de Continuidade da Civilização × 2, Motor Elétrico CIV × 2.", "Materiais complementares: Placa Traseira de Interoperabilidade dos Quatro Sistemas × 4, Coordenador de Estado dos Quatro Sistemas × 2, Placa de Material-Base Unificado dos Quatro Sistemas da Civilização × 32, Folha de Material-Base Unificado dos Quatro Sistemas da Civilização × 256.", "Uso: Montagem Integrada de Módulo de Esteira Transportadora CEV."]
+			icon: "hk3gtl:conveyor_module_civ"
+			id: "4B5686CEF885ED13"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia WSV · CIV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5B3AB5CF1B9A4F"
+				item: "hk3gtl:conveyor_module_civ"
+				type: "item"
+			}]
+			title: "Módulo de Esteira CIV"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5D45371582EB09"
+				"4B5FC954E717BFB4"
+			]
+			description: ["Componentes principais: Braço Robótico WSV × 2, Supercomputador de Continuidade Civilizacional × 2, Motor Elétrico CIV × 2.", "Materiais auxiliares: Coordenador de Estado de Quatro Sistemas × 4, Backplane de Interconexão de Quatro Sistemas × 8, Conjunto de Estrutura de Matriz Integrada de Quatro Sistemas da Civilização × 8, Haste de Matriz Integrada de Quatro Sistemas da Civilização × 32.", "Uso: montagem integrada do Braço Robótico CEV, fabricação do Controlador Principal Herrscher da Senciência · Miríade · Matriz de Consenso da Civilização."]
+			icon: "hk3gtl:robot_arm_civ"
+			id: "4B5AA2239404F68C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia WSV · CIV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B512A52BB3F7D16"
+				item: "hk3gtl:robot_arm_civ"
+				type: "item"
+			}]
+			title: "Braço Robótico CIV"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5A1B643F27B96F"
+				"4B59AE764DF3481F"
+			]
+			description: ["Componentes principais: Sensor WSV × 2, Supercomputador de Continuidade da Civilização × 2.", "Materiais auxiliares: Central de Troca Térmica de Quatro Sistemas × 4, Placa de Material-base Unificado de Quatro Sistemas Civilizacionais × 32, Anel de Material-base Unificado de Quatro Sistemas Civilizacionais × 32, Folha de Material-base Unificado de Quatro Sistemas Civilizacionais × 256.", "Uso: montagem integrada do Gerador de Campo CIV, montagem integrada do Sensor CEV."]
+			icon: "hk3gtl:sensor_civ"
+			id: "4B5EBFF8A38C06F2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentação WSV · CIV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B5B90045D0BF7B4"
+				item: "hk3gtl:sensor_civ"
+				type: "item"
+			}]
+			title: "Sensor CIV"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5A1B643F27B96F"
+				"4B558B1BB8FB35FA"
+			]
+			description: ["Componentes principais: Emissor WSV × 2, Supercomputador de Continuidade da Civilização × 2.", "Materiais complementares: Coordenador de Estado de Quatro Sistemas × 4, Hub de Troca de Calor de Quatro Sistemas × 4, Barra de Material-Mãe Unificado de Quatro Sistemas da Civilização × 32, Fio Fino Composto de Material-Mãe Unificado de Quatro Sistemas da Civilização × 256.", "Uso: Montagem Integrada de Gerador de Campo CIV, Montagem Integrada de Emissor CEV."]
+			icon: "hk3gtl:emitter_civ"
+			id: "4B502D8896D1E3DC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentação WSV · CIV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B5B89053B236A08"
+				item: "hk3gtl:emitter_civ"
+				type: "item"
+			}]
+			title: "Emissor CIV"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5EBFF8A38C06F2"
+				"4B502D8896D1E3DC"
+				"4B5DD049049F9406"
+			]
+			description: ["Componentes principais: Gerador de Campo WSV × 2, Supercomputador de Continuidade da Civilização × 2, Emissor CIV × 4, Sensor CIV × 2.", "Materiais complementares: Hub de Troca Térmica dos Quatro Sistemas × 8, Conjunto de Estrutura de Material-Base Unificado dos Quatro Sistemas da Civilização × 16, Fio Fino Composto de Material-Base Unificado dos Quatro Sistemas da Civilização × 1024, Folha de Material-Base Unificado dos Quatro Sistemas da Civilização × 512.", "Uso: Montagem Integrada de Gerador de Campo de Força CEV, fabricação da Cápsula de Interface de Serviço Substituível."]
+			icon: "hk3gtl:field_generator_civ"
+			id: "4B56BA011C237249"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia WSV · CIV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B520CD783EABFBB"
+				item: "hk3gtl:field_generator_civ"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força CIV"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5D42853DBE1968"
+				"4B5BBBF746435F75"
+			]
+			description: ["Use Material de Casca de Confinamento Estabilizado para fabricar o backplane isolante com interconexões passantes e bordas isoladas. Os quatro ramos — condução, confinamento, reconstrução e cognição — usam cada um essa placa."]
+			icon: "hk3gtl:four_system_isolation_backplane"
+			id: "4B5A255D80872580"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte cada uma das quatro vias funcionais à sua própria porta de saída"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5183A214C18B85"
+				item: "hk3gtl:four_system_isolation_backplane"
+				type: "item"
+			}]
+			title: "Backplane de Isolamento de Quatro Sistemas"
+			x: 30.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5D42853DBE1968"]
+			description: ["Prepare o agente de acoplamento de interface com Ouro-Fonte de Sintonia, energia Honkai líquida estabilizada e líquido portador fresco, distribuindo-o às quatro estações de fabricação de módulos."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5E9B11E6FC3F4A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare um meio de união comum para os quatro módulos"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B5276BBE0E3A66B"
+				tags: ["hk3gtl_quest_civ_n02"]
+				title: "Concluir 1 lote: Agente de Acoplamento de Interface de Quatro Sistemas"
+				type: "custom"
+			}]
+			title: "Agente de Acoplamento de Interface de Quatro Sistemas"
+			x: 34.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5A255D80872580"
+				"4B5E9B11E6FC3F4A"
+			]
+			description: ["Usando o material de casca de restrição estável como corpo principal, conecte o fio fino da banda condutora de acoplamento imaginário e a fita de acoplamento de impedância gradual à placa traseira isolante para fabricar o módulo independente de condução energética."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_1"
+			id: "4B59702C72F8EA6A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o material condutor de energia a um canal independente"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B58D4D87EBA5869"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_1"
+				type: "item"
+			}]
+			title: "Módulo Independente de Condução de Energia"
+			x: 38.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5A255D80872580"
+				"4B5E9B11E6FC3F4A"
+			]
+			description: ["Monte o anel de suporte ancorado, a camada antiexpansão e os materiais de interface em uma placa traseira independente para produzir o Módulo do Sistema de Restrição."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_2"
+			id: "4B5C31D41A029BA9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele juntos o limite de ancoragem e a camada de isolamento"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5B31D59A7DB423"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_2"
+				type: "item"
+			}]
+			title: "Módulo Independente de Restrição"
+			x: 42.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5A255D80872580"
+				"4B5E9B11E6FC3F4A"
+			]
+			description: ["Instale a liga-mestre de reconstrução imaginária, insumos de reposição de composição e revestimento antierosão sobre o corpo de revestimento de contenção estabilizador de mundo e sele a zona de reposição."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_3"
+			id: "4B5E8E45E6A73A2C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Carregue materiais reais de reposição no ramo de reconstrução"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5901C0CB15E41B"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_3"
+				type: "item"
+			}]
+			title: "Módulo Independente de Reconstrução"
+			x: 46.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5A255D80872580"
+				"4B5E9B11E6FC3F4A"
+			]
+			description: ["Combine substrato de dados de Soulium, processador de ponte quântica, módulo de recuperação de clock e ponte de medição diferencial em um circuito de leitura setorizado e encapsule-o como módulo cognitivo."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_4"
+			id: "4B54DDB801CC10C5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Permita que o estado de cada zona seja lido por linhas independentes"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5C38947CE47003"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_4"
+				type: "item"
+			}]
+			title: "Módulo Independente de Cognição"
+			x: 50.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B59702C72F8EA6A"
+				"4B5C31D41A029BA9"
+				"4B5E8E45E6A73A2C"
+				"4B54DDB801CC10C5"
+			]
+			description: ["Insira juntos os módulos de condução de energia, restrição, reconstrução e cognição fabricados separadamente na etapa de co-cura. Todos os quatro devem estar prontos, com cada interface derivada separadamente pela placa traseira isolada."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_5"
+			id: "4B57F0E902E7596D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Combine os quatro módulos somente depois que todos estiverem prontos"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5C9BC1F8B2EB57"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_5"
+				type: "item"
+			}]
+			title: "Tarugo Cocurado de Quatro Séries"
+			x: 54.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B57F0E902E7596D"]
+			description: ["Encapsule as interfaces elétrica, térmica, de material e de leitura no tarugo cocurado e faça a calibração dimensional após o resfriamento. O produto abastece as seis formas deste nível e os materiais de serviço contínuo seguintes."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_billet"
+			id: "4B581957530663C4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Encapsule as quatro portas e conclua o corte nas dimensões finais"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B56A6FD26C9D675"
+				item: "hk3gtl:civilization_quadrisystem_matrix_billet"
+				type: "item"
+			}]
+			title: "Tarugo Padrão de Material-Base Integrado dos Quatro Sistemas da Civilização"
+			x: 54.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B581957530663C4"]
+			description: ["Conecte separadamente as zonas de condução de energia, restrição, reconstrução e cognição na placa traseira para formar a Placa de Integração Particionada dos Quatro Sistemas."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_plate"
+			id: "4B56648313820E90"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Derive quatro interfaces distintas diretamente da placa"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B57D7E7C6D0E1BA"
+				item: "hk3gtl:civilization_quadrisystem_matrix_plate"
+				type: "item"
+			}]
+			title: "Placa Integrada e Zoneada de Quatro Sistemas"
+			x: 50.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B581957530663C4"
+				"4B57C2F795B813DC"
+			]
+			description: ["Mantenha quatro canais isolados dentro da barra, conclua a terminação e o encapsulamento de cada um separadamente para fabricar a barra unificada."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_rod"
+			id: "4B5169DF2F36CDFE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Faça a terminação individual dos quatro canais internos da haste"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B52E2D49D6C9F5B"
+				item: "hk3gtl:civilization_quadrisystem_matrix_rod"
+				type: "item"
+			}]
+			title: "Haste Integrada com Quatro Vias Isoladas"
+			x: 46.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5169DF2F36CDFE"
+				"4B508B22870E1F24"
+			]
+			description: ["Monte as interfaces independentes de cada sistema nos quatro cantos da estrutura e ligue-as com a matriz passante para criar a Estrutura de Portas Independentes de Quatro Sistemas."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_frame"
+			id: "4B510892DE6F743E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte cada uma das quatro interfaces de canto ao seu respectivo sistema"
+			tasks: [{
+				consume_items: false
+				id: "4B5D24FA0B039DE1"
+				item: "hk3gtl:civilization_quadrisystem_matrix_frame"
+				type: "item"
+			}]
+			title: "Estrutura de Portas Independentes de Quatro Sistemas"
+			x: 42.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5169DF2F36CDFE"
+				"4B56216F4E2D7726"
+			]
+			description: ["Disponha interfaces e camadas isolantes nos quatro quadrantes e feche em anel, preservando as portas individuais de cada sistema."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_ring"
+			id: "4B54D6847FD5957F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve um conjunto de portas de sistema em cada quadrante"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B59710FB5CCDE66"
+				item: "hk3gtl:civilization_quadrisystem_matrix_ring"
+				type: "item"
+			}]
+			title: "Anel Integrado de Interfaces em Quatro Quadrantes"
+			x: 38.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B56648313820E90"
+				"4B50212A69B5E25E"
+			]
+			description: ["Usine a placa traseira em seções finas, abra janelas e lamine, conectando separadamente os contatos dos quatro sistemas para fabricar a folha isolante fenestrada."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_foil"
+			id: "4B5DCD37A1A4F6E4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conduza os contatos das seções finas separadamente"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F122D43C47633"
+				item: "hk3gtl:civilization_quadrisystem_matrix_foil"
+				type: "item"
+			}]
+			title: "Folha de Isolamento com Janelas de Quatro Sistemas"
+			x: 34.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5169DF2F36CDFE"
+				"4B588F9018481E6F"
+			]
+			description: ["Divida os fios finos em quatro ramos de quatro fios cada, depois encapsule separadamente com filme isolante e blindagem para manter conexões independentes entre os sistemas."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_fine_wire"
+			id: "4B52C7B2C8A73F92"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Agrupe dezesseis fios finos em quatro vias separadas"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B50F7715FD468EC"
+				item: "hk3gtl:civilization_quadrisystem_matrix_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Quatro Vias Independentes"
+			x: 30.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B56648313820E90"
+				"4B510892DE6F743E"
+				"4B54D6847FD5957F"
+				"4B586D17875499F0"
+			]
+			description: ["Usando o bloco de máquina WSV como núcleo, instale placas, estruturas, anéis e portas integrados de quatro sistemas para criar o novo invólucro e concluir o primeiro lote de blocos de máquina CIV. A operação inicial ocorre em nível WSV."]
+			icon: "hk3gtl:voltage_machine_casing_civ"
+			id: "4B5C0187E115F91B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Equipe o núcleo do estágio anterior com os materiais dos quatro sistemas"
+			tasks: [{
+				consume_items: false
+				id: "4B538FB14C02E36B"
+				item: "hk3gtl:voltage_machine_casing_civ"
+				type: "item"
+			}]
+			title: "Carcaça de Máquina CIV"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5C0187E115F91B"]
+			description: ["Desmonte a carcaça camada por camada para recuperar metade das placas, estruturas e anéis intactos de material unificado dos quatro sistemas. Partes danificadas vão para sucata triada; peças funcionais dedicadas e encapsulamento são consumidos na desmontagem."]
+			icon: "hk3gtl:voltage_machine_casing_wsv"
+			id: "4B59EBCC9EE3BC68"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recuperar uma carcaça WSV intacta"
+			tasks: [{
+				consume_items: false
+				id: "4B58EFBCC94FC75A"
+				item: "hk3gtl:voltage_machine_casing_wsv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_civ_n16"]
+				type: "item"
+			}]
+			title: "Desmonte a Carcaça de Máquina CIV"
+			x: 30.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5D42853DBE1968"]
+			description: ["Lave a sucata de material integrado de quatro sistemas com solvente de processo de Aço-Alma e centrifugue. Os componentes recuperados refazem os módulos de condução, restrição, reconstrução e cognição. Colete o solvente gasto separadamente; o quarto restante de rejeito vai para solidificação."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_recovered_fraction"
+			id: "4B51CC05798CB04F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "75% recuperado, 25% solidificado"
+			tasks: [{
+				consume_items: false
+				id: "4B5A0EBF97877405"
+				item: "hk3gtl:civilization_quadrisystem_matrix_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_civ_n17"]
+				type: "item"
+			}]
+			title: "Separação de Resíduos de Material-Base Integrado dos Quatro Sistemas da Civilização"
+			x: 34.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5A255D80872580"
+				"4B5E9B11E6FC3F4A"
+			]
+			description: ["Componentes recuperados substituem apenas parte do material principal; complete o resto com material novo e adicione todos os auxiliares em quantidade total. Próximo passo: monte os quatro módulos separadamente e depois faça a cocura."]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_stage_1"
+			id: "4B5E901714948949"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Os quatro módulos — condução, restrição, reconstrução e cognição — podem ser refeitos com componentes recuperados"
+			tasks: [{
+				consume_items: false
+				id: "4B5F5A25AFD47B07"
+				item: "hk3gtl:civilization_quadrisystem_matrix_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_civ_n18"]
+				type: "item"
+			}]
+			title: "Reconstrua os quatro módulos de sistema independentes"
+			x: 38.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5D42853DBE1968"]
+			description: ["Solidifique os rejeitos separados em cinzas, utilizáveis como cinzas comuns. Envie a parte recuperável separadamente para refazer os quatro módulos: condução, confinamento, reconstrução e cognição."]
+			icon: "gtceu:ash_dust"
+			id: "4B53686EBA2472F9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Processe apenas rejeitos não reconstruíveis de material unificado de quatro sistemas"
+			tasks: [{
+				consume_items: false
+				id: "4B5A79F8C06F4246"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_civ_n19"]
+				type: "item"
+			}]
+			title: "Contenção de Rejeitos de Material-Base Integrado dos Quatro Sistemas da Civilização"
+			x: 42.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5D8D141FECC519"
+				"4B5A9C26C12082CA"
+				"4B5DD049049F9406"
+			]
+			description: ["Monte as interfaces de desconexão de cada ramo em um conjunto independente de comutação de falhas para uso na engenharia de quatro sistemas e instalações seguintes."]
+			icon: "hk3gtl:independent_failover_manifold"
+			id: "4B59DD5C06C14D59"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe interfaces de desconexão separadas para os ramos de energia, restrição e controle"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B50129BC5E04C0C"
+				item: "hk3gtl:independent_failover_manifold"
+				type: "item"
+			}]
+			title: "Conjunto Independente de Failover"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B59DD5C06C14D59"
+				"4B5FC954E717BFB4"
+				"4B586D17875499F0"
+			]
+			description: ["Primeiro conclua o experimento do projeto do Domo Cognitivo da Civilização e a pesquisa formal RN-CLE no instituto de nível anterior; depois fabrique o controlador do Domo Cognitivo da Civilização para expandir ainda mais suas instalações de pesquisa."]
+			icon: "hk3gtl:s05_civilization_cognition_dome"
+			id: "4B51C820096302E2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conclua a preparação inicial no instituto de pesquisa do estágio anterior"
+			tasks: [{
+				consume_items: false
+				id: "4B59893FD0C13D2B"
+				item: "hk3gtl:s05_civilization_cognition_dome"
+				type: "item"
+			}]
+			title: "Controlador da Cúpula de Cognição da Civilização"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5DA22287EEF846"
+				"4B594D940B461D0C"
+			]
+			description: ["Após concluir RN-CCF e RN-MRA, construa a Herrscher da Morte · Vitalidade · Arca de Regeneração da Matéria seguindo o diagrama. Regenerar materiais ainda consome energia, então lembre-se de alimentar a Arca. O controlador principal da Herrscher da Chama · Calamidade · Fornalha de Fusão Estelar também é fabricado pela Arca."]
+			icon: "hk3gtl:w07_matter_regeneration_ark"
+			id: "4B5E0F6DC2D857F5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fabricado em: Herrscher do Gelo · Geada Eterna · Fábrica Criogênica de Condensado"
+			tasks: [{
+				consume_items: false
+				id: "4B5C527480F7B139"
+				item: "hk3gtl:w07_matter_regeneration_ark"
+				type: "item"
+			}]
+			title: "Herrscher da Morte · Ciclo Vital · Controlador Mestre da Arca de Regeneração de Matéria"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B59E02E7D6A402B"
+				"4B5E0F6DC2D857F5"
+			]
+			description: ["A Herrscher da Chama · Chama da Calamidade · Fornalha de Fundição Estelar exige as pesquisas RN-MRA e RN-SFF. Monte o forno seguindo o blueprint para validar condições extremas de calor e acenda-o para fabricar o controlador principal da Herrscher da Senciência · Miríade · Matriz de Consenso Civilizacional."]
+			icon: "hk3gtl:w08_stellar_casting_furnace"
+			id: "4B50C398C1A91D2B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Máquina a fabricar: Herrscher da Morte · Gênese · Arca de Regeneração de Matéria"
+			tasks: [{
+				consume_items: false
+				id: "4B51496FE452A8F3"
+				item: "hk3gtl:w08_stellar_casting_furnace"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wonder_k08"]
+				type: "item"
+			}]
+			title: "Herrscher do Fogo · Chama da Calamidade · Controlador Mestre da Forja Estelar"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B5049156571FB42"
+				"4B500FF210FA8348"
+			]
+			description: ["A semente simulada de teste não conta como singularidade de engenharia da civilização. Após concluir RN-CKV e RN-GSF, construa a Herrscher da Rocha · Estrela Cadente · Poço de Fundição de Singularidade Gravitacional segundo o projeto para só então aceitar a fabricação da singularidade e montar o controlador principal da Herrscher da Dominação · Mil Leis · Matriz de Domínio Industrial Distribuído."]
+			icon: "hk3gtl:w10_gravitational_singularity_forge"
+			id: "4B55CCA4D601F13B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fabricado em: Herrscher da Senciência · Miríade · Matriz de Consenso da Civilização"
+			tasks: [{
+				consume_items: false
+				id: "4B53BB6F3E31259C"
+				item: "hk3gtl:w10_gravitational_singularity_forge"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wonder_k10"]
+				type: "item"
+			}]
+			title: "Herrscher da Terra · Estrela Cadente · Controlador Mestre do Poço de Fundição de Singularidade Gravitacional"
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B5DBCCB3FAC3E98"
+				"4B529183EBE8C67D"
+			]
+			description: ["Após concluir RN-DIO e RN-ECB, construa a Herrscher da Restrição · Disciplina · Barreira Global de Contenção de Energia segundo o projeto. Durante a aceitação da barreira, registre separadamente a entrada e saída de energia com a restrição ligada e desligada. Em seguida, use-a para fabricar o controlador da Herrscher da Corrupção · Mundo Corroído · Máquina-Mãe de Pesquisa Autocomputacional."]
+			icon: "hk3gtl:w12_global_energy_constraint_wall"
+			id: "4B59A48A5F3C2FD2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fabricado em: Herrscher da Dominação · Mil Leis · Matriz de Comando Industrial Distribuído"
+			tasks: [{
+				consume_items: false
+				id: "4B5F3A77F762206C"
+				item: "hk3gtl:w12_global_energy_constraint_wall"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wonder_k12"]
+				type: "item"
+			}]
+			title: "Herrscher da Restrição · Disciplina · Controlador Mestre da Muralha Global de Restrição de Energia"
+			x: 8.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5446D7FAF60899"]
+			description: ["No equipamento de testes de engenharia, compare os dois relatórios originais, a reverificação de precisão arbitrária e os resultados da fórmula. Separe fatos registrados, inferências obtidas e o que não pôde ser determinado desta vez para gerar o registro de reverificação de contradições."]
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B55D60F52DF9C9F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Compare o relatório original, os retestes independentes e os resultados das fórmulas"
+			tasks: [{
+				consume_items: false
+				id: "4B54834AF0F0B8EA"
+				item: "hk3gtl:analyzed_honkai_sample"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_contradiction_review"]
+				type: "item"
+			}]
+			title: "Revisão de Relatórios Conflitantes"
+			x: 30.0d
+			y: 56.0d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B55D60F52DF9C9F"
+			]
+			description: ["Envio para inspeção: Portador de Modelo de Mundo × 1 (devolvido) e Papel × 2. A amostra de referência é reutilizável.", "Preserve os textos originais e a origem dos experimentos; após reverificação independente, separe fatos, inferências e pontos em aberto. A pesquisa libera validar conhecimento com a Herrscher da Senciência · Miríade · Matriz de Consenso da Civilização.", "Custo da pesquisa: 9.690 pontos de pesquisa, ou Circuito CIV × 10 e Chapa de Tritânio × 144 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 5.100 ticks, 2.161.727.821.137.838.080 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B522E39065BAE09"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CKV · Centro de Homologação de Engenharia da Civilização · Circuito Programado nº 7 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:cognitive_composite"
+				id: "4B5964A8A8624B71"
+				tags: ["hk3gtl_quest_rn_ckv"]
+				title: "Concluir a Matriz de Consenso da Civilização Miríade"
+				type: "custom"
+			}]
+			title: "Matriz de Consenso da Civilização Miríade"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B5FED87D8CDDF57"
+			]
+			description: ["Enviar para inspeção: Drone de Operação Industrial × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Durante a redução de consumo do Centro de Despacho de Energia da Civilização, faça o segundo multibloco HK3 da mesma equipe processar a saída do primeiro. O Centro de Aceitação confere ambos os registros.", "Após a pesquisa, você poderá construir a Herrscher da Dominação · Mil Leis · Matriz de Domínio Industrial Distribuído; execute o processo de coordenação para obter o Certificado de Domínio.", "Custo da pesquisa: 9.690 pontos de pesquisa, ou Circuito CIV × 10 e Chapa de Tritânio × 144 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 5.100 ticks, 2.161.727.821.137.838.080 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B53A013546F4FF4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-DIO · Centro de Aceitação de Engenharia da Civilização · Circuito Programável 20 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:civilization_singularity"
+				id: "4B5993D6F13C6E7B"
+				tags: ["hk3gtl_quest_rn_dio"]
+				title: "Concluir o Domínio Industrial Distribuído das Mil Leis"
+				type: "custom"
+			}]
+			title: "Domínio Industrial Distribuído das Mil Leis"
+			x: 4.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B572144C9B98E32"
+				"4B5137DC6ACD7AAC"
+			]
+			description: ["Inspeção: Núcleo Réplica da Herrscher da Restrição × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Registre separadamente entrada e saída com a restrição ativada e desativada. A energia suprimida não retorna à conta. Após pesquisar, construa a Muralha de Restrição de Energia Global · Preceito · Herrscher do Vínculo e homologue a barreira de energia.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:confining_composite"
+			id: "4B5DBCCB3FAC3E98"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ECB · Centro de Aceitação de Engenharia Civilizacional · Circuito Programado 19 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:confining_composite"
+				id: "4B5BE77AF39C2F75"
+				tags: ["hk3gtl_quest_rn_ecb"]
+				title: "Concluir a Muralha de Restrição de Energia Disciplina"
+				type: "custom"
+			}]
+			title: "Muralha de Restrição de Energia Disciplina"
+			x: 8.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B574F1B6BD2B7AE"
+				"4B5137DC6ACD7AAC"
+			]
+			description: ["Inspeção: Conjunto de Ancoragem de Aço-Alma × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Vincule a resposta de compressão aos registros de processo da semente simulada; o teste não produz singularidade de engenharia da civilização. A pesquisa libera a construção da Herrscher da Rocha · Estrela Cadente · Poço de Fundição de Singularidade Gravitacional e a aceitação da fabricação de singularidades.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B5049156571FB42"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GSF · Centro de Aceitação de Engenharia da Civilização · Circuito Programado nº 6 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:civilization_singularity"
+				id: "4B5460FF3138F797"
+				tags: ["hk3gtl_quest_rn_gsf"]
+				title: "Concluir a Fundição de Singularidade Gravitacional Estrela Cadente"
+				type: "custom"
+			}]
+			title: "Fundição de Singularidade Gravitacional Estrela Cadente"
+			x: 12.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B528AA97B0DF3A7"
+				"4B5137DC6ACD7AAC"
+			]
+			description: ["Enviar para inspeção: Material de Casca de Combustível Recuperado × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Confira lote a lote as entradas, os materiais recuperados e os resíduos não recuperáveis. Cada lote conta apenas uma vez e a aceitação não gera material extra. A pesquisa libera regenerar materiais na Herrscher da Morte · Vitalidade · Arca de Regeneração de Matéria — o processo continua consumindo energia.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:reconstructing_composite"
+			id: "4B5DA22287EEF846"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-MRA · Centro de Aceitação de Engenharia Civilizacional · Circuito Programado 17 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:reconstructing_composite"
+				id: "4B570195B1173278"
+				tags: ["hk3gtl_quest_rn_mra"]
+				title: "Concluir a Arca de Regeneração de Matéria Ciclo Vital"
+				type: "custom"
+			}]
+			title: "Arca de Regeneração de Matéria Ciclo Vital"
+			x: 16.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B5C00437CD0C5D8"
+				"4B537DFEF740AACB"
+				"4B5137DC6ACD7AAC"
+			]
+			description: ["Inspeção: Material de Fundição Extrema × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Verifique os registros de processamento em alta temperatura, resfriamento e consumo de energia. A peça de teste serve apenas para inspeção. Após pesquisar, construa a Fornalha de Forja Estelar · Chama da Calamidade · Herrscher da Chama para produzir itens formais e homologar regimes extremos de calor.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:extreme_casting_material"
+			id: "4B59E02E7D6A402B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SFF · Centro de Aceitação de Engenharia da Civilização · Circuito Programável 18 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:extreme_casting_material"
+				id: "4B528C97123B2ECA"
+				tags: ["hk3gtl_quest_rn_sff"]
+				title: "Concluir a Forja Estelar Chama da Calamidade"
+				type: "custom"
+			}]
+			title: "Forja Estelar Chama da Calamidade"
+			x: 20.0d
+			y: 42.0d
+		}
+	]
+	subtitle: ["Tier29-CIV"]
+	title: "Tensão de Integração CIV"
+}

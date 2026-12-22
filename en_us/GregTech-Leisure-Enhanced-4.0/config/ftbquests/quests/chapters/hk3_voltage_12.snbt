@@ -1,0 +1,1021 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_12"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_iwv"
+	id: "4B543F89AF0A5106"
+	order_index: 27
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B5047CFCF54095D"]
+			description: ["Ceramic, conductive, load-bearing, and repair layers must be prepared separately. Once all four are ready, run multiaxial co-curing; the output is used to machine World-Weaving casings.", "The Civilization Energy Dispatch Hub must remain formed and chunk-loaded for your team's multiblocks to have their EU consumption halved."]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B550793D401AB93"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Four reinforcement layers and energy dispatching"
+			tasks: [{
+				consume_items: false
+				id: "4B512C34237CF11D"
+				item: "hk3gtl:voltage_machine_casing_irv"
+				type: "item"
+			}]
+			title: "From IRV to IWV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5A107779BBFE70"
+				"4B5D72A8038355BA"
+				"4B583341EE7E3E10"
+			]
+			description: ["Mount Reconstruction Mapping Chips together with World-Weaving plates, foils, and wires onto a backplane. Each execution domain routes out independently with signal isolation maintained between them."]
+			icon: "hk3gtl:multiaxial_worldweave_backplane"
+			id: "4B554BB5535995AC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Route the multi-axis interconnects onto the same backplane"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5FE8336857F40E"
+				item: "hk3gtl:multiaxial_worldweave_backplane"
+				type: "item"
+			}]
+			title: "Multi-Axis World-Weaving Backplane"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5D33359A605FEA"
+				"4B554BB5535995AC"
+				"4B58EE1A2B76080E"
+			]
+			description: ["Add a multiaxial backplane and local compute/storage to the topological scheduler to package the Four-Domain Monitoring Core. It centrally verifies each domain's state and discrepancy logs."]
+			icon: "hk3gtl:four_domain_consensus_core"
+			id: "4B5AA85D77721DC8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Have all four execution domains jointly confirm status"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B51E80F49B00BE6"
+				item: "hk3gtl:four_domain_consensus_core"
+				type: "item"
+			}]
+			title: "Four-Domain Consensus Monitoring Core"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B51D732F51F5539"
+				"4B5AA85D77721DC8"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Reuse the remanufactured joint's alignment structure and add Worldweave rods, rings, and quad-domain monitoring. The actuator adjusts fiber-bundle tension for drives and weaving equipment at this tier."]
+			icon: "hk3gtl:tendon_balance_actuator"
+			id: "4B56CBBB9B1BB35A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assign an independent actuator for fiber-bundle tension"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5E1B8BCC3C8B31"
+				item: "hk3gtl:tendon_balance_actuator"
+				type: "item"
+			}]
+			title: "Fiber-Bundle Tension Equalization Actuator"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5ACE2380A763DC"
+				"4B58EE1A2B76080E"
+				"4B5D72A8038355BA"
+			]
+			description: ["Extend segmented flow channels and isolation couplings onto the split-medium heat-exchange block to build a cooling jacket. Each segment has independent supply and return lines for staged maintenance on Worldweave equipment."]
+			icon: "hk3gtl:segmented_repair_coolant_jacket"
+			id: "4B5093F6E877F42E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Build maintenance isolation directly into the cooling section"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B52359BF7319629"
+				item: "hk3gtl:segmented_repair_coolant_jacket"
+				type: "item"
+			}]
+			title: "Segmented Serviceable Cooling Jacket"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Mount two prior-tier supercomputers to a multiaxial backplane and four-domain monitoring core with segmented cooling. The mainframes keep computing while each execution domain reports status separately."]
+			icon: "hk3gtl:iwv_processor_mainframe"
+			id: "4B5BFA5F02EE43B5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Link the reconstruction mainframe to four-domain status"
+			tasks: [{
+				consume_items: false
+				id: "4B5D275B89773F18"
+				item: "hk3gtl:iwv_processor_mainframe"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Processor Mainframe"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B585ADA0A40EFE7"
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Use two previous-tier assemblies as compute units, linking this tier's shared memory, four-domain monitoring, and cooling. Domains exchange state over the multi-axis backplane."]
+			icon: "hk3gtl:causal_reconstruction_computer"
+			id: "4B54209CEAB87ACB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expand causal reconstruction computing into a shared system"
+			tasks: [{
+				consume_items: false
+				id: "4B5108D0D486299E"
+				item: "hk3gtl:causal_reconstruction_computer"
+				type: "item"
+			}]
+			title: "Causal Reconstruction Supercomputer"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5D9240452A2528"
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Combine the previous-tier processor, this tier's multiaxial interconnect, and segmented cooling to finish the processor assembly. World-Weaving actuators pull their control circuits from here."]
+			icon: "hk3gtl:world_weaving_assembly"
+			id: "4B589A4490F6D4F2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble World-Weave computing into a complete assembly"
+			tasks: [{
+				consume_items: false
+				id: "4B5053ABB2260F09"
+				item: "hk3gtl:world_weaving_assembly"
+				type: "item"
+			}]
+			title: "World-Weave Processor Assembly"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Connect the complete previous-tier compute unit to this tier's CPU, shared RAM, and four-domain monitoring. The Final-Order Computational Processor supplies subsequent world-construction equipment."]
+			icon: "hk3gtl:terminal_computation_processor"
+			id: "4B57E56EA35B69F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Consolidate the computing state of all four execution domains"
+			tasks: [{
+				consume_items: false
+				id: "4B594D78255F52AA"
+				item: "hk3gtl:terminal_computation_processor"
+				type: "item"
+			}]
+			title: "Final-Sequence Computing Processor"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56F24FD29A2397"
+				"4B56CBBB9B1BB35A"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Key components: IRV Electric Motor × 2, Imaginary Reconstruction Processor Mainframe × 2.", "Supporting materials: Segmented-Maintenance Cooling Jacket × 4, Worldweave Multiaxial Composite Fine Wire × 512, Worldweave Multiaxial Composite Rod × 32, Worldweave Multiaxial Composite Ring × 32.", "Used for: IWV Electric Piston Integrated Assembly, IWV Electric Pump Integrated Assembly."]
+			icon: "hk3gtl:electric_motor_iwv"
+			id: "4B55F78A22E09C20"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B5F1B8CDC2BC233"
+				item: "hk3gtl:electric_motor_iwv"
+				type: "item"
+			}]
+			title: "IWV Electric Motor"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B561F9B4DFFF5FE"
+				"4B55F78A22E09C20"
+			]
+			description: ["Key components: Imaginary Reconstruction Processor Mainframe × 2, IWV Electric Motor × 1.", "Supporting materials: Segmented Maintenance Cooling Jacket × 4, World-Weaving Multiaxial Composite Rod × 32, World-Weaving Multiaxial Composite Plate × 32, World-Weaving Multiaxial Composite Ring × 32.", "Used for: IWV Robot Arm Integrated Assembly, WFV Electric Piston Integrated Assembly."]
+			icon: "hk3gtl:electric_piston_iwv"
+			id: "4B5FC703B88F932F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5070234B9DD2DE"
+				item: "hk3gtl:electric_piston_iwv"
+				type: "item"
+			}]
+			title: "IWV Electric Piston"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5C0479AE802EA5"
+				"4B55F78A22E09C20"
+			]
+			description: ["Main components: IRV Electric Pump × 2, Imaginary Reconstruction Processor Mainframe × 2, IWV Electric Motor × 1.", "Supporting materials: Quad-Domain Consensus Monitoring Core × 2, Worldweave Multiaxial Composite Plate × 32, Worldweave Multiaxial Composite Ring × 64, Worldweave Multiaxial Composite Foil × 256.", "Usage: Integrated WFV Electric Pump assembly, Megastructure Load-Transfer Node manufacturing."]
+			icon: "hk3gtl:electric_pump_iwv"
+			id: "4B53368AA813BE19"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B5A3D9AC4ED9545"
+				item: "hk3gtl:electric_pump_iwv"
+				type: "item"
+			}]
+			title: "IWV Electric Pump"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B562188ED56D095"
+				"4B55F78A22E09C20"
+			]
+			description: ["Main components: IRV Conveyor Module × 2, Imaginary Reconstruction Processor Mainframe × 2, IWV Electric Motor × 2.", "Supporting materials: Worldweave Multi-Axis Backplane × 4, Four-Domain Consensus Monitoring Core × 2, Worldweave Multi-Axis Composite Plate × 32, Worldweave Multi-Axis Composite Foil × 256.", "Usage: Integrated WFV Conveyor Module assembly."]
+			icon: "hk3gtl:conveyor_module_iwv"
+			id: "4B585480E9BCC91D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B560604A0FA4A39"
+				item: "hk3gtl:conveyor_module_iwv"
+				type: "item"
+			}]
+			title: "IWV Conveyor Module"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EEF4595E0877B"
+				"4B5FC703B88F932F"
+			]
+			description: ["Main components: IRV Robot Arm × 2, Imaginary Reconstruction Processor Mainframe × 2, IWV Electric Motor × 2.", "Supporting materials: Four-Domain Consensus Monitoring Core × 4, Multiaxial World-Weaving Backplane × 8, World-Weaving Multiaxial Composite Frame Assembly × 8, World-Weaving Multiaxial Composite Rod × 32.", "Used for: WFV Robot Arm Integrated Assembly, World Sustainment Test Platform Controller final assembly."]
+			icon: "hk3gtl:robot_arm_iwv"
+			id: "4B5944B034A510E0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Powered · IWV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B5CF6C0ACEE9C37"
+				item: "hk3gtl:robot_arm_iwv"
+				type: "item"
+			}]
+			title: "IWV Robot Arm"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5B4ED784F8069B"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Key components: IRV Sensor × 2, Imaginary Reconstruction Processor Mainframe × 2.", "Supporting materials: Segmented Maintenance Cooling Jacket × 4, World-Weaving Multiaxial Composite Plate × 32, World-Weaving Multiaxial Composite Ring × 32, World-Weaving Multiaxial Composite Foil × 256.", "Used for: Integrated assembly of the IWV Field Generator and WFV Sensor."]
+			icon: "hk3gtl:sensor_iwv"
+			id: "4B51FCD36701F330"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B5BEEC97ECA2455"
+				item: "hk3gtl:sensor_iwv"
+				type: "item"
+			}]
+			title: "IWV Sensor"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5F8F94848446F8"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Main components: IRV Emitter × 2, Imaginary Reconstruction Processor Mainframe × 2.", "Supporting materials: Quad-Domain Consensus Monitoring Core × 4, Segmented Maintenance Cooling Jacket × 4, Worldweave Multiaxial Composite Rod × 32, Worldweave Multiaxial Composite Fine Wire × 256.", "Used for: IWV Field Generator Integrated Assembly, WFV Emitter Integrated Assembly."]
+			icon: "hk3gtl:emitter_iwv"
+			id: "4B5147A08FF8EE4D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B59BA7F63B3A85F"
+				item: "hk3gtl:emitter_iwv"
+				type: "item"
+			}]
+			title: "IWV Emitter"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B536F4EABD4A6C1"
+				"4B51FCD36701F330"
+				"4B5147A08FF8EE4D"
+			]
+			description: ["Main components: IRV Field Generator × 2, Imaginary Reconstruction Processor Mainframe × 2, IWV Emitter × 4, IWV Sensor × 2.", "Supporting materials: Segmented Service Cooling Jacket × 8, Worldweave Multi-Axis Composite Frame Assembly × 16, Worldweave Multi-Axis Composite Fine Wire × 1024, Worldweave Multi-Axis Composite Foil × 512.", "Usage: Integrated WFV Field Generator assembly, Megastructure Load-Transfer Node manufacturing."]
+			icon: "hk3gtl:field_generator_iwv"
+			id: "4B58094B09D418D5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IRV Power · IWV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B5389A00F94294E"
+				item: "hk3gtl:field_generator_iwv"
+				type: "item"
+			}]
+			title: "IWV Field Generator"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B5C28B4D0219CF4"
+			]
+			description: ["Manufacture Z-axis stitching bundles from previous-tier materials to tie all four functional layers together through their thickness. Stitching bundles are consumed during co-curing."]
+			icon: "hk3gtl:stitched_multiaxial_z_binder"
+			id: "4B57CCE972637222"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First weave the connecting bundles in the thickness direction"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5C54BD3666C44F"
+				item: "hk3gtl:stitched_multiaxial_z_binder"
+				type: "item"
+			}]
+			title: "Multi-Axis Stitched Z-Bundle"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Mix co-curing infusion resin using fresh carrier fluid and dispersing components. Your first batch of World-Weaving material draws resin here before preparing the four reinforcement layers separately."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B512AFF5875857B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare fresh resin for the multi-axis layup"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B5325F19E5677D8"
+				tags: ["hk3gtl_quest_iwv_n02"]
+				title: "Complete one batch: Multiaxial Co-Cure Infusion Resin"
+				type: "custom"
+			}]
+			title: "Multi-Axis Co-Cure Infusion Resin"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Support the ceramic layer on an IRV base to complete an insulating, corrosion-resistant surface. Keep it as a standalone layer to merge with the conductive, load-bearing, and repair layers during co-curing."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+			id: "4B5BFCA81D26404E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Manufacture the ceramic reinforcement layer separately"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B569B1240FC24BC"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+				type: "item"
+			}]
+			title: "Ceramic Reinforcement Layer"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5E95308F894527"
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Lay out conductors on a separate standalone body with insulation between junctions. The conductor layer supplies continuous electrical connectivity before being combined with the other three layers."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_2"
+			id: "4B540CA081FC544D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First lay the continuous conductors into layers"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B56BD71C915656C"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_2"
+				type: "item"
+			}]
+			title: "Conductor Reinforcement Layer"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Use standalone bodies to fabricate the load-bearing layer so in-plane yarns and stitched bundles share the load. Existing anchor rods maintain continuous cross-node support."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_3"
+			id: "4B567BDAB7A4B467"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange the in-plane yarn together with the Z-direction bundles"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5437354AFEF847"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_3"
+				type: "item"
+			}]
+			title: "Load-Bearing Reinforcement Layer"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Prepare the repair layer using the fourth bulk fraction, controlled nanite swarm, and bonding thin film. Makeup channels are built into the layer, though future repairs still consume real materials."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_4"
+			id: "4B511F679FAD37B4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave channels for subsequent replenishment"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AE8FA9B665C85"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_4"
+				type: "item"
+			}]
+			title: "Repair Reinforcement Layer"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5BFCA81D26404E"
+				"4B540CA081FC544D"
+				"4B567BDAB7A4B467"
+				"4B511F679FAD37B4"
+			]
+			description: ["Lay up separate ceramic, conductor, load-bearing, and repair plies together, stitch through the thickness with Z-axis bundles, then infuse and co-cure. All four branches form the complete Worldweave body."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_5"
+			id: "4B5E808E92ED10E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The four functional layers merge here"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F7AF16C8BDE5C"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_5"
+				type: "item"
+			}]
+			title: "Four-Layer Multi-Axis Co-Cured Billet"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5E808E92ED10E1"]
+			description: ["Cut the co-cured billet to size and protect its end faces and exposed Z-axis bundles. The Standard Billet preserves all four functional layers for machining into the six standard shapes."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_billet"
+			id: "4B5E237BE9D5295C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal the fiber-bundle ends after trimming"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FB6C6BD9E2DAD"
+				item: "hk3gtl:worldweave_multiaxial_composite_billet"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Standard Billet"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5E237BE9D5295C"]
+			description: ["Join the Worldweave blank with the previous tier's plate and add a multiaxial bonding layer. Planar plies and Z-direction bundles lock the layers together for use in IWV casings and backplates."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_plate"
+			id: "4B5E9D884F080FAF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep thickness-direction stitching inside the plate"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B585E6AD0F6975B"
+				item: "hk3gtl:worldweave_multiaxial_composite_plate"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Plate"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C227BCE87D1A0"
+				"4B5E237BE9D5295C"
+			]
+			description: ["Interweave structural and conductive bundles along the previous rod core, adding isolation at intersections. The composite rod feeds into frames, rings, and fine wires for this tier."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_rod"
+			id: "4B5DA11954D384B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Braid multidirectionally around the continuous rod core"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5DA34B10A35BE5"
+				item: "hk3gtl:worldweave_multiaxial_composite_rod"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Rod"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B53A74264E8AA6F"
+				"4B5DA11954D384B6"
+			]
+			description: ["Attach the multiaxial beams to the previous-tier frame and stitch all four functional structures at the nodes. The completed frame supports Casings, circuits, and field-control devices."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_frame"
+			id: "4B51F1C40ADC27D6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect frame nodes using Z-direction bundles"
+			tasks: [{
+				consume_items: false
+				id: "4B527B0F70FCEF66"
+				item: "hk3gtl:worldweave_multiaxial_composite_frame"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Frame Assembly"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C12D4075281D2"
+				"4B5DA11954D384B6"
+			]
+			description: ["Combine World-Weaving rods with previous-tier rings, separating crossing conductors and stitching the ring path. Finished rings provide continuous links for casings and actuator interfaces."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_ring"
+			id: "4B58EE1A2B76080E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cross circumferential and diagonal yarn bundles into a closed loop"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5350D48852D728"
+				item: "hk3gtl:worldweave_multiaxial_composite_ring"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Ring"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B51AB271C65658D"
+				"4B5E9D884F080FAF"
+			]
+			description: ["Link thin layers using micro Z-axis bundles while retaining the previous foil's compliance. Worldweave foil continues supplying electronics packaging and multi-axis backplanes."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_foil"
+			id: "4B5D72A8038355BA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Refine the stitched interconnects into a thin foil"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FAE9BE50B8BB0"
+				item: "hk3gtl:worldweave_multiaxial_composite_foil"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Foil"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5858E0D29AF645"
+				"4B5DA11954D384B6"
+			]
+			description: ["Keep the continuous core, sheath it with conductive and load-bearing micro-bundles, and insulate intersections locally. This fine wire is used to wire IWV electronics and actuators."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+			id: "4B583341EE7E3E10"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Wrap multi-axis micro-bundles around the wire core"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5300E5071CE5AC"
+				item: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Fine Wire"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5047CFCF54095D"
+				"4B5E9D884F080FAF"
+				"4B51F1C40ADC27D6"
+				"4B58EE1A2B76080E"
+			]
+			description: ["Mount Worldweave plates, frames, rings, and dedicated interfaces onto an intact IRV Machine Block. Once prior machines produce all four reinforcement layers, you can complete your first IWV casings."]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B50F2B1C6384AFB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble the four World-Weaving layers into the casing"
+			tasks: [{
+				consume_items: false
+				id: "4B594CD6B6688030"
+				item: "hk3gtl:voltage_machine_casing_iwv"
+				type: "item"
+			}]
+			title: "IWV Machine Casing"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B50F2B1C6384AFB"]
+			description: ["Recover the IRV core and part of the intact world-weaving structure from retired IWV Casings. The rest becomes sorted scrap; damaged ports, thin layers, and seals are consumed during teardown."]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B5F389F4A583D51"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disassemble in layers to recover intact casing parts"
+			tasks: [{
+				consume_items: false
+				id: "4B5EEEF734399F60"
+				item: "hk3gtl:voltage_machine_casing_irv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n16"]
+				type: "item"
+			}]
+			title: "IWV Casing Layered Disassembly"
+			x: 0.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Wash away deposits with solvent, then centrifuge into recovered bulk and unrecoverable tailings. Three-quarters of the bulk is recovered and enters the four-layer reconstruction process."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_recovered_fraction"
+			id: "4B599A9B720C1F77"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate World-Weaving scrap by reconstructible fractions"
+			tasks: [{
+				consume_items: false
+				id: "4B5C3F1FDFA52A63"
+				item: "hk3gtl:worldweave_multiaxial_composite_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n17"]
+				type: "item"
+			}]
+			title: "World-Weaving Multi-Axis Composite Recovered Components"
+			x: 4.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5E95308F894527"
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Split the recovered bulk evenly across the ceramic, conductor, load-bearing, and repair branches, topping each up with equal fresh bulk and full auxiliary inputs. After rebuilding the separate layers, merge them back into the original co-curing step."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+			id: "4B5E289AA63CCF1B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish each of the four functional layers separately"
+			tasks: [{
+				consume_items: false
+				id: "4B51613E0AAA7AE8"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n18"]
+				type: "item"
+			}]
+			title: "IWV Recycled Material Remanufacturing"
+			x: 8.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Solidify unrecoverable Worldweave fractions with concrete into inert residue. This material exits recycling for both current and subsequent primary tiers."]
+			icon: "gtceu:ash_dust"
+			id: "4B5D344F2EE1A485"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal off spent World-Weaving tailings"
+			tasks: [{
+				consume_items: false
+				id: "4B5559A7EF8CE1F4"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n19"]
+				type: "item"
+			}]
+			title: "IWV Tailings Solidification"
+			x: 12.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+			]
+			description: ["Assemble the Segmented Rectifier Switch Stack so each section has dedicated rectification and shutoff connections. The finished stack then enters energy rectification and dispatch facilities."]
+			icon: "hk3gtl:rectifier_switching_stack"
+			id: "4B56FADB5DACAA9F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave an independent cutoff channel for reverse energy flow"
+			tasks: [{
+				consume_items: false
+				id: "4B5CB4DE99C27086"
+				item: "hk3gtl:rectifier_switching_stack"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_f01"]
+				type: "item"
+			}]
+			title: "Segmented Rectifier Switch Stack"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+			]
+			description: ["Install the segmented rectification assemblies into the Imaginary Energy Rectification Hub controller. Connect the corresponding energy-flow and waste-heat channels before running unlocked rectification modes."]
+			icon: "hk3gtl:i38_imaginary_energy_rectification_hub"
+			id: "4B5E623A97B45459"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect rectification, reverse blocking, and waste-heat exhaust"
+			tasks: [{
+				consume_items: false
+				id: "4B56F32BDD7728AC"
+				item: "hk3gtl:i38_imaginary_energy_rectification_hub"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_k38"]
+				type: "item"
+			}]
+			title: "Imaginary Energy Rectification Hub"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E3DA7F13B68CF"]
+			description: ["Build the hub according to the blueprint, keeping it formed and chunk-loaded. Right-click the controller to open the GregTech interface."]
+			icon: "hk3gtl:i41_civilization_energy_dispatch_hub"
+			id: "4B5CDCC7C5310141"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Actual EU consumption of the same team's multiblocks is automatically halved"
+			tasks: [{
+				consume_items: false
+				id: "4B5D7A68C08A5FA0"
+				item: "hk3gtl:i41_civilization_energy_dispatch_hub"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_k41"]
+				type: "item"
+			}]
+			title: "Civilization Energy Dispatch Hub"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+				"4B5814457AA6BFBC"
+			]
+			description: ["Upgrade the complete previous-tier detector with isolation, sampling, and differential modules for energy-state measurement. Once built, craft the corresponding Tier 4 collection tower."]
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B537F2A387BAC7A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retain the sampling and differential parts from the first three tiers"
+			tasks: [{
+				consume_items: false
+				id: "4B5E4E5DC2F61A97"
+				item: "hk3gtl:energy_honkai_detector"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_d01"]
+				type: "item"
+			}]
+			title: "Tier-4 Energy-State Honkai Energy Detector"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+			]
+			description: ["Assemble the Tier 4 detector and tower-control parts into the new controller. Keep existing collection towers running and assign separate collection and output lines per phase."]
+			icon: "hk3gtl:i01_4_honkai_collection_tower"
+			id: "4B53803FCB6ED34E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Build a dedicated tower for energy-state harvesting"
+			tasks: [{
+				consume_items: false
+				id: "4B5CD248A39066AA"
+				item: "hk3gtl:i01_4_honkai_collection_tower"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_d02"]
+				type: "item"
+			}]
+			title: "Tier 4 Honkai Energy Harvesting Tower"
+			x: 46.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: ["Process Gaseous Honkai Energy inside the rectifying equipment, keeping the rectifier switch stack fixture. Collect spent filter cartridges, hot Soulsteel exhaust gas, and hot coolant separately to preserve actual energy-flow logs."]
+			icon: "hk3gtl:depleted_gas_filter"
+			id: "4B59E838F2B595FA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fit filter cartridges and cooling outlets for gaseous media"
+			tasks: [{
+				consume_items: false
+				id: "4B5178F9EDE2DCB7"
+				item: "hk3gtl:depleted_gas_filter"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_energy_rectification_gas"]
+				type: "item"
+			}]
+			title: "Gaseous Honkai Energy Rectification"
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: ["Run the compressed Honkai core and separation filter cartridge under rectification conditions with industrial coolant supplied. Separately collect deactivated fuel residue, separation residue, and hot coolant, keeping the actual run records."]
+			icon: "hk3gtl:inactive_fuel_residue"
+			id: "4B555AA9979ADAFC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Process the solid core and separate the residue"
+			tasks: [{
+				consume_items: false
+				id: "4B59E3456F20CC7B"
+				item: "hk3gtl:inactive_fuel_residue"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_energy_rectification_core"]
+				type: "item"
+			}]
+			title: "Compressed Core Rectification"
+			x: 4.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B555AA9979ADAFC"]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "First inject Honkai Energy into the grid, then have the same HK3 multiblock bound to your account draw both EU and Honkai Energy on the exact same tick.", "Build the Civilization Energy Dispatch Hub after researching. While formed and chunk-loaded, your team's multiblocks use half as much actual EU, and valid production from HK3 multiblocks automatically counts toward research.", "Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (the advanced institute adjusts based on material pressure).", "Formal research: 3,120 ticks, 8,444,249,301,319,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5E3DA7F13B68CF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CED · Legacy Tech Reverse-Engineering Lab · Programmed Circuit 4 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B5D02BE6DEF6E9C"
+				tags: ["hk3gtl_quest_rn_ced"]
+				title: "Complete Civilization Energy Dispatch"
+				type: "custom"
+			}]
+			title: "Civilization Energy Dispatch"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5B07B90B75E8EC"]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "While the Civilization Energy Dispatch Hub discount is active, have two distinct HK3 multiblocks from the same team each complete one power draw and output cycle. Both production logs save automatically for load-coordination research.", "Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (adjusted by material pressure in advanced institutes).", "Formal research: 3,360 ticks, 33,776,997,205,278,720 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5A778130252AF5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ELC · Legacy Tech Reverse-Engineering Lab · Programmed Circuit 5 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B5544C1C8919E9B"
+				tags: ["hk3gtl_quest_rn_elc"]
+				title: "Complete Energy Load Coordination"
+				type: "custom"
+			}]
+			title: "Energy Load Coordination"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5F5CC41DB9BC86"]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Measure field response by cross-checking liquid, solid, and gas collection logs against imaginary-coupling records. This test yields no energy-state Honkai or HW. Research unlocks the Tier 4 tower and energy-state detector.", "Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (the advanced institute adjusts based on material pressure).", "Formal research: 3,120 ticks, 8,444,249,301,319,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B57F2B27363DE28"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ESC · Imitation Divine Key Assembly Center · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:energy_honkai_detector"
+				id: "4B5E715948D9EC09"
+				tags: ["hk3gtl_quest_rn_esc"]
+				title: "Complete Energy-State Honkai Energy Harvesting"
+				type: "custom"
+			}]
+			title: "Energy-State Honkai Energy Harvesting"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B57F2B27363DE28"]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Consumes test materials to perform isolation and measure energy flow and losses. The trial does not increase account balance; real HKE generation requires the Imaginary Energy Rectification Hub unlocked by research.", "Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (the advanced institute adjusts based on material pressure).", "Formal research: 3,120 ticks, 8,444,249,301,319,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B56104221CAD9C4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-HER · Replica Divine Key Assembly Center · Programmed Circuit 2 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B58EFE839586552"
+				tags: ["hk3gtl_quest_rn_her"]
+				title: "Complete Imaginary Energy Rectification"
+				type: "custom"
+			}]
+			title: "Imaginary Energy Rectification"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5CDCC7C5310141"]
+			description: ["Submission: Soulsteel Anchoring Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Keep the logs for the imaginary anchor, reinforced anchor, and Honkai Energy injection. While the Civilization Energy Dispatch Hub discount is active, a single HK3 multiblock on the same team drawing power and outputting automatically logs it. Completing the research unlocks running the prototype on the World Maintenance Test Platform.", "Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (adjusted by material pressure in advanced institutes).", "Formal research: 3,360 ticks, 33,776,997,205,278,720 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5B07B90B75E8EC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WME · Imitation Divine Key Assembly Center · Programmed Circuit 4 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:world_maintenance_specimen"
+				id: "4B5C445C5C1DA4CB"
+				tags: ["hk3gtl_quest_rn_wme"]
+				title: "Complete the World Sustainment Experiment"
+				type: "custom"
+			}]
+			title: "World Sustainment Experiment"
+			x: 42.0d
+			y: 26.0d
+		}
+	]
+	subtitle: ["Tier26-IWV"]
+	title: "World-Weaving Voltage IWV"
+}

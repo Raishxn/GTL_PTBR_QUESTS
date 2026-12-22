@@ -1,0 +1,910 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_10"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_icv"
+	id: "4B5379E2B2734D84"
+	order_index: 25
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B5B197DD2CD1C96"]
+			description: ["First crimp the metal core onto the ceramic backing, then impregnate and encapsulate it. Conductors inside the energy-conduction band must remain continuous while interfaces stay isolated.", "For your first simulated bubble universe, the World-Matter Seed can be crafted directly without recycling a bubble universe first."]
+			icon: "hk3gtl:voltage_machine_casing_imv"
+			id: "4B5BB0BBF3239167"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conduction Bands and Simulated World Bubbles"
+			tasks: [{
+				consume_items: false
+				id: "4B576A1B5915B426"
+				item: "hk3gtl:voltage_machine_casing_imv"
+				type: "item"
+			}]
+			title: "From IMV to ICV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5CDD530DF0530D"
+				"4B5E95308F894527"
+				"4B53C6CE36D51EBD"
+			]
+			description: ["Connect this tier's energy-guiding plates, foils, and fine wires to the imaginary phase-interface chip. The interposer provides directional interconnects and reverse isolation for each branch, feeding final ICV circuit assembly."]
+			icon: "hk3gtl:directional_energy_band_interposer"
+			id: "4B55FA9B6755D3AE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange independent interfaces along the conduction energy band"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B58C7BF45D11508"
+				item: "hk3gtl:directional_energy_band_interposer"
+				type: "item"
+			}]
+			title: "Directional Energy-Guiding Band Interposer"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B55FA9B6755D3AE"
+				"4B5DE43995DE47BB"
+				"4B56A2A62D5DD2F1"
+			]
+			description: ["Connect the Phase-Transfer Protocol Core to the new interposer and package local CPU, RAM, and clock units. The scheduling core stores job order and state-confirmation results."]
+			icon: "hk3gtl:causal_order_dispatch_core"
+			id: "4B501A170CE69C4C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep status updates in a clear order"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B55B783730098B9"
+				item: "hk3gtl:causal_order_dispatch_core"
+				type: "item"
+			}]
+			title: "Causal-Order Scheduling Core"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B54BDB7E73E5568"
+				"4B526888442D8B32"
+			]
+			description: ["Keep the original phase-isolation housing support and add energy-guiding rods, rings, and a scheduling core. The servo block handles positioning and electrical isolation for the new branch."]
+			icon: "hk3gtl:energy_isolated_servo_block"
+			id: "4B5D8F353CB429BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fix the energy-directing branch to the isolation support"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B50DA779931DBEC"
+				item: "hk3gtl:energy_isolated_servo_block"
+				type: "item"
+			}]
+			title: "Energy-Guiding Isolation Servo Block"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5DE43995DE47BB"
+				"4B5CDD530DF0530D"
+				"4B5271D0B2788189"
+			]
+			description: ["Expand the previous regenerative cold block with conduction-band channels and baffles. The cold plate keeps separate supply and return loops, with added signal isolation at the joints."]
+			icon: "hk3gtl:counterflow_isolation_coldplate"
+			id: "4B5516FD206DEE91"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate the heat exchange direction from the signal channel"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5B26433084A301"
+				item: "hk3gtl:counterflow_isolation_coldplate"
+				type: "item"
+			}]
+			title: "Counterflow Isolation Cold Plate"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+				"4B5880F608778EC5"
+			]
+			description: ["Use two Entanglement-Anchored Supercomputers as compute units, integrating the directional interposer, dispatch core, and counterflow cold plate. Each interface updates state in confirmed order."]
+			icon: "hk3gtl:entanglement_anchor_processor_mainframe"
+			id: "4B5FF4F0C65CED8B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble the anchoring computer into a standalone mainframe"
+			tasks: [{
+				consume_items: false
+				id: "4B5DA46E5C0F8600"
+				item: "hk3gtl:entanglement_anchor_processor_mainframe"
+				type: "item"
+			}]
+			title: "Entanglement Anchoring Processor Mainframe"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+				"4B5F0E553E48D54F"
+			]
+			description: ["Link complete previous-tier assemblies into a supercomputer, adding this tier's conduction interconnects and shared RAM. The scheduling core manages interfaces while the previous-tier compute units keep executing workloads."]
+			icon: "hk3gtl:imaginary_anchoring_computer"
+			id: "4B53A7CC1286325B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expand shared computing for imaginary anchoring"
+			tasks: [{
+				consume_items: false
+				id: "4B55E2E155A79EB0"
+				item: "hk3gtl:imaginary_anchoring_computer"
+				type: "item"
+			}]
+			title: "Imaginary Anchoring Supercomputer"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+			]
+			description: ["Fit the directional interposer and counterflow cold plate onto the complete prior-tier processor. The conduction-band frame ties the units together, feeding downstream ICV actuators."]
+			icon: "hk3gtl:icv_assembly"
+			id: "4B504A00AE9D3080"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble computing units with directional energy-guiding interfaces"
+			tasks: [{
+				consume_items: false
+				id: "4B54A9D8055579BC"
+				item: "hk3gtl:icv_assembly"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Processor Assembly"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B501A170CE69C4C"
+				"4B5516FD206DEE91"
+				"4B54BDB7E73E5568"
+			]
+			description: ["Combine the previous-tier processor with this tier's readout, scheduling, and shared memory to craft the Causal Reconstruction Processor. Once input state is verified, pass it to the next compute stage."]
+			icon: "hk3gtl:causal_reconstruction_processor"
+			id: "4B52BA4C892CF039"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let multi-interface calculations be executed sequentially"
+			tasks: [{
+				consume_items: false
+				id: "4B52C6C36D70CB86"
+				item: "hk3gtl:causal_reconstruction_processor"
+				type: "item"
+			}]
+			title: "Causal Reconstruction Processor"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5D8F353CB429BB"
+				"4B504A00AE9D3080"
+				"4B508A428D36AFE9"
+			]
+			description: ["Main components: IMV Electric Motor × 2, Imaginary-Reconstructed Processor Assembly × 2.", "Supporting materials: Counterflow Isolation Cold Plate × 4, Imaginary-Coupled Energy-Conducting Band Composite Fine Wire × 512, Imaginary-Coupled Energy-Conducting Band Rod × 32, Imaginary-Coupled Energy-Conducting Band Ring × 32.", "Use: ICV Electric Piston Integrated Assembly, ICV Electric Pump Integrated Assembly."]
+			icon: "hk3gtl:electric_motor_icv"
+			id: "4B5ADBC654FD075A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Powered · ICV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B58732ADF9C1A86"
+				item: "hk3gtl:electric_motor_icv"
+				type: "item"
+			}]
+			title: "ICV Electric Motor"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B53243A2A319FF7"
+			]
+			description: ["Main components: Imaginary-Reconstructed Processor Assembly × 2, ICV Electric Motor × 1.", "Supporting materials: Counterflow Isolation Cold Plate × 4, Imaginary-Coupled Energy Band Rod × 32, Imaginary-Coupled Energy Band Plate × 32, Imaginary-Coupled Energy Band Ring × 32.", "Used for: Integrated assembly of the ICV Robot Arm and IRV Electric Piston."]
+			icon: "hk3gtl:electric_piston_icv"
+			id: "4B5BA315DA657B47"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5DC98F87BAF443"
+				item: "hk3gtl:electric_piston_icv"
+				type: "item"
+			}]
+			title: "ICV Electric Piston"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B5D969F4892DC6A"
+			]
+			description: ["Key components: IMV Electric Pump × 2, Imaginary Reconstruction Processor Assembly × 2, ICV Electric Motor × 1.", "Supporting materials: Causal-Order Scheduling Core × 2, Imaginary-Coupled Energy-Conducting Band Plate × 32, Imaginary-Coupled Energy-Conducting Band Ring × 64, Imaginary-Coupled Energy-Conducting Band Foil × 256.", "Usage: Integrated IRV Electric Pump assembly, Imaginary Reference Resonator manufacturing."]
+			icon: "hk3gtl:electric_pump_icv"
+			id: "4B5D193DE5C2E2BD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Powered · ICV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B55F3D2215D8711"
+				item: "hk3gtl:electric_pump_icv"
+				type: "item"
+			}]
+			title: "ICV Electric Pump"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B5C7D9B868E9219"
+			]
+			description: ["Main parts: IMV Conveyor Module × 2, Imaginary Reconstruction Processor Assembly × 2, ICV Electric Motor × 2.", "Supporting materials: Directional Energy-Conduction Band Interposer × 4, Causal-Order Scheduling Core × 2, Imaginary-Coupled Energy-Conduction Band Plate × 32, Imaginary-Coupled Energy-Conduction Band Foil × 256.", "Usage: Integrated IRV Conveyor Module assembly."]
+			icon: "hk3gtl:conveyor_module_icv"
+			id: "4B50E9A4DA5B625B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B5DF185EA14075A"
+				item: "hk3gtl:conveyor_module_icv"
+				type: "item"
+			}]
+			title: "ICV Conveyor Module"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5BA315DA657B47"
+				"4B5A9A6838F5C653"
+			]
+			description: ["Main components: IMV Robot Arm × 2, Imaginary Reconstruction Processor Assembly × 2, ICV Electric Motor × 2.", "Supporting materials: Causal-Order Scheduler Core × 4, Directional Energy-Guiding Band Interposer × 8, Imaginary-Coupled Energy-Guiding Band Frame Assembly × 8, Imaginary-Coupled Energy-Guiding Band Rod × 32.", "Uses: IRV Robot Arm Integrated Assembly, Imaginary Tree Observation Array Controller Final Assembly."]
+			icon: "hk3gtl:robot_arm_icv"
+			id: "4B53BF5C8FB823E3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B52F6989C8767D5"
+				item: "hk3gtl:robot_arm_icv"
+				type: "item"
+			}]
+			title: "ICV Robot Arm"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B504A00AE9D3080"
+				"4B5BAD20ECD3657C"
+			]
+			description: ["Main components: IMV Sensor × 2, Imaginary Reconstruction Processor Assembly × 2.", "Supporting materials: Counterflow Isolation Cold Plate × 4, Imaginary-Coupled Energy-Conduction Band Plate × 32, Imaginary-Coupled Energy-Conduction Band Ring × 32, Imaginary-Coupled Energy-Conduction Band Foil × 256.", "Use: ICV Field Generator Integrated Assembly, IRV Sensor Integrated Assembly."]
+			icon: "hk3gtl:sensor_icv"
+			id: "4B5ABFDF19A0A33D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B56D781F1C99521"
+				item: "hk3gtl:sensor_icv"
+				type: "item"
+			}]
+			title: "ICV Sensor"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B504A00AE9D3080"
+				"4B5397FCABDA9FE8"
+			]
+			description: ["Main components: IMV Emitter × 2, Imaginary Reconstruction Processor Assembly × 2.", "Supporting materials: Causal-Order Scheduling Core × 4, Counterflow Isolation Cold Plate × 4, Imaginary-Coupled Energy-Conducting Band Rod × 32, Imaginary-Coupled Energy-Conducting Band Composite Fine Wire × 256.", "Uses: ICV Field Generator Integrated Assembly, IRV Emitter Integrated Assembly."]
+			icon: "hk3gtl:emitter_icv"
+			id: "4B5DFDB2A827F525"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B5E5022AA9A386A"
+				item: "hk3gtl:emitter_icv"
+				type: "item"
+			}]
+			title: "ICV Emitter"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ABFDF19A0A33D"
+				"4B5DFDB2A827F525"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Main components: IMV Field Generator × 2, Imaginary Reconstruction Processor Assembly × 2, ICV Emitter × 4, ICV Sensor × 2.", "Supporting materials: Counterflow Isolation Cold Plate × 8, Imaginary-Coupled Energy-Conduction Band Frame Assembly × 16, Imaginary-Coupled Energy-Conduction Band Composite Fine Wire × 1024, Imaginary-Coupled Energy-Conduction Band Foil × 512.", "Usage: Integrated IRV Field Generator assembly, Imaginary Reference Resonator manufacturing."]
+			icon: "hk3gtl:field_generator_icv"
+			id: "4B5F472E0F24ECF5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · IMV Power · ICV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B53D025D120A452"
+				item: "hk3gtl:field_generator_icv"
+				type: "item"
+			}]
+			title: "ICV Force Field Generator"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B5B0B519F2E3201"]
+			description: ["Combine prior ceramic plates with continuous fine metal wire to make the Gradient Coupling Strip. It provides impedance transition across main-material joints and is consumed during processing."]
+			icon: "hk3gtl:impedance_graded_coupling_ribbon"
+			id: "4B59F1515A7F1C7E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let the continuous conductor smoothly connect to the ceramic interface"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B577580529D68DD"
+				item: "hk3gtl:impedance_graded_coupling_ribbon"
+				type: "item"
+			}]
+			title: "Impedance-Graded Coupling Strip"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Formulate the impedance-matching gel with fresh carrier fluid, then mix in conductive and ceramic dispersion components. The gel feeds interface impregnation and later shaping steps."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B53DABD20AC907D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fresh gel is available for first batch production"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B58B24DB62CD081"
+				tags: ["hk3gtl_quest_icv_n02"]
+				title: "Complete one batch: Impedance-Matching Coupling Gel"
+				type: "custom"
+			}]
+			title: "Impedance-Matching Coupling Gel"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B59F1515A7F1C7E"]
+			description: ["Slice the previous ceramic blank as backing and crimp the continuous metal core and gradient tape into a high-conductivity substrate strip. The conductor remains continuous inside the strip."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+			id: "4B5FEEEA13A1DA50"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crimp the conductor to the ceramic backing"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5894F6CB594978"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+				type: "item"
+			}]
+			title: "High-Conductivity Base Strip"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B53DABD20AC907D"
+				"4B5FEEEA13A1DA50"
+				"4B5313D7F4421690"
+			]
+			description: ["Impregnate the base tape with coupling gel to establish a graded interface between the metal conductor and thin ceramic layer. This spreads heat buildup at the contact junctions."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_2"
+			id: "4B567969DB9D02CE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Joining metals and ceramics in layers"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55E2465BFDE324"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_2"
+				type: "item"
+			}]
+			title: "Multi-Interface Ceramic-Impregnated Tape"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B567969DB9D02CE"]
+			description: ["Apply dielectric film and encapsulation to the impregnated tape, then treat cryogenically. Continuous conductors remain inside, with adjacent channels separated by insulation."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_3"
+			id: "4B5EDED160AC4051"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cryogenic-Packaged Parallel Energy-Guiding Channels"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52AC74A38D18FF"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_3"
+				type: "item"
+			}]
+			title: "Cryogenic Isolation Packaging Tape"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5EDED160AC4051"]
+			description: ["Size the encapsulated strip and apply the gradient coupling strip and metal contact layer. This gives the Standard Billet its continuous conduction path and joining surface."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_billet"
+			id: "4B57B96C2D71AE48"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Treat the joint's current-equalizing surface separately"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B51B15B9D400907"
+				item: "hk3gtl:imaginary_coupled_energy_band_billet"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy-Guiding Band Standard Blank"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B57B96C2D71AE48"]
+			description: ["Bond the energy-conducting core to the previous tier's backplate, keeping internal conductors continuous and bridging the surface interface with a graded layer. Used in ICV casings and electronic modules."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_plate"
+			id: "4B59F40187D45DFA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Match the energy-guiding plate contact surfaces layer by layer"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5192F0B2301267"
+				item: "hk3gtl:imaginary_coupled_energy_band_plate"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy-Guiding Band Plate"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57B96C2D71AE48"
+				"4B551135A9953520"
+			]
+			description: ["Lay continuous conductors along the previous rod core and wrap gradient shunt strips and insulating film on the outside. This rod feeds into frames, rings, and fine wires."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_rod"
+			id: "4B556778AEBFB12D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let the core wire of the energy guide rod pass through the connector"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B574BF76E57EB07"
+				item: "hk3gtl:imaginary_coupled_energy_band_rod"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy-Guiding Band Rod"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B510189BD9FF3DE"
+			]
+			description: ["Join the energy-conducting rods to the previous-tier frame, leading each beam out separately to meet at dedicated corner nodes. The resulting frame serves in ICV Casings and structural circuit mounts."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_frame"
+			id: "4B54BDB7E73E5568"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Handle current equalization at frame corner joints"
+			tasks: [{
+				consume_items: false
+				id: "4B5B60132E64D90F"
+				item: "hk3gtl:imaginary_coupled_energy_band_frame"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy-Guiding Band Frame Components"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B53DA1823327C30"
+			]
+			description: ["Wrap the energy-conducting rod, join the ring opening with graded ports, and encapsulate. The conducting ring provides a continuous circumferential path for equipment joints and casings."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_ring"
+			id: "4B5DE43995DE47BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Make a gradient overlap for a closed loop"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B547EA7DA58F63C"
+				item: "hk3gtl:imaginary_coupled_energy_band_ring"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy Band Ring"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B59F40187D45DFA"]
+			description: ["Lay the gradient energy-guiding band onto the previous-tier thin foil, leaving conductive windows at the interface points. The finished foil serves electronic packaging and cryogenic interfaces."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_foil"
+			id: "4B5CDD530DF0530D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retain conductive paths and insulating zones on the thin foil"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B58181D1E8ECE6F"
+				item: "hk3gtl:imaginary_coupled_energy_band_foil"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy Band Foil"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B5E86444626FE39"
+			]
+			description: ["Wrap the gradient strip and thin ceramic insulation around the existing metal core. The continuous core carries current while the outer layers handle interface transitions and branch isolation."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_fine_wire"
+			id: "4B5E95308F894527"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep the fine-wire conductor continuous"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5D018A6129491F"
+				item: "hk3gtl:imaginary_coupled_energy_band_fine_wire"
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy Band Composite Fine Wire"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B59F40187D45DFA"
+				"4B54BDB7E73E5568"
+				"4B5DE43995DE47BB"
+				"4B5B197DD2CD1C96"
+			]
+			description: ["Mount this tier's plates, frames, and rings onto a complete IMV Machine Casing, adding ports, shielding, and seals. The first batch of casings follows the stepwise continuous-conduction-band route."]
+			icon: "hk3gtl:voltage_machine_casing_icv"
+			id: "4B56262CD0FE0662"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install the energy-conducting contacts of the ICV casing"
+			tasks: [{
+				consume_items: false
+				id: "4B5073C98C0C7DD8"
+				item: "hk3gtl:voltage_machine_casing_icv"
+				type: "item"
+			}]
+			title: "ICV Machine Casing"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B56262CD0FE0662"]
+			description: ["Extract the IMV core and some intact energy-conducting plates, frames, and rings; the rest goes to sorted scrap. Dedicated ports and thin layers are consumed during disassembly."]
+			icon: "hk3gtl:voltage_machine_casing_imv"
+			id: "4B5BC3A92825FB02"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover intact parts from decommissioned ICV casings"
+			tasks: [{
+				consume_items: false
+				id: "4B5B616F12CA2621"
+				item: "hk3gtl:voltage_machine_casing_imv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n14"]
+				type: "item"
+			}]
+			title: "ICV Casing Layered Disassembly"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Elute surface contaminants first, then centrifuge to separate three-quarters recoverable bulk from one-quarter tailings. Route the recovered fraction back to high-conductivity base band preparation."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_recovered_fraction"
+			id: "4B5EE51F503A4F6B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate reconstructible conductor components from sorted material"
+			tasks: [{
+				consume_items: false
+				id: "4B5577D57FB352C6"
+				item: "hk3gtl:imaginary_coupled_energy_band_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n15"]
+				type: "item"
+			}]
+			title: "Imaginary-Coupled Energy Band Recovered Components"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B59F1515A7F1C7E"]
+			description: ["Let recycled fractions supply half of the bulk input, adding fresh stock and functional additives as usual. Rebuilt tape proceeds through impregnation, cryogenic sealing, and connector sizing."]
+			icon: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+			id: "4B591435EBAD80F6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Re-crimp the base strip using recovered components"
+			tasks: [{
+				consume_items: false
+				id: "4B54F484AC9B0810"
+				item: "hk3gtl:imaginary_coupled_energy_band_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n16"]
+				type: "item"
+			}]
+			title: "ICV Recycled Material Remanufacturing"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B512E947E431C10"
+				"4B54533414333ADC"
+			]
+			description: ["Seal the unrecoverable tailings into concrete residue to close out recycling for this batch of energy-guiding bands. The output retains the standard uses of ash."]
+			icon: "gtceu:ash_dust"
+			id: "4B55598C6C1A9970"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Solidify failed tailings from the energy-conducting band"
+			tasks: [{
+				consume_items: false
+				id: "4B5DD5C19387EE51"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_n17"]
+				type: "item"
+			}]
+			title: "ICV Tailings Solidification"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Combine the previous main material and physical seed carrier into the Lattice Cartridge and connect the isolation interface. It supplies World-Matter Seeds and simulated construction facilities."]
+			icon: "hk3gtl:seeded_world_lattice_cartridge"
+			id: "4B5C9B61E9F3F834"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First craft the seed cradle and isolation housing"
+			tasks: [{
+				consume_items: false
+				id: "4B525BA9A4950E61"
+				item: "hk3gtl:seeded_world_lattice_cartridge"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_f01"]
+				type: "item"
+			}]
+			title: "Seed World Lattice Capsule"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5A9A6838F5C653"
+				"4B5B509C3E1D5776"
+				"4B5B197DD2CD1C96"
+			]
+			description: ["Assemble the controller using the physical seed cassette and initial boundary assembly. Future builds use separately crafted matter seeds; start from completely fresh materials."]
+			icon: "hk3gtl:i29_simulated_world_bubble_synthesizer"
+			id: "4B5CB701BE9957C3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install the construction controller for the first simulated Bubble World"
+			tasks: [{
+				consume_items: false
+				id: "4B5A89D01D25FEC3"
+				item: "hk3gtl:i29_simulated_world_bubble_synthesizer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k29"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Constructor"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E2A17490F6E44"]
+			description: ["Install the containment, supply, and heat-exchange interfaces of the simulation stabilization controller. Once the constructor generates the initial simulated state, stabilization continues from here."]
+			icon: "hk3gtl:i30_simulated_world_bubble_stabilizer"
+			id: "4B50C16AC50F4768"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect constraints and supply feeds to the simulation bubble"
+			tasks: [{
+				consume_items: false
+				id: "4B51073FFE683BA8"
+				item: "hk3gtl:i30_simulated_world_bubble_stabilizer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k30"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Stability Controller"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B59EB10C899A33B"]
+			description: ["Perform final assembly of the termination unit, seed-recovery system, and isolation interface for the Simulated Termination Recycler. Simulated bubbles are logged on their own recycling ledger, separate from real Bubble Universe records."]
+			icon: "hk3gtl:i31_simulated_world_bubble_termination_reclaimer"
+			id: "4B5318E2082C834E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect simulation termination and residual flow processing"
+			tasks: [{
+				consume_items: false
+				id: "4B52A83D4D67F9A3"
+				item: "hk3gtl:i31_simulated_world_bubble_termination_reclaimer"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k31"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Termination & Recovery Machine"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5AC8840C9BC9EB"]
+			description: ["Assemble the multi-target routing and unmanned mission relay controller. The previous single-target unit can already run missions; the relay handles multi-target coordination downstream."]
+			icon: "hk3gtl:i39_unmanned_cross_boundary_route_relay"
+			id: "4B55DE40DABD7BDD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Link unmanned missions across multiple targets to the relay station"
+			tasks: [{
+				consume_items: false
+				id: "4B57750C74C7822F"
+				item: "hk3gtl:i39_unmanned_cross_boundary_route_relay"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_k39"]
+				type: "item"
+			}]
+			title: "Unmanned Cross-Realm Route Relay Station"
+			x: 46.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B59F20F03D7B54A"
+				"4B5D969F4892DC6A"
+				"4B5A9A6838F5C653"
+				"4B5B509C3E1D5776"
+			]
+			description: ["Assemble the lattice cassette, Honkai crystal, and previous-tier structural parts into a World-Matter Seed. Craft the first seed on a dedicated material line, then feed it into the Simulated Bubble Universe Constructor."]
+			icon: "hk3gtl:world_matter_seed"
+			id: "4B5F0E90DB9EEA8C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use fresh substrate to create the first material seed"
+			tasks: [{
+				consume_items: false
+				id: "4B5EFADCD16B2466"
+				item: "hk3gtl:world_matter_seed"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_icv_g05"]
+				type: "item"
+			}]
+			title: "World Material Seed"
+			x: 50.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5B5795A0A0443D"
+				"4B5CA50A7DDB3C98"
+			]
+			description: ["Reference a source batch with completed liquid collection and run a fixed-step computation in the Reverse-Engineering Lab. Save the seed, step count, result, and halt state, then pass the result to the independent verification run."]
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B52E449306ED7FC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Run 4,096 calculation steps from real collection batches"
+			tasks: [{
+				consume_items: false
+				id: "4B560E7FA8F5596C"
+				item: "hk3gtl:analyzed_honkai_sample"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_bounded_computation"]
+				type: "item"
+			}]
+			title: "Finite-Step Calculation"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Verify computation outputs and halt commands using fixed inputs, logging power draw and output. After a clean stop, research the Replica Corruption Core; see the machine tooltip for research and speed-boost details.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_corruption_core"
+			id: "4B5B5795A0A0443D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ECA · Honkai Sample Spectral Analysis Array · Programmed Circuit #6 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_corruption_core"
+				id: "4B5C79C2674FFC63"
+				tags: ["hk3gtl_quest_rn_eca"]
+				title: "Complete the Imitation Corruption Core"
+				type: "custom"
+			}]
+			title: "Imitation Corruption Core"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5B5795A0A0443D"]
+			description: ["Finish ECA first, preparing the erosion core, CPT control loop, and standard computation results. Compare results, runtime, and halt conditions between standard and core-assisted computation on the same task.", "The experiment only leaves records and does not refund research points. The unlocked erosion module speeds up research; point generation is counted separately.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:research_point_computer"
+			id: "4B5BE09A16080469"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ERM · Matter Reconstruction Institute"
+			tasks: [{
+				icon: "hk3gtl:research_point_computer"
+				id: "4B5823F48E9645F3"
+				tags: ["hk3gtl_quest_rn_erm"]
+				title: "Complete Controlled Computation Optimization"
+				type: "custom"
+			}]
+			title: "Controlled Computation Optimization"
+			x: 34.0d
+			y: 26.0d
+		}
+	]
+	subtitle: ["Tier24-ICV"]
+	title: "Coupling Voltage ICV"
+}

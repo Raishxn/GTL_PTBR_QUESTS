@@ -1,0 +1,1984 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_02"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_hcv"
+	id: "4B537D3B302B7DCC"
+	order_index: 17
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Requer Blocos de Carcaça HBV e a pesquisa \"Estabilização de Energia Honkai Líquida\". A Torre de Estabilização usa o Circuito Programado nº 1, que não é consumido.", "Primeiro inspecione o substrato adaptativo na Matriz Espectral para concluir a pesquisa de adaptação de circuitos. Circuitos de rede montam peças HBV, e o Injetor fornece HW aos nanodispositivos.", "O instituto e os equipamentos de produção têm requisitos próprios de energia. Antes de ligar, confira a tensão e o saldo de HW de quem está vinculado ao controlador."]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B554BD2F769695B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuitos de rede cristalina e nanotecnologia"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5641AD1425B927"
+					item: "hk3gtl:voltage_machine_casing_hbv"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:honkai_energy_crystal"
+					id: "4B5D21921711FF57"
+					tags: ["hk3gtl_quest_hcv_start"]
+					title: "Concluir Pesquisa de Estabilização de Energia Honkai Líquida"
+					type: "custom"
+				}
+			]
+			title: "De HBV para HCV"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Continue processando as placas e hastes de aço-alma da etapa anterior em fios finos, folhas e anéis de vedação. Tanto a oficina eletrônica quanto a montagem de linhas de fluidos vão usá-los."]
+			icon: "hk3gtl:abyss_impregnated_soulium_fine_wire"
+			id: "4B56D9767054FD7F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fios Finos, Folhas Finas e Anéis de Vedação"
+			tasks: [
+				{
+					consume_items: false
+					count: 128L
+					id: "4B5A572E5CB36F83"
+					item: "hk3gtl:abyss_impregnated_soulium_fine_wire"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B58CE19C90E1A4B"
+					item: "hk3gtl:abyss_impregnated_soulium_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50CE11DBC93410"
+					item: "hk3gtl:abyss_impregnated_soulium_ring"
+					type: "item"
+				}
+			]
+			title: "Forma Eletrônica de Soul Steel"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Prepare o meio de crescimento com cristais, materiais dopantes e líquido estabilizador. Faça o primeiro lote com insumos novos; a reciclagem do meio gasto pode ser conectada depois."]
+			icon: "hk3gtl:circuit_growth_medium_bucket"
+			id: "4B5A3EEACCA48D02"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Garanta um fornecimento estável para a fabricação de eletrônicos"
+			tasks: [{
+				icon: "hk3gtl:circuit_growth_medium_bucket"
+				id: "4B5F36292738B7BE"
+				tags: ["hk3gtl_quest_hcv_growth_medium"]
+				title: "Conclua um lote: Meio de Crescimento de Circuito Fresco"
+				type: "custom"
+			}]
+			title: "Meio Fresco de Crescimento de Circuito"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Primeiro produza solução de corrosão fresca. Tanto a camada de adaptação quanto o circuito impresso de rede cristalina precisam dela; recolha o líquido residual em um só lugar."]
+			icon: "hk3gtl:honkai_circuit_etchant_bucket"
+			id: "4B527BA26FBBE1A4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe uma saída separada para o líquido usado"
+			tasks: [{
+				icon: "hk3gtl:honkai_circuit_etchant_bucket"
+				id: "4B5F1FBA88CE1A92"
+				tags: ["hk3gtl_quest_hcv_etchant"]
+				title: "Conclua um lote: Solução de Corrosão de Circuito Honkai Fresca"
+				type: "custom"
+			}]
+			title: "Solução Fresca de Gravação de Circuito Honkai"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Monte a amostra de análise, a chapa de Aço-Alma, os materiais de circuito MAX existentes e o líquido estabilizador em um substrato adaptador. Guarde uma unidade para o teste de compatibilidade na Matriz Espectroscópica."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5BC659AE5A72B5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro conecte o circuito existente ao novo material"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B56E69E1C39AF15"
+				item: "hk3gtl:honkai_adapted_circuit_substrate"
+				type: "item"
+			}]
+			title: "Substrato de Circuito Adaptado a Energia Honkai"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Produza amostras padrão para comparação na Matriz Espectral e pesquisas futuras. Verifique o marcador de ferramenta nos detalhes de cada receita para saber se a amostra é consumida."]
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B5040611BF12E64"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe uma referência para testes subsequentes"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B581148A691ED9D"
+				item: "hk3gtl:honkai_reference_sample"
+				type: "item"
+			}]
+			title: "Amostra Padrão de Energia Honkai"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"4B5BC659AE5A72B5"
+				"4B5040611BF12E64"
+			]
+			description: ["Envie um substrato adaptador para inspeção; ele será devolvido intacto após o teste de compatibilidade. Conclua o tópico no Instituto de Pesquisa para desbloquear eletrônicos de rede cristalina, injetores e a fábrica inicial."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5042942BCE6960"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectral · Circuito Programado nº 13 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:honkai_adapted_circuit_substrate"
+				id: "4B50BBA395373660"
+				tags: ["hk3gtl_quest_rn_bce"]
+				title: "Concluir Adaptação do Circuito Inicial"
+				type: "custom"
+			}]
+			title: "Adaptação do Circuito Inicial"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Encapsule os componentes ópticos em uma máscara reutilizável. Tanto a exposição lógica quanto a gravação de RAM a utilizam, e a máscara não é consumida em nenhum dos dois processos."]
+			icon: "hk3gtl:circuit_lithography_mask"
+			id: "4B5EFEF2E69D12F9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ferramental de precisão que permanece no equipamento"
+			tasks: [{
+				consume_items: false
+				id: "4B55FD6126C54A70"
+				item: "hk3gtl:circuit_lithography_mask"
+				type: "item"
+			}]
+			title: "Máscara de Litografia de Circuito"
+			x: 24.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5BC659AE5A72B5"
+				"4B527BA26FBBE1A4"
+			]
+			description: ["Envie o substrato de adaptação ao Banho Químico para obter a camada corroída e colete a mesma quantidade de solução de corrosão usada."]
+			icon: "hk3gtl:etched_circuit_layer"
+			id: "4B598A27F82005CB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Próximo processamento do substrato"
+			tasks: [{
+				consume_items: false
+				id: "4B557E887571ECAF"
+				item: "hk3gtl:etched_circuit_layer"
+				type: "item"
+			}]
+			title: "Camada de Gravação Adaptada a Honkai"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Prepare o líquido de primer primeiro. Os revestimentos laterais, folhas pré-impregnadas laminadas e os reforços cerâmicos seguintes retiram material desta linha fresca."]
+			icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+			id: "4B5F1D9A9FA58EF9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primer para encapsulamento e laminação"
+			tasks: [{
+				icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+				id: "4B5F5393AE728630"
+				tags: ["hk3gtl_quest_hcv_primer"]
+				title: "Conclua um lote: Primer de Interface Resistente a Honkai Fresco"
+				type: "custom"
+			}]
+			title: "Primer de Interface Resistente a Honkai"
+			x: 16.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B5F1D9A9FA58EF9"
+			]
+			description: ["Revestimentos laterais servem para encapsulamento de circuitos e pré-impregnados servem para laminação de substratos de rede. Faça ambos os revestimentos separadamente e armazene o fluido portador capturado à parte."]
+			icon: "hk3gtl:encapsulation_sidewall_insulation_liner"
+			id: "4B5071F40A698799"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dois conjuntos de usos, prepare materiais separadamente"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5B602ACA002283"
+					item: "hk3gtl:encapsulation_sidewall_insulation_liner"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5AFFD7D466A601"
+					item: "hk3gtl:lattice_lamination_prepreg"
+					type: "item"
+				}
+			]
+			title: "Revestimentos de Encapsulamento e Pré-Impregnados Laminados"
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5A3EEACCA48D02"
+				"4B5071F40A698799"
+			]
+			description: ["Use armações de Soulium, espaçadores isolantes e material de solda para fabricar o conjunto de encapsulamento. Tanto a CPU quanto a laminação de substratos continuarão consumindo-o."]
+			icon: "hk3gtl:circuit_encapsulation_part"
+			id: "4B51BA7AC8395B2D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Insira o revestimento no encapsulamento"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5E13B76E52C7A2"
+				item: "hk3gtl:circuit_encapsulation_part"
+				type: "item"
+			}]
+			title: "Componentes de Encapsulamento de Circuito"
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B56D9767054FD7F"
+			]
+			description: ["Prense folha fina de Soulium com material isolante para produzir filme dielétrico. Interconexões, wafers e componentes SMD precisam dele."]
+			icon: "hk3gtl:honkai_lattice_dielectric_film"
+			id: "4B538E0ED0E2B585"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare primeiro o isolamento intercalar"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B595A02D660C0A6"
+				item: "hk3gtl:honkai_lattice_dielectric_film"
+				type: "item"
+			}]
+			title: "Filme de Isolamento Dielétrico de Rede Honkai"
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B56D9767054FD7F"
+			]
+			description: ["Fabrique o molde-mestre de eletroformação para definir os padrões de interconexão durante o revestimento. Ele permanece no processo como ferramenta e é reutilizado nos próximos lotes."]
+			icon: "hk3gtl:honkai_lattice_electroforming_mandrel"
+			id: "4B5CCB59FBAD78EA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Uma peça de ferramental reutilizável"
+			tasks: [{
+				consume_items: false
+				id: "4B5590D309B48DB7"
+				item: "hk3gtl:honkai_lattice_electroforming_mandrel"
+				type: "item"
+			}]
+			title: "Molde Mestre de Eletroformação de Interconexão de Rede"
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B538E0ED0E2B585"
+				"4B5A3EEACCA48D02"
+				"4B5CCB59FBAD78EA"
+			]
+			description: ["Realize o revestimento direcional sobre o molde mestre para obter o tarugo de deposição de interconexão. Descarregue separadamente o meio de crescimento residual, o refrigerante quente e o efluente de limpeza."]
+			icon: "hk3gtl:honkai_lattice_deposited_interconnect"
+			id: "4B557F25660E295A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deposite primeiro, depois prense a quente"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B573BC5397EC7B9"
+				item: "hk3gtl:honkai_lattice_deposited_interconnect"
+				type: "item"
+			}]
+			title: "Galvanoplastia Direcional de Interconexão de Rede"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B557F25660E295A"]
+			description: ["Prensa a quente o tarugo depositado junto com o filme dielétrico e o suporte de fios finos para formar a malha de interconexão. Os substratos e componentes funcionais seguintes partem daqui."]
+			icon: "hk3gtl:honkai_lattice_interconnect_mesh"
+			id: "4B5AC50CDB402ACF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte linhas de deposição em uma rede"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5906514471E107"
+				item: "hk3gtl:honkai_lattice_interconnect_mesh"
+				type: "item"
+			}]
+			title: "Rede de Interconexão Direcional de Rede Honkai"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B598A27F82005CB"
+				"4B5AC50CDB402ACF"
+			]
+			description: ["Lamine a malha de interconexão, a camada corroída, o pré-impregnado e os materiais de encapsulamento para formar o substrato de rede cristalina; a placa de circuito MAX original também entra integralmente neste novo substrato."]
+			icon: "hk3gtl:honkai_lattice_circuit_substrate"
+			id: "4B524FCF976F85D2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare todas as camadas antes da laminação"
+			tasks: [{
+				consume_items: false
+				id: "4B5375B08A3E5A62"
+				item: "hk3gtl:honkai_lattice_circuit_substrate"
+				type: "item"
+			}]
+			title: "Substrato de Circuito de Rede Honkai"
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B524FCF976F85D2"]
+			description: ["Revele o substrato de rede. O produto segue para CPUs, processadores e elementos funcionais; encaminhe o líquido de gravação gasto para reciclagem ou um tanque de retenção."]
+			icon: "hk3gtl:honkai_lattice_printed_circuit_board"
+			id: "4B528827A6872511"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Substrato revelado"
+			tasks: [{
+				consume_items: false
+				id: "4B5DECBF0A6EB6FB"
+				item: "hk3gtl:honkai_lattice_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Circuito Impresso de Rede Honkai"
+			x: 36.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4B538E0ED0E2B585"
+				"4B5A3EEACCA48D02"
+			]
+			description: ["Fabrique o wafer epitaxial composto. Os wafers de RAM MAX existentes fornecem referência de endereçamento e calibração aqui; lógica e memória serão processadas separadamente depois."]
+			icon: "hk3gtl:honkai_lattice_epitaxial_wafer"
+			id: "4B54F26A38ED3857"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Lógica e armazenamento são desviados daqui"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5D3F207A41351E"
+				item: "hk3gtl:honkai_lattice_epitaxial_wafer"
+				type: "item"
+			}]
+			title: "Wafer Epitaxial de Rede Honkai"
+			x: 28.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EFEF2E69D12F9"
+				"4B54F26A38ED3857"
+			]
+			description: ["Exponha o wafer lógico usando a máscara e depois corte-o em chips nus (dies). A missão contabiliza tanto o wafer quanto o chip nu, então reserve um de cada ao planejar a produção."]
+			icon: "hk3gtl:honkai_lattice_logic_wafer"
+			id: "4B567BC85BF18577"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe uma amostra para cada um dos dois processos"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C4F9492F0E674"
+					item: "hk3gtl:honkai_lattice_logic_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B59EA762F01838B"
+					item: "hk3gtl:honkai_lattice_logic_die"
+					type: "item"
+				}
+			]
+			title: "Exposição Lógica e Corte de Pastilha (Die)"
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EFEF2E69D12F9"
+				"4B54F26A38ED3857"
+			]
+			description: ["Adicione a camada de trabalho RAM MAX ao wafer epitaxial e corte-o em chips RAM após a gravação (imprint). A quest registra os produtos de ambas as etapas."]
+			icon: "hk3gtl:honkai_lattice_ram_wafer"
+			id: "4B5EBF42101A9DA3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A camada de trabalho de armazenamento é adicionada aqui"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53BBF87C747E21"
+					item: "hk3gtl:honkai_lattice_ram_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5250E8DD58520F"
+					item: "hk3gtl:honkai_lattice_ram_chip"
+					type: "item"
+				}
+			]
+			title: "Impressão de RAM e corte de wafer"
+			x: 36.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B5AC50CDB402ACF"
+			]
+			description: ["Fabrique os cinco dispositivos SMD separadamente e envie-os para a montagem da matriz funcional. A finalidade e os insumos de cada um permanecem nas respectivas receitas."]
+			icon: "hk3gtl:honkai_lattice_smd_capacitor"
+			id: "4B5236864A63B3EF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Capacitores, diodos, resistores, transistores e indutores"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5D92F2D8ACF5AE"
+					item: "hk3gtl:honkai_lattice_smd_capacitor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B591E183EDD299A"
+					item: "hk3gtl:honkai_lattice_smd_diode"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5630706F7442D4"
+					item: "hk3gtl:honkai_lattice_smd_resistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5A59D54470F6D5"
+					item: "hk3gtl:honkai_lattice_smd_transistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50727E29F8B778"
+					item: "hk3gtl:honkai_lattice_smd_inductor"
+					type: "item"
+				}
+			]
+			title: "Cinco Dispositivos SMD de Rede Cristalina"
+			x: 40.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B528827A6872511"
+				"4B5236864A63B3EF"
+			]
+			description: ["Combine componentes SMD e materiais de interconexão em uma matriz funcional completa. Reserve produção separadamente para encapsulamento de CPU e processadores."]
+			icon: "hk3gtl:honkai_lattice_smd_array"
+			id: "4B58881040887ECE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cinco dispositivos se reúnem aqui"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5E066D71DBC891"
+				item: "hk3gtl:honkai_lattice_smd_array"
+				type: "item"
+			}]
+			title: "Matriz Funcional SMD de Rede"
+			x: 40.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B567BC85BF18577"
+				"4B5EBF42101A9DA3"
+				"4B58881040887ECE"
+			]
+			description: ["Encapsule o die lógico, a RAM, os circuitos impressos e a matriz funcional. O primeiro lote de CPUs será usado em processadores, sensores e componentes de controle de campo."]
+			icon: "hk3gtl:honkai_lattice_cpu"
+			id: "4B59C85646A9AEBA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Encapsulando o primeiro lote de núcleos de computação"
+			tasks: [{
+				consume_items: false
+				id: "4B55F65D52B8048B"
+				item: "hk3gtl:honkai_lattice_cpu"
+				type: "item"
+			}]
+			title: "CPU de Rede Honkai"
+			x: 40.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B59C85646A9AEBA"]
+			description: ["Componentes principais: Placa de Circuito Impresso de Rede Honkai × 2, CPU de Rede Honkai × 4.", "Materiais auxiliares: Chip de RAM de Treliça Honkai × 64, Matriz Funcional SMD de Treliça Honkai × 4, Conjunto de Encapsulamento de Circuito × 16, Folha de Aço da Alma Impregnado do Abismo × 128.", "Uso: Conjunto de Processador de Rede de Aço-Alma HCV, Processador de Acoplamento Rítmico HCV."]
+			icon: "hk3gtl:hbv_processor"
+			id: "4B509E6CD485D385"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Hiperespacial · Alimentação MAX · HCV:E28"
+			tasks: [{
+				consume_items: false
+				id: "4B55BA05F9175C13"
+				item: "hk3gtl:hbv_processor"
+				type: "item"
+			}]
+			title: "Processador de Rede de Soul Steel HBV"
+			x: 44.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Componentes principais: Motor Elétrico MAX × 2, Processador de Rede de Aço-Alma × 2.", "Materiais auxiliares: Fio Fino Composto de Soulium Impregnado do Abismo × 128, Anel de Soulium Impregnado do Abismo × 16, Folha de Soulium Impregnado do Abismo × 32, Filme de Isolamento Dielétrico de Rede Honkai × 16.", "Uso: Motor Elétrico HCV e Pistão Elétrico HBV."]
+			icon: "hk3gtl:electric_motor_hbv"
+			id: "4B573A95D544C130"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia MAX · HCV:E29"
+			tasks: [{
+				consume_items: false
+				id: "4B5E5AB589E6C664"
+				item: "hk3gtl:electric_motor_hbv"
+				type: "item"
+			}]
+			title: "Motor Elétrico HBV"
+			x: 48.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Componentes principais: Motor Elétrico MAX × 2, Pistão Elétrico MAX × 2, Motor Elétrico HBV × 1, Processador de Rede de Aço-Alma × 2.", "Materiais auxiliares: Haste de Aço-Alma Impregnado do Abismo × 16, Anel de Aço-Alma Impregnado do Abismo × 16, Filme de Isolamento Dielétrico de Rede Honkai × 16, Malha de Interconexão Direcional de Rede Honkai × 16.", "Uso: Pistão Elétrico HCV e Braço Robótico HBV."]
+			icon: "hk3gtl:electric_piston_hbv"
+			id: "4B575FC13126BDAC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem do Espaço-Tempo · Energia MAX · HCV:E30"
+			tasks: [{
+				consume_items: false
+				id: "4B5DA22832809328"
+				item: "hk3gtl:electric_piston_hbv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico HBV"
+			x: 52.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Componentes principais: Motor Elétrico MAX × 2, Bomba Elétrica MAX × 2, Motor Elétrico HBV × 1, Processador de Rede de Aço-Alma × 2.", "Materiais complementares: Anel de Soulium Impregnado do Abismo × 32, Folha de Soulium Impregnado do Abismo × 64, Filme de Isolamento Dielétrico de Rede Honkai × 16, Malha de Interconexão Direcional de Rede Honkai × 16.", "Uso: Bomba Elétrica HCV, melhoria para o Detector de Energia Honkai Líquida Nível 1."]
+			icon: "hk3gtl:electric_pump_hbv"
+			id: "4B5EA6C72230F5C0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia MAX · HCV:E31"
+			tasks: [{
+				consume_items: false
+				id: "4B5065E6FED8707F"
+				item: "hk3gtl:electric_pump_hbv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica HBV"
+			x: 52.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Componentes principais: Motor Elétrico MAX × 4, Módulo Esteira MAX × 2, Motor Elétrico HBV × 2, Processador de Rede de Aço-Alma × 2.", "Materiais auxiliares: Folha de Aço da Alma Impregnado do Abismo × 64, Anel de Aço da Alma Impregnado do Abismo × 16, Filme de Isolamento Dielétrico de Treliça Honkai × 16, Malha de Interconexão Direcional de Treliça Honkai × 16.", "Uso: Módulo de Esteira Transportadora HCV."]
+			icon: "hk3gtl:conveyor_module_hbv"
+			id: "4B5251F90D05E9D9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia MAX · HCV:E32"
+			tasks: [{
+				consume_items: false
+				id: "4B5EECD4C2DCCFAA"
+				item: "hk3gtl:conveyor_module_hbv"
+				type: "item"
+			}]
+			title: "Esteira Transportadora HBV"
+			x: 52.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B575FC13126BDAC"]
+			description: ["Componentes principais: Motor Elétrico MAX × 8, Pistão Elétrico MAX × 2, Braço Robótico MAX × 2, Motor Elétrico HBV × 2, Processador de Rede de Aço-Alma × 2.", "Materiais auxiliares: Pistão Elétrico HBV × 1, Haste de Aço-Alma Impregnado do Abismo × 16, Substrato de PCB de Rede Honkai × 2, Malha de Interconexão Direcional de Rede Honkai × 16.", "Uso: Braço Robótico HCV."]
+			icon: "hk3gtl:robot_arm_hbv"
+			id: "4B572F33396E5162"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia MAX · HCV:E33"
+			tasks: [{
+				consume_items: false
+				id: "4B551C59531A906B"
+				item: "hk3gtl:robot_arm_hbv"
+				type: "item"
+			}]
+			title: "Braço Robótico HBV"
+			x: 56.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Componentes principais: Motor Elétrico MAX × 2, Sensor MAX × 2, Processador de Rede Soulium × 2.", "Materiais auxiliares: Placa de Aço-Alma Impregnado do Abismo × 16, Anel de Aço-Alma Impregnado do Abismo × 16, CPU de Rede Honkai × 2, Chip RAM de Rede Honkai × 32.", "Uso: Processador de Acoplamento Harmônico HCV, Sensor HCV."]
+			icon: "hk3gtl:sensor_hbv"
+			id: "4B5FC1D9D41AB082"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem do Espaço-Tempo · Energia MAX · HCV:E34"
+			tasks: [{
+				consume_items: false
+				id: "4B5A7EBBB886D80A"
+				item: "hk3gtl:sensor_hbv"
+				type: "item"
+			}]
+			title: "Sensor HBV"
+			x: 52.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Componentes principais: Motor Elétrico MAX × 2, Emissor MAX × 2, Processador de Rede de Aço-Alma × 2.", "Materiais complementares: Barra de Soulium Impregnado do Abismo × 16, Folha de Soulium Impregnado do Abismo × 64, CPU de Rede Honkai × 2, Die Lógico de Rede Honkai × 16.", "Uso: Processador de Acoplamento Harmônico HCV, Emissor HCV."]
+			icon: "hk3gtl:emitter_hbv"
+			id: "4B599F8F4E3CFEBF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia MAX · HCV:E35"
+			tasks: [{
+				consume_items: false
+				id: "4B5EEAAB023CCB00"
+				item: "hk3gtl:emitter_hbv"
+				type: "item"
+			}]
+			title: "Emissor HBV"
+			x: 56.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["A Linha de Montagem do Espaço-Tempo fabrica Geradores de Campo HBV com energia MAX. Além de 2 Geradores de Campo MAX, cada lote exige 4 Emissores MAX e 2 Processadores de Treliça de Aço da Alma — veja a receita completa em HCV:E36."]
+			icon: "hk3gtl:field_generator_hbv"
+			id: "4B54033589D40821"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A montagem do campo de força também precisa de um Emissor MAX"
+			tasks: [{
+				consume_items: false
+				id: "4B508092DDEE1232"
+				item: "hk3gtl:field_generator_hbv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força HBV"
+			x: 60.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Construa o Injetor e vincule-o a um operador. Após concluir com sucesso, o HW é creditado na conta do jogador vinculado; os nanodispositivos também verificam esse mesmo vínculo."]
+			icon: "hk3gtl:honkai_network_injector"
+			id: "4B5EB6B145EC9D9F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Estabeleça fornecimento para a conta HW sem fio"
+			tasks: [{
+				consume_items: false
+				id: "4B57478D23DFB77B"
+				item: "hk3gtl:honkai_network_injector"
+				type: "item"
+			}]
+			title: "Injetor de Rede de Energia Honkai"
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5EB6B145EC9D9F"]
+			description: ["Envie o líquido estabilizador para o Injetor de Rede. Os primeiros processos nanotecnológicos podem receber 6 lotes consecutivos, totalizando 384.000 HW. Lembre-se de vincular o injetor e as máquinas consumidoras ao mesmo jogador."]
+			icon: "hk3gtl:hot_honkai_coolant_bucket"
+			id: "4B5B96450FAE8C9D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Energia MAX, injeta 64.000 HW por lote"
+			tasks: [{
+				icon: "hk3gtl:hot_honkai_coolant_bucket"
+				id: "4B568C4704A81FDC"
+				tags: ["hk3gtl_quest_hcv_bootstrap_hw"]
+				title: "Conclua um lote: Primeira Injeção HW Independente de Líquido Estabilizador"
+				type: "custom"
+			}]
+			title: "Primeira Injeção HW de Solução Estabilizadora"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Fabrique o controlador da Torre de Regeneração e conecte os meios usados. Após concluir os testes básicos de regeneração, confirme o processo no Instituto de Pesquisa."]
+			icon: "hk3gtl:stabilization_medium_regeneration_tower"
+			id: "4B5FB26B051075D8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recolha o meio usado da seção anterior"
+			tasks: [{
+				consume_items: false
+				id: "4B5D294F63D71626"
+				item: "hk3gtl:stabilization_medium_regeneration_tower"
+				type: "item"
+			}]
+			title: "Torre de Regeneração de Meio Estável"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5FB26B051075D8"]
+			description: ["Conclua um lote de recuperação básica na Torre de Regeneração e depois finalize o tópico no Instituto de Pesquisa. A regeneração repõe apenas parte do consumo, portanto mantenha a linha de produção de meio fresco ativa."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5A130DF185C499"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Torre de Regeneração de Meio Estabilizador · Circuito Programado 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B529FC372589B36"
+				tags: ["hk3gtl_quest_rn_smr"]
+				title: "Concluir Regeneração de Meio Estável"
+				type: "custom"
+			}]
+			title: "Regeneração de Meio Estável"
+			x: 4.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Produza a Matriz de Combustível e envie-a junto com líquido estabilizador, cristais e amostras padrão para a Usina de Formulação."]
+			icon: "hk3gtl:fuel_matrix"
+			id: "4B524E58042A5458"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare o transportador para combustível líquido"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5183DB5085A5AA"
+				item: "hk3gtl:fuel_matrix"
+				type: "item"
+			}]
+			title: "Matriz de Combustível Porosa"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Fabrique o controlador da Planta de Mistura de Combustível, conecte todas as entradas como líquido estabilizador e matriz e deixe saídas separadas para combustível, subprodutos e licor residual."]
+			icon: "hk3gtl:honkai_fuel_blending_plant"
+			id: "4B59259088218EEE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o primeiro lote de combustível líquido"
+			tasks: [{
+				consume_items: false
+				id: "4B5200E4C4872555"
+				item: "hk3gtl:honkai_fuel_blending_plant"
+				type: "item"
+			}]
+			title: "Planta de Formulação de Combustível Honkai"
+			x: 4.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B524E58042A5458"
+				"4B59259088218EEE"
+			]
+			description: ["Após a equipe produzir o primeiro lote de combustível líquido, conclua «Formulação de Combustível Honkai» no instituto. Nesta etapa, o combustível líquido já pode ser injetado diretamente como HW; varetas de combustível exigem encapsulamento adicional."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5DDDF726D08AE2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Planta de Formulação de Combustível · Circuito Programado nº 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B58F21B0A280468"
+				tags: ["hk3gtl_quest_rn_hfb"]
+				title: "Concluir Formulação de Combustível Honkai"
+				type: "custom"
+			}]
+			title: "Formulação de Combustível Honkai"
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B5EB6B145EC9D9F"
+			]
+			description: ["Envie o combustível líquido preparado ao injetor. O HW é creditado na conta vinculada ao controlador para a produção contínua de nanobots."]
+			icon: "hk3gtl:hot_honkai_coolant_bucket"
+			id: "4B52FA95AA4321A1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Injeta 240,000 HW por lote"
+			tasks: [{
+				icon: "hk3gtl:hot_honkai_coolant_bucket"
+				id: "4B50D86E3EDEA291"
+				tags: ["hk3gtl_quest_hcv_continuous_hw"]
+				title: "Conclua um lote: Injeção Contínua de HW em Combustível Líquido"
+				type: "custom"
+			}]
+			title: "Injeção HW Contínua de Combustível Líquido"
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Primeiro fabrique o Molde de Microestrutura com os materiais disponíveis. Ele é lido durante a nucleação do precursor e depois levado para inspeção microestrutural."]
+			icon: "hk3gtl:soulium_microstructure_template"
+			id: "4B532B7ED17AFC40"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ferramental para posicionamento de reação"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B576822CCE647A3"
+				item: "hk3gtl:soulium_microstructure_template"
+				type: "item"
+			}]
+			title: "Molde de Microestrutura de Soul Steel"
+			x: 12.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Produza solvente de processo fresco para abastecer a nucleação, a dispersão e os processos nanométricos posteriores. Colete o solvente residual separadamente."]
+			icon: "hk3gtl:soulium_process_solvent_bucket"
+			id: "4B5E7D421070F130"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro conecte uma nova linha de material independente"
+			tasks: [{
+				icon: "hk3gtl:soulium_process_solvent_bucket"
+				id: "4B5FE4AE081E28A0"
+				tags: ["hk3gtl_quest_hcv_solvent"]
+				title: "Conclua um lote: Solvente de Processo Soulium Fresco"
+				type: "custom"
+			}]
+			title: "Solvente de Processo de Soul Steel Fresco"
+			x: 16.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Faça um teste não destrutivo com o cristal-semente de Honkai da fase HBV. Somente após concluir a pesquisa você poderá produzir precursor de Soulium em lote."]
+			icon: "hk3gtl:soulium_microstructure_template"
+			id: "4B508E8A7D8E0D07"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectral · Circuito Programado nº 14 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:soulium_microstructure_template"
+				id: "4B564D8531EC52D1"
+				tags: ["hk3gtl_quest_rn_ssp"]
+				title: "Concluir Pesquisa de Precursor de Soul Steel"
+				type: "custom"
+			}]
+			title: "Pesquisa de Precursor de Soul Steel"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B508E8A7D8E0D07"]
+			description: ["O controlador da Cuba de Mistura usa Carcaças HBV, mas a estrutura externa também exige Carcaças HRV.", "Após concluir «Estabilização de Energia Honkai Líquida», defina o Circuito Programado nº 1 na Montadora. Cada carcaça HRV usa 2 carcaças HBV, além de placas, estruturas, hastes, anéis, folhas e fios finos de aço-alma impregnado do abismo. Veja as quantidades completas no JEI.", "Este reator (caldeira) também prepara partículas de nucleação, pasta pré-dispersa e microesferas porosas."]
+			icon: "hk3gtl:soulium_precursor_mixing_kettle"
+			id: "4B520A29F81D8F75"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disponibilizar equipamentos para nucleação e dispersão"
+			tasks: [{
+				consume_items: false
+				id: "4B526E19F24C102C"
+				item: "hk3gtl:soulium_precursor_mixing_kettle"
+				type: "item"
+			}]
+			title: "Reator de Mistura de Precursor de Soul Steel"
+			x: 16.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Prepare as partículas de nucleação separadamente no tanque de mistura. Elas são consumidas a cada lote ao entrar na solução precursora, enquanto o molde de microestrutura permanece como ferramenta de posicionamento."]
+			icon: "hk3gtl:soulium_nucleation_granule"
+			id: "4B5C049EB14E8529"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Os núcleos consumidos em cada lote"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B50B429260ED126"
+				item: "hk3gtl:soulium_nucleation_granule"
+				type: "item"
+			}]
+			title: "Partículas Nucleadoras de Soul Steel"
+			x: 20.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Use solvente de processo para molhagem e dispersão por cisalhamento, depois devolva a pasta para a etapa de nucleação do precursor."]
+			icon: "hk3gtl:nanocarbon_predispersion_slurry_bucket"
+			id: "4B53F9D98D99C3DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro disperse o material de carbono"
+			tasks: [{
+				icon: "hk3gtl:nanocarbon_predispersion_slurry_bucket"
+				id: "4B5BD1C973EDE7DF"
+				tags: ["hk3gtl_quest_hcv_slurry"]
+				title: "Conclua um lote: Preparação de Pasta Pré-Dispersa de Nanocarbono"
+				type: "custom"
+			}]
+			title: "Pasta pré-dispersa de nanocarbono"
+			x: 20.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B520A29F81D8F75"]
+			description: ["Fabrique microesferas porosas de suporte. As microesferas, as partículas de nucleação e os moldes cuidam respectivamente de suporte, nucleação e posicionamento — prepare cada um conforme a receita."]
+			icon: "hk3gtl:soulium_porous_carrier"
+			id: "4B56696487A9393E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe um esqueleto para o material crescer"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5EF4CA1F90F3D2"
+				item: "hk3gtl:soulium_porous_carrier"
+				type: "item"
+			}]
+			title: "Microesferas Portadoras Porosas de Soul Steel"
+			x: 20.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B508E8A7D8E0D07"]
+			description: ["Fabrique o coletor (manifold) de distribuição para abastecer a Matriz de Montagem de Nanorrobôs. Ele permite dosar separadamente cada grupo de linhas de fluido."]
+			icon: "hk3gtl:soulium_microchannel_manifold"
+			id: "4B57416F9F323919"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alimentando grupos de matrizes de montagem"
+			tasks: [{
+				consume_items: false
+				id: "4B5B66D52F4E20C1"
+				item: "hk3gtl:soulium_microchannel_manifold"
+				type: "item"
+			}]
+			title: "Coletor de Distribuição de Microcanais de Soul Steel"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B56696487A9393E"
+				"4B5C049EB14E8529"
+				"4B53F9D98D99C3DA"
+				"4B532B7ED17AFC40"
+			]
+			description: ["Conclua um lote de reação de nucleação no reator de preparação. Depois que sua equipe obtiver o registro de produção do precursor, vá à matriz espectral para inspecionar o molde microestrutural."]
+			icon: "hk3gtl:soulium_precursor_fluid_bucket"
+			id: "4B58FB857BA8E864"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Vaso de Preparação de Precursor de Aço-Alma · Circuito Programável 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:soulium_precursor_fluid_bucket"
+				id: "4B5643EFD2343DF9"
+				tags: ["hk3gtl_quest_hcv_precursor"]
+				title: "Conclua um lote: Nucleação Controlada de Precursor de Soulium"
+				type: "custom"
+			}]
+			title: "Solução Precursora de Soul Steel"
+			x: 24.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B58FB857BA8E864"]
+			description: ["Configure o Circuito Programado nº 14 (não consumido) na Matriz Espectroscópica para realizar inspeção não destrutiva no molde de microestrutura de Aço-Alma. Após concluir a pesquisa, você poderá fabricar o Sintetizador de Primitivas Nano."]
+			icon: "hk3gtl:nano_building_unit"
+			id: "4B5236D09B7CBB39"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Produza o líquido precursor antes de inspecionar o molde"
+			tasks: [{
+				icon: "hk3gtl:nano_building_unit"
+				id: "4B595E38111D2063"
+				tags: ["hk3gtl_quest_rn_nbs"]
+				title: "Concluir Pesquisa de Síntese de Nanounidades"
+				type: "custom"
+			}]
+			title: "Pesquisa de Síntese de Nanounidades"
+			x: 28.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5236D09B7CBB39"]
+			description: ["Fabrique o controlador do Sintetizador e conecte o líquido precursor e o solvente de processo. Suportes de deposição, filmes de isolamento e líquido de passivação saem todos daqui."]
+			icon: "hk3gtl:nano_basic_unit_synthesizer"
+			id: "4B5E2D8CAABE16C8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Comece a fabricar precursores em nanoescala"
+			tasks: [{
+				consume_items: false
+				id: "4B537E3280AB1D25"
+				item: "hk3gtl:nano_basic_unit_synthesizer"
+				type: "item"
+			}]
+			title: "Sintetizador de Nanounidades"
+			x: 32.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Processe ainda mais o molde de microestrutura em um suporte de deposição. O suporte é consumido na síntese de primitivas, e todo o precursor do molde é incorporado ao produto."]
+			icon: "hk3gtl:soulium_nano_deposition_scaffold"
+			id: "4B5E8FA7554067BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Tenha o suporte pronto antes da síntese das unidades"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5ABCCB279EAE6B"
+				item: "hk3gtl:soulium_nano_deposition_scaffold"
+				type: "item"
+			}]
+			title: "Suporte de Nanodeposição de Soul Steel"
+			x: 32.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5B96450FAE8C9D"
+				"4B5E8FA7554067BB"
+			]
+			description: ["Conclua o primeiro lote de produção de unidades-base; o equipamento paga 16 HW/t continuamente por 3.200 ticks. Garanta primeiro que o injetor abasteça HW suficiente para o mesmo jogador vinculado antes de iniciar o processo."]
+			icon: "hk3gtl:nano_building_unit"
+			id: "4B54DBF3C3DE761D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cada lote requer 51.200 HW adicionais"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B55363E0A8B9E23"
+				item: "hk3gtl:nano_building_unit"
+				type: "item"
+			}]
+			title: "Unidade de Construção Nano Adaptada a Honkai"
+			x: 36.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B54DBF3C3DE761D"]
+			description: ["Use elementos primitivos reais para produzir o tarugo de acionamento. O corpo e as juntas do robô consumirão uma fonte de primitivo cada na montagem posterior."]
+			icon: "hk3gtl:soulium_nano_actuator_blank"
+			id: "4B5A8D9F7E55D62B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare peças de acionamento para juntas de robôs"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B588D68493B26A8"
+				item: "hk3gtl:soulium_nano_actuator_blank"
+				type: "item"
+			}]
+			title: "Tarugo de Acionamento Nano de Soul Steel"
+			x: 40.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Fabrique a membrana de isolamento de articulação para abastecer tanto o segmento atuador quanto a montagem do corpo robótico. Os materiais de encapsulamento externo continuam sendo fornecidos separadamente conforme a receita principal."]
+			icon: "hk3gtl:nano_joint_isolation_membrane"
+			id: "4B57CD3F28126769"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O interior da junta e a interface do corpo são isolados separadamente."
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "4B5E9E0C5F1B3A6D"
+				item: "hk3gtl:nano_joint_isolation_membrane"
+				type: "item"
+			}]
+			title: "Filme de Isolamento de Junta Nano"
+			x: 32.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Produza líquido de passivação fresco no Sintetizador para o tratamento superficial de juntas e robôs. Colete o líquido gasto em um único ponto; a regeneração com perdas pode ser conectada depois."]
+			icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+			id: "4B587FE7B81DCDBB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O primeiro lote começa com precursor e solvente fresco"
+			tasks: [{
+				icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+				id: "4B5B8CB24DFE9148"
+				tags: ["hk3gtl_quest_hcv_passivation"]
+				title: "Conclua um lote: Solução Fresca de Passivação de Nanossuperfície"
+				type: "custom"
+			}]
+			title: "Solução Fresca de Passivação de Nanossuperfície"
+			x: 36.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B54DBF3C3DE761D"]
+			description: ["Inspecione um Nano Primitivo na Matriz Espectral usando o Circuito Programável 14. O circuito é mantido e o primitivo é devolvido intacto. Concluir a pesquisa libera a Matriz de Montagem de Nanorrobôs."]
+			icon: "hk3gtl:unprogrammed_nanobot"
+			id: "4B51F36779451456"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Teste de partida e parada das primitivas"
+			tasks: [{
+				icon: "hk3gtl:unprogrammed_nanobot"
+				id: "4B5DF414ECA936B1"
+				tags: ["hk3gtl_quest_rn_nra"]
+				title: "Concluir Pesquisa de Montagem de Nanorrobôs"
+				type: "custom"
+			}]
+			title: "Pesquisa de Montagem de Nanorrobôs"
+			x: 40.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B51F36779451456"
+				"4B57416F9F323919"
+			]
+			description: ["Instale o coletor de distribuição no sistema de alimentação de fluidos exigido pelo controlador para concluir a matriz. Construa primeiro o segmento motriz e depois monte-o com as primitivas principais para formar o robô."]
+			icon: "hk3gtl:nanobot_assembly_array"
+			id: "4B5FB1B87CBA745B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte linhas de fluido ao corpo e às articulações"
+			tasks: [{
+				consume_items: false
+				id: "4B5672E6D0C7C164"
+				item: "hk3gtl:nanobot_assembly_array"
+				type: "item"
+			}]
+			title: "Matriz de Montagem de Nanorrobôs"
+			x: 44.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5A8D9F7E55D62B"
+				"4B56D9767054FD7F"
+				"4B57CD3F28126769"
+				"4B5FB1B87CBA745B"
+				"4B587FE7B81DCDBB"
+			]
+			description: ["Conclua o segmento atuador usando o tarugo atuador, a membrana de isolamento e o líquido de passivação. A montagem posterior do corpo ainda consumirá outro lote de células-base e peças de sinal de acionamento."]
+			icon: "hk3gtl:soulium_nano_actuator_joint"
+			id: "4B511BED43A80249"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Instale o módulo de acionamento na junta"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5237FF2AE4EE2A"
+				item: "hk3gtl:soulium_nano_actuator_joint"
+				type: "item"
+			}]
+			title: "Junta de Acionamento Nano de Soul Steel"
+			x: 44.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B511BED43A80249"]
+			description: ["Monte o primeiro lote de nanorrobôs não programados e registre a montagem real da sua equipe. Os testes de inicialização, execução e parada serão realizados separadamente depois."]
+			icon: "hk3gtl:unprogrammed_nanobot"
+			id: "4B5567DFAB854845"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conclua a montagem do hardware primeiro"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5A707D5E5AFDF4"
+				item: "hk3gtl:unprogrammed_nanobot"
+				type: "item"
+			}]
+			title: "Nanorrobôs Não Programados"
+			x: 48.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5567DFAB854845"]
+			description: ["Defina o Circuito Programado 14 (não consumido) na matriz espectral para verificar as respostas de inicialização, execução e parada dos robôs não programados. Após a pesquisa, você poderá construir a Câmara de Programação e produzir enxames controlados."]
+			icon: "hk3gtl:controlled_nano_swarm"
+			id: "4B5DE0289470D651"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Teste de comandos para robôs não programados"
+			tasks: [{
+				icon: "hk3gtl:controlled_nano_swarm"
+				id: "4B5303F2405038C3"
+				tags: ["hk3gtl_quest_rn_nsp"]
+				title: "Concluir Pesquisa de Programação Auto-Organizável Nano"
+				type: "custom"
+			}]
+			title: "Pesquisa de Programação Auto-Organizável Nano"
+			x: 52.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5DE0289470D651"]
+			description: ["Fabrique o controlador da Baia de Programação. As regras de controle de enxame são gravadas primeiro no núcleo e depois combinadas com os robôs não programados para formar um enxame controlado."]
+			icon: "hk3gtl:nano_self_organizing_programming_chamber"
+			id: "4B536B7DFF644D36"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro anote os limites de execução"
+			tasks: [{
+				consume_items: false
+				id: "4B56C810C671C893"
+				item: "hk3gtl:nano_self_organizing_programming_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Programação Auto-Organizável Nano"
+			x: 56.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B51F36779451456"]
+			description: ["Fabrique portadores de regras. Cada núcleo de controle de enxame consome dois portadores, portanto prepare-os com antecedência para a gravação de regras."]
+			icon: "hk3gtl:reconstruction_rule_carrier"
+			id: "4B52036468877E9F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Salvar Regras de Execução Restritas"
+			tasks: [{
+				consume_items: false
+				id: "4B57079FA09CC060"
+				item: "hk3gtl:reconstruction_rule_carrier"
+				type: "item"
+			}]
+			title: "Portador de Regras de Reconstrução"
+			x: 48.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5FB1B87CBA745B"
+				"4B509E6CD485D385"
+			]
+			description: ["Fabrique o Nó de Sincronização Temporal na Matriz de Montagem e envie-o à Câmara de Programação para gravar as regras. Os processadores e relógios exigidos pelo controle mestre do enxame ainda precisam ser fornecidos conforme a receita principal."]
+			icon: "hk3gtl:nano_swarm_timing_node"
+			id: "4B5E639C71578826"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Execução por Partição e Leitura de Parada"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B59DD2CC6F295D5"
+				item: "hk3gtl:nano_swarm_timing_node"
+				type: "item"
+			}]
+			title: "Nó de Sincronização Temporal de Nanoenxame"
+			x: 52.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B536B7DFF644D36"
+				"4B52036468877E9F"
+				"4B5E639C71578826"
+			]
+			description: ["Grave o núcleo com quatro nós de sincronização e dois portadores de regras, operando a máquina a 16 HW/t por 1.800 ticks. Ao concluir, envie-o para a montagem do enxame controlado."]
+			icon: "hk3gtl:bounded_nano_control_core"
+			id: "4B546643501329CC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gravar um núcleo requer 28.800 HW"
+			tasks: [{
+				consume_items: false
+				id: "4B57FEC96DC66643"
+				item: "hk3gtl:bounded_nano_control_core"
+				type: "item"
+			}]
+			title: "Núcleo de Regras de Controle de Enxame Restrito"
+			x: 56.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B546643501329CC"]
+			description: ["Deixe o robô não programado e o núcleo de controle de enxame concluírem este lote, pagando também 32 HW/t por 3.600 ticks. Toda a nova cadeia HW do primeiro enxame totaliza 348.800 HW; seis lotes de injeção de líquido estabilizador já fornecem 384.000 HW."]
+			icon: "hk3gtl:controlled_nano_swarm"
+			id: "4B5EBD0A1560BCD6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Esta máquina consome 115.200 HW por lote"
+			tasks: [{
+				consume_items: false
+				id: "4B5104F723EFE2D9"
+				item: "hk3gtl:controlled_nano_swarm"
+				type: "item"
+			}]
+			title: "Nanoenxame Auto-Organizável Controlado"
+			x: 60.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B5EBD0A1560BCD6"]
+			description: ["Na matriz espectral, use o Circuito Programado 14 (não consumido) para inspecionar o nanoenxame auto-organizado controlado. Após a pesquisa, esse enxame controlado também serve como ferramenta para aplicar interfaces compósitas cerâmicas."]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B555AB7503AC71A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O enxame controlado pode ser reutilizado após o teste da interface resistente"
+			tasks: [{
+				icon: "hk3gtl:coated_nano_swarm"
+				id: "4B58FDD070DB9004"
+				tags: ["hk3gtl_quest_rn_hrc"]
+				title: "Concluir Pesquisa de Revestimento Resistente a Honkai"
+				type: "custom"
+			}]
+			title: "Pesquisa de Revestimento Resistente a Honkai"
+			x: 60.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Pré-misture os seis pós em etapas conforme a receita e envie-os ao Sintetizador Supercrítico. A sinterização cerâmica vem antes da composição com resina."]
+			icon: "hk3gtl:constraint_ceramic_powder_blend"
+			id: "4B564120901446E2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Misture o pó primeiro, depois reaja e sintetize"
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "4B564ABFEE9E68CD"
+				item: "hk3gtl:constraint_ceramic_powder_blend"
+				type: "item"
+			}]
+			title: "Pó de pré-mistura cerâmica multifásica"
+			x: 60.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B564120901446E2"]
+			description: ["Reaja o pó pré-misturado, as partículas brutas e os demais insumos para sintetizar a nanocerâmica desta etapa."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B523989720A35A7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Concluído no Sintetizador Supercrítico do modpack original"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B553BE51BD696FB"
+				item: "hk3gtl:nano_ceramic"
+				type: "item"
+			}]
+			title: "Nanocerâmica Funcional Honkai"
+			x: 56.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B523989720A35A7"]
+			description: ["Faça a molhagem e a dispersão por cisalhamento no Vaso de Mistura de Precursores para obter a suspensão de fundição. A impregnação subsequente capturará o fluido portador volátil."]
+			icon: "hk3gtl:constraint_ceramic_suspension_bucket"
+			id: "4B54CE87B24796F7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dispersar pó cerâmico em líquido transportador"
+			tasks: [{
+				icon: "hk3gtl:constraint_ceramic_suspension_bucket"
+				id: "4B52CCA0DB3BCB62"
+				tags: ["hk3gtl_quest_hcv_suspension"]
+				title: "Conclua um lote: Suspensão Cerâmica de Colagem em Fita"
+				type: "custom"
+			}]
+			title: "Suspensão de Fundição em Fita Cerâmica"
+			x: 52.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Fixe zircônia e carboneto de silício na superfície da placa de fibra de carbono com o primer e depois envie para a impregnação de fita da matriz de aço-alma."]
+			icon: "hk3gtl:ceramic_interface_reinforced_fiber_sheet"
+			id: "4B534868CCA8F70A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare primeiro a fita de revestimento reforçada"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "4B532B07280530A1"
+				item: "hk3gtl:ceramic_interface_reinforced_fiber_sheet"
+				type: "item"
+			}]
+			title: "Folha de fibra reforçada com interface cerâmica"
+			x: 56.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Produza líquido selante de poros no Nanosintetizador para aplicar a camada de interface resistente à corrosão. Prepare separadamente as placas, o PBI e o enxame de nanobots de posicionamento conforme a receita principal."]
+			icon: "hk3gtl:zirconium_carbide_nano_sealing_liquid_bucket"
+			id: "4B534EFD6935EDAE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preencha as costuras entre os painéis"
+			tasks: [{
+				icon: "hk3gtl:zirconium_carbide_nano_sealing_liquid_bucket"
+				id: "4B509679D0824BAA"
+				tags: ["hk3gtl_quest_hcv_sealing_liquid"]
+				title: "Conclua um lote: Líquido de Selagem de Nanoporos de Carboneto de Zircônio"
+				type: "custom"
+			}]
+			title: "Fluido de vedação nano de carboneto de zircônio"
+			x: 50.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B534868CCA8F70A"
+				"4B54CE87B24796F7"
+			]
+			description: ["Faça o tarugo padrão de Soulium e a fita de reforço entrarem na suspensão para concluir a primeira camada compósita. Conecte o líquido transportador cerâmico usado a uma saída independente."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_1"
+			id: "4B536F99680175C9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Inicie a impregnação a partir de um tarugo de Soul Steel pronto"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FDFC009EA185F"
+				item: "hk3gtl:constraint_gradient_composite_stage_1"
+				type: "item"
+			}]
+			title: "Fita Cerâmica de Matriz de Soul Steel"
+			x: 48.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"4B536F99680175C9"
+				"4B534EFD6935EDAE"
+			]
+			description: ["Disponha as placas protetoras e folhas funcionais em sequência e consolide em baixa temperatura com PBI e selante de poros. O enxame nano controlado é mantido como ferramenta."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_2"
+			id: "4B518B670B74B672"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Nanoenxames controlados cuidam do posicionamento"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5D573CD0C22DF2"
+				item: "hk3gtl:constraint_gradient_composite_stage_2"
+				type: "item"
+			}]
+			title: "Tarugo de Camada de Interface Resistente à Corrosão"
+			x: 44.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Transforme a folha antitrinco e o esqueleto perfurado em uma malha de ancoragem e envie-a para a laminação em gradiente."]
+			icon: "hk3gtl:carbon_nanotube_anchoring_mesh"
+			id: "4B536AD0311B2E36"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare o esqueleto para conexões entre camadas"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "4B5C25079990CC0A"
+				item: "hk3gtl:carbon_nanotube_anchoring_mesh"
+				type: "item"
+			}]
+			title: "Malha de ancoragem de nanotubos de carbono"
+			x: 44.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B536AD0311B2E36"
+				"4B518B670B74B672"
+			]
+			description: ["Lamine o bloco bruto da camada de interface, a folha de Soulium, a folha isolante e a malha de ancoragem e, em seguida, faça a selagem de superfície em baixa temperatura."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_3"
+			id: "4B59BADC4D297415"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Lamine juntas as camadas de pressão e isolamento"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59AFEA071A0BFB"
+				item: "hk3gtl:constraint_gradient_composite_stage_3"
+				type: "item"
+			}]
+			title: "Tarugo de Camada de Tensão em Gradiente"
+			x: 40.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B59BADC4D297415"]
+			description: ["Conclua a infiltração criogênica e a selagem de superfície para obter tarugos padrão aprovados. Placas, hastes, anéis e as estruturas seguintes ramificam a partir daqui."]
+			icon: "hk3gtl:constraint_gradient_composite_billet"
+			id: "4B5564743590D90C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Solidificação em baixa temperatura, mantendo a camada interna de resina"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B58200B6F8BF391"
+				item: "hk3gtl:constraint_gradient_composite_billet"
+				type: "item"
+			}]
+			title: "Tarugo Padrão Composto de Gradiente Restrito"
+			x: 36.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["Usine a chapa composta a partir do tarugo padrão e do revestimento de contenção de pressão. Cada carcaça HCV exige dezesseis unidades; planeje produção extra para outros usos."]
+			icon: "hk3gtl:constraint_gradient_composite_plate"
+			id: "4B583A42E98955E9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe isso para a montagem do chassi primeiro"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A72C46D534697"
+				item: "hk3gtl:constraint_gradient_composite_plate"
+				type: "item"
+			}]
+			title: "Placa Composta Resistente à Corrosão e Pressão"
+			x: 32.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["Forme um revestimento compósito cerâmico sobre as peças metálicas estruturais. Estruturas e anéis de vedação continuam saindo da linha de hastes."]
+			icon: "hk3gtl:constraint_gradient_composite_rod"
+			id: "4B5E93BCCA4B1697"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Núcleo de metal contínuo carrega a carga"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AB18D2DC142CD"
+				item: "hk3gtl:constraint_gradient_composite_rod"
+				type: "item"
+			}]
+			title: "Haste de Carga Revestida de Cerâmica"
+			x: 32.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5E93BCCA4B1697"]
+			description: ["Monte barras revestidas com a estrutura e conectores existentes para formar uma estrutura espacial resistente à corrosão; cada carcaça HCV requer duas peças."]
+			icon: "hk3gtl:constraint_gradient_composite_frame"
+			id: "4B5476B570DC3DC6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte a estrutura primeiro"
+			tasks: [{
+				consume_items: false
+				id: "4B52AB70295FB8D3"
+				item: "hk3gtl:constraint_gradient_composite_frame"
+				type: "item"
+			}]
+			title: "Componentes de Estrutura Espacial Resistentes à Corrosão"
+			x: 28.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5E93BCCA4B1697"]
+			description: ["Fabrique anéis compósitos de vedação para a montagem de Casings HCV. A fase cerâmica permanece na camada de revestimento, enquanto o núcleo metálico contínuo suporta a flexão."]
+			icon: "hk3gtl:constraint_gradient_composite_ring"
+			id: "4B51A997EC760B5C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Anel de núcleo metálico revestido com camada funcional"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B598887D52AA7A1"
+				item: "hk3gtl:constraint_gradient_composite_ring"
+				type: "item"
+			}]
+			title: "Anel Composto de Vedação de Baixa Tensão"
+			x: 28.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B583A42E98955E9"
+				"4B5E93BCCA4B1697"
+			]
+			description: ["Produza separadamente a camada fina composta flexível e o fio fino revestido. Eles alimentam etapas posteriores; a primeira carcaça deste estágio é concluída pela rota de placa, estrutura e anel de vedação."]
+			icon: "hk3gtl:constraint_gradient_composite_foil"
+			id: "4B533F8487401E97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe materiais para eletrônica e montagem subsequentes"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5E5CE44B01E41C"
+					item: "hk3gtl:constraint_gradient_composite_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5F0DA77B9951FD"
+					item: "hk3gtl:constraint_gradient_composite_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Camada Fina Composta e Fio Fino HCV"
+			x: 24.0d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"4B5476B570DC3DC6"
+				"4B583A42E98955E9"
+				"4B51A997EC760B5C"
+			]
+			description: ["Na fábrica de montagem, instale placas compostas de pressão anticorrosivas, estruturas espaciais anticorrosivas e anéis de vedação de baixa tensão sobre a carcaça HBV. As primeiras carcaças HCV podem usar a receita em etapas."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B517B796028B0E3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A primeira fabricação usa energia HBV"
+			tasks: [{
+				consume_items: false
+				id: "4B50B0700C21DDF3"
+				item: "hk3gtl:voltage_machine_casing_hcv"
+				type: "item"
+			}]
+			title: "Revestimento de Máquina de Tensão de Restrição HCV"
+			x: 24.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Processe separadamente o condicionador (etchant) residual, o meio de crescimento residual e o solvente de Aço-Alma residual na Torre de Regeneração. Conclua um lote de cada meio e complete a diferença com fluido fresco. Conecte o efluente de processo a uma saída separada."]
+			icon: "hk3gtl:honkai_circuit_etchant_bucket"
+			id: "4B53701A7D232201"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupera 600 mB a cada 1.000 mB de meio gasto"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_circuit_etchant_bucket"
+					id: "4B57BAD1C5F22537"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_1"
+					]
+					title: "Conclua um lote: Regeneração com Perdas de Solução de Corrosão Honkai Gasta"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:circuit_growth_medium_bucket"
+					id: "4B5331661EC551E5"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_2"
+					]
+					title: "Conclua um lote: Regeneração com Perda de Meio de Crescimento de Circuitos Residuais"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:soulium_process_solvent_bucket"
+					id: "4B5E1A706AF41A6A"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_3"
+					]
+					title: "Concluir 1 lote: Regeneração com Perda de Solvente de Processo de Aço-Alma Gasto"
+					type: "custom"
+				}
+			]
+			title: "Regeneração com Perdas de Três Meios de Processo"
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["No centro de separação, conclua separadamente a separação do efluente de nanoreação e a purificação do resíduo de refino de combustível.", "Nanounidades inativadas podem recuperar pó de ouro, e aparas de nanomontagem podem recuperar pó de solda. Mantenha 1 de cada pó no inventário."]
+			icon: "hk3gtl:honkai_separation_medium_bucket"
+			id: "4B58B599C65FBE9A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dois registros de processo; verifique também o pó de ouro e o pó de solda"
+			tasks: [
+				{
+					icon: "hk3gtl:nano_reaction_tail_liquid_bucket"
+					id: "4B56FE42193BB865"
+					tags: [
+						"hk3gtl_quest_hcv_nano_recovery"
+						"hk3gtl_quest_hcv_nano_recovery_task_1"
+					]
+					title: "Concluir 1 lote: Separação de Efluente de Reação Nano"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5E3E4E7B767798"
+					item: "gtceu:gold_dust"
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B55E9359A1B1804"
+					item: "gtceu:soldering_alloy_dust"
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:fuel_refining_residual_bucket"
+					id: "4B58E4F6F3198858"
+					tags: [
+						"hk3gtl_quest_hcv_nano_recovery"
+						"hk3gtl_quest_hcv_nano_recovery_task_4"
+					]
+					title: "Conclua um lote: Purificação de Resíduo de Refino de Combustível"
+					type: "custom"
+				}
+			]
+			title: "Tratamento de Rejeitos Nano e Resíduos de Refino"
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"4B508E8A7D8E0D07"
+				"4B5E7D421070F130"
+			]
+			description: ["Classifique o resíduo de polimerização deixado pela produção do precursor para recuperar uma pequena quantidade de partículas nucleadoras e repor a alimentação original de nucleação."]
+			icon: "hk3gtl:soulium_nucleation_granule"
+			id: "4B51D85C822B1086"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere um pequeno número de núcleos cristalinos do resíduo real"
+			tasks: [{
+				consume_items: false
+				id: "4B52C0A9AC58DDB7"
+				item: "hk3gtl:soulium_nucleation_granule"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_nucleation_recovery"]
+				type: "item"
+			}]
+			title: "Recuperação de Núcleos Cristalinos de Resíduo de Polimerização"
+			x: 0.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B51F36779451456"]
+			description: ["Reponha os componentes ativos e o solvente na Torre de Regeneração. Ainda faltam 2.000 mB por lote, que devem ser supridos pelo Sintetizador de Primitivas Nano."]
+			icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+			id: "4B50BDDBFC2DC169"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupera 6,000 mB de líquido de passivação para cada 8,000 mB de resíduo"
+			tasks: [{
+				icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+				id: "4B508F9C7E4F86CE"
+				tags: ["hk3gtl_quest_hcv_passivation_recovery"]
+				title: "Conclua um lote: Regeneração com Perdas do Líquido de Passivação de Nanosuperfície"
+				type: "custom"
+			}]
+			title: "Regeneração com Perdas de Fluido de Passivação"
+			x: 4.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Retorne o fluido carreador capturado à Torre de Regeneração e reponha silício, carga de háfnio, PVB e líquido estabilizador. O material formador de filme já aderido ao produto final precisa ser adicionado novamente."]
+			icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+			id: "4B56C24CD5AFC07B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere o líquido transportador e reponha os materiais formadores de filme"
+			tasks: [{
+				icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+				id: "4B5527043D0FD2C5"
+				tags: ["hk3gtl_quest_hcv_primer_recovery"]
+				title: "Conclua um lote: Purificação de Líquido Carreador de Interface Gasto e Reformulação de Primer"
+				type: "custom"
+			}]
+			title: "Purificação de Fluido Transportador de Interface e Reformulação de Primer"
+			x: 8.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["Primeiro separe o refugo triado em fração recuperável e rejeito final; depois use quatorze tarugos novos e aditivos para completar dezesseis tarugos padrão. O lote inicial de tarugos padrão vem da linha principal independente."]
+			icon: "hk3gtl:constraint_gradient_composite_recovered_fraction"
+			id: "4B5F1FF3D6A563DE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Os componentes reciclados são combinados com tarugos frescos para uso contínuo."
+			tasks: [
+				{
+					consume_items: false
+					id: "4B549E11798DAD1C"
+					item: "hk3gtl:constraint_gradient_composite_recovered_fraction"
+					only_from_crafting: false
+					tags: [
+						"hk3gtl_quest_hcv_composite_recovery"
+						"hk3gtl_quest_hcv_composite_recovery_task_1"
+					]
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B564C6A7C1A2E84"
+					item: "hk3gtl:constraint_gradient_composite_billet"
+					only_from_crafting: false
+					type: "item"
+				}
+			]
+			title: "Classificação de Resíduos Compostos e Regeneração por Reposição"
+			x: 8.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Fracionar o fluido portador cerâmico usado para recuperar Etanol e Acetona; o restante segue para os rejeitos junto com o resíduo de adsorção."]
+			icon: "gtceu:ethanol_bucket"
+			id: "4B5FFEE440C35A2B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recuperar 75% do volume do fluido transportador"
+			tasks: [{
+				icon: "gtceu:ethanol_bucket"
+				id: "4B5CAE4CCE95B430"
+				tags: ["hk3gtl_quest_hcv_vehicle_recovery"]
+				title: "Conclua um lote: Recuperação por Fracionamento de Líquido Portador Cerâmico"
+				type: "custom"
+			}]
+			title: "Recuperação por Fracionamento de Fluido Transportador Cerâmico"
+			x: 12.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["Durante a manutenção, desmonte uma carcaça HCV para recuperar a carcaça HBV e parte dos componentes compósitos. Fluido de tratamento, fixadores e material de encapsulamento ainda são consumidos."]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B5CE1843D3943FE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O chassi antigo e alguns componentes são devolvidos separadamente"
+			tasks: [{
+				consume_items: false
+				id: "4B5E40CB83CD0988"
+				item: "hk3gtl:voltage_machine_casing_hbv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_casing_service"]
+				type: "item"
+			}]
+			title: "Manutenção e Desmontagem de Chassi HCV"
+			x: 12.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Lotes rejeitados no estoque podem ser separados e processados aqui. Produza os primeiros tarugos padrão aprovados seguindo o processo passo a passo anterior."]
+			icon: "hk3gtl:constraint_gradient_composite_classified_scrap"
+			id: "4B51E1D0ABAA56F7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O que fazer com estoque antigo"
+			tasks: [{
+				consume_items: false
+				id: "4B5B7D11371B22DC"
+				item: "hk3gtl:constraint_gradient_composite_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_legacy_reject"]
+				type: "item"
+			}]
+			title: "Desmontagem de Lotes Rejeitados Históricos"
+			x: 16.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5C16BE079A2488"]
+			description: ["Mais tarde, após concluir a pesquisa de usinagem de precisão de aço-alma e construir o Centro de Usinagem de Precisão de Aço-Alma, você poderá combinar a laminação e a selagem. Todos os insumos das duas etapas originais são mantidos, e o tempo base cai de 310 s para 75 s."]
+			icon: "hk3gtl:constraint_gradient_composite_billet"
+			id: "4B52B7A57DA236D3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A rota de aceleração após a conclusão do centro de usinagem de precisão"
+			tasks: [{
+				consume_items: false
+				id: "4B579E1281D8D544"
+				item: "hk3gtl:constraint_gradient_composite_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_continuous"]
+				type: "item"
+			}]
+			title: "Laminação e Vedação de Superfície Integradas HCV"
+			x: 20.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["As primeiras carcaças HCV usam receitas passo a passo. Ao entrar na tier HRV, use o Circuito Programado nº 20 (não consumido) para inspecionar o tarugo estabilizado, concluir a pesquisa de usinagem de precisão de Aço-Alma e então construir o Centro de Usinagem."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5C16BE079A2488"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A usinagem contínua exige o RN-SPM e o Centro de Usinagem de Precisão de Aço-Alma"
+			tasks: [{
+				icon: "hk3gtl:soulium_data_substrate"
+				id: "4B51579F5CB7198B"
+				tags: ["hk3gtl_quest_hcv_precision_prerequisite"]
+				title: "Concluir Pesquisa de Usinagem de Precisão de Soul Steel"
+				type: "custom"
+			}]
+			title: "Condições subsequentes de usinagem de precisão"
+			x: 20.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["No próximo passo você usará o Enxame de Nanobots Auto-Organizáveis Controlados para produzir Enxames de Nanobots de Revestimento Antierosão. Reserve um lote de nanobots e HW suficiente para a matriz de revestimento — não deixe o injetor parar."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B579412BD231A64"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare insumos para a Matriz de Revestimento"
+			tasks: [{
+				id: "4B5E9FDF147CFCF0"
+				tags: ["hk3gtl_quest_hcv_foundation"]
+				title: "Ler as Dicas de Preparo da Matriz de Revestimento"
+				type: "checkmark"
+			}]
+			title: "Primeiro Lote de Chassis de Tensão de Restrição"
+			x: 20.0d
+			y: 40.0d
+		}
+	]
+	subtitle: ["Tier16-HCV"]
+	title: "Tensão de Restrição HCV"
+}

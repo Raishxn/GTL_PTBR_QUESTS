@@ -1,0 +1,940 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_16"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_cev"
+	id: "4B552A261EEC6A8F"
+	order_index: 31
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B50C907A3CC0D16"]
+			description: ["Audit the true provenance of all three domains in the reverse-engineering lab, comparing facilities, recipes, inputs, and outputs. Retain each domain's original records to generate the discrepancy-review receipt and standard sample."]
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B517FCB2C3DA737"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Compare facilities, recipes, and input/output balances across existing sources"
+			tasks: [{
+				consume_items: false
+				id: "4B55F50D8D6C93A8"
+				item: "hk3gtl:honkai_reference_sample"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_three_domain_difference"]
+				type: "item"
+			}]
+			title: "Three-Domain Discrepancy Audit"
+			x: 30.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5C0187E115F91B"]
+			description: ["First artificially age the service-layer composite blank; inspect and repair it with replenished stock after teardown, then machine it into Perpetual-Service Composite Base Material.", "The Throne pre-check verifies operating results by wonder type and also checks fleet logs. Building multiple copies of the same wonder still counts as only one type."]
+			icon: "hk3gtl:voltage_machine_casing_civ"
+			id: "4B512A71D8CE5C05"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Service-Part Teardown and Throne Pre-Check"
+			tasks: [{
+				consume_items: false
+				id: "4B5FEF52AD01F416"
+				item: "hk3gtl:voltage_machine_casing_civ"
+				type: "item"
+			}]
+			title: "From CIV to CEV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5D96B2EA3C959C"
+				"4B50E11E02DBF988"
+				"4B58A59D17904637"
+			]
+			description: ["Mount the prior interconnect interface into the replaceable service interposer, adding docking alignment and service ID markings. Later circuits and actuators use this assembly directly."]
+			icon: "hk3gtl:replaceable_service_interposer"
+			id: "4B54AFA93EB2FAFB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve alignment and interfaces for replaceable components"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B51B908BCE3EC1F"
+				item: "hk3gtl:replaceable_service_interposer"
+				type: "item"
+			}]
+			title: "Replaceable Service Interposer"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B54AFA93EB2FAFB"
+				"4B5000890F24860A"
+				"4B5A1B643F27B96F"
+			]
+			description: ["Package the compute, memory, and clock components needed for state handoff into a Perpetual-Handoff Checkpoint Core. It provides checkpoints for restoring state after component replacement."]
+			icon: "hk3gtl:perennial_handover_checkpoint_core"
+			id: "4B5CF24BD1B7382A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Hand over operating state before and after component replacement"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B544BF33FDA54C2"
+				item: "hk3gtl:perennial_handover_checkpoint_core"
+				type: "item"
+			}]
+			title: "Continuous Handover Checkpoint Core"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5CF24BD1B7382A"
+				"4B542D8FCF4F68D5"
+				"4B5CCF2A903FF555"
+			]
+			description: ["Retain the previous-tier support and install the new actuator inside a serviceable barrel. Alignment and quick-swap interfaces are built in before installing into this tier's motion parts."]
+			icon: "hk3gtl:maintainable_actuator_cartridge"
+			id: "4B5FC7F892A19701"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave clearance for actuator removal and installation"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5AB030FDB797C3"
+				item: "hk3gtl:maintainable_actuator_cartridge"
+				type: "item"
+			}]
+			title: "Serviceable Actuator Barrel"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5000890F24860A"
+				"4B5D96B2EA3C959C"
+				"4B52162F5A7D0B45"
+			]
+			description: ["Assemble the previous tier's channel with the new jacket and isolation valving, bringing out independent supply and return lines for maintenance. Complete the leak-tightness step and collect the rejected heat fluid."]
+			icon: "hk3gtl:drainable_service_loop_jacket"
+			id: "4B5AA35FEA9ACA0D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Allow maintenance loops to be isolated and drained"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5DC83E0FA8F593"
+				item: "hk3gtl:drainable_service_loop_jacket"
+				type: "item"
+			}]
+			title: "Drainable Maintenance-Loop Jacket"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5CF24BD1B7382A"
+				"4B5AA35FEA9ACA0D"
+				"4B542D8FCF4F68D5"
+			]
+			description: ["Main components: Civilization-Continuity Supercomputer × 2.", "Supporting materials: Civilization Continuity RAM Chip × 512, Civilization Continuity CPU × 32, Continuous-Service Composite Base Plate × 128, Worldframe Topology Routing Wafer × 16.", "Use: CEV Electric Motor Integrated Assembly, CEV Electric Piston Integrated Assembly."]
+			icon: "hk3gtl:cev_processor_mainframe"
+			id: "4B537E66D4F8E7F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · CIV Power · CEV:C05"
+			tasks: [{
+				consume_items: false
+				id: "4B577B699B89EE7E"
+				item: "hk3gtl:cev_processor_mainframe"
+				type: "item"
+			}]
+			title: "Civilization Continuity Processor Mainframe"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5FC7F892A19701"
+				"4B537E66D4F8E7F4"
+				"4B55115F4A7426F9"
+			]
+			description: ["Main components: CIV Electric Motor × 2, Civilizational-Continuity Processor Mainframe × 2.", "Supporting materials: Drainable Maintenance Loop Jacket × 4, Sustained-Service Composite Base Material Composite Fine Wire × 512, Sustained-Service Composite Base Material Rod × 32, Sustained-Service Composite Base Material Ring × 32.", "Used for: Integrated assembly of the CEV Electric Piston and CEV Electric Pump."]
+			icon: "hk3gtl:electric_motor_cev"
+			id: "4B529CC1F658CB71"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C06"
+			tasks: [{
+				consume_items: false
+				id: "4B57F313129483BF"
+				item: "hk3gtl:electric_motor_cev"
+				type: "item"
+			}]
+			title: "CEV Electric Motor"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B529CC1F658CB71"
+				"4B5D45371582EB09"
+			]
+			description: ["Main parts: Civilization Continuity Processor Mainframe × 2, CEV Electric Motor × 1.", "Supporting materials: Drainable Maintenance-Loop Jacket × 4, Perpetual-Service Composite Base Material Rod × 32, Perpetual-Service Composite Base Material Plate × 32, Perpetual-Service Composite Base Material Ring × 32.", "Used for: Integrated assembly of the CEV Robot Arm."]
+			icon: "hk3gtl:electric_piston_cev"
+			id: "4B52F08DCBE97DD2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C07"
+			tasks: [{
+				consume_items: false
+				id: "4B51BE2DBC18CF30"
+				item: "hk3gtl:electric_piston_cev"
+				type: "item"
+			}]
+			title: "CEV Electric Piston"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B529CC1F658CB71"
+				"4B5681A8C14DB9E0"
+			]
+			description: ["Key components: CIV Electric Pump × 2, Civilization Continuity Processor Mainframe × 2, CEV Electric Motor × 1.", "Supporting materials: Continuous-Handover Checkpoint Core × 2, Perpetual-Service Composite Base Material Plate × 32, Perpetual-Service Composite Base Material Ring × 64, Perpetual-Service Composite Base Material Foil × 256."]
+			icon: "hk3gtl:electric_pump_cev"
+			id: "4B5B7398D82CE19F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C08"
+			tasks: [{
+				consume_items: false
+				id: "4B5F57A12E46D8A5"
+				item: "hk3gtl:electric_pump_cev"
+				type: "item"
+			}]
+			title: "CEV Electric Pump"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B529CC1F658CB71"
+				"4B5686CEF885ED13"
+			]
+			description: ["Main components: CIV Conveyor Module × 2, Civilization-Continuity Processor Mainframe × 2, CEV Electric Motor × 2.", "Supporting materials: Swappable Service Interposer × 4, Sustained-Handover Checkpoint Core × 2, Sustained-Service Composite Base Material Plate × 32, Sustained-Service Composite Base Material Foil × 256."]
+			icon: "hk3gtl:conveyor_module_cev"
+			id: "4B5278D164DEB2C9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B504C54871503F9"
+				item: "hk3gtl:conveyor_module_cev"
+				type: "item"
+			}]
+			title: "CEV Conveyor Module"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B52F08DCBE97DD2"
+				"4B5AA2239404F68C"
+			]
+			description: ["Key components: CIV Robot Arm × 2, Civilization Continuity Processor Mainframe × 2, CEV Electric Motor × 2.", "Supporting materials: Perpetual-Handoff Checkpoint Core × 4, Replaceable Service Interposer × 8, Perpetual-Service Composite Base Material Frame Assembly × 8, Perpetual-Service Composite Base Material Rod × 32."]
+			icon: "hk3gtl:robot_arm_cev"
+			id: "4B5D5D2C42CBA0AA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5D01502500296C"
+				item: "hk3gtl:robot_arm_cev"
+				type: "item"
+			}]
+			title: "CEV Robot Arm"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B537E66D4F8E7F4"
+				"4B5EBFF8A38C06F2"
+			]
+			description: ["Main components: CIV Sensor × 2, Civilization-Continuity Processor Mainframe × 2.", "Supporting materials: Drainable Maintenance-Loop Jacket × 4, Perpetual-Service Composite Base Material Plate × 32, Perpetual-Service Composite Base Material Ring × 32, Perpetual-Service Composite Base Material Foil × 256.", "Used for: CEV Field Generator Integrated Assembly."]
+			icon: "hk3gtl:sensor_cev"
+			id: "4B51AD9D2688F3DD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B55E69AAB9E94F6"
+				item: "hk3gtl:sensor_cev"
+				type: "item"
+			}]
+			title: "CEV Sensor"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B537E66D4F8E7F4"
+				"4B502D8896D1E3DC"
+			]
+			description: ["Main components: CIV Emitter × 2, Civilization Continuity Processor Mainframe × 2.", "Supporting materials: Perpetual-Handover Checkpoint Core × 4, Drainable Maintenance-Loop Jacket × 4, Perpetual-Service Composite Base Rod × 32, Perpetual-Service Composite Base Fine Wire × 256.", "Used for: CEV Field Generator Integrated Assembly."]
+			icon: "hk3gtl:emitter_cev"
+			id: "4B571F1CEF57B60B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B542FF1A20909FF"
+				item: "hk3gtl:emitter_cev"
+				type: "item"
+			}]
+			title: "CEV Emitter"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B51AD9D2688F3DD"
+				"4B571F1CEF57B60B"
+				"4B56BA011C237249"
+			]
+			description: ["Key components: CIV Field Generator × 2, Civilization Continuity Processor Mainframe × 2, CEV Emitter × 4, CEV Sensor × 2.", "Supporting materials: Drainable Maintenance-Loop Jacket × 8, Continuous-Service Composite Matrix Frame Assembly × 16, Continuous-Service Composite Matrix Fine Wire × 1024, Continuous-Service Composite Matrix Foil × 512."]
+			icon: "hk3gtl:field_generator_cev"
+			id: "4B5F6FE9D2F04DCA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · CIV Power · CEV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B58D095E455F9FA"
+				item: "hk3gtl:field_generator_cev"
+				type: "item"
+			}]
+			title: "CEV Field Generator"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B56648313820E90"
+			]
+			description: ["Combine Civilization Four-System Unified Base Material, a diffusion-bonding thin layer, and edge-sealing material into a swappable service interface sheet to prepare interfaces for controlled disassembly and makeup repair."]
+			icon: "hk3gtl:replaceable_service_interface_tile"
+			id: "4B50B186C0A5AE9C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Provide separate interface layers for the fixed side and maintenance side"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5413ED560C2C7C"
+				item: "hk3gtl:replaceable_service_interface_tile"
+				type: "item"
+			}]
+			title: "Replaceable Service Interface Sheet"
+			x: 30.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B55EF1E9B3DACDA"]
+			description: ["Formulate the bonding medium with fresh carrier fluid and solid additives, then send it to functional-layer layup, load-bearing lamination, and repair re-curing."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5F4C2DA483A40E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Formulate the dissociable bonding medium for the service side"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B55D3239682F8CD"
+				tags: ["hk3gtl_quest_cev_n02"]
+				title: "Complete one batch: Dissociable Service Bonding Medium"
+				type: "custom"
+			}]
+			title: "Dissociable Service Bonding Medium"
+			x: 34.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B50B186C0A5AE9C"
+				"4B5F4C2DA483A40E"
+			]
+			description: ["Start laying up with brand-new CIV standard blanks and interface sheets, feeding separate materials for the permanently fixed side and the openable service side to obtain a maintainable functional layer."]
+			icon: "hk3gtl:perennial_service_composite_stage_1"
+			id: "4B5D753E6B0EA2B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Lay up the permanent fixed side and maintenance side separately"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B50DE7F0D72C9FF"
+				item: "hk3gtl:perennial_service_composite_stage_1"
+				type: "item"
+			}]
+			title: "Repairable Functional Layer"
+			x: 38.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5D753E6B0EA2B6"]
+			description: ["Bond the serviceable functional layer to another batch of CIV standard billets using Z-axis bundles and crack-stop interlayers. Load-bearing and repair layers each consume primary material separately."]
+			icon: "hk3gtl:perennial_service_composite_stage_2"
+			id: "4B504BF8313B8490"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bond the maintenance functional layer to the primary load-bearing layer"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B510952B3A08F0E"
+				item: "hk3gtl:perennial_service_composite_stage_2"
+				type: "item"
+			}]
+			title: "Service-Layer Composite Billet"
+			x: 42.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B504BF8313B8490"]
+			description: ["Artificially age and stress-condition the repair-layer composite blank. Drain hot coolant and spent conditioning fluid to obtain the service part for the next teardown inspection."]
+			icon: "hk3gtl:perennial_service_composite_stage_3"
+			id: "4B5DA55AF8039DA0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Condition the composite billet under operating service loads"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B54F6A3D6F2949A"
+				item: "hk3gtl:perennial_service_composite_stage_3"
+				type: "item"
+			}]
+			title: "Artificially Aged Service Part"
+			x: 46.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5DA55AF8039DA0"]
+			description: ["Dissociate 32 artificially aged service parts into 28 repairable disassembled units and non-recoverable tailings. Send the repairable fraction for makeup processing and seal the tailings separately."]
+			icon: "hk3gtl:perennial_service_composite_stage_4"
+			id: "4B5E9B0A6F4BFEDF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disassemble the aged part and separate the damaged layer"
+			tasks: [{
+				consume_items: false
+				count: 28L
+				id: "4B50735E50941723"
+				item: "hk3gtl:perennial_service_composite_stage_4"
+				type: "item"
+			}]
+			title: "Service Part Dissociation & Inspection"
+			x: 50.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5E9B0A6F4BFEDF"]
+			description: ["Combine 28 repairable disassembled units with 4 CIV standard blanks, replacing the interface sheets, bonding layers, and edge seals. Re-curing yields 32 replenished, repaired, and re-verified units."]
+			icon: "hk3gtl:perennial_service_composite_stage_5"
+			id: "4B547478A13BB8B9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish teardown losses using fresh base stock"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52F21F66EC39D8"
+				item: "hk3gtl:perennial_service_composite_stage_5"
+				type: "item"
+			}]
+			title: "Replenished Repair-Verified State"
+			x: 54.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B547478A13BB8B9"]
+			description: ["Reseal the ports and protective layers of the refurbished material, then cool and cut it to size. The resulting Standard Billet is machined into this tier's structural parts."]
+			icon: "hk3gtl:perennial_service_composite_billet"
+			id: "4B5BEBA39F5F2638"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Proceed to final encapsulation after repair and verification are complete"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52DDBE33CA6413"
+				item: "hk3gtl:perennial_service_composite_billet"
+				type: "item"
+			}]
+			title: "Continuous-Service Composite Base Material Standard Billet"
+			x: 54.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5BEBA39F5F2638"]
+			description: ["Bond the permanent side to the plate core and let the dissociable side carry the replaceable wear face to make the Perpetual-Service Composite Base Material plate."]
+			icon: "hk3gtl:perennial_service_composite_plate"
+			id: "4B5C675D38FDE274"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fix the plate core while keeping a replaceable wear face"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B517C631F7EF1D4"
+				item: "hk3gtl:perennial_service_composite_plate"
+				type: "item"
+			}]
+			title: "Replaceable-Face Continuous Plate"
+			x: 50.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5BEBA39F5F2638"
+				"4B5169DF2F36CDFE"
+			]
+			description: ["Keep the continuous rod core, fit replaceable interface plates onto the ends, and encapsulate it to make the continuous-service rod."]
+			icon: "hk3gtl:perennial_service_composite_rod"
+			id: "4B54F6817D14D815"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retain the rod core and fit replaceable interfaces on the ends"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5317B23E517E2A"
+				item: "hk3gtl:perennial_service_composite_rod"
+				type: "item"
+			}]
+			title: "Replaceable-End Continuous Rod"
+			x: 46.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54F6817D14D815"
+				"4B510892DE6F743E"
+			]
+			description: ["Retain the structural beam body and install serviceable joints and crack-arresting edges at all four corners to craft the perpetual frame."]
+			icon: "hk3gtl:perennial_service_composite_frame"
+			id: "4B542D8FCF4F68D5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Place service access points at the four corner joints"
+			tasks: [{
+				consume_items: false
+				id: "4B5B895AC9D9021C"
+				item: "hk3gtl:perennial_service_composite_frame"
+				type: "item"
+			}]
+			title: "Serviceable-Joint Continuous Frame"
+			x: 42.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54F6817D14D815"
+				"4B54D6847FD5957F"
+			]
+			description: ["Place the dissociable interface on the ring's end face while keeping the continuous load-bearing body intact to produce Sustained-Service Rings."]
+			icon: "hk3gtl:perennial_service_composite_ring"
+			id: "4B5000890F24860A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retain the continuous ring body and replace the worn end face alone"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B551A6E7EA5495E"
+				item: "hk3gtl:perennial_service_composite_ring"
+				type: "item"
+			}]
+			title: "Removable-Face Continuous Ring"
+			x: 38.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C675D38FDE274"
+				"4B5DCD37A1A4F6E4"
+			]
+			description: ["Prepare the releasable side with a thin PTFE interface and bond the permanent side separately to produce perpetual-service foil."]
+			icon: "hk3gtl:perennial_service_composite_foil"
+			id: "4B5D96B2EA3C959C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bond the protective sheath and permanent side separately"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B519AFDF46DF4C7"
+				item: "hk3gtl:perennial_service_composite_foil"
+				type: "item"
+			}]
+			title: "Detachable-Sheath Continuous Foil"
+			x: 34.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54F6817D14D815"
+				"4B52C7B2C8A73F92"
+			]
+			description: ["Craft the continuous core and replaceable termination separately, isolating the maintenance zone at the joint with a thin interface to form Continuous-Service Composite Fine Wire."]
+			icon: "hk3gtl:perennial_service_composite_fine_wire"
+			id: "4B50E11E02DBF988"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Make the terminations individually removable and replaceable"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B59F3C824918EB3"
+				item: "hk3gtl:perennial_service_composite_fine_wire"
+				type: "item"
+			}]
+			title: "Replaceable-Termination Continuous Fine Wire"
+			x: 30.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C675D38FDE274"
+				"4B542D8FCF4F68D5"
+				"4B5000890F24860A"
+				"4B5C0187E115F91B"
+			]
+			description: ["Build around a CIV Machine Block core, add continuous-service plates, frames, rings, and independent interfaces, then encapsulate to craft your first CEV Machine Blocks. Initial production runs at CIV tier."]
+			icon: "hk3gtl:voltage_machine_casing_cev"
+			id: "4B53D2C97ECE3811"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble the serviceable materials into the final-tier casing"
+			tasks: [{
+				consume_items: false
+				id: "4B51B7ABD89728F1"
+				item: "hk3gtl:voltage_machine_casing_cev"
+				type: "item"
+			}]
+			title: "CEV Machine Casing"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B53D2C97ECE3811"]
+			description: ["Disassemble the Casing layer by layer and recover half of the intact perpetual-service plates, frames, and rings. Damaged parts become sorted scrap; dedicated functional components and packaging materials are consumed during teardown."]
+			icon: "hk3gtl:voltage_machine_casing_civ"
+			id: "4B594BFC1472C1F8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover the intact CIV casing"
+			tasks: [{
+				consume_items: false
+				id: "4B5AD2275D4A8314"
+				item: "hk3gtl:voltage_machine_casing_civ"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_cev_n16"]
+				type: "item"
+			}]
+			title: "Disassemble the CEV Machine Casing"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B55EF1E9B3DACDA"]
+			description: ["Elute perpetual-service material scrap with Soulsteel process solvent and centrifuge. Recovered fractions rebuild the serviceable functional layer; collect spent solvent separately and solidify the remaining quarter of tailings."]
+			icon: "hk3gtl:perennial_service_composite_recovered_fraction"
+			id: "4B59361147764D33"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "75% recovered, 25% solidified"
+			tasks: [{
+				consume_items: false
+				id: "4B57D3BDBC23A2B8"
+				item: "hk3gtl:perennial_service_composite_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_cev_n17"]
+				type: "item"
+			}]
+			title: "Continuous-Service Composite Base Material Scrap Separation"
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B50B186C0A5AE9C"
+				"4B5F4C2DA483A40E"
+			]
+			description: ["Recovered components can only replace part of the bulk material; top up the remainder with fresh material and supply full amounts of all functional additives. Next step: press into repair-layer composite billets, then age, inspect, and perform makeup repair."]
+			icon: "hk3gtl:perennial_service_composite_stage_1"
+			id: "4B524AB0A1CADE88"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The serviceable functional layer can be remade from recovered components"
+			tasks: [{
+				consume_items: false
+				id: "4B50D3111C27FB45"
+				item: "hk3gtl:perennial_service_composite_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_cev_n18"]
+				type: "item"
+			}]
+			title: "Rebuild the repairable functional layer"
+			x: 8.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B55EF1E9B3DACDA"]
+			description: ["Solidify the separated tailings into ash for normal ash uses. Route the recoverable fraction separately to remake serviceable functional layers."]
+			icon: "gtceu:ash_dust"
+			id: "4B5C758B92F11F79"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Only processes unrebuildable perpetual-service material tailings"
+			tasks: [{
+				consume_items: false
+				id: "4B5EB7051C6C5C71"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_cev_n19"]
+				type: "item"
+			}]
+			title: "Continuous-Service Composite Base Material Tailings Containment"
+			x: 12.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B59451C718B1F9B"
+				"4B5681A8C14DB9E0"
+				"4B56BA011C237249"
+			]
+			description: ["Combine the sacrificial seal layer, state sampler, and replacement interface into a standalone pod; craft it in existing machines first, then install it into later facilities."]
+			icon: "hk3gtl:replaceable_service_bay"
+			id: "4B50F2613657A6F7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "House the wear-prone sealing layer and sampling port in an independent bay"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B53B2E049A7C3DA"
+				item: "hk3gtl:replaceable_service_bay"
+				type: "item"
+			}]
+			title: "Swappable Service Interface Bay"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B522E39065BAE09"
+				"4B50F2613657A6F7"
+				"4B5AA2239404F68C"
+				"4B5C0187E115F91B"
+				"4B50C398C1A91D2B"
+			]
+			description: ["After finishing RN-SFF and RN-CKV, build the Herrscher of Sentience · Myriad · Civilization Consensus Matrix from its blueprint. Keep the original text and experimental records for future re-verification. This matrix is also required to craft the controller for the Herrscher of Earth · Falling Star · Gravitational Singularity Foundry Well."]
+			icon: "hk3gtl:w09_civilization_consensus_matrix"
+			id: "4B500FF210FA8348"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crafting machine: Herrscher of Flamescion · Calamity Flame · Stellar Smelting Furnace"
+			tasks: [{
+				consume_items: false
+				id: "4B5A81BE46FBC4D7"
+				item: "hk3gtl:w09_civilization_consensus_matrix"
+				type: "item"
+			}]
+			title: "Herrscher of Sentience · Myriad · Civilization Consensus Matrix Master Controller"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B53A013546F4FF4"
+				"4B55CCA4D601F13B"
+			]
+			description: ["After finishing RN-GSF and RN-DIO, assemble the Herrscher of Dominance · Thousand Laws · Distributed Industrial Dominion Array master controller inside the Gravitational Singularity Foundry Well. Build the array to blueprint and delegate crafting of the Herrscher of Binding · Precept · Omnidomain Energy Containment Wall master controller to it."]
+			icon: "hk3gtl:w11_distributed_industrial_command"
+			id: "4B529183EBE8C67D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crafting machine: Herrscher of Earth · Falling Star · Gravitational Singularity Foundry Well"
+			tasks: [{
+				consume_items: false
+				id: "4B55603324641A5C"
+				item: "hk3gtl:w11_distributed_industrial_command"
+				type: "item"
+			}]
+			title: "Herrscher of Dominance · Thousand Laws · Distributed Industrial Dominion Array Master Controller"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5F75BA5DA29F9C"
+				"4B59A48A5F3C2FD2"
+			]
+			description: ["Baseline computation can finish before building the mother-machine. Once you have RN-ECB and RN-ASR, assemble the Herrscher of Corruption · Corroded Realm · Self-Computing Research Mother-Machine per the blueprint, then use it to craft the Herrscher of Finality · Final Order · World Bubble Cycle Engine controller."]
+			icon: "hk3gtl:w13_self_computing_research_mother"
+			id: "4B51E9867D106612"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crafted in: Herrscher of Binding · Discipline · Domain-Wide Energy Constraint Wall"
+			tasks: [{
+				consume_items: false
+				id: "4B54D836228E6CBD"
+				item: "hk3gtl:w13_self_computing_research_mother"
+				type: "item"
+			}]
+			title: "Herrscher of Corruption · Eroded Realm · Self-Computing Research Matrix Master Controller"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5024CC6F0E23DA"
+				"4B51E9867D106612"
+			]
+			description: ["Complete RN-ASR and RN-WCE, then build the Herrscher of Finality · Final Order · World Bubble Cycle Engine from the blueprint. When running advanced simulations, keep the full lifecycle record of the same batch of World Bubbles from startup to termination. The engine also handles the final assembly task, crafting the main controller for ■■■ · Soaring Sky · Tree-Sea Pilgrimage Throne."]
+			icon: "hk3gtl:w14_world_bubble_recurrence_engine"
+			id: "4B5255658774BFB7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crafting machine: Herrscher of Corruption · Erosion · Self-Computing Research Matrix"
+			tasks: [{
+				consume_items: false
+				id: "4B5C89C42EFD86E0"
+				item: "hk3gtl:w14_world_bubble_recurrence_engine"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wonder_k14"]
+				type: "item"
+			}]
+			title: "Herrscher of Finality · Final Sequence · Bubble World Cycle Engine Master Controller"
+			x: 30.0d
+			y: 56.0d
+		}
+		{
+			dependencies: [
+				"4B57B4694173EAAF"
+				"4B5255658774BFB7"
+			]
+			description: ["Research required: RN-WCE, RN-TAA. Build the structure from the Sanctum blueprint and check final-review eligibility on the master controller."]
+			icon: "hk3gtl:w15_tree_sea_audience_throne"
+			id: "4B5918482D84D530"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Crafting machine: Herrscher of Finality · Final Order · World Bubble Cycle Engine"
+			tasks: [{
+				consume_items: false
+				id: "4B5ED33AA3218409"
+				item: "hk3gtl:w15_tree_sea_audience_throne"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_wonder_k15"]
+				type: "item"
+			}]
+			title: "■■■ · Soaring Sky · Pilgrimage Throne of Tree and Sea Master Controller"
+			x: 34.0d
+			y: 56.0d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B591448503FE870"
+			]
+			description: ["Submission: Replica Herrscher of Corruption Core × 1 (returned), Paper × 2. The reference sample is reusable.", "Power the unit to run a finite-step benchmark computation, double-check the output, and confirm clean termination. No mother-machine acceleration is required for this topic. Research unlocks building Herrscher of Corruption · Eroded Realm · Self-Computing Research Mother-Machine; completed topics do not grant duplicate rewards.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:research_point_computer"
+			id: "4B5F75BA5DA29F9C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ASR · Civilization Engineering Acceptance Center · Programmed Circuit #21 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:research_point_computer"
+				id: "4B5201043FD06781"
+				tags: ["hk3gtl_quest_rn_asr"]
+				title: "Complete the Eroded Realm Self-Computing Research Matrix"
+				type: "custom"
+			}]
+			title: "Eroded Realm Self-Computing Research Matrix"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B5F75BA5DA29F9C"
+				"4B522E39065BAE09"
+				"4B53A013546F4FF4"
+				"4B5024CC6F0E23DA"
+			]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Submit operating logs and engineering dossiers for all four facilities separately. Cross-check outcomes by source—each log counts once. Verification reports feed into qualification; final review is judged separately.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B50C907A3CC0D16"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CAV · Civilization Engineering Acceptance Center · Programmed Circuit 3 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:world_maintenance_specimen"
+				id: "4B5BA12CA508B968"
+				tags: ["hk3gtl_quest_rn_cav"]
+				title: "Complete Cross-Validation of Civilization Achievements"
+				type: "custom"
+			}]
+			title: "Cross-Validation of Civilization Achievements"
+			x: 12.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B517FCB2C3DA737"]
+			description: ["Inspection input: World-Model Carrier × 1 (returned), Paper × 2. The baseline sample is reusable.", "Compare the Honkai, quantum, and imaginary regimes separately, keeping the differences and original experimental sources. Duplicate records count only once. Completing the research yields cross-domain process diagnostics and validation data.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B5744A886919F5B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-DVC · Legacy Tech Reverse-Engineering Lab · Programmed Circuit #3 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:cognitive_composite"
+				id: "4B5E5E6AE70BF9C9"
+				tags: ["hk3gtl_quest_rn_dvc"]
+				title: "Complete Cross-Domain Operating Condition Verification"
+				type: "custom"
+			}]
+			title: "Cross-Domain Operating Condition Verification"
+			x: 4.0d
+			y: 42.0d
+		}
+		{
+			dependencies: [
+				"4B50C907A3CC0D16"
+				"4B5BCAEEE0929B4A"
+				"4B5DBCCB3FAC3E98"
+				"4B5049156571FB42"
+				"4B50C826B7C24906"
+				"4B513376AFB211D3"
+				"4B5DA22287EEF846"
+				"4B58AF9401EC1386"
+				"4B59E02E7D6A402B"
+			]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Verify the operational results and fleet records of 14 distinct Wonders. Building the same Wonder multiple times counts as only one type, and possessing the controller cannot substitute for operational results.", "The pre-check only supplies the TAA research record. After researching it, you can build ■■■ · Lingxiao · Tree-Sea Pilgrimage Throne and consolidate qualification; final review requirements follow the main controller's check.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B57B4694173EAAF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-TAA · Civilization Engineering Acceptance Center · Programmed Circuit #4 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:civilization_singularity"
+				id: "4B565F886D7A81DB"
+				tags: ["hk3gtl_quest_rn_taa"]
+				title: "Complete the Soaring Sky Pilgrimage Throne of Tree and Sea"
+				type: "custom"
+			}]
+			title: "Soaring Sky Pilgrimage Throne of Tree and Sea"
+			x: 16.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B55EF1E9B3DACDA"]
+			description: ["Inspection input: World-Model Carrier × 1 (returned), Paper × 2. The baseline sample is reusable.", "The same batch of simulated bubble universe must complete material input, power draw, stabilization, and termination; the full batch counts once. Pausing, sealing, or splicing separate batches does not count. Research unlocks advanced simulation in the Herrscher of Finality · Final Order · Bubble Universe Cycle Engine while earlier machines remain usable.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:stable_simulated_world_bubble"
+			id: "4B5024CC6F0E23DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WCE · Civilization Engineering Acceptance Center · Programmed Circuit 8 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:stable_simulated_world_bubble"
+				id: "4B537D8AFE1F512E"
+				tags: ["hk3gtl_quest_rn_wce"]
+				title: "Complete the Final Sequence Bubble World Cycle Engine"
+				type: "custom"
+			}]
+			title: "Final Sequence Bubble World Cycle Engine"
+			x: 8.0d
+			y: 42.0d
+		}
+	]
+	subtitle: ["Tier30-CEV"]
+	title: "Continuity Voltage CEV"
+}

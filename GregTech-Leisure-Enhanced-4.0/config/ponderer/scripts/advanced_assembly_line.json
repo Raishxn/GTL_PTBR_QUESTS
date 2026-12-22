@@ -1,0 +1,292 @@
+{
+  "id": "ponderer:advanced_assembly_line",
+  "items": [
+    "gtceu:advanced_assembly_line"
+  ],
+  "title": {
+    "zh_cn": "新场景 - advanced_assembly_line",
+    "en_us": "Nova Cena - advanced_assembly_line",
+    "pt_br": "Nova Cena - advanced_assembly_line"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "场景 1",
+        "en_us": "Cena 1",
+        "pt_br": "Cena 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:jinjiezhuangpeixian",
+          "scale": 1.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "进阶装配线为装配线的高阶版本 有更多的拓展功能",
+            "en_us": "A Linha de Montagem Avançada é uma versão superior da Linha de Montagem com mais expansões",
+            "pt_br": "A Linha de Montagem Avançada é uma versão superior da Linha de Montagem com mais expansões"
+          },
+          "point": [
+            0.0,
+            2.5,
+            0.5
+          ],
+          "color": "red",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtmadvancedhatch:lv_2a_net_energy_input_hatch",
+          "blockProperties": {
+            "facing": "up"
+          },
+          "blockPos": [
+            1,
+            3,
+            0
+          ],
+          "blockPos2": [
+            1,
+            3,
+            1
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "能源仓位置",
+            "en_us": "Posição da Escotilha de Energia",
+            "pt_br": "Posição da Escotilha de Energia"
+          },
+          "point": [
+            1.5,
+            3.0,
+            0.5
+          ],
+          "color": "red",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "下方为巨型ULV输入总线",
+            "en_us": "Abaixo fica o Barramento de Entrada ULV Enorme",
+            "pt_br": "Abaixo fica o Barramento de Entrada ULV Enorme"
+          },
+          "point": [
+            1.5,
+            0.5,
+            0.0
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:wireless_data_receiver_hatch",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            2,
+            1
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "无线光学数据靶仓位置 用闪存绑定源仓",
+            "en_us": "Posição da Escotilha-Alvo de Dados Ópticos Sem Fio; vincule à escotilha-fonte com um Drive Flash",
+            "pt_br": "Posição da Escotilha-Alvo de Dados Ópticos Sem Fio; vincule à escotilha-fonte com um Drive Flash"
+          },
+          "point": [
+            0.0,
+            2.5,
+            1.5
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": 180.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 30,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "输出总成位置 可以用ME输出总成",
+            "en_us": "Posição da Escotilha de Saída; você pode usar uma Escotilha de Saída ME",
+            "pt_br": "Posição da Escotilha de Saída; você pode usar uma Escotilha de Saída ME"
+          },
+          "point": [
+            1.5,
+            0.5,
+            9.0
+          ],
+          "color": "red",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": 180.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "gtladditions:me_super_pattern_buffer",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            0
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "进阶装配线的优势 支持样板总成",
+            "en_us": "Vantagem da Linha de Montagem Avançada: suporta Barramento de Padrões",
+            "pt_br": "Vantagem da Linha de Montagem Avançada: suporta Barramento de Padrões"
+          },
+          "point": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "color": "green",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "gtceu:iv_parallel_hatch",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            0,
+            0,
+            1
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "进阶装配线优势 支持并行控制仓",
+            "en_us": "Vantagem da Linha de Montagem Avançada: suporta Escotilha de Controle de Paralelismo",
+            "pt_br": "Vantagem da Linha de Montagem Avançada: suporta Escotilha de Controle de Paralelismo"
+          },
+          "point": [
+            0.0,
+            0.5,
+            1.5
+          ],
+          "color": "green",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "最大可以拓展到64格 获得百分比配方减免",
+            "en_us": "Pode ser expandida até 64 blocos para obter redução percentual no custo/tempo das receitas",
+            "pt_br": "Pode ser expandida até 64 blocos para obter redução percentual no custo/tempo das receitas"
+          },
+          "point": [
+            0.0,
+            2.5,
+            8.5
+          ],
+          "color": "white",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        }
+      ]
+    }
+  ]
+}

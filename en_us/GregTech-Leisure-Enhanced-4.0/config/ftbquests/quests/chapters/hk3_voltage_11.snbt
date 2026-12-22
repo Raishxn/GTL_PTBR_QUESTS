@@ -1,0 +1,1331 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_11"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_irv"
+	id: "4B595DD41265D085"
+	order_index: 26
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B526B218167CA96"]
+			description: ["After finishing the corresponding research, combine the Divine Key frame and Replica Core of Reason in the assembly center to craft a replica Void Archive. The Cryogenic Differential-Pressure Isolation Manifold is kept as tooling."]
+			icon: "hk3gtl:imitation_void_archives"
+			id: "4B5B4E2E70BE302B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install the imitation Core of Reason into the Divine Key frame"
+			tasks: [{
+				consume_items: false
+				id: "4B57FBE594BC2BD0"
+				item: "hk3gtl:imitation_void_archives"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_imitation_void_archives"]
+				type: "item"
+			}]
+			title: "Replica Void Archives"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5A928D87B43C2A"]
+			description: ["Assemble the Divine Key frame with the replica containment core to create the replica Oath of Judah, preserving its research link and component provenance."]
+			icon: "hk3gtl:imitation_oath_of_judah"
+			id: "4B585FD4ED211C2C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete final packaging for the Imitation Constraint Core"
+			tasks: [{
+				consume_items: false
+				id: "4B58D5DE860C1DE1"
+				item: "hk3gtl:imitation_oath_of_judah"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_imitation_oath_of_judah"]
+				type: "item"
+			}]
+			title: "Replica Oath of Judah"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5A928D87B43C2A"]
+			description: ["Use the Replica Binding Core as tooling to separately record response and cooling behavior with binding engaged and disengaged for the Discipline research check. The tested substrate is returned intact."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B572144C9B98E32"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Imitation Divine Key Assembly Center · Programmed Circuit 5 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_data_substrate"
+				id: "4B5BB4A0E8494CD1"
+				tags: ["hk3gtl_quest_existing_binding_worktest"]
+				title: "Complete one batch: Constraint Open/Close Cycle"
+				type: "custom"
+			}]
+			title: "Constraint Open/Close Conditions"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5C8D8E0D9C8913"]
+			description: ["Insert the anchoring assembly and calibration module and feed in stabilization medium. Both items are returned; route spent medium to a separate output. Collection and maintenance research require this anchoring log."]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5F5CC41DB9BC86"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Imaginary Space Anchoring Array · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_anchor_component"
+				id: "4B547CE288F104FA"
+				tags: ["hk3gtl_quest_existing_imaginary_anchor"]
+				title: "Complete one batch: Imaginary Anchoring Regime"
+				type: "custom"
+			}]
+			title: "Imaginary Anchoring Conditions"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B527B4505AD67DB"]
+			description: ["Prepare an empty containment vessel, anchoring parts, and constraint medium to capture one real bubble universe. Keep the capture log after sealing for termination-recycling research."]
+			icon: "hk3gtl:sealed_real_world_bubble"
+			id: "4B5E2B16BECEA3F2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Whole World Bubble Capture Array · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:sealed_real_world_bubble"
+				id: "4B509E3A5AB5D77F"
+				tags: ["hk3gtl_quest_existing_world_bubble_capture"]
+				title: "Complete 1 batch: Full Real World Bubble Capture"
+				type: "custom"
+			}]
+			title: "Full Capture of Real Bubble World"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5AE7672501970C"]
+			description: ["Send a sealed real Bubble Universe and termination assembly into the recycler to finish termination recovery and save the target's recovery record. Collect vessel remnants, Soulium shards, and hot coolant before continuing to simulated-construction research."]
+			icon: "hk3gtl:bubble_container_remnant"
+			id: "4B53196505DB3E55"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete a real settlement on a captured target"
+			tasks: [{
+				consume_items: false
+				id: "4B51311EE0549922"
+				item: "hk3gtl:bubble_container_remnant"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_world_bubble_termination"]
+				type: "item"
+			}]
+			title: "Real Bubble World Termination & Recycling"
+			x: 20.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5CB701BE9957C3"]
+			description: ["Feed Matter Seeds, Soulsteel Plates, Data Substrates, and a Replica Constraint Core into the Constructor to start a new simulation batch. Record the actual construction source to obtain an Unstable Simulated Bubble Universe, then continue stabilization research and processing."]
+			icon: "hk3gtl:unstable_simulated_world_bubble"
+			id: "4B5ADBB041563AE4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Create a new simulation batch from a material seed"
+			tasks: [{
+				consume_items: false
+				id: "4B521320D5567951"
+				item: "hk3gtl:unstable_simulated_world_bubble"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_simulated_world_construction"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Construction"
+			x: 24.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B50C16AC50F4768"]
+			description: ["Feed the constructed simulated World Bubble and anchoring components into the stabilization unit, consuming sustainment medium and coolant. Keep the batch identity to receive a Stabilized Simulated World Bubble and actual stabilization receipt."]
+			icon: "hk3gtl:stable_simulated_world_bubble"
+			id: "4B54B882F404DD20"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete stabilization for the same construction batch"
+			tasks: [{
+				consume_items: false
+				id: "4B57B256077AA6C1"
+				item: "hk3gtl:stable_simulated_world_bubble"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_simulated_world_stabilization"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Stabilization"
+			x: 24.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5318E2082C834E"]
+			description: ["Send the same batch of constructed and stabilized simulated World Bubbles into the recycler. Complete termination settlement and collect container remnants and matter seeds; the matching-batch receipt completes the full simulated chain record needed for the second review."]
+			icon: "hk3gtl:bubble_container_remnant"
+			id: "4B5BD7EC611C294E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect construction, stabilization, and recycling for the same batch"
+			tasks: [{
+				consume_items: false
+				id: "4B59F9B786633760"
+				item: "hk3gtl:bubble_container_remnant"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_simulated_world_termination"]
+				type: "item"
+			}]
+			title: "Simulated Bubble World Termination & Recycling"
+			x: 20.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B55DE40DABD7BDD"]
+			description: ["Send two spatial probes, a data substrate, and packaging into the routing unit with stable transport medium. The beacon and world-lattice cassette remain as tooling, yielding a calibration module for later spatial engineering."]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B58ABAB7F336F17"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fabricate a spatial calibration module for the transit equipment"
+			tasks: [{
+				consume_items: false
+				id: "4B52BD418C6B63BC"
+				item: "hk3gtl:spatial_calibration_module"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_route_relay_module"]
+				type: "item"
+			}]
+			title: "Transit Relay Module Operating Conditions"
+			x: 16.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5C5F6C9A6EBA8C"]
+			description: ["Process the standard sample in the Reverse Lab and cross-check real logs from three distinct batches: liquid collection, simulated construction, and imaginary observation. Save the provenance and analysis of all three domains for interface integration and later re-verification."]
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B5BBAC5EA88F163"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cross-check collection, simulated construction, and Imaginary observation separately"
+			tasks: [{
+				consume_items: false
+				id: "4B5266346FE208F4"
+				item: "hk3gtl:analyzed_honkai_sample"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_three_domain_analysis"]
+				type: "item"
+			}]
+			title: "Three-Domain Source Comparison"
+			x: 12.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B56262CD0FE0662"]
+			description: ["Top up the composition of the sorted feedstock first, then fuse, anneal, and relieve stress. Keep the complete ICV Machine Casing intact when crafting casings.", "Real and simulated Bubble Universes each have their own termination recycler. Keep their origin records separate when running three-domain comparisons."]
+			icon: "hk3gtl:voltage_machine_casing_icv"
+			id: "4B509B843BB675ED"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alloy Reconstruction and Three-Domain Comparison"
+			tasks: [{
+				consume_items: false
+				id: "4B53A79AF97C1899"
+				item: "hk3gtl:voltage_machine_casing_icv"
+				type: "item"
+			}]
+			title: "From ICV to IRV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B55FA9B6755D3AE"
+				"4B51AB271C65658D"
+				"4B5858E0D29AF645"
+			]
+			description: ["Process the directional energy-guiding interposer with reconstruction-alloy plates, foils, and wires to make a mapping chip. The chip provides verifiable connection points for downstream machines."]
+			icon: "hk3gtl:reconstruction_mapping_tile"
+			id: "4B5A107779BBFE70"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Store connection mappings for reconstruction interfaces"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5700D5400727DB"
+				item: "hk3gtl:reconstruction_mapping_tile"
+				type: "item"
+			}]
+			title: "Reconstruction Mapping Chip"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B504A00AE9D3080"
+				"4B5A107779BBFE70"
+				"4B5C12D4075281D2"
+			]
+			description: ["Link the mapping chip to the prior scheduling core and package local CPU and RAM. The Reversible Topology Scheduler manages connection tables and execution order for reconstruction jobs."]
+			icon: "hk3gtl:reversible_topology_scheduler"
+			id: "4B5E0DA0C9780DBB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Store the structural mapping table and operation sequence separately"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B56E51F72E0BE34"
+				item: "hk3gtl:reversible_topology_scheduler"
+				type: "item"
+			}]
+			title: "Reversible Topology Scheduler"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5D8F353CB429BB"
+				"4B5E0DA0C9780DBB"
+				"4B53A74264E8AA6F"
+			]
+			description: ["Add reconstruction alloy rods, rings, and a scheduler onto the isolated servo block to assemble the remanufacturing joint. It incorporates alignment and preload features for repeated disassembly."]
+			icon: "hk3gtl:indexed_remanufacture_joint"
+			id: "4B51D732F51F5539"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Enable indexed positioning for reconstruction joints"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5276C165E37FF6"
+				item: "hk3gtl:indexed_remanufacture_joint"
+				type: "item"
+			}]
+			title: "Indexable Remanufacturing Joint"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5516FD206DEE91"
+				"4B5C12D4075281D2"
+				"4B51AB271C65658D"
+			]
+			description: ["Extend independent channels and drain ports onto the original counterflow cold plate. The heat-exchange block lets reconstruction tasks process distinct media separately before returning them to their loops."]
+			icon: "hk3gtl:segregated_media_exchange_block"
+			id: "4B5ACE2380A763DC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Perform separate heat exchange across different process media"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5B17C37B1753CE"
+				item: "hk3gtl:segregated_media_exchange_block"
+				type: "item"
+			}]
+			title: "Multi-Media Heat Exchange Block"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B53A7CC1286325B"
+				"4B5E0DA0C9780DBB"
+				"4B5ACE2380A763DC"
+				"4B53A74264E8AA6F"
+			]
+			description: ["Use two previous-tier supercomputers as compute units and install the mapping chip, scheduler, and split-medium heat-exchange block so the mainframe manages reconstruction-interface connection states."]
+			icon: "hk3gtl:imaginary_anchoring_processor_mainframe"
+			id: "4B5ED1C5745F2E12"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Attach structural mapping to the anchoring mainframe"
+			tasks: [{
+				consume_items: false
+				id: "4B59FD5D25C7F569"
+				item: "hk3gtl:imaginary_anchoring_processor_mainframe"
+				type: "item"
+			}]
+			title: "Imaginary Anchoring Processor Mainframe"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5E0DA0C9780DBB"
+				"4B5ACE2380A763DC"
+				"4B53A74264E8AA6F"
+			]
+			description: ["Join two previous-tier processor assemblies into a supercomputer, adding shared RAM and reconstruction-alloy load-bearing structures. Interface jobs are managed by the topological scheduler."]
+			icon: "hk3gtl:irv_computer"
+			id: "4B5D33359A605FEA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Integrate reconstruction computing with shared storage"
+			tasks: [{
+				consume_items: false
+				id: "4B5C7C3EA2AE0C16"
+				item: "hk3gtl:irv_computer"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Supercomputer"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B52BA4C892CF039"
+				"4B5E0DA0C9780DBB"
+				"4B5ACE2380A763DC"
+				"4B53A74264E8AA6F"
+			]
+			description: ["Combine the previous-tier Causal-Reconstructed Processor with this tier's mapping chip, cooling, and scheduling modules. The assembly continues to feed world-weaving computation and downstream actuators."]
+			icon: "hk3gtl:causal_reconstruction_assembly"
+			id: "4B585ADA0A40EFE7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep verifiable connection points on the compute assembly"
+			tasks: [{
+				consume_items: false
+				id: "4B53514E8CC97C17"
+				item: "hk3gtl:causal_reconstruction_assembly"
+				type: "item"
+			}]
+			title: "Causal Reconstruction Processor Assembly"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5E0DA0C9780DBB"
+				"4B5ACE2380A763DC"
+				"4B53A74264E8AA6F"
+			]
+			description: ["Attach the complete previous-tier assembly to the new mapping and scheduling structure, fitting shared memory and segregated cooling. The processor feeds subsequent Worldweave equipment."]
+			icon: "hk3gtl:world_weaving_processor"
+			id: "4B5D9240452A2528"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete the computing devices for World-Weaving"
+			tasks: [{
+				consume_items: false
+				id: "4B51082AE7D8490B"
+				item: "hk3gtl:world_weaving_processor"
+				type: "item"
+			}]
+			title: "World-Weave Processor"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ADBC654FD075A"
+				"4B51D732F51F5539"
+				"4B5D33359A605FEA"
+			]
+			description: ["Main parts: ICV Electric Motor × 2, Imaginary Reconstruction Supercomputer × 2.", "Supporting materials: Segregated-Medium Heat-Exchange Block × 4, Imaginary Reconstruction Master-Alloy Composite Fine Wire × 512, Imaginary Reconstruction Master-Alloy Rod × 32, Imaginary Reconstruction Master-Alloy Ring × 32.", "Used for: Integrated assembly of the IRV Electric Piston and IRV Electric Pump."]
+			icon: "hk3gtl:electric_motor_irv"
+			id: "4B56F24FD29A2397"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B5BFB5E776A6672"
+				item: "hk3gtl:electric_motor_irv"
+				type: "item"
+			}]
+			title: "IRV Electric Motor"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5BA315DA657B47"
+				"4B56F24FD29A2397"
+			]
+			description: ["Main parts: Imaginary Reconstruction Supercomputer × 2, IRV Electric Motor × 1.", "Supporting materials: Multi-Medium Heat-Exchange Block × 4, Imaginary-Reconstructed Master Alloy Rod × 32, Imaginary-Reconstructed Master Alloy Plate × 32, Imaginary-Reconstructed Master Alloy Ring × 32.", "Used for: IRV Robot Arm integrated assembly, IWV Electric Piston integrated assembly."]
+			icon: "hk3gtl:electric_piston_irv"
+			id: "4B561F9B4DFFF5FE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Powered · IRV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5239BE6FA68B7C"
+				item: "hk3gtl:electric_piston_irv"
+				type: "item"
+			}]
+			title: "IRV Electric Piston"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5D193DE5C2E2BD"
+				"4B56F24FD29A2397"
+			]
+			description: ["Main components: ICV Electric Pump × 2, Imaginary Reconstruction Supercomputer × 2, IRV Electric Motor × 1.", "Supporting materials: Reversible Topology Scheduler × 2, Imaginary-Reconstruction Master Alloy Plate × 32, Imaginary-Reconstruction Master Alloy Ring × 64, Imaginary-Reconstruction Master Alloy Foil × 256.", "Used for: IWV Electric Pump Integrated Assembly, Segmented Rectifier Switch Stack manufacturing."]
+			icon: "hk3gtl:electric_pump_irv"
+			id: "4B5C0479AE802EA5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B55586217D759ED"
+				item: "hk3gtl:electric_pump_irv"
+				type: "item"
+			}]
+			title: "IRV Electric Pump"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B50E9A4DA5B625B"
+				"4B56F24FD29A2397"
+			]
+			description: ["Key components: ICV Conveyor Module × 2, Imaginary Reconstruction Supercomputer × 2, IRV Electric Motor × 2.", "Supporting materials: Reconstruction Mapping Chip × 4, Reversible Topological Scheduler × 2, Imaginary-Reconstructed Master Alloy Plate × 32, Imaginary-Reconstructed Master Alloy Foil × 256.", "Used for: IWV Conveyor Module integrated assembly."]
+			icon: "hk3gtl:conveyor_module_irv"
+			id: "4B562188ED56D095"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B58F1C749EBC8FD"
+				item: "hk3gtl:conveyor_module_irv"
+				type: "item"
+			}]
+			title: "IRV Conveyor Module"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B53BF5C8FB823E3"
+				"4B561F9B4DFFF5FE"
+			]
+			description: ["Main components: ICV Robot Arm × 2, Imaginary-Reconstructed Supercomputer × 2, IRV Electric Motor × 2.", "Supporting materials: Reversible Topological Scheduler × 4, Reconstruction Mapping Chip × 8, Imaginary Reconstruction Master Alloy Frame Assembly × 8, Imaginary Reconstruction Master Alloy Rod × 32.", "Used for: IWV Robot Arm Integrated Assembly, Imaginary Energy Rectification Hub Controller final assembly."]
+			icon: "hk3gtl:robot_arm_irv"
+			id: "4B5EEF4595E0877B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B5A6BE6E5A6CFF0"
+				item: "hk3gtl:robot_arm_irv"
+				type: "item"
+			}]
+			title: "IRV Robot Arm"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5ABFDF19A0A33D"
+				"4B5D33359A605FEA"
+			]
+			description: ["Main components: ICV Sensor × 2, Imaginary Reconstruction Supercomputer × 2.", "Supporting materials: Segregated-Medium Heat-Exchange Block × 4, Imaginary Reconstruction Master-Alloy Plate × 32, Imaginary Reconstruction Master-Alloy Ring × 32, Imaginary Reconstruction Master-Alloy Foil × 256.", "Usage: Integrated IRV Field Generator assembly, Integrated IWV Sensor assembly."]
+			icon: "hk3gtl:sensor_irv"
+			id: "4B5B4ED784F8069B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B5089C7195196BD"
+				item: "hk3gtl:sensor_irv"
+				type: "item"
+			}]
+			title: "IRV Sensor"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5DFDB2A827F525"
+				"4B5D33359A605FEA"
+			]
+			description: ["Main components: ICV Emitter × 2, Imaginary Reconstruction Supercomputer × 2.", "Supporting materials: Reversible Topology Scheduler × 4, Split-Medium Heat-Exchange Block × 4, Imaginary-Reconstruction Master Alloy Rod × 32, Imaginary-Reconstruction Master Alloy Composite Fine Wire × 256.", "Used for: IRV Field Generator Integrated Assembly, IWV Emitter Integrated Assembly."]
+			icon: "hk3gtl:emitter_irv"
+			id: "4B5F8F94848446F8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B557B23475EDE03"
+				item: "hk3gtl:emitter_irv"
+				type: "item"
+			}]
+			title: "IRV Emitter"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5F472E0F24ECF5"
+				"4B5B4ED784F8069B"
+				"4B5F8F94848446F8"
+			]
+			description: ["Main components: ICV Field Generator × 2, Imaginary-Reconstructed Supercomputer × 2, IRV Emitter × 4, IRV Sensor × 2.", "Supporting materials: Segregated-Media Heat Exchanger Block × 8, Imaginary-Reconstructed Master Alloy Frame Assembly × 16, Imaginary-Reconstructed Master Alloy Fine Wire × 1024, Imaginary-Reconstructed Master Alloy Foil × 512.", "Used for: IWV Field Generator integrated assembly, Segmented Rectifier Switch Stack fabrication."]
+			icon: "hk3gtl:field_generator_irv"
+			id: "4B536F4EABD4A6C1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · ICV Power · IRV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B5C6173DF492A49"
+				item: "hk3gtl:field_generator_irv"
+				type: "item"
+			}]
+			title: "IRV Field Generator"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5FCE050AB21FEF"
+				"4B59F40187D45DFA"
+			]
+			description: ["Prepare make-up feedstock from previous-tier conducting plates and fresh metal powders. The first reconstruction alloy batch gets its composition from this standalone batching line; the recycling branch connects later."]
+			icon: "hk3gtl:reconstruction_composition_charge"
+			id: "4B5323CDF34FBF11"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First prepare fresh replenishment composition stock"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F35EB1EFF77DB"
+				item: "hk3gtl:reconstruction_composition_charge"
+				type: "item"
+			}]
+			title: "Reconstruction Replenishment Stock"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5FCE050AB21FEF"]
+			description: ["Blend process solvent, stabilized Honkai Energy, and spatial fluid into a homogenizing flux, then add wetting and dispersing additives. Used for filling, makeup dosing, and shaping."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B592C39965F122F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare fresh flux for the homogenization step"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B58F7A7E23CCD36"
+				tags: ["hk3gtl_quest_irv_n02"]
+				title: "Complete 1 batch: Reconstructed Composition Homogenizing Flux"
+				type: "custom"
+			}]
+			title: "Reconstruction Homogenizing Flux"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5323CDF34FBF11"
+				"4B592C39965F122F"
+			]
+			description: ["Batch-mix conduction-band substrate, makeup feedstock, and Soulium to produce sorted reconstruction feedstock. Finish one full production run with fresh material before processing old scrap."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_stage_1"
+			id: "4B5972DB662ACA13"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use a fresh ICV core body to load the precursor stock"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B58C68EBC6B27BF"
+				item: "hk3gtl:imaginary_reconstructed_alloy_stage_1"
+				type: "item"
+			}]
+			title: "Sorted Reconstruction Precursor"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5972DB662ACA13"]
+			description: ["Add explicitly consumed makeup stock and grain-boundary modulator particles to the upstream feed so the flux wets the interface. The resulting alloy blank then enters fusion annealing."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_stage_2"
+			id: "4B5A9BE55B90DE53"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish all components needed for reconstruction"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B579462AB43DF85"
+				item: "hk3gtl:imaginary_reconstructed_alloy_stage_2"
+				type: "item"
+			}]
+			title: "Replenish stock and form into an alloy billet"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5A9BE55B90DE53"]
+			description: ["Rebuild the alloy interface with a thin diffusion-bonding layer, guiding crystal direction using existing oriented foil. Anneal after fusion to obtain a reconstructed billet ready for stress relief."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_stage_3"
+			id: "4B54AEA642F57FB3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First fuse the joints, then schedule annealing"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52B798685FE740"
+				item: "hk3gtl:imaginary_reconstructed_alloy_stage_3"
+				type: "item"
+			}]
+			title: "Reconstruction Fusion-Annealed Billet"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B54AEA642F57FB3"]
+			description: ["Stress-condition the annealed blank, apply a protective surface layer, and cool to dimension. Standard blanks come from this step; hot coolant and spent conditioning fluid discharge separately."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_billet"
+			id: "4B564701EFE5A89C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Relieve internal stress, then seal the surface"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B57908768FAE8A7"
+				item: "hk3gtl:imaginary_reconstructed_alloy_billet"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Standard Billet"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B564701EFE5A89C"]
+			description: ["Composite the standard billet with the previous-tier conducting plate, adding required surface components, then diffusion-bond and stress-relieve to yield the reconstruction alloy plate."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_plate"
+			id: "4B5C28B4D0219CF4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish the plate surface composition before bonding"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5F265BF52C43F4"
+				item: "hk3gtl:imaginary_reconstructed_alloy_plate"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Plate"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B556778AEBFB12D"
+				"4B564701EFE5A89C"
+			]
+			description: ["Top up alloy composition along the previous-tier rod core and add a thin bonding outer layer. The formed composite rods keep supplying frame, ring, and fine-wire lines."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_rod"
+			id: "4B5C227BCE87D1A0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish the rod core and leave a pressure-relief layer"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AA1CB3F8931C6"
+				item: "hk3gtl:imaginary_reconstructed_alloy_rod"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Rod"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54BDB7E73E5568"
+				"4B5C227BCE87D1A0"
+			]
+			description: ["Retain the previous tier's frame as a continuous skeleton and fuse the corner joints with this tier's rods and makeup stock. Once assembled, it bears load for IRV casings and electronics."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_frame"
+			id: "4B53A74264E8AA6F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Replenish the reconstruction frame joints separately"
+			tasks: [{
+				consume_items: false
+				id: "4B53FC167692C249"
+				item: "hk3gtl:imaginary_reconstructed_alloy_frame"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Frame Assembly"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5DE43995DE47BB"
+				"4B5C227BCE87D1A0"
+			]
+			description: ["Form a continuous ring using reconstruction rods and previous-tier rings, bonding the seam with added material. After stress relief, the ring is used in this tier's connections and packaging."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_ring"
+			id: "4B5C12D4075281D2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Locally replenish the ring opening, then anneal"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B54A150783323DF"
+				item: "hk3gtl:imaginary_reconstructed_alloy_ring"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Ring"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5CDD530DF0530D"
+				"4B5C28B4D0219CF4"
+			]
+			description: ["Refine the makeup components first, then diffusion-bond the reconstructed alloy plate to the prior-tier foil. The gradient bonding layer joins working surfaces of differing composition."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_foil"
+			id: "4B51AB271C65658D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Build the composition gradient into a thin layer"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5442F896907604"
+				item: "hk3gtl:imaginary_reconstructed_alloy_foil"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Foil"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5E95308F894527"
+				"4B5C227BCE87D1A0"
+			]
+			description: ["Keep the continuous core of the previous-tier composite fine wire, supplementing alloy elements and forming a thin cladding. The finished wire supplies this tier's electronic interfaces."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_fine_wire"
+			id: "4B5858E0D29AF645"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Rebuild alloy microlayers around the continuous wire core"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5277312ADD9DDF"
+				item: "hk3gtl:imaginary_reconstructed_alloy_fine_wire"
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Composite Fine Wire"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B56262CD0FE0662"
+				"4B5C28B4D0219CF4"
+				"4B53A74264E8AA6F"
+				"4B5C12D4075281D2"
+			]
+			description: ["Install this tier's plates, frames, rings, and interface fittings onto an intact ICV Machine Block. Initial casings follow the make-up, fusion-annealing, and stress-relief route."]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B5047CFCF54095D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete the IRV casing with fresh reconstruction alloy"
+			tasks: [{
+				consume_items: false
+				id: "4B5ABFEE2674F674"
+				item: "hk3gtl:voltage_machine_casing_irv"
+				type: "item"
+			}]
+			title: "IRV Machine Casing"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5047CFCF54095D"]
+			description: ["Disassemble the IRV Machine Block layer by layer, retaining the ICV core and recovering part of the plates, frames, and rings. Damaged body material goes to sorted scrap; thin layers and joining consumables are expended."]
+			icon: "hk3gtl:voltage_machine_casing_icv"
+			id: "4B58D78CB6592823"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Strip off the casing layers that can be reused"
+			tasks: [{
+				consume_items: false
+				id: "4B594D3A7CEA18A1"
+				item: "hk3gtl:voltage_machine_casing_icv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_n14"]
+				type: "item"
+			}]
+			title: "IRV Casing Layered Disassembly"
+			x: 30.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5FCE050AB21FEF"]
+			description: ["Elute the sorted scrap with solvent, then centrifuge to extract the rebuildable fraction. Three-quarters of the body continues to replenishment, and the remaining tailings go to solidification."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_recovered_fraction"
+			id: "4B526962D238FB21"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate spent alloy into main stock and tailings"
+			tasks: [{
+				consume_items: false
+				id: "4B5FF0FBDFAFF7D3"
+				item: "hk3gtl:imaginary_reconstructed_alloy_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_n15"]
+				type: "item"
+			}]
+			title: "Imaginary Reconstruction Master Alloy Recovered Components"
+			x: 34.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5323CDF34FBF11"
+				"4B592C39965F122F"
+			]
+			description: ["Replace half of the fresh bulk material with recovered components, add the full dose of functional additives, and form reconstruction feedstock. Then proceed normally with topping up, fusion, annealing, and stress relief."]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_stage_1"
+			id: "4B56C31918DE41CA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The recovered main body also needs its composition replenished"
+			tasks: [{
+				consume_items: false
+				id: "4B5ABE97015B2BB7"
+				item: "hk3gtl:imaginary_reconstructed_alloy_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_n16"]
+				type: "item"
+			}]
+			title: "IRV Recycled Material Remanufacturing"
+			x: 38.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5FCE050AB21FEF"]
+			description: ["Solidify the separated degraded fraction with concrete. It exits the alloy reconstruction loop and can be handled as ordinary ash."]
+			icon: "gtceu:ash_dust"
+			id: "4B58CE8B88BF118B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal reconstruction tailings into inert residue"
+			tasks: [{
+				consume_items: false
+				id: "4B5852D24C63ABE5"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_n17"]
+				type: "item"
+			}]
+			title: "IRV Tailings Solidification"
+			x: 42.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B5FF4F0C65CED8B"
+				"4B5D193DE5C2E2BD"
+				"4B5F472E0F24ECF5"
+			]
+			description: ["Assemble the previous-tier primary material with an independent reference module into a resonator for comparing drift between observation and anchor fields. Observation arrays and anchor facilities use full resonators."]
+			icon: "hk3gtl:imaginary_reference_resonator"
+			id: "4B5243C159E2EDD1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate the observation reference from the active anchor field"
+			tasks: [{
+				consume_items: false
+				id: "4B58A74CBCE61C12"
+				item: "hk3gtl:imaginary_reference_resonator"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_f01"]
+				type: "item"
+			}]
+			title: "Imaginary Reference Resonator"
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5DECCFE43C883B"
+				"4B5FF4F0C65CED8B"
+				"4B5D193DE5C2E2BD"
+				"4B53BF5C8FB823E3"
+				"4B5F472E0F24ECF5"
+				"4B56262CD0FE0662"
+			]
+			description: ["Assemble the observation and independent calibration units into the array controller. Then perform the first imaginary-contact observation to capture the logs needed for subsequent institute engineering."]
+			icon: "hk3gtl:i34_imaginary_tree_observation_array"
+			id: "4B54FCE963897479"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve a calibration baseline for the first Imaginary observation"
+			tasks: [{
+				consume_items: false
+				id: "4B514F579FE4A825"
+				item: "hk3gtl:i34_imaginary_tree_observation_array"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_k34"]
+				type: "item"
+			}]
+			title: "Imaginary Tree Observation Array"
+			x: 4.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5A07D34090C572"]
+			description: ["Assemble the Imaginary Space Anchoring Array controller and hook up independent reference and anchor-field interfaces. Once built, perform connection operations using the unlocked anchoring regimes."]
+			icon: "hk3gtl:i35_imaginary_space_anchoring_array"
+			id: "4B5C8D8E0D9C8913"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect positioning, coupling, and overload isolation"
+			tasks: [{
+				consume_items: false
+				id: "4B50C78D2F8D9230"
+				item: "hk3gtl:i35_imaginary_space_anchoring_array"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_k35"]
+				type: "item"
+			}]
+			title: "Imaginary Space Anchoring Array"
+			x: 8.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5C5F6C9A6EBA8C"]
+			description: ["Complete the Imaginary Research Institute project in the previous institute, then craft the World Sustainment Research Institute controller. The initial build uses existing materials and observation records."]
+			icon: "hk3gtl:s04_world_maintenance_institute"
+			id: "4B593B79B2C2A8E1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Upgrade the research institute after completing the previous-tier research"
+			tasks: [{
+				consume_items: false
+				id: "4B529B37E7573336"
+				item: "hk3gtl:s04_world_maintenance_institute"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_irv_s04"]
+				type: "item"
+			}]
+			title: "World Sustainment Institute"
+			x: 12.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5B96C20B5486BC"]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Keep the input identical while separately measuring energy-flow transmission and suppression, recording consumption and remaining output. Completing the research unlocks the Replica Core of Binding and energy-flow isolation.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_binding_core"
+			id: "4B5FE4E54508ABEF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-BCA · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 8 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_binding_core"
+				id: "4B592C34BDB52288"
+				tags: ["hk3gtl_quest_rn_bca"]
+				title: "Complete the Imitation Constraint Core"
+				type: "custom"
+			}]
+			title: "Imitation Constraint Core"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5A928D87B43C2A"
+				"4B54804DF6CCFEB5"
+			]
+			description: ["Submit for inspection: Defective Containment Shell × 1 (returned), Paper × 2. The reference sample is reusable.", "Use the empty shell to check sealing and field stability without capturing a World Bubble first. Completing the research unlocks crafting the shell and interface in the Soulsteel Precision Machining Center, then sealing and calibrating them in the Replica Divine Key Assembly Center to produce the Empty World Bubble Containment Vessel.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:empty_bubble_containment_vessel"
+			id: "4B53AFBD8F5499DB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-BCC · Replica Divine Key Assembly Center · Programmed Circuit 9 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:empty_bubble_containment_vessel"
+				id: "4B5661ABCCE3B38A"
+				tags: ["hk3gtl_quest_rn_bcc"]
+				title: "Complete the Bubble World Constraint Vessel"
+				type: "custom"
+			}]
+			title: "Bubble World Constraint Vessel"
+			x: 34.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B593B79B2C2A8E1"]
+			description: ["Submission: Soulsteel Anchoring Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Use existing spatial tooling to verify connection stability, cross-checking observation logs and sample batches from the Imaginary Tree Observation Array. After researching, you can craft anchoring components for the Imaginary Space Anchoring Array and run connection tests.", "Research cost: 4040 Research Points, or ICV Circuit × 8 and Neutronium Plate × 104 (adjusted by material pressure in advanced institutes).", "Formal research: 2,880 ticks, 2,111,062,325,329,920 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5A07D34090C572"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-IAA · Replica Divine Key Assembly Center · Programmed Circuit #3 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_anchor_component"
+				id: "4B5AFF1C41B5C06E"
+				tags: ["hk3gtl_quest_rn_iaa"]
+				title: "Complete Imaginary Space Anchoring"
+				type: "custom"
+			}]
+			title: "Imaginary Space Anchoring"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B54FCE963897479"]
+			description: ["After the first successful imaginary observation, submit the original machine, operating specs, and observation logs. No repeat observation or prior World-Sustaining project is required. Unlocks the Tier 4 World-Sustaining Research Institute.", "Research cost: 3030 research points, or ICV Circuit × 6, Naquadah Alloy Plate × 104 (the advanced institute adjusts based on material pressure).", "Formal research: 2,160 ticks, 2,111,062,325,329,920 EU/t (combined across valid Energy Hatches)."]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B5C5F6C9A6EBA8C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ILE · Imaginary Tree Observation Array · Programmed Circuit #1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:spatial_calibration_module"
+				id: "4B5B766B6EBD6E9C"
+				tags: ["hk3gtl_quest_rn_ile"]
+				title: "Complete the Imaginary Research Institute Project"
+				type: "custom"
+			}]
+			title: "Imaginary Research Institute Project"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5AC8840C9BC9EB"
+				"4B5BD7EC611C294E"
+			]
+			description: ["Inspection input: World-Model Carrier × 1 (returned), Paper × 2. The baseline sample is reusable.", "Compare existing operating regimes and termination logs: first check state changes within the same batch, then compare different targets. After researching, the Imaginary Tree Observation Array can perform its first imaginary observation, whose records are used to upgrade the institute.", "Research cost: 3030 research points, or ICV Circuit × 6, Naquadah Alloy Plate × 104 (the advanced institute adjusts based on material pressure).", "Formal research: 2,160 ticks, 2,111,062,325,329,920 EU/t (combined across valid Energy Hatches)."]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B5DECCFE43C883B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-IOP · Legacy Tech Reverse-Engineering Lab · Programmed Circuit 2 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:spatial_calibration_module"
+				id: "4B5374973DA0E79F"
+				tags: ["hk3gtl_quest_rn_iop"]
+				title: "Complete Initial Observation of the Imaginary Link"
+				type: "custom"
+			}]
+			title: "Initial Observation of the Imaginary Link"
+			x: 30.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B5FE4E54508ABEF"
+				"4B5128436BF42BF8"
+			]
+			description: ["Submission: Replica Herrscher of Binding Core × 1 (returned), Paper × 2. The reference sample is reusable.", "With fixed input, enable and then release the restraint to measure loop response and power draw. After researching, you can use the 11th Divine Key's binding process; suppressed energy is not converted into electricity.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:imitation_oath_of_judah"
+			id: "4B5A928D87B43C2A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-JOK · Replica Divine Key Assembly Center · Programmed Circuit #12 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_oath_of_judah"
+				id: "4B5254FFD16D98DD"
+				tags: ["hk3gtl_quest_rn_jok"]
+				title: "Complete the Replica Oath of Judah"
+				type: "custom"
+			}]
+			title: "Replica Oath of Judah"
+			x: 46.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B526B218167CA96"
+				"4B5CA50A7DDB3C98"
+			]
+			description: ["Submit for inspection: Real Mining Legacy Data × 1 (returned), Paper × 2. Reference samples are reusable.", "Cross-check data and process logs from different sources. The cooperative route requires data authorization; the independent route only needs independent records. Complete either to improve archive decoding.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:reverse_engineering_specimen"
+			id: "4B5CDBDB34190D72"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-LTB · Legacy Tech Reverse-Engineering Lab · Programmed Circuit 13 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:reverse_engineering_specimen"
+				id: "4B58ED9722B733A5"
+				tags: ["hk3gtl_quest_rn_ltb"]
+				title: "Complete Cross-Analysis of Otherworldly Data"
+				type: "custom"
+			}]
+			title: "Cross-Analysis of Otherworldly Data"
+			x: 30.0d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Compare against known component structures. The test does not duplicate items. Completing the research lets the Replica Reason Core construct unlocked lower-tier items from the manufacturing list.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_reason_core"
+			id: "4B5DA6E64F338B10"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-RCA · Honkai Sample Spectral Analysis Array · Programmed Circuit 4 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_reason_core"
+				id: "4B5601807F5A49AC"
+				tags: ["hk3gtl_quest_rn_rca"]
+				title: "Complete the Imitation Core of Reason"
+				type: "custom"
+			}]
+			title: "Imitation Core of Reason"
+			x: 42.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B533F2846778D65"
+				"4B53196505DB3E55"
+				"4B5CA50A7DDB3C98"
+			]
+			description: ["Inspection input: World-Model Carrier × 1 (returned), Paper × 2. The baseline sample is reusable.", "Complete one real bubble-universe termination recycle before sample prep and model validation. Finishing only the WTR task still lacks a termination record.", "The trial does not produce a mineable Bubble Universe. After researching, you can build directly with the Simulated Bubble Universe Constructor without needing Reincarnation Engine outputs for the first batch.", "Research cost: 2580 Research Points, or IMV Circuit × 6 and Naquadah Alloy Plate × 96 (advanced research institutes scale by material pressure).", "Formal research: 1,980 ticks, 527,765,581,332,480 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:unstable_simulated_world_bubble"
+			id: "4B5C62FF4A7DBDB8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SWC · Legacy Tech Reverse-Engineering Lab · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:unstable_simulated_world_bubble"
+				id: "4B57FCAA2626D158"
+				tags: ["hk3gtl_quest_rn_swc"]
+				title: "Complete Simulated Bubble World Construction"
+				type: "custom"
+			}]
+			title: "Simulated Bubble World Construction"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B54B882F404DD20"]
+			description: ["Submission: World Bubble Termination Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Supply material and power to verify termination controls. The original batch stays stable without premature resource recovery. Research unlocks the Simulated Bubble Universe Termination Recycler; simulated and real recycles are tracked separately.", "Research cost: 2580 Research Points, or IMV Circuit × 6 and Naquadah Alloy Plate × 96 (advanced research institutes scale by material pressure).", "Formal research: 1,980 ticks, 527,765,581,332,480 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:world_model_carrier"
+			id: "4B59EB10C899A33B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SWR · Legacy Tech Reverse-Engineering Lab · Programmed Circuit #14 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:world_model_carrier"
+				id: "4B5EF97ABA517A6D"
+				tags: ["hk3gtl_quest_rn_swr"]
+				title: "Complete Simulated Bubble World Termination & Recycling"
+				type: "custom"
+			}]
+			title: "Simulated Bubble World Termination & Recycling"
+			x: 50.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5ADBB041563AE4"]
+			description: ["Complete one build in the Simulated World Bubble Constructor and keep the initial batch, model error, and energy-flow log. You do not need to stabilize this bubble first. Completing the research lets a stabilization controller sustain operations, yielding the same resource types as real World Bubbles.", "Research cost: 2580 Research Points, or IMV Circuit × 6 and Naquadah Alloy Plate × 96 (advanced research institutes scale by material pressure).", "Formal research: 1,980 ticks, 527,765,581,332,480 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:stable_simulated_world_bubble"
+			id: "4B5E2A17490F6E44"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SWS · Simulated World Bubble Constructor · Programmed Circuit #1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:stable_simulated_world_bubble"
+				id: "4B5BCC6CDC2F6696"
+				tags: ["hk3gtl_quest_rn_sws"]
+				title: "Complete Simulated Bubble World Stabilization"
+				type: "custom"
+			}]
+			title: "Simulated Bubble World Stabilization"
+			x: 54.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5CB334EBC7110A"]
+			description: ["Submit for inspection: Worn Worker Drone × 1 (returned), Paper × 2. Reference samples are reusable.", "Locate the fault and check whether the unit can be repaired. The original item is returned after inspection with its durability unchanged. Formal repair happens in the Nanorobot Assembly Array, and each device is returned only once.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:industrial_work_drone"
+			id: "4B5FCE050AB21FEF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-UPR · Nanobot Assembly Array · Programmed Circuit #5 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:industrial_work_drone"
+				id: "4B51E5BB2F4FE219"
+				tags: ["hk3gtl_quest_rn_upr"]
+				title: "Complete Unmanned Unit Refurbishment"
+				type: "custom"
+			}]
+			title: "Unmanned Unit Refurbishment"
+			x: 54.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B5DA6E64F338B10"
+				"4B5128436BF42BF8"
+			]
+			description: ["Submit for inspection: Replica Herrscher of Reason Core × 1 (returned), Paper × 2. The reference sample is reusable.", "Check structure and control loops against the existing manufacturing list. The experiment only logs results. Completing the research grants clearance for the 1st Divine Key and Previous Era archives; other topics must still be completed individually.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:imitation_void_archives"
+			id: "4B526B218167CA96"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-VAK · Replica Divine Key Assembly Center · Programmed Circuit 14 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_void_archives"
+				id: "4B581EB4A5CE26BC"
+				tags: ["hk3gtl_quest_rn_vak"]
+				title: "Complete the Replica Void Archives"
+				type: "custom"
+			}]
+			title: "Replica Void Archives"
+			x: 42.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5E2A17490F6E44"]
+			description: ["Submit for inspection: Space Observation Probe × 1 (returned), Paper × 2. Reference samples are reusable.", "Cross-check successful missions and flight paths across distinct targets. Identical coordinates or duplicate reports count as a single target. After researching, organize multi-target missions with the relay station, while single mining runs remain on the dispatch console.", "Research cost: 2580 Research Points, or IMV Circuit × 6 and Naquadah Alloy Plate × 96 (advanced research institutes scale by material pressure).", "Formal research: 1,980 ticks, 527,765,581,332,480 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:spatial_probe"
+			id: "4B5AC8840C9BC9EB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-VRC · Legacy Reverse-Engineering Lab · Programmed Circuit #16 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:spatial_probe"
+				id: "4B5C7A15BC4B034F"
+				tags: ["hk3gtl_quest_rn_vrc"]
+				title: "Complete Unmanned Cross-World Route Relay"
+				type: "custom"
+			}]
+			title: "Unmanned Cross-World Route Relay"
+			x: 38.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B53AFBD8F5499DB"
+				"4B59A732020238B2"
+			]
+			description: ["Inspect: Empty World Bubble Containment Vessel × 1 (returned), Paper × 2. The reference sample is reusable.", "Supply power and inputs to verify container capacity, boundaries, and lock data. Target state and mining count stay unchanged. Research unlocks sealing real Bubble Universes in the Capture Array; empty containers and sealed outputs are tracked separately.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:sealed_real_world_bubble"
+			id: "4B5BC0B208AF6B1C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WBC · Replica Divine Key Assembly Center · Programmed Circuit 15 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:sealed_real_world_bubble"
+				id: "4B5093BC8C71942A"
+				tags: ["hk3gtl_quest_rn_wbc"]
+				title: "Complete Full Capture of Real Bubble World"
+				type: "custom"
+			}]
+			title: "Full Capture of Real Bubble World"
+			x: 34.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5E2B16BECEA3F2"]
+			description: ["Submission: Spatial Calibration Module × 1 (returned), Paper × 2. The reference sample is reusable.", "Cross-check the capture log and calculate the termination boundary. The target stays sealed with no resource output during testing. Formal termination runs in the Real Bubble Universe Termination Recycler; once resources and residues are processed, the original bubble universe cannot be restored.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:world_matter_seed"
+			id: "4B5278C607A98950"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WTR · Imitation Divine Key Assembly Center · Programmed Circuit 16 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:world_matter_seed"
+				id: "4B55923277BE872A"
+				tags: ["hk3gtl_quest_rn_wtr"]
+				title: "Complete Real Bubble World Termination & Recycling"
+				type: "custom"
+			}]
+			title: "Real Bubble World Termination & Recycling"
+			x: 50.0d
+			y: 30.0d
+		}
+	]
+	subtitle: ["Tier25-IRV"]
+	title: "Reconstruction Voltage IRV"
+}

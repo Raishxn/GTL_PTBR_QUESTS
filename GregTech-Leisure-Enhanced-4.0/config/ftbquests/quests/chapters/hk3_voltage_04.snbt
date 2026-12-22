@@ -1,0 +1,1739 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_04"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_hdv"
+	id: "4B5984DF92C5F6CF"
+	order_index: 19
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["Após o reator compacto gerar energia, guarde o refrigerante quente para a pesquisa de refluxo de troca térmica. A carcaça HDV padrão exige aço-alma prensado a quente, recozido, aliviado de tensões e calibrado dimensionalmente.", "Se faltarem Casings ao montar o Centro de Usinagem de Precisão de Soulium, você pode usar primeiro a receita HDV inicial do capítulo HRV."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B5BB686117E9636"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reator Pequeno e Aço da Alma Ultradenso"
+			tasks: [{
+				consume_items: false
+				id: "4B552BF555D4D496"
+				item: "hk3gtl:voltage_machine_casing_hrv"
+				type: "item"
+			}]
+			title: "De HRV para HDV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B583A42E98955E9"
+				"4B5AA557CF2AB776"
+			]
+			description: ["Selecione a orientação cristalina adequada na camada de quartzo e conecte os eletrodos de prata. A folha de orientação ressonante cuida da sintonia, o suporte sustenta a camada ativa e, em seguida, usina-se a janela acusto-óptica."]
+			icon: "hk3gtl:piezoelectric_resonator_blank"
+			id: "4B503EFA5225F3C4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Camada de trabalho de quartzo e eletrodo de partição"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5816E536DBBF91"
+				item: "hk3gtl:piezoelectric_resonator_blank"
+				type: "item"
+			}]
+			title: "Substrato Composto Ressonante Piezoelétrico"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B503EFA5225F3C4"]
+			description: ["Combine dois substratos ressonantes e apare as janelas acústico-ópticas e bordas dos eletrodos. Tanto a ponte de medição quanto o componente de recuperação de fase leem alterações dessa matriz."]
+			icon: "hk3gtl:acousto_optic_tuning_array"
+			id: "4B5052A9566B64E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Junte os dois substratos"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5C2DB0094A0441"
+				item: "hk3gtl:acousto_optic_tuning_array"
+				type: "item"
+			}]
+			title: "Matriz de Sintonia Ressonante Acústico-Óptica"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B5AC50CDB402ACF"
+				"4B549F63C308765B"
+				"4B55EC67D39B287C"
+			]
+			description: ["Fixe ambos os ramos de interconexão no mesmo substrato traseiro. Conexões de igual comprimento cuidam da comunicação entre chips, enquanto a matriz passante existente continua fazendo a ligação entre camadas."]
+			icon: "hk3gtl:symmetric_multichip_interconnect_bridge"
+			id: "4B58A7332BF4C5A6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dê a ambos os lados do chip o mesmo comprimento de caminho"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B540A449A098A82"
+				item: "hk3gtl:symmetric_multichip_interconnect_bridge"
+				type: "item"
+			}]
+			title: "Ponte de Interconexão Multichip Simétrica"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+				"4B5C0DA6D127F76C"
+				"4B561776CF8C5AAC"
+			]
+			description: ["Monte o sensor completo, a matriz de sintonia e o clock compensado na ponte de medição. Cada placa dupla carrega duas unidades de leitura completas, que podem ser instaladas separadamente após divididas."]
+			icon: "hk3gtl:differential_resonance_bridge"
+			id: "4B5A28EDC18413DB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "As leituras de trabalho são retidas junto com as leituras de referência"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B517C1FB9A59328"
+				item: "hk3gtl:differential_resonance_bridge"
+				type: "item"
+			}]
+			title: "Ponte de Medição Ressonante Diferencial"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B57416F9F323919"
+				"4B5AA557CF2AB776"
+				"4B5C0DA6D127F76C"
+				"4B598D3600DC6623"
+			]
+			description: ["Use vedações corrugadas e membranas orientadas para separar o lado de acionamento do fluido de processo. Fabrique primeiro o conjunto de válvulas; bombas, pistões e equipamentos pressurizados posteriores dependem dele para amortecer pulsações."]
+			icon: "hk3gtl:pulsation_buffer_valve_group"
+			id: "4B56D75318E2AB67"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve volume tampão para os circuitos de fluidos"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5A6A098FE0EDE8"
+				item: "hk3gtl:pulsation_buffer_valve_group"
+				type: "item"
+			}]
+			title: "Conjunto de Válvulas Amortecedoras de Pulsação"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B52CFD71DFDD8B7"
+			]
+			description: ["O mancal radial sustenta o eixo, enquanto o núcleo magnético axial e o anel de apoio absorvem a carga axial. Instale um conjunto independente de leitura diferencial em cada unidade para monitorar continuamente a folga do mancal."]
+			icon: "hk3gtl:axial_magnetic_thrust_assembly"
+			id: "4B50A24289FCFFB5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Além do apoio radial, também recebe a carga axial"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B58ECE323CCA69C"
+				item: "hk3gtl:axial_magnetic_thrust_assembly"
+				type: "item"
+			}]
+			title: "Conjunto Axial de Empuxo por Levitação Magnética"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+				"4B58A7332BF4C5A6"
+			]
+			description: ["Use o clock compensado como referência para comparar o desvio de fase lido pela matriz acusto-óptica. Conecte separadamente a entrada de referência e a saída recuperada para sincronizar múltiplos chips e eixos."]
+			icon: "hk3gtl:clock_phase_recovery_module"
+			id: "4B5DED5BB1729D01"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Realinhe as temporizações dispersas"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5CF9663D71D098"
+				item: "hk3gtl:clock_phase_recovery_module"
+				type: "item"
+			}]
+			title: "Componente de Recuperação de Fase de Clock"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B5DED5BB1729D01"
+				"4B51CBC2FE337110"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Rede de Aço-Alma × 2.", "Materiais auxiliares: CPU de Treliça Honkai × 8, Chip de RAM de Treliça Honkai × 256, Ponte de Interconexão Multichip Simétrica × 8, Conjunto de Recuperação de Fase de Clock × 4, Ponte Diferencial de Medição de Ressonância × 4.", "Uso: Motor Elétrico HRV, Pistão Elétrico HRV."]
+			icon: "hk3gtl:hrv_computer"
+			id: "4B56E812A97E1A2B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HCV · HDV:E08"
+			tasks: [{
+				consume_items: false
+				id: "4B517DBD20AB2313"
+				item: "hk3gtl:hrv_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Rede de Soul Steel HRV"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5DED5BB1729D01"
+				"4B59FADA795D826B"
+				"4B523DAF3EE00C05"
+				"4B51CBC2FE337110"
+			]
+			description: ["Componentes principais: Processador de Acoplamento Rítmico × 2, Gerador de Campo HCV × 4, Emissor HCV × 4, Sensor HCV × 4.", "Materiais auxiliares: CPU de Rede Honkai × 8, Chip RAM de Rede Honkai × 256, Ponte de Interconexão Multi-Chip Simétrica × 4, Conjunto de Recuperação de Fase de Relógio × 8, Matriz de Sintonia Ressonante Acusto-Óptica × 8.", "Uso: Montagem Final do Módulo Servo-Drive de Quatro Quadrantes, Supercomputador de Acoplamento Rítmico HDV."]
+			icon: "hk3gtl:rhythmic_coupling_assembly"
+			id: "4B577686A332F134"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HCV · HDV:E09"
+			tasks: [{
+				consume_items: false
+				id: "4B54F99C6D4D927F"
+				item: "hk3gtl:rhythmic_coupling_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Acoplamento Rítmico HRV"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B5DED5BB1729D01"
+				"4B51CBC2FE337110"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Rede de Aço-Alma × 2.", "Materiais complementares: CPU de Rede Honkai × 8, Wafer de RAM de Rede Honkai × 256, Ponte de Medição de Ressonância Diferencial × 8, Componente de Recuperação de Fase de Clock × 4, Matriz de Sintonia de Ressonância Acusto-Óptica × 16.", "Uso: Conjunto de Processador de Ressonância Honkai HDV."]
+			icon: "hk3gtl:honkai_resonance_processor"
+			id: "4B5E81E604C4DFC4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HCV · HDV:E10"
+			tasks: [{
+				consume_items: false
+				id: "4B5AF6C1A9A26170"
+				item: "hk3gtl:honkai_resonance_processor"
+				type: "item"
+			}]
+			title: "Processador de Ressonância de Energia Honkai HRV"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B50A24289FCFFB5"
+				"4B56E812A97E1A2B"
+				"4B5A7F42C3464580"
+			]
+			description: ["Componentes principais: Motor Elétrico HCV × 2, Supercomputador de Rede de Aço-Alma × 2.", "Materiais auxiliares: Conjunto Axial de Empuxo por Levitação Magnética × 8, Filme de Isolamento Dielétrico de Rede Honkai × 32, Ponte Diferencial de Medição de Ressonância × 2, Componente de Recuperação de Fase de Clock × 4.", "Uso: Pistão Elétrico HRV, Bomba Elétrica HRV."]
+			icon: "hk3gtl:electric_motor_hrv"
+			id: "4B529A3F20959D18"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E11"
+			tasks: [{
+				consume_items: false
+				id: "4B5A4C13EAB58F5D"
+				item: "hk3gtl:electric_motor_hrv"
+				type: "item"
+			}]
+			title: "Motor Elétrico HRV"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B529A3F20959D18"
+				"4B5455B5587935BF"
+			]
+			description: ["Componentes principais: Supercomputador de Treliça de Aço da Alma × 2, Motor Elétrico HRV × 1.", "Materiais auxiliares: Vedação Sanfonada Cerâmica Composta × 8, Conjunto Axial de Empuxo por Levitação Magnética × 4, Conjunto de Válvula Amortecedora de Pulsação × 4, Ponte de Medição Ressonante Diferencial × 2.", "Uso: Braço Robótico HRV, Pistão Elétrico HDV."]
+			icon: "hk3gtl:electric_piston_hrv"
+			id: "4B5C3D8FE272F427"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E12"
+			tasks: [{
+				consume_items: false
+				id: "4B5E87D11A92DB09"
+				item: "hk3gtl:electric_piston_hrv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico HRV"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B529A3F20959D18"
+				"4B5B91EB2C5FA7BE"
+			]
+			description: ["Componentes principais: Bomba Elétrica HCV × 2, Supercomputador de Rede Soulium × 2, Motor Elétrico HRV × 1.", "Materiais complementares: Coletor de Distribuição de Microcanais de Aço-Alma × 8, Placa Fria de Circuito com Microcanais × 8, Conjunto de Válvulas Amortecedoras de Pulsação × 8, Ponte de Medição por Ressonância Diferencial × 4.", "Uso: Montagem do Núcleo da Servoválvula Eletro-Hidráulica, Bomba Elétrica HDV."]
+			icon: "hk3gtl:electric_pump_hrv"
+			id: "4B54CE973A2C82F9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E13"
+			tasks: [{
+				consume_items: false
+				id: "4B51302FF013D64D"
+				item: "hk3gtl:electric_pump_hrv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica HRV"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B529A3F20959D18"
+				"4B5E62915BAC761F"
+			]
+			description: ["Componentes principais: Módulo Transportador HCV × 2, Supercomputador de Rede de Soulium × 2, Motor Elétrico HRV × 2.", "Materiais auxiliares: Rolamento Magnético Isolado em Cerâmica × 8, Vedação de Fole de Compósito Cerâmico × 4, Conjunto de Empuxo Axial por Levitação Magnética × 4, Conjunto de Recuperação de Fase de Clock × 4.", "Uso: Módulo Esteira HDV."]
+			icon: "hk3gtl:conveyor_module_hrv"
+			id: "4B5E82E7D09B0BC6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E14"
+			tasks: [{
+				consume_items: false
+				id: "4B5C1D779D6FD926"
+				item: "hk3gtl:conveyor_module_hrv"
+				type: "item"
+			}]
+			title: "Módulo de Esteira Transportadora HRV"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5C3D8FE272F427"
+				"4B57DD0F01E336D7"
+			]
+			description: ["Componentes principais: Braço Robótico HCV × 2, Supercomputador de Rede Soulium × 2, Motor Elétrico HRV × 2.", "Materiais auxiliares: Módulo de Relógio de Compensação de Contenção × 4, Ponte de Interconexão Multi-Chip Simétrica × 4, Conjunto de Recuperação de Fase de Relógio × 4, Ponte de Medição Ressonante Diferencial × 4.", "Uso: Braço Robótico HDV."]
+			icon: "hk3gtl:robot_arm_hrv"
+			id: "4B53882AB0A61FC3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E15"
+			tasks: [{
+				consume_items: false
+				id: "4B5145B7B165141C"
+				item: "hk3gtl:robot_arm_hrv"
+				type: "item"
+			}]
+			title: "Braço Robótico HRV"
+			x: 42.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B56E812A97E1A2B"]
+			description: ["Componentes principais: Sensor HCV × 2, Supercomputador de Rede de Soulium × 2.", "Materiais complementares: Placa Fria de Circuito com Microcanais × 8, Módulo de Clock com Compensação de Restrição × 4, Matriz de Sintonia Acusto-Óptica Ressonante × 8, Ponte de Medição por Ressonância Diferencial × 4.", "Uso: Gerador de Campo HRV, Encapsulamento do Barramento Óptico Diferencial Hermético."]
+			icon: "hk3gtl:sensor_hrv"
+			id: "4B59A30068C58620"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E16"
+			tasks: [{
+				consume_items: false
+				id: "4B5FA4B6F80DD2C6"
+				item: "hk3gtl:sensor_hrv"
+				type: "item"
+			}]
+			title: "Sensor HRV"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56E812A97E1A2B"
+				"4B5B4A431672AFA6"
+			]
+			description: ["Componentes principais: Emissor HCV × 2, Supercomputador de Rede Soulium × 2.", "Materiais auxiliares: Placa Fria de Circuito com Microcanais × 8, Módulo de Clock com Compensação de Restrição × 4, Matriz de Sintonia Ressonante Acusto-Óptica × 8, Ponte de Interconexão Simétrica Multichip × 4.", "Uso: Gerador de Campo HRV, Encapsulamento do Barramento Óptico Diferencial Hermético."]
+			icon: "hk3gtl:emitter_hrv"
+			id: "4B5151BB1D92DDC7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Hiperespacial · Alimentação HRV · HDV:E17"
+			tasks: [{
+				consume_items: false
+				id: "4B53DB33732057EB"
+				item: "hk3gtl:emitter_hrv"
+				type: "item"
+			}]
+			title: "Emissor HRV"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B59A30068C58620"
+				"4B5151BB1D92DDC7"
+				"4B523DAF3EE00C05"
+			]
+			description: ["Componentes principais: Gerador de Campo HCV × 2, Supercomputador de Treliça de Aço da Alma × 2, Emissor HRV × 4, Sensor HRV × 2.", "Materiais auxiliares: Módulo de Clock com Compensação de Restrição × 8, Ponte Diferencial de Medição de Ressonância × 4, Componente de Recuperação de Fase de Clock × 8, Matriz de Sintonia Acústico-Óptica de Ressonância × 8.", "Uso: Gerador de Campo HDV."]
+			icon: "hk3gtl:field_generator_hrv"
+			id: "4B58ACB0B3D42869"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HRV · HDV:E18"
+			tasks: [{
+				consume_items: false
+				id: "4B52117D0A468B97"
+				item: "hk3gtl:field_generator_hrv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força HRV"
+			x: 38.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B583A42E98955E9"
+				"4B500587A0E150CD"
+			]
+			description: ["Instale as camadas de blindagem, isolamento e estrutura de fixação no invólucro de vareta resistente ao calor. Os primeiros invólucros usam material novo; depois passe a incorporar material reciclado."]
+			icon: "hk3gtl:honkai_fuel_rod_casing"
+			id: "4B539668270062C3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro fabrique um invólucro de barra que possa ser preenchido de forma independente"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5ED15791B5658A"
+				item: "hk3gtl:honkai_fuel_rod_casing"
+				type: "item"
+			}]
+			title: "Invólucro de Barra de Combustível Resistente ao Calor"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B583A42E98955E9"
+			]
+			description: ["Monte a camada de vedação anticorrosiva, a camada isolante e o anel de fixação em um conjunto de encapsulamento independente. Durante o envase, o revestimento da vareta e as tampas terminais são inseridos separadamente."]
+			icon: "hk3gtl:fuel_encapsulation_part"
+			id: "4B54D07BC79BC82A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Selar a superfície de contato entre o combustível e o mundo exterior"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B560CC72A490B87"
+				item: "hk3gtl:fuel_encapsulation_part"
+				type: "item"
+			}]
+			title: "Conjunto de Vedação de Tampa de Combustível"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B539668270062C3"
+				"4B54D07BC79BC82A"
+			]
+			description: ["Carregue o combustível Honkai líquido na nova jaqueta da vareta e sele com o conjunto de encapsulamento. Este lote serve primeiro para inspeção por amostragem; após devolvido, ainda pode ser enviado para geração de energia."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5553E4033D414B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Comece usando a máquina de envase existente"
+			tasks: [{
+				consume_items: false
+				id: "4B51CB1EB9D338C0"
+				item: "hk3gtl:honkai_fuel_rod"
+				type: "item"
+			}]
+			title: "Primeiro lote de barras de combustível Honkai comuns"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54B1712D2ED530"
+				"4B5972DD84BD42B0"
+				"4B5553E4033D414B"
+			]
+			description: ["Inspecione por amostragem varetas de combustível comuns já abastecidas; após verificar a vedação, elas são devolvidas integralmente e podem ser usadas direto na geração de energia. Depois da pesquisa, você pode encapsular em lote na Matriz de Encapsulamento e usar seis receitas de combustível com materiais de nível inferior.", "Custo de pesquisa: 50 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 24 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 120 ticks, 2.013.265.920 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B527E9BB472CF89"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-FRP · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 23 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B50C0EBF2AFD393"
+				tags: ["hk3gtl_quest_rn_frp"]
+				title: "Concluir Encapsulamento de Barras de Combustível de Baixo Nível"
+				type: "custom"
+			}]
+			title: "Encapsulamento de Barras de Combustível de Baixo Nível"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B5A28EDC18413DB"
+				"4B523DAF3EE00C05"
+			]
+			description: ["Conecte a Ponte Diferencial de Medição de Ressonância ao estabilizador com blindagem e atuadores completos. Ele participa primeiro do teste de intertravamento a frio e depois entra no controlador do reator pequeno."]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B59C3A9C4AB2D35"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Unindo pressão diferencial, detecção e execução"
+			tasks: [{
+				consume_items: false
+				id: "4B5C402A19B82F09"
+				item: "hk3gtl:reactor_stabilizer"
+				type: "item"
+			}]
+			title: "Estabilizador de Reator"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B59C3A9C4AB2D35"]
+			description: ["Use a jaqueta, a vareta de combustível e o estabilizador para testar o intertravamento a frio; todas as três amostras são devolvidas. Após a pesquisa, você poderá construir o Reator Pequeno; o registro da primeira geração também será necessário na pesquisa térmica.", "Custo de pesquisa: 50 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 24 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 120 ticks, 2.013.265.920 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B50645A14FB0B24"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SRE · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 24 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:reactor_stabilizer"
+				id: "4B560ECC7D8DB607"
+				tags: ["hk3gtl_quest_rn_sre"]
+				title: "Concluir Engenharia de Pequeno Reator"
+				type: "custom"
+			}]
+			title: "Engenharia de Pequeno Reator"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B50645A14FB0B24"
+				"4B537C1393006CC9"
+				"4B5B91EB2C5FA7BE"
+			]
+			description: ["Após concluir \"Engenharia de Reator Pequeno\", fabrique o controlador com Casings de Máquina HRV, Bomba Elétrica HCV, Sensor HCV e outros componentes. Conecte combustível, circuito de resfriamento e estabilizador, e gere um lote de energia para obter o registro de carga."]
+			icon: "hk3gtl:i19_small_honkai_reactor"
+			id: "4B5D6542097BD565"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O controlador usa carcaça HRV e componentes HCV"
+			tasks: [{
+				consume_items: false
+				id: "4B5B3B34399DF627"
+				item: "hk3gtl:i19_small_honkai_reactor"
+				type: "item"
+			}]
+			title: "Pequeno Reator de Energia Honkai"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B56D75318E2AB67"
+				"4B57DD0F01E336D7"
+				"4B537C1393006CC9"
+				"4B5B91EB2C5FA7BE"
+				"4B561776CF8C5AAC"
+			]
+			description: ["Construa o controlador da Matriz de Encapsulamento e conecte os grupos de válvulas de amostragem, transferência e buffer. A envasadora existente cuida do primeiro lote de combustível; a matriz assume o encapsulamento em massa depois."]
+			icon: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+			id: "4B5C00B54E7BE600"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare equipamentos especiais para alimentação contínua de hastes"
+			tasks: [{
+				consume_items: false
+				id: "4B5CD35D50E20E78"
+				item: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+				type: "item"
+			}]
+			title: "Matriz de Encapsulamento de Barras de Combustível"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55EB47DE47E9B6"
+				"4B5C00B54E7BE600"
+			]
+			description: ["Encapsule um lote de varetas de combustível comuns simultaneamente na matriz de encapsulamento. Colete o refrigerante quente emitido no processo; a linha de encapsulamento e o reator gerenciam seu consumo de resfriamento separadamente."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B51ED153368538B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Oito barras em paralelo, com retorno separado do refrigerante de fabricação"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5D3EA54A969761"
+				item: "hk3gtl:honkai_fuel_rod"
+				type: "item"
+			}]
+			title: "Encapsulamento em Lote de Barras de Combustível Comuns"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Combine quatro varetas de combustível comuns. O feixe preserva o volume total de combustível e conta como uma única unidade para geração de energia e carga térmica de resfriamento."]
+			icon: "hk3gtl:honkai_fuel_rod_4x"
+			id: "4B5AB6C0C56CB9EE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte quatro hastes individuais em um conjunto"
+			tasks: [{
+				consume_items: false
+				id: "4B515006D1CE7F84"
+				item: "hk3gtl:honkai_fuel_rod_4x"
+				type: "item"
+			}]
+			title: "Barra de Combustível Comum Quádrupla (4x)"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Agrupe oito varetas de combustível comuns. Verifique a capacidade de troca térmica do reator antes de decidir quantos feixes carregar."]
+			icon: "hk3gtl:honkai_fuel_rod_8x"
+			id: "4B536CB7B605B1C6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expanda a capacidade de carga de um único conjunto"
+			tasks: [{
+				consume_items: false
+				id: "4B50525227B7E355"
+				item: "hk3gtl:honkai_fuel_rod_8x"
+				type: "item"
+			}]
+			title: "Barra de Combustível Comum Óctupla (8x)"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Combine dezesseis varetas de combustível comuns. Feixes maiores exigem capacidade de resfriamento correspondente, enquanto a linha continua sendo alimentada pelo mesmo tipo de vareta simples."]
+			icon: "hk3gtl:honkai_fuel_rod_16x"
+			id: "4B57430DC207E5B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Agrupe a carga individual em um único conjunto"
+			tasks: [{
+				consume_items: false
+				id: "4B5200B2DE4BEBE7"
+				item: "hk3gtl:honkai_fuel_rod_16x"
+				type: "item"
+			}]
+			title: "Barra de Combustível Comum 16x"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5AB6C0C56CB9EE"]
+			description: ["Desmonte um feixe quádruplo de combustível comum de volta em quatro barras individuais para redistribuir e recarregar conforme o equipamento exigir."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5DE0FCC1251CE1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Restaurar barra única carregável independentemente"
+			tasks: [{
+				consume_items: false
+				id: "4B51D12626AF5D26"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p13"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Comum Quádrupla (4x)"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B536CB7B605B1C6"]
+			description: ["Desmonte o feixe de 8 varetas de combustível comuns para recuperar as varetas individuais originais. Use esta rota quando precisar distribuir as varetas separadamente."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5FEE30138C7AD8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ajuste como os conjuntos de hastes existentes são carregados"
+			tasks: [{
+				consume_items: false
+				id: "4B5C814E29210D8A"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p14"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Comum Óctupla (8x)"
+			x: 4.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B57430DC207E5B6"]
+			description: ["Desmonte um feixe de 16 varetas de combustível comuns para redistribuir o combustível existente entre equipamentos de menor capacidade."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5CD2F4B16A729F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Redivida as barras para diferentes reatores"
+			tasks: [{
+				consume_items: false
+				id: "4B506DFD8A3EC875"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p15"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Comum 16x"
+			x: 8.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B50BFC4F68E1880"]
+			description: ["Após um lote de geração no Reator Pequeno, envie o refrigerante quente e os componentes de encapsulamento para inspeção. Tanto os registros de carga quanto as amostras precisam estar completos. A pesquisa libera o ciclo térmico e a troca de calor na Torre de Regeneração, além do processamento do material principal sob pressão. As receitas originais de regeneração de meio continuam disponíveis.", "Custo da pesquisa: 90 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 32 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 180 ticks, 8.053.063.680 EU/t (total combinado dos Energy Hatches válidos)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B569369C14396CA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-HLC · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programável 12 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B509E5D0C54E4CC"
+				tags: ["hk3gtl_quest_rn_hlc"]
+				title: "Concluir Troca Térmica e Retorno do Refrigerante"
+				type: "custom"
+			}]
+			title: "Troca Térmica e Retorno do Refrigerante"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B50BFC4F68E1880"]
+			description: ["Aguarde o reator descarregar o combustível irradiado e envie uma vareta usada para inspeção; a amostra é devolvida integralmente. Após pesquisar, você poderá desmontá-la com blindagem na Torre de Regeneração, recuperar parte dos materiais e tratar os resíduos — nem toda a energia das varetas usadas pode ser recuperada.", "Custo da pesquisa: 90 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 32 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 180 ticks, 8.053.063.680 EU/t (total combinado dos Energy Hatches válidos)."]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B5FCABEEB611F12"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SFR · Matriz de Análise Espectral de Amostras Honkai · Circuito Programado nº 25 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:recovered_fuel_casing_material"
+				id: "4B52E786250589FA"
+				tags: ["hk3gtl_quest_rn_sfr"]
+				title: "Concluir Reprocessamento de Combustível Desativado"
+				type: "custom"
+			}]
+			title: "Reprocessamento de Combustível Desativado"
+			x: 30.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Separe uma barra de combustível gasto do feixe quádruplo, mantendo o estado exaurido, e envie-a para a mesma linha de reprocessamento."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B5A707C25895C91"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Envie os conjuntos de barras usados para reprocessamento"
+			tasks: [{
+				consume_items: false
+				id: "4B57A968F885BAE8"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p22"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Irradiado Quádrupla (4x)"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Desmonte o feixe de 8 varetas de combustível gastas em varetas individuais para inspeção e reprocessamento centralizados."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B54CE53B5BC8A43"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Organizar barras irradiadas individuais para a linha de reciclagem"
+			tasks: [{
+				consume_items: false
+				id: "4B509195EECF42AA"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p23"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Irradiado Óctupla (8x)"
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Desmonte o feixe de 16 varetas de combustível exaurido e alimente a linha de reprocessamento nos lotes correspondentes."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B59BFF742C95222"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Divida o conjunto grande de barras para reprocessamento"
+			tasks: [{
+				consume_items: false
+				id: "4B553ADA533F9BEA"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p24"]
+				type: "item"
+			}]
+			title: "Desmontar Barra de Combustível Irradiado 16x"
+			x: 8.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Trate as varetas de combustível usadas com reagente analítico para extrair material de revestimento remanufaturável. Colete o resíduo inerte e o líquido residual separadamente e envie o revestimento recuperado para remanufatura."]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B517C8BFA0855D3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separar materiais de casca, resíduos e líquidos residuais de tratamento"
+			tasks: [{
+				consume_items: false
+				id: "4B550E7A43DAF2D0"
+				item: "hk3gtl:recovered_fuel_casing_material"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p25"]
+				type: "item"
+			}]
+			title: "Reprocessamento Limitado de Combustível Irradiado Comum"
+			x: 12.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Refabrique invólucros de vareta usando sucata de invólucro reciclada, pó de carbono e reagentes de análise. A cada duas varetas simples usadas, recupera-se no máximo um invólucro, então a linha de encapsulamento ainda precisa de fornecimento contínuo de invólucros novos."]
+			icon: "hk3gtl:honkai_fuel_rod_casing"
+			id: "4B5EEB005FD1EB50"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Após repor o material, refabrique invólucros de barra preenchíveis"
+			tasks: [{
+				consume_items: false
+				id: "4B5936E6EAF849EE"
+				item: "hk3gtl:honkai_fuel_rod_casing"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p26"]
+				type: "item"
+			}]
+			title: "Reciclagem e Remanufatura de Invólucros de Barra"
+			x: 16.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Misture o efluente tratado com materiais de solidificação para separar o resíduo inerte e o líquido residual não recuperável. Colete ambos os produtos separadamente para concluir o tratamento final desta linha de reciclagem."]
+			icon: "hk3gtl:inactive_fuel_residue"
+			id: "4B5D69D7321224EA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe um caminho claro para o fluxo de resíduos para reprocessamento"
+			tasks: [{
+				consume_items: false
+				id: "4B512CDF50A7D9DE"
+				item: "hk3gtl:inactive_fuel_residue"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p27"]
+				type: "item"
+			}]
+			title: "Solidificação de Resíduo Líquido de Combustível Irradiado"
+			x: 20.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B5F1D9A9FA58EF9"
+				"4B532B7ED17AFC40"
+				"4B5AA557CF2AB776"
+			]
+			description: ["Combine Aço-Alma, a camada fina orientada e o metal antidifusão em um laminado fino. Prensagem a quente, recozimento e chapas de pressão consomem esse material, então monte primeiro uma linha de suprimento estável."]
+			icon: "hk3gtl:soulium_diffusion_bonding_interlayer"
+			id: "4B59C9B0A2F56B98"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe diferentes materiais se combinarem na interface"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5AE0C2953542FA"
+				item: "hk3gtl:soulium_diffusion_bonding_interlayer"
+				type: "item"
+			}]
+			title: "Camada Fina de Ligação por Difusão de Soul Steel"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B55EC67D39B287C"]
+			description: ["Fabrique um revestimento hermético com material novo para isolar a carga prensada a quente do meio externo. Uma única prensagem a quente esmaga o revestimento antes que possa ser enviado para reparo."]
+			icon: "hk3gtl:hip_sealing_capsule"
+			id: "4B5E1A92B2095FEA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele as cargas do primeiro lote de prensagem a quente"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5BAA17C2672EA4"
+				item: "hk3gtl:hip_sealing_capsule"
+				type: "item"
+			}]
+			title: "Cápsula Hermética de Prensagem a Quente"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B50A24289FCFFB5"
+				"4B56E812A97E1A2B"
+			]
+			description: ["Instale a leitura de pressão diferencial, a válvula amortecedora e o conjunto axial para montar o gabarito de calibração de pressão. Tanto a prensagem a quente quanto a recompactação de reciclados o utilizam sem consumi-lo."]
+			icon: "hk3gtl:hip_pressure_reference_fixture"
+			id: "4B5CCDAA2EF20651"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use primeiro o equipamento do estágio anterior para obter a referência de pressão"
+			tasks: [{
+				consume_items: false
+				id: "4B50D5954BBE3CC9"
+				item: "hk3gtl:hip_pressure_reference_fixture"
+				type: "item"
+			}]
+			title: "Ferramental de Calibração de Pressão Isostática"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B560A45C8B1AB68"
+				"4B50E15FA6696E03"
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Formule o fluido condicionador de tensão com materiais novos. Ele garante lubrificação de interface e resfriamento lento durante o alívio de tensão, enquanto a maior parte do calor é absorvida por outro circuito de refrigerante industrial."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5959B17D970531"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare o meio de interface para resfriamento lento e alívio de carga"
+			tasks: [{
+				icon: "hk3gtl:voltage_machine_casing_hdv"
+				id: "4B5215FC36B3B773"
+				tags: ["hk3gtl_quest_hdv_m04"]
+				title: "Conclua um lote: Fluido Condicionador de Estresse Honkai"
+				type: "custom"
+			}]
+			title: "Fluido de Condicionamento de Tensão Honkai"
+			x: 42.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B59C9B0A2F56B98"
+				"4B5E1A92B2095FEA"
+				"4B5CCDAA2EF20651"
+			]
+			description: ["Sele o tarugo padrão anterior, Aço-Alma e a camada de ligação dentro da camisa (canister) e execute a prensagem a quente multiestágio. Recolha a pré-forma e a camisa esmagada; o material principal segue para recozimento e a camisa vai para reparo."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+			id: "4B5C9C6132848E52"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Compacte a carga; a cápsula é esmagada junto com o lote."
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59E23B6894862D"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+				type: "item"
+			}]
+			title: "Pré-Forma de Prensagem Isostática a Quente"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5C9C6132848E52"]
+			description: ["Envie a pré-forma densa ao Forno de Recozimento e Reconstrução de Soulium para uniformizar contornos de grão e interfaces residuais. Depois do recozimento, alivie a carga de forma controlada para liberar o estresse de compactação."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_2"
+			id: "4B5762F9CFF4308A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reconstrua o isolamento do Forno de Recozimento com Aço-Alma"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B544B7F1D2C1886"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_2"
+				type: "item"
+			}]
+			title: "Tarugo de Recozimento Homogeneizado"
+			x: 50.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B55EB47DE47E9B6"
+				"4B5959B17D970531"
+				"4B5762F9CFF4308A"
+			]
+			description: ["Alivie a carga lentamente enquanto fornece refrigerante industrial e líquido de condicionamento de tensão separadamente. Direcione o refrigerante quente e o líquido residual para saídas distintas e envie o tarugo pressurizado para acabamento superficial."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_3"
+			id: "4B586CBF683147A0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Libere gradualmente a tensão de compactação e a tensão térmica"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B54CC989DB45BF9"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_3"
+				type: "item"
+			}]
+			title: "Tarugo de Pressão com Alívio de Tensão"
+			x: 54.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B586CBF683147A0"]
+			description: ["Aplique camadas superficiais de ligação e proteção aos tarugos sob pressão após o alívio de tensões e depois usine-os até as dimensões especificadas. Os tarugos padrão podem virar placas, hastes e outros componentes em lotes."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_billet"
+			id: "4B59CDBAD5570CEB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dimensione no Centro de Usinagem de Precisão de Aço-Alma"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5110CCAC0EE4FC"
+				item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+				type: "item"
+			}]
+			title: "Tarugo Padrão de Soul Steel de Pressão Ultradenso"
+			x: 54.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B59CDBAD5570CEB"]
+			description: ["Lamine o Tarugo Padrão em múltiplas direções e adicione o reforço traseiro e a camada de ligação por difusão. As placas resultantes suportam pressão na parede e estabilidade superficial."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_plate"
+			id: "4B5D1F7A868BD402"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preparando a camada de suporte de pressão para a parede do casco"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B52AB748A9F5659"
+				item: "hk3gtl:ultradense_loadbearing_soulium_plate"
+				type: "item"
+			}]
+			title: "Placa de Soul Steel de Pressão Ultradensa"
+			x: 50.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B59CDBAD5570CEB"]
+			description: ["Conforme barras estruturais em estágios, acoplando o núcleo, a camada externa e os reforços de extremidade. Estruturas, anéis e fios finos posteriores usam este material."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_rod"
+			id: "4B585D568969A0FC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve transições nas extremidades para peças esbeltas de suporte de carga"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5FB7A3FE5221DB"
+				item: "hk3gtl:ultradense_loadbearing_soulium_rod"
+				type: "item"
+			}]
+			title: "Haste de Soul Steel de Pressão Ultradensa"
+			x: 46.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Conecte as barras estruturais com juntas de difusão e componentes de empuxo para transferir a carga à armação completa. A armação segue sendo usada em Casings e equipamentos posteriores."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_frame"
+			id: "4B50C8565E0A1B4E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte as hastes de suporte em uma estrutura completa"
+			tasks: [{
+				consume_items: false
+				id: "4B5020B74BC12E66"
+				item: "hk3gtl:ultradense_loadbearing_soulium_frame"
+				type: "item"
+			}]
+			title: "Estrutura de Soul Steel de Pressão Ultradensa"
+			x: 42.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Usine a barra estrutural em um anel de interface e adicione a camada de transição, fibras e lábio de vedação. O revestimento metálico suporta a pressão enquanto a junta mantém o isolamento de fluidos."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_ring"
+			id: "4B5E991A148AC249"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Captura de Pressão e Ciclos Térmicos em Interfaces"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5BEE22E673454E"
+				item: "hk3gtl:ultradense_loadbearing_soulium_ring"
+				type: "item"
+			}]
+			title: "Anel de Soul Steel de Pressão Ultradenso"
+			x: 38.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5D1F7A868BD402"]
+			description: ["Lamine as placas em camadas intercaladas e adicione uma proteção flexível. A folha fina preserva o núcleo de pressão para o encapsulamento futuro enquanto isola o estresse de flexão."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_foil"
+			id: "4B5A12474D1E5596"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Afine a camada de pressão para encapsulamento"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B512FC496D7E9A8"
+				item: "hk3gtl:ultradense_loadbearing_soulium_foil"
+				type: "item"
+			}]
+			title: "Folha de Soul Steel de Pressão Ultradensa"
+			x: 34.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Mantenha o condutor metálico existente e forme uma capa externa com material ultradenso resistente à pressão, permitindo que o fio fino combine condução elétrica e resistência à tração."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+			id: "4B5783CCFC1B8D2D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Além do condutor, uma bainha de suporte é adicionada"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B56509ADE56840B"
+				item: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Soul Steel de Pressão Ultradenso"
+			x: 30.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B5D1F7A868BD402"
+				"4B50C8565E0A1B4E"
+				"4B5E991A148AC249"
+			]
+			description: ["Pesquise primeiro \"Usinagem de Precisão de Aço-Alma\" e \"Recirculação de Troca Térmica do Refrigerante\". Siga a ordem: prensagem a quente, recozimento, alívio de tensão e dimensionamento para fabricar o Tarugo Padrão de Aço-Alma Ultradenso Pressurizado.", "Na Montadora, insira um Bloco de Carcaça HRV, 32 Placas de Soulium Ultradenso de Pressão, 4 Conjuntos de Estrutura e 32 anéis; confira os demais materiais no JEI."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5FD3C3095F875E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Receitas padrão usam energia HRV"
+			tasks: [{
+				consume_items: false
+				id: "4B5070BE943FB477"
+				item: "hk3gtl:voltage_machine_casing_hdv"
+				type: "item"
+			}]
+			title: "Linha de Produção Convencional de Revestimento de Máquina HDV"
+			x: 30.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5FD3C3095F875E"]
+			description: ["Desmonte a carcaça HDV existente para recuperar o núcleo HRV e as chapas, estruturas e anéis reutilizáveis. A sucata triada segue para separação e o solvente residual é coletado à parte."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B573B18A38E0020"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retenha o núcleo do estágio anterior e recicle as camadas externas separadamente"
+			tasks: [{
+				consume_items: false
+				id: "4B5D81F1740B19F2"
+				item: "hk3gtl:voltage_machine_casing_hrv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m16"]
+				type: "item"
+			}]
+			title: "Manutenção e Desmontagem de Chassi HDV"
+			x: 24.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Lave e separe a sucata classificada para obter uma proporção fixa de componentes recuperáveis. Recompacte a parte útil com material de reposição e envie os rejeitos para inertização."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_recovered_fraction"
+			id: "4B588ED5E0AFC8A6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separe os componentes utilizáveis dos rejeitos"
+			tasks: [{
+				consume_items: false
+				id: "4B56D0DB2484B777"
+				item: "hk3gtl:ultradense_loadbearing_soulium_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m17"]
+				type: "item"
+			}]
+			title: "Separação de Resíduos Classificados HDV"
+			x: 24.0d
+			y: 56.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B59C9B0A2F56B98"
+				"4B5E1A92B2095FEA"
+				"4B5CCDAA2EF20651"
+			]
+			description: ["Misture a fração recuperada com material principal fresco do estágio anterior, reencamisando e prensando a quente. O produto retorna à pré-forma para passar pelo mesmo recozimento, alívio de pressão e acabamento."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+			id: "4B5990878384C676"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reconecte a pré-forma prensada a quente à linha principal"
+			tasks: [{
+				consume_items: false
+				id: "4B5519ECFC545B9B"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m18"]
+				type: "item"
+			}]
+			title: "Recompactação de Componentes Recuperados HDV"
+			x: 20.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B55EC67D39B287C"]
+			description: ["Use jaquetas realmente amassadas para reparar invólucros reutilizáveis, recompondo o metal danificado e a camada de vedação. O reparo perde parte das jaquetas, então a linha inicial continua suprindo unidades novas."]
+			icon: "hk3gtl:hip_sealing_capsule"
+			id: "4B5A25FFD65C962C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Restaure a vedação e a camada metálica"
+			tasks: [{
+				consume_items: false
+				id: "4B5D809DC71EB96C"
+				item: "hk3gtl:hip_sealing_capsule"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m19"]
+				type: "item"
+			}]
+			title: "Reparo de Cápsula de Prensagem a Quente Esmagada"
+			x: 16.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Filtre e separe o líquido condicionador gasto e reponha os componentes ativos. Devolva o condicionador restaurado à etapa de alívio de tensão e drene o solvente residual separadamente."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B58F8772CDFCA7C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Trate o fluido de condicionamento residual já escoado"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B58742F0F140DF9"
+				tags: ["hk3gtl_quest_hdv_m20"]
+				title: "Conclua um lote: Regeneração de Fluido Condicionador de Tensão"
+				type: "custom"
+			}]
+			title: "Regeneração de Fluido de Condicionamento de Tensão"
+			x: 12.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Separe os lotes rejeitados no estoque em sucata classificada e rejeitos não recuperáveis. Continue produzindo os tarugos padrão aprovados pelo processo passo a passo."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+			id: "4B59F84B3E747B9D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Para triagem do estoque rejeitado existente"
+			tasks: [{
+				consume_items: false
+				id: "4B5E148D34DA04EA"
+				item: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m21"]
+				type: "item"
+			}]
+			title: "Processamento de Lotes Rejeitados Antigos de HDV"
+			x: 12.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B5FD3C3095F875E"]
+			description: ["Com o Bloco Mecânico HDV e energia HDV disponíveis, consolide recozimento, alívio de tensão e acabamento em uma única etapa. Os materiais e efluentes originais são mantidos, reduzindo o tempo de processamento dos próximos tarugos padrão."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_billet"
+			id: "4B50663507455303"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Após o primeiro lote de chassis, reduza o tempo de processamento"
+			tasks: [{
+				consume_items: false
+				id: "4B5D3DC4020637AE"
+				item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m22"]
+				type: "item"
+			}]
+			title: "Recozimento e Acabamento Integrados HDV"
+			x: 30.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Processe os rejeitos não recicláveis em cinza inerte, encerrando o ciclo de reciclagem dessa fração de material sob pressão."]
+			icon: "gtceu:ash_dust"
+			id: "4B547AFDF39AB15F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe as partes não recicláveis saírem da linha principal de materiais"
+			tasks: [{
+				consume_items: false
+				id: "4B5A86D387E5A0EC"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m23"]
+				type: "item"
+			}]
+			title: "Inertização de Rejeitos HDV"
+			x: 8.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Ao preparar combustível Honkai ativado por ressonância, coloque a ferramenta no slot de ferramenta da Planta de Mistura de Combustível Honkai. Ela é mantida após cada lote e pode ser reutilizada continuamente."]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B54C944F42D95D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gabarito durável da Usina de Formulação de Combustível Honkai"
+			tasks: [{
+				consume_items: false
+				id: "4B51034D1AB446C9"
+				item: "hk3gtl:resonant_fuel_activation_fixture"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_energy_t01"]
+				type: "item"
+			}]
+			title: "Montagem do Ferramental de Ativação de Combustível Ressonante"
+			x: 30.0d
+			y: 64.0d
+		}
+		{
+			dependencies: [
+				"4B54C944F42D95D6"
+				"4B50E15FA6696E03"
+			]
+			description: ["A Usina de Formulação de Combustível Honkai produz 16,000 mB de Combustível Honkai Ativado por Ressonância por lote. Envie o refinado residual para uma saída separada.", "Prepare 1 mB de fluido de reposição por vareta de combustível. Ao usar feixes de varetas, calcule conforme a quantidade real de varetas no feixe."]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B5C18F6D27F90AE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Operação de alta energia do Reator Honkai Pequeno"
+			tasks: [{
+				icon: "hk3gtl:resonant_fuel_activation_fixture"
+				id: "4B53B0E35E66A568"
+				tags: ["hk3gtl_quest_energy_f01"]
+				title: "Conclua um lote: Preparo Fresco de Combustível Honkai Ativado por Ressonância"
+				type: "custom"
+			}]
+			title: "Preparação Fresca de Combustível Honkai Ativado por Ressonância"
+			x: 34.0d
+			y: 64.0d
+		}
+		{
+			dependencies: [
+				"4B5D6542097BD565"
+				"4B5AB6C0C56CB9EE"
+				"4B536CB7B605B1C6"
+				"4B57430DC207E5B6"
+			]
+			description: ["Varetas de combustível Honkai comuns podem ser usadas em barra simples, quádrupla (4×), óctupla (8×) ou 16×. Conecte um circuito de resfriamento independente e deixe espaço de saída para energia e varetas usadas.", "O modo básico leva mais tempo, acumulando geração de energia e HW ao longo do ciclo. Quando o lote se esgota, são expelidas varetas gastas da mesma especificação."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B5187F9CD1460D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Condição básica · Circuito Programado 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:depleted_honkai_fuel_rod"
+				id: "4B532AE3347724CD"
+				tags: ["hk3gtl_quest_energy_small_basic"]
+				title: "Conclua um lote: Liberação Básica de Energia do Reator Pequeno"
+				type: "custom"
+			}]
+			title: "Liberação Básica de Energia de Pequeno Reator"
+			x: 0.0d
+			y: 66.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+				"4B5AB6C0C56CB9EE"
+				"4B536CB7B605B1C6"
+				"4B57430DC207E5B6"
+			]
+			description: ["Defina o Circuito Programável 2 (não consumido) no Reator de Energia Honkai Pequeno. Carregue 1 conjunto de Barras de Combustível Honkai por lote; conclua um lote usando qualquer variante.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B50BFC4F68E1880"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Varetas comuns têm baixo custo e são ideais para a primeira geração"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B55EC74249D2660"
+				tags: ["hk3gtl_quest_energy_i19_01"]
+				title: "Conclua um lote: Reator Pequeno de Energia Honkai · Vareta de Combustível Honkai"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Barra de Combustível Honkai"
+			x: 30.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Configure o Reator de Energia Honkai Pequeno com o Circuito Programado 2 (não consumido). Carregue 1 feixe de Varetas de Combustível Honkai Enriquecido por lote; conclua um lote usando qualquer especificação.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:dense_honkai_fuel_rod"
+			id: "4B545F26B5C09A8A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Varetas enriquecidas têm ciclo longo e a maior carga térmica"
+			tasks: [{
+				icon: "hk3gtl:dense_honkai_fuel_rod"
+				id: "4B56BAF29BE0DD1D"
+				tags: ["hk3gtl_quest_energy_i19_02"]
+				title: "Conclua um lote: Reator Honkai Pequeno · Vareta de Combustível Honkai Enriquecido"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Barra de Combustível Honkai Concentrada"
+			x: 34.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Defina o Circuito Programável 2 (não consumido) no Reator de Energia Honkai Pequeno. Carregue 1 conjunto de Cartuchos de Combustível Honkai de Núcleo de Carbono Adsorvente por lote; conclua um lote usando qualquer variante.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_carbon_fuel"
+			id: "4B5591CFD32CFFCA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O suporte de carbono poroso tem carga térmica menor"
+			tasks: [{
+				icon: "hk3gtl:honkai_carbon_fuel"
+				id: "4B5A4B700CC5E175"
+				tags: ["hk3gtl_quest_energy_i19_03"]
+				title: "Conclua um lote: Reator Compacto de Energia Honkai · Cartucho de Combustível Honkai com Núcleo de Carbono Adsorvente"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Cartucho de Combustível Honkai de Núcleo de Carbono Adsorvido"
+			x: 38.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Configure o Reator Honkai Pequeno com o Circuito Programado nº 2 (não consumido). Carregue 1 feixe de varetas energéticas direcionais de peneira molecular por lote; escolha qualquer formato para concluir um lote.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_zeolite_fuel"
+			id: "4B584CC63BEE32D2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Peneiras moleculares têm potência menor e liberação de energia estável"
+			tasks: [{
+				icon: "hk3gtl:honkai_zeolite_fuel"
+				id: "4B5AC35D349233F4"
+				tags: ["hk3gtl_quest_energy_i19_04"]
+				title: "Conclua um lote: Reator Honkai Pequeno · Vareta Carregada Orientada por Peneira Molecular"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Barra Portadora de Energia Direcional de Peneira Molecular"
+			x: 42.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Configure o Circuito Programado nº 2 (não consumido) no Reator Pequeno de Energia Honkai. Carregue 1 lote de grânulos de combustível Honkai solidificados em sílica gel por batelada; escolha qualquer especificação para concluir.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_silica_gel_fuel"
+			id: "4B5894E17B3132E5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Dispersão em gel uniforme, ideal para operação de longo ciclo"
+			tasks: [{
+				icon: "hk3gtl:honkai_silica_gel_fuel"
+				id: "4B5961CE937D93C4"
+				tags: ["hk3gtl_quest_energy_i19_05"]
+				title: "Conclua um lote: Reator de Energia Honkai Pequeno · Pastilhas de Combustível Honkai Solidificadas em Sílica-Gel"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Partículas de Combustível Honkai Solidificadas em Sílica Gel"
+			x: 46.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Defina o Circuito Programado nº 2 (não consumido) no Reator Compacto de Energia Honkai. Cada lote carrega 1 conjunto de varetas de combustível cerâmicas porosas de carboneto de silício; escolha qualquer especificação.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_silicon_carbide_fuel"
+			id: "4B556F27E11A55CE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cerâmica resistente ao calor equilibra potência e dissipação térmica"
+			tasks: [{
+				icon: "hk3gtl:honkai_silicon_carbide_fuel"
+				id: "4B5D40EE35D99BF0"
+				tags: ["hk3gtl_quest_energy_i19_06"]
+				title: "Concluir 1 lote: Reator de Energia Honkai Pequeno · Barra de Combustível de Cerâmica Porosa de Carbeto de Silício"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Barra de Combustível Cerâmica Porosa de Carbeto de Silício"
+			x: 50.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Configure o Reator Honkai Pequeno com o Circuito Programado nº 2 (não consumido). Carregue 1 conjunto de cartuchos de combustível granular em gradiente de carboneto de boro por lote; escolha qualquer formato para concluir um lote.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_boron_carbide_fuel"
+			id: "4B5774A9AAA75DF0"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Partículas em gradiente confinam energia localmente, resultando em maior produção de HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_boron_carbide_fuel"
+				id: "4B5E65AA95EB926A"
+				tags: ["hk3gtl_quest_energy_i19_07"]
+				title: "Conclua um lote: Reator de Energia Honkai Pequeno · Cartucho de Combustível em Pastilhas de Gradiente de Carbeto de Boro"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Cartucho de Combustível de Partículas em Gradiente de Carbeto de Boro"
+			x: 54.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Defina o Circuito Programado 2 (não consumido) no Reator Honkai Pequeno. Carregue 1 conjunto de Esferas de Combustível Cerâmico em Gradiente de Zircônia por lote; qualquer especificação serve para concluir um lote.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_zirconia_fuel"
+			id: "4B5DAE4D8FDA8DF5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Esferas cerâmicas suportam altas temperaturas, mas exigem resfriamento mais forte"
+			tasks: [{
+				icon: "hk3gtl:honkai_zirconia_fuel"
+				id: "4B5C37F663D79C14"
+				tags: ["hk3gtl_quest_energy_i19_08"]
+				title: "Concluir 1 lote: Reator de Energia Honkai Pequeno · Esfera de Combustível de Cerâmica Gradiente de Zircônia"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Esferas de Combustível Cerâmico em Gradiente de Zircônia"
+			x: 54.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Configure o Reator de Energia Honkai Pequeno com o Circuito Programado 2 (não consumido). Carregue 1 feixe de Núcleos de Combustível Honkai com Matriz Diamante-Cobre por lote; conclua um lote usando qualquer especificação.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_diamond_copper_fuel"
+			id: "4B5E897EEE8833C4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Estruturas de alta condutividade térmica reduzem o consumo de resfriamento"
+			tasks: [{
+				icon: "hk3gtl:honkai_diamond_copper_fuel"
+				id: "4B5D09F361C1E619"
+				tags: ["hk3gtl_quest_energy_i19_09"]
+				title: "Conclua um lote: Reator Compacto de Energia Honkai · Núcleo de Combustível Honkai de Esqueleto Diamante-Cobre"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Núcleo de Combustível Honkai de Esqueleto Diamante-Cobre"
+			x: 50.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Configure o Circuito Programado nº 2 (não consumido) no Reator Pequeno de Energia Honkai. Carregue 1 lote de lâminas de combustível Honkai intercaladas com grafeno por batelada; escolha qualquer especificação para concluir.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_graphene_fuel"
+			id: "4B5295A3E70BEF3E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A malha termocondutora entre camadas equilibra geração de energia e fornecimento de HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_graphene_fuel"
+				id: "4B5825273D8A6D75"
+				tags: ["hk3gtl_quest_energy_i19_10"]
+				title: "Conclua um lote: Reator Honkai Pequeno · Lâmina de Combustível Honkai Intercalada em Grafeno"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Folha de Combustível Honkai Intercalada com Grafeno"
+			x: 46.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Defina o Circuito Programável 2 (não consumido) no Reator de Energia Honkai Pequeno. Carregue 1 conjunto de Blocos de Combustível Cermet de Carbeto de Titânio por lote; conclua um lote usando qualquer variante.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_titanium_carbide_fuel"
+			id: "4B547BEEA4B5A496"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Maior potência elétrica, ciclo curto e também o maior consumo de combustível e refrigeração"
+			tasks: [{
+				icon: "hk3gtl:honkai_titanium_carbide_fuel"
+				id: "4B5D713217477E21"
+				tags: ["hk3gtl_quest_energy_i19_11"]
+				title: "Conclua um lote: Reator Honkai Pequeno · Bloco de Combustível Cermet de Carboneto de Titânio"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Bloco de Combustível Cermet de Carbeto de Titânio"
+			x: 42.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Configure o Reator Honkai Pequeno com o Circuito Programado nº 2 (não consumido). Carregue 1 conjunto de leito de combustível de microesferas isolantes de alumina por lote; escolha qualquer formato para concluir um lote.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_alumina_fuel"
+			id: "4B5246374B53EDF2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Microesferas cerâmicas oferecem alta saída com ciclo de operação mais longo"
+			tasks: [{
+				icon: "hk3gtl:honkai_alumina_fuel"
+				id: "4B5D6946395D7D86"
+				tags: ["hk3gtl_quest_energy_i19_12"]
+				title: "Conclua um lote: Reator Compacto de Energia Honkai · Leito de Combustível de Microesferas Isolantes de Alumina"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Leito de Combustível de Microesferas Isoladas com Alumina"
+			x: 38.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Defina o Circuito Programado 2 (não consumido) no Reator Honkai Pequeno. Carregue 1 conjunto de Cartuchos de Combustível Honkai com Microcanais de Tungstênio por lote; qualquer especificação serve para concluir um lote.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_tungsten_fuel"
+			id: "4B53E9CB87F9BFB9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Esqueletos de tungstênio são ideais para geração de alta potência e também fornecem mais HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_tungsten_fuel"
+				id: "4B53D52141571DF2"
+				tags: ["hk3gtl_quest_energy_i19_13"]
+				title: "Conclua um lote: Reator Pequeno de Energia Honkai · Cartucho de Combustível Honkai com Microcanais de Tungstênio"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Cartucho de Combustível Honkai de Microcanal de Tungstênio"
+			x: 34.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Defina o Circuito Programado nº 2 (não consumido) no Reator Compacto de Energia Honkai. Cada lote carrega 1 conjunto de cartuchos de combustível de membrana fria PTFE; escolha qualquer especificação.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+			id: "4B5CE54F74539BA1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O portador de filme de baixo calor prioriza a produção de HW com menor consumo de refrigeração"
+			tasks: [{
+				icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+				id: "4B54571483A65723"
+				tags: ["hk3gtl_quest_energy_i19_14"]
+				title: "Conclua um lote: Reator de Energia Honkai Pequeno · Cartucho de Combustível de Membrana de Extremidade Fria PTFE"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Cartucho de Combustível de Membrana de Extremidade Fria em PTFE"
+			x: 30.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Configure o Circuito Programado nº 2 (não consumido) no Reator Pequeno de Energia Honkai. Carregue 1 lote de grânulos de combustível microencapsulados PBI de ponta fria por batelada; escolha qualquer especificação para concluir.", "Consumo de Combustível Honkai Ativado por Ressonância: vareta simples 1 mB, feixe de 4 = 4 mB, feixe de 8 = 8 mB, feixe de 16 = 16 mB.", "Paralelo único; não suporta overclock normal. O circuito de resfriamento independente opera conforme o calor acumulado, e as varetas gastas saem por uma saída separada."]
+			icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+			id: "4B5CF412D58F44F2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "As microcápsulas têm o ciclo mais longo e alta produção de HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+				id: "4B5648F0FBF08ACC"
+				tags: ["hk3gtl_quest_energy_i19_15"]
+				title: "Concluir 1 lote: Reator de Energia Honkai Pequeno · Partícula de Combustível Microencapsulada de Extremidade Fria PBI"
+				type: "custom"
+			}]
+			title: "Pequeno Reator de Energia Honkai · Partículas de Combustível de Microcápsula de Extremidade Fria em PBI"
+			x: 30.0d
+			y: 82.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B5CF2EB987405D1"
+			]
+			description: ["Calibre usando o detector de nível 0, a amostra de referência, a amostra analítica, papel e folha de platina, recuperando o detector e o relatório de calibração. Fabricar o detector líquido de nível 1 consome esse relatório.", "A coleta eficiente HBV realiza a liquefação e extração dentro da própria torre. Cada 1.000.000 mB de ar rende 2.400 mB de Energia Honkai Líquida. O detector, as 4 amostras de referência e o Circuito Programado 4 não são consumidos.", "Custo de pesquisa: 50 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 24 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 120 ticks, 2.013.265.920 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:liquid_honkai_detector"
+			id: "4B5AFD2871AE846D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-DMT · Bancada de Calibração de Precisão de Detectores · Circuito Programado 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:liquid_honkai_detector"
+				id: "4B55C052C4234D90"
+				tags: ["hk3gtl_quest_rn_dmt"]
+				title: "Concluir Calibração do Detector"
+				type: "custom"
+			}]
+			title: "Calibração do Detector"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B5FCABEEB611F12"
+			]
+			description: ["Sua equipe deve primeiro concluir a regeneração do meio estabilizador gasto (HBV:C02) e o recondicionamento do refrigerante industrial quente (HBV:C03) no Centro de Separação, depois concluir o reprocessamento limitado de combustível gasto comum (HDV:P25) na Torre de Regeneração de Meio de Estabilização.", "Verifique um lote de insumos, produtos e perdas de cada um dos três processos; o mesmo lote conta apenas uma vez. A pesquisa melhora a economia de recuperação, a troca térmica e o reprocessamento de varetas usadas na Torre de Regeneração.", "Custo da pesquisa: 90 pontos de pesquisa, ou Circuito MAX × 2 e Placa de Aço × 32 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 180 ticks, 8.053.063.680 EU/t (total combinado dos Energy Hatches válidos)."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5DE41A832D8754"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-OPR · Instituto de Fenômenos Honkai"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B5A60A224A3F151"
+				tags: ["hk3gtl_quest_rn_opr"]
+				title: "Concluir Otimização de Perda Dielétrica"
+				type: "custom"
+			}]
+			title: "Otimização de Perda Dielétrica"
+			x: 16.0d
+			y: 32.0d
+		}
+	]
+	subtitle: ["Tier18-HDV"]
+	title: "Tensão Densa HDV"
+}

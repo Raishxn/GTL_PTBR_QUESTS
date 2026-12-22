@@ -1,0 +1,184 @@
+{
+  "enabled": true,
+  "version": "4.0",
+  "title": "GregTech Leisure-Enhanced 4.0",
+  "sections": [
+    {
+      "heading": "1. Campus & Map",
+      "lines": [
+        "Removed other private dimension templates, keeping only the Natural Forest Lake Campus.",
+        "Reworked the private dimension customization UI: plot side length configurable from 1 to 11 chunks, supporting roads, lane markings, colors, center marker, and layer height.",
+        "Custom plots support synchronized 1-plot and 4-plot previews with draft saving and scheme sharing.",
+        "Adjusted client chunk rebuild logic to reduce visual ghosting after block updates.",
+        "Moved initial campus sign layout to the background; already-displayed text no longer re-measures width.",
+        "Moved FTB minimap image conversion during save to the background to reduce stutter while moving.",
+        "Reduced duplicate color data allocations during FTB map drawing; minimap visuals remain unchanged.",
+        "Optimized chunk render cache cleanup and chunk unload tracking at high view distances.",
+        "Merged duplicate redraws caused by chunk lighting updates at high view distances to reduce long movement/teleport stutters.",
+        "Reduced repeated skylight checks and non-air block counts during chunk loading."
+      ]
+    },
+    {
+      "heading": "2. Dependency Updates",
+      "lines": [
+        "Updated Stargate Journey to 0.6.55.",
+        "Updated GTLCore, GTLAdditions, and the advanced hatch compatibility pack.",
+        "Fixed Avaritia KubeJS compatibility plugin failing to load.",
+        "Removed Redirector due to conflicts with ModernFix."
+      ]
+    },
+    {
+      "heading": "3. New Content",
+      "lines": [
+        "Added Flowing Radiance and Flowing Wings items, supporting up to 20x flight speed.",
+        "Added Overlimit Crafting Storage with higher capacity than MAX Crafting Storage and automatic process splitting.",
+        "Added Neutron Array Hatch, providing extra parallelism for the Neutron Control Factory and supporting upgrades.",
+        "Added Multiblock Structure Builder: detects controller position, pulls materials from a bound ME network or chest, and builds the structure automatically.",
+        "Multiblock Structure Builder supports wireless ME network binding and selecting from 12 build formations directly in the formation atlas.",
+        "Xenochemical Complex now supports cross-recipe-type parallelism.",
+        "Creative Tank can connect to a network using the Wireless ME Binding Tool; the terminal directly displays all available fluids as ∞, supplying on demand without occupying storage cells."
+      ]
+    },
+    {
+      "heading": "4. Mechanics & QoL Adjustments",
+      "lines": [
+        "Eye of Harmony adjusted to 2 cross-recipe threads, processing up to 2 cosmos simulation recipes per batch; single-recipe parallel cap unchanged.",
+        "In concurrent mode, the same machine pauses independent Star Connection orders and cross-recipe-type parallelism.",
+        "Pattern Buffer Cut Tool now defaults to smart paste.",
+        "After arriving at a machine via the Central Teleporter, a locator beam displays at the controller for 8 seconds.",
+        "World Fragment Collector merged routes with identical inputs so multiple fragments can be obtained without switching circuits.",
+        "World Fragment Collector now reclaims trailing empty slots and tanks while keeping on-demand expansion.",
+        "Removed restrictions on the Creative Chest.",
+        "Kept Tier 1–7 rocket crafting routes for recipes and quests; rockets are no longer used for flight.",
+        "Space Elevator retains processing and expansion modules, no longer providing flight or planet teleportation.",
+        "Unified power consumption statistics after grid deduction; underlying supply rules unchanged.",
+        "Matter Manipulator no longer moves ME Extended Output Hatches whose pending output exceeds the tool record limit, preventing truncation.",
+        "Items or fluids temporarily unable to enter the ME network now retry in round-robin order to avoid blocking other returns.",
+        "Fusion Reactor MK1–MK5 merged into a single machine using a structural upgrade mechanism.",
+        "Compressed Fusion Reactor MK1–MK5 merged into a single machine using a structural upgrade mechanism."
+      ]
+    },
+    {
+      "heading": "5. Removals & Recipe Adjustments",
+      "lines": [
+        "Removed legacy tiered crafting routes for energy, wireless energy, dynamo, laser source, and laser target hatches.",
+        "Grid energy, dynamo, laser source, and laser target hatches can now be crafted in one step from raw materials.",
+        "Removed Ad Astra: Rocketed while keeping Ad Astra as a core dependency.",
+        "Merged duplicate circuit, lens, and mold recipes while preserving Enhanced processing routes.",
+        "Subspace Lane Hub Industrial Cluster and Hub Satellite Factories MK-1 to MK-4 assembly line recipes all require MAX voltage and 1 Creative Host."
+      ]
+    },
+    {
+      "heading": "6. Quests & UI",
+      "lines": [
+        "Updated the Enhanced Core icon in the Forge mod list.",
+        "Replaced the Lightchaser Space Station quest with the Subspace Lane Hub Industrial Cluster quest.",
+        "Reworked the Getting Started quest line.",
+        "Reworked the ULV quest line.",
+        "Reworked the LV quest line.",
+        "Reworked the MV quest line.",
+        "Reworked the HV quest line.",
+        "Reworked the EV quest line.",
+        "Reworked the IV quest line.",
+        "Reworked the LuV quest line.",
+        "Reworked the ZPM quest line.",
+        "Reworked the UV quest line.",
+        "Reworked the UHV quest line.",
+        "Reworked the UEV quest line.",
+        "Reworked the UIV quest line.",
+        "Reworked the UXV quest line.",
+        "Reworked the OpV quest line.",
+        "Reworked the MAX quest line.",
+        "Reworked the Power Generation quest line.",
+        "Reworked the Progression quest line.",
+        "Reworked the Mini Market quest line.",
+        "Reworked the Periodic Table quest line.",
+        "Added the Overlimit Voltage quest line.",
+        "Updated textures for Buffer Manager, Portable Central Teleporter, Multiblock Structure Builder, and LV/MV Wireless Chargers.",
+        "Added several new infinity cell exchanges to the Mini Market.",
+        "Removed gtlcore's incomplete-quest highlight feature."
+      ]
+    },
+    {
+      "heading": "7. Bug Fixes",
+      "lines": [
+        "Fixed entire groups of running VFX disappearing when approaching, moving away from, or looking up at large machines.",
+        "Fixed many recipes and paginated outputs missing when querying JEI recipes/uses for items or fluids.",
+        "Fixed compatibility issues that could crash the game when multiblocks looked up recipes or finished processing.",
+        "Fixed out-of-range private dimension parameters overwriting valid previews or submitting/sharing invalid schemes.",
+        "Fixed JEI lag caused by repeatedly reading structures when viewing Star Connection tooltips.",
+        "Fixed borderless fullscreen failing to open on some PCs.",
+        "Fixed multi-recipe machines losing inputs or outputs when output space was insufficient; space is now checked before starting and pending outputs are retained for retry.",
+        "Fixed ME infinity cells potentially deleting records that still had stock under extreme quantities; simulated inserts no longer create records and stale caches are released on world exit.",
+        "Fixed ME Extended Output Hatches potentially losing products under huge accumulated totals; massive outputs are now retained and inserted in batches.",
+        "Fixed large multiblock previews getting stuck loading and leftover blocks at overlapping modules.",
+        "Fixed newly formed multiblocks occasionally failing to re-form after breaking and replacing a casing.",
+        "Fixed dedicated server startup failure caused by the pattern cut tool reading client tooltips.",
+        "Fixed unloading machines on the client accidentally triggering server-side computation scheduling.",
+        "Fixed Cloud Data Hatch erroneously blocking research-free isolated orders on the Suprachronal Assembly Line without expansion modules.",
+        "Fixed advanced hatch compatibility conflict preventing Jade from displaying GT machine info.",
+        "Fixed abnormal star-array count on the Starvortex Space Station and broken Star Connection parallel bonuses on some machines.",
+        "Fixed probabilistic output settlement on the Eye of Harmony dual-thread cosmos simulation; checks output space first and refunds startup EU on input failure.",
+        "Fixed Star Connection dispatching duplicate orders to the same machine in concurrent mode.",
+        "Fixed Machine Monitor Linker, rubber sheet extraction, and some space recipe bugs."
+      ]
+    },
+    {
+      "heading": "8. Performance & Memory Optimizations",
+      "lines": [
+        "Reduced duplicate calculations in campus chunk generation and Cloud Optical Data Machine inventory counting.",
+        "Reduced duplicate matrix and temporary allocations during machine rendering, promptly releasing stale models and collision data on chunk unload.",
+        "Reduced duplicate checks for isolated orders and fixed stale references left behind after interrupted dispatches.",
+        "Multiblock blueprints reuse identical structure rows during construction, lowering memory usage while preserving orientation, repetitions, and formation checks.",
+        "Reduced initial capacities of pattern slot item/fluid matching caches without changing matching rules.",
+        "Compressed WorldEdit's blockstate conversion table to reduce resident memory while retaining editing features.",
+        "Multiblock previews load on demand across multiple frames, canceling pending loads when switching pages or closing.",
+        "Reused large blueprints and staggered preview validation across frames to reduce first-open and repeat lag.",
+        "Batched block updates during large-scale builds to reduce stutters.",
+        "Unformed machines track structure changes per chunk, cutting idle scans and speeding up re-formation and model/VFX switching.",
+        "Moved fixed Enhanced recipes and some player events into Enhanced Core, cleaning up duplicate scripts and assets."
+      ]
+    },
+    {
+      "heading": "9. Structure Resets",
+      "lines": [
+        "Reset the structure of the Orbital Infinite Integrated Ore Processing Plant.",
+        "Reset the structure of the Draconic Fury Collapse Core.",
+        "Reset the structure of the Create Aggregator.",
+        "Reset the structure of the Starvortex Space Station.",
+        "Reset the structure of the Chronostatic Weather Anchor.",
+        "Reset the structure of the Draconic Field-Confined Breeder Core.",
+        "Reset the structure of the Stellar Core Stripper.",
+        "Reset the structure of the Stellar-Confined Fusion Reactor.",
+        "Reset the structure of the Causal Reconstruction Terminal.",
+        "Reset the structure of the Infinity Singularity Compressor.",
+        "Reset the structure of the Universal Joint Factory.",
+        "Reset the structure of the Forge of the False God.",
+        "Reset the structure of the Eye of Harmony.",
+        "Reset the structure of the Arcane Astrograph.",
+        "Reset the structure of the Door of Create.",
+        "Reset the structure of the Large Furnace.",
+        "Reset the structure of the Transdimensional Steam Boiler.",
+        "Reset the structure of the Alloy Blast Smelter.",
+        "Reset the structure of the Fission Reactor.",
+        "Reset the structure of the Large Pyrolyse Oven.",
+        "Reset the structure of the Assembly Line.",
+        "Reset the structure of the Large World Fragment Collector.",
+        "Reset the structure of the Large Gas Collector.",
+        "Reset the structure of the Desulfurizer.",
+        "Reset the structure of the Fish Farm.",
+        "Reset the structure of the Large Cracker.",
+        "Reset the structure of the Neutron Activator.",
+        "Reset the structure of the Chemical Plant.",
+        "Reset the structure of the Lanthanide Refining Hub.",
+        "Reset the structure of the Wood Chemical Plant.",
+        "Reset the structure of Fusion Reactors MK1–MK5.",
+        "Reset the structure of Compressed Fusion Reactors MK1–MK5.",
+        "Reset the structure of the Mega Alloy Blast Smelter.",
+        "Reset the structure of the Rotary Hearth Furnace.",
+        "Reset the structure of the Decay Hastener.",
+        "Reset the structure of the Neutron Control Factory."
+      ]
+    }
+  ]
+}

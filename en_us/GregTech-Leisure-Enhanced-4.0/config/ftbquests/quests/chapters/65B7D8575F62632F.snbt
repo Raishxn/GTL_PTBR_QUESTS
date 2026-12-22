@@ -1,0 +1,1470 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "65B7D8575F62632F"
+	group: "68CBF1606D696C68"
+	icon: "gtceu:hv_electric_motor"
+	id: "65B7D8575F62632F"
+	images: [
+		{
+			click: "#0752A7F2C67CDF76"
+			height: 4.58d
+			hover: ["quest.gtl_enhancedcore.guide.model.hv"]
+			image: "item:gtceu:desulfurizer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.58d
+			x: 10.4641d
+			y: -4.5081d
+		}
+		{
+			click: "#4302F67F2B0B22D0"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.4302f67f2b0b22d0"]
+			image: "item:minecraft:ender_eye"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.25d
+			x: -10.189d
+			y: -5.856d
+		}
+		{
+			click: "#5E9EA7E22BE663AF"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.5e9ea7e22be663af"]
+			image: "item:gtceu:cleaning_maintenance_hatch"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1d
+			x: -4.5791d
+			y: -5.856d
+		}
+		{
+			click: "#0752A7F2C67CDF76"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.0752a7f2c67cdf76"]
+			image: "item:gtceu:desulfurizer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 10.4641d
+			y: -7.8205d
+		}
+		{
+			click: "#29450DC426C4E2D6"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.29450dc426c4e2d6"]
+			image: "item:gtceu:large_chemical_reactor"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: -7.2391d
+			y: 2.814d
+		}
+		{
+			click: "#1C320B245EAC8D14"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.1c320b245eac8d14"]
+			image: "item:gtceu:micro_processor_computer"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.05d
+			x: -2.4991d
+			y: -0.306d
+		}
+		{
+			click: "#0931ECBAAD9252C7"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.0931ecbaad9252c7"]
+			image: "item:kubejs:disabled_rocket_tier_1"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 2.8409d
+			y: 2.814d
+		}
+		{
+			click: "#6C41B053B31153E2"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.6c41b053b31153e2"]
+			image: "item:minecraft:clock"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.43d
+			x: -11.039d
+			y: 2.814d
+		}
+		{
+			height: 0.76d
+			image: "item:gtceu:nickel_dust"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 5.8609d
+			y: -7.856d
+		}
+		{
+			height: 0.76d
+			image: "item:gtceu:titanium_ingot"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 11.711d
+			y: 1.084d
+		}
+	]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:7940cfd732610594"
+			reveal_on_hover: 1b
+			source: "q:6f85ab2294da3310"
+		}
+		{
+			dependency: "q:27197a71e630966"
+			reveal_on_hover: 1b
+			source: "q:2610283e00ec04e4"
+		}
+		{
+			dependency: "q:1a48d2db936ff632"
+			reveal_on_hover: 1b
+			source: "q:33b057d830449c50"
+		}
+		{
+			dependency: "q:42e88fc72902fc0b"
+			reveal_on_hover: 1b
+			source: "q:3249900dd92ca69e"
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2C75EB0628CB491A"
+				"242AFA510EC14878"
+			]
+			description: ["§fFit the Integrated Factory with a §bcleanroom maintenance hatch§f\n§fbefore making the Microprocessor Mainframe.", "§fSet up the vacuum freezer before the Moon trip; you will need it for titanium."]
+			icon: "kubejs:hv_universal_circuit"
+			id: "1A48D2DB936FF632"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EF35EC85605602D"
+				item: "gtl_enhancedcore:assembly_manager"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "2F52039C169285CF"
+				title: "HV"
+				type: "checkmark"
+			}]
+			title: "High Voltage · HV"
+			x: -11.7072d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fCompress gem dust back into gems. Right-click with a forge hammer to silence it.", "§cAvoid filled chests. Their stored data may be misread."]
+			id: "58936CEB6176A18B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E0838EEE472F554"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "456C48E25C1F5649"
+				item: "gtceu:implosion_compressor"
+				type: "item"
+			}]
+			x: -11.7072d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fReserve plastic sheets for the next batch of printed boards."]
+			id: "5EECD56BF0EC1539"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "57F8326FBE7A9BD0"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5009E0AA80514313"
+				item: "gtceu:plastic_circuit_board"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fBack from nano circuits? Process raw bauxite for gallium.", "§fHover over an item and press §bA§f to bookmark it in JEI."]
+			id: "157A951DA379C259"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22590F01A2B5B20C"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "00D5736963F13047"
+					item: "gtceu:smd_resistor"
+					type: "item"
+				}
+				{
+					id: "444F63C98C574053"
+					item: "gtceu:smd_capacitor"
+					type: "item"
+				}
+				{
+					id: "7CAE6607D1EA81D0"
+					item: "gtceu:smd_diode"
+					type: "item"
+				}
+				{
+					id: "4DDE442739B2FDC1"
+					item: "gtceu:smd_inductor"
+					type: "item"
+				}
+				{
+					id: "0CDB1B3E7BB73C38"
+					item: "gtceu:smd_transistor"
+					type: "item"
+				}
+			]
+			title: "Surface-mount parts"
+			x: -11.7072d
+			y: -3.849d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			dependency_requirement: "one_completed"
+			description: ["§fPolytetrafluoroethylene is §bPTFE§f in recipes. Save a batch for the Large Chemical Reactor."]
+			id: "11186961491B1773"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50D9BD8E2FED65CF"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E80F0C58C4A3699"
+				item: "gtceu:polytetrafluoroethylene_ingot"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["11186961491B1773"]
+			description: ["§fUses only §bCupronickel Coil Blocks§f and can overclock without loss;\ncheck JEI for the circuit on advanced chemistry recipes."]
+			id: "29450DC426C4E2D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50F14222E01C7EAC"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "42EC7CCD50B1D828"
+				item: "gtceu:large_chemical_reactor"
+				type: "item"
+			}]
+			x: -7.2431d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fKeep a few pearls for Eyes of Ender before making sensors."]
+			id: "4302F67F2B0B22D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "775860DEC4147D06"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "009EE8D1C5AC4CBD"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			x: -9.4752d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fCut §bLPIC§f this time. The MV energy hatches used ULPIC."]
+			id: "0BE334D9B0575DCD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4987CEA2B2050E6C"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4394414AFDD8E56B"
+				item: "gtceu:lpic_wafer"
+				type: "item"
+			}]
+			x: -6.8391d
+			y: -5.856d
+		}
+		{
+			dependencies: ["4302F67F2B0B22D0"]
+			description: ["§fUse this pair for the cleanroom hatch and the adaptive terminal."]
+			id: "26FA6E064EF9FF5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16C2721F050EF032"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1A199FD6643AADF7"
+					item: "gtceu:hv_emitter"
+					type: "item"
+				}
+				{
+					id: "49F6D41F68C1CA45"
+					item: "gtceu:hv_sensor"
+					type: "item"
+				}
+			]
+			title: "HV Sensor and Emitter"
+			x: -7.7491d
+			y: -3.846d
+		}
+		{
+			dependencies: ["26FA6E064EF9FF5B"]
+			description: ["§fThis hatch gives cleanroom conditions to any machine that accepts a maintenance hatch.\nFinishing this quest unlocks the Hatch Quiz below.", "§fSterile and absolute-clean recipes need their respective hatches."]
+			id: "5E9EA7E22BE663AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3AAB5D8903AA730D"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			subtitle: "Handles maintenance too"
+			tasks: [{
+				id: "0106634910539280"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			x: -5.532d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fFit the Integrated Factory with a cleanroom maintenance hatch and switch to cutter mode;\n§fplain water is enough to cut LPIC wafers."]
+			id: "676D1982102F4E79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73D294571F48A5E9"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B2D53D953086706"
+				item: "gtceu:lpic_chip"
+				type: "item"
+			}]
+			x: -3.5604d
+			y: -3.849d
+		}
+		{
+			dependencies: [
+				"676D1982102F4E79"
+				"242AFA510EC14878"
+			]
+			description: ["§fUpgrade power-hungry machines first. The adaptive terminal saves later trips around the factory."]
+			id: "75DAAFAD21F1451C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4BA99C2D7D2D3D75"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "14FEB5E23CFFB069"
+				item: "gtmadvancedhatch:hv_2a_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "§6HV§r Grid Energy Hatch"
+			x: -1.5888d
+			y: -3.849d
+		}
+		{
+			dependencies: ["5EECD56BF0EC1539"]
+			description: ["§fPrint the §bPlastic Printed Circuit Board§f,\nthen feed it into a circuit assembler."]
+			id: "0243CEA5EE705EB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "147065FBB37624B6"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0843D22E4B02D63E"
+				item: "gtceu:plastic_printed_circuit_board"
+				type: "item"
+			}]
+			x: -7.5036d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["0243CEA5EE705EB0"]
+			dependency_requirement: "one_started"
+			description: ["§fThe standard recipe makes §b2 Microprocessors§f per batch;\nthe SoC recipe makes four but draws much more power;\ncheck factory supply first.", "§fCheck NAND chips and microchips for the lower tiers too."]
+			id: "3FCF807491579B94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62693CFE4D386654"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1259CD7048B5DE84"
+				item: "gtceu:micro_processor"
+				type: "item"
+			}]
+			x: -5.532d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["3FCF807491579B94"]
+			description: ["§fProcessors must be assembled into clusters before making a supercomputer;\n§fcheck JEI for how many you need."]
+			id: "18CA398800CC2E1B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68D0EF3FC6EEA6B9"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C8B079C13E74751"
+				item: "gtceu:micro_processor_assembly"
+				type: "item"
+			}]
+			x: -3.5604d
+			y: -1.9055d
+		}
+		{
+			dependencies: [
+				"18CA398800CC2E1B"
+				"5E9EA7E22BE663AF"
+			]
+			description: ["§fEquip the joint factory with a §bcleaning hatch§f and select circuit assembly."]
+			id: "1C320B245EAC8D14"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B1C840CF7158D92"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "759C0F5C1FCC6D04"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			x: -1.5888d
+			y: -1.9055d
+		}
+		{
+			dependencies: [
+				"1C320B245EAC8D14"
+				"31B5C9A6F8FB0BA2"
+			]
+			description: ["§fEach mainframe takes supercomputers and RAM chips;\n§fprepare enough as shown in JEI."]
+			id: "3461BF0D74E5E8DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4785F0739BD9FEF4"
+				item: "gtceu:osmium_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4C4E9514C39EE1F0"
+				item: "gtceu:micro_processor_mainframe"
+				type: "item"
+			}]
+			x: 0.3828d
+			y: -3.849d
+		}
+		{
+			dependencies: ["1C320B245EAC8D14"]
+			description: ["§fThis is the last control circuit. Higher tiers rely on processors."]
+			id: "7940CFD732610594"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F569A837DBC3D5A"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "6DF561795A593EDB"
+				item: "kubejs:ultima_control_circuit"
+				type: "item"
+			}]
+			x: 0.3828d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fLeave an empty chest for the fishery so it can collect fish over time."]
+			id: "6F85AB2294DA3310"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "02DA5E6725FF070A"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0E4B176D3DF3D8F5"
+				item: "gtceu:fishing_ground"
+				type: "item"
+			}]
+			x: -3.8022d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fThis machine only accepts §6Kanthal Coil Blocks§f.\nDo not feed the §bNichrome Coil Blocks§f meant for furnace upgrades."]
+			id: "0752A7F2C67CDF76"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			subtitle: "One-step desulfurization"
+			tasks: [{
+				id: "44035FCFBB02978D"
+				item: "gtceu:desulfurizer"
+				type: "item"
+			}]
+			x: -1.3091d
+			y: 1.124d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fPlace one output hatch per layer from the second layer up;\nallow one layer for each product.", "§fAn ME output assembly goes in the base and lets the tower stay shorter.", "§fStore each product separately so one full byproduct tank cannot stall the column."]
+			id: "2EAAF5A6510D0EFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BAC2973956359FC"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1A9ABA22BF878A3D"
+					item: "gtceu:distillation_tower"
+					type: "item"
+				}
+				{
+					id: "466980CCE6FBFDF7"
+					item: "gtceu:cracker"
+					type: "item"
+				}
+				{
+					id: "44B80ADCCEE1ECE4"
+					item: "gtceu:pyrolyse_oven"
+					type: "item"
+				}
+			]
+			title: "Distillation and cracking"
+			x: 0.2526d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fRoute hot ingots from the blast furnace to the vacuum freezer. The chemical bath won't cool later ingots."]
+			id: "027197A71E630966"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32C398A7D50E0057"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "67020EF8AE962E62"
+				item: "gtceu:vacuum_freezer"
+				type: "item"
+			}]
+			x: 2.3544d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fFor the regular HV superconductor, look up mercury barium calcium cuprate."]
+			id: "46BFDB71190C1F49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21D42C7B4D0E84C3"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			subtitle: "Budget HV conductor"
+			tasks: [{
+				id: "7DDB9B944116C1C1"
+				item: "gtceu:vibrant_alloy_ingot"
+				type: "item"
+			}]
+			x: 2.3544d
+			y: -3.849d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fKeep the helium and argon. Later metals use them as shielding gases."]
+			icon: "gtceu:liquid_air_bucket"
+			id: "2610283E00EC04E4"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31410A08F07C9CC3"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:liquid_air"
+					id: "4AF3EAA0AB1BC1AA"
+					type: "fluid"
+				}
+				{
+					id: "0135636FD4A429AA"
+					item: "gtceu:liquid_air_bucket"
+					type: "item"
+				}
+			]
+			title: "Liquid air"
+			x: 2.3609d
+			y: -7.856d
+		}
+		{
+			dependencies: ["027197A71E630966"]
+			description: ["§fPrepare materials for each §bNichrome Coil Block§f from JEI,\nand replace the whole set together."]
+			id: "6843AB3573F42310"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4521C94E7C8BF69B"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "07F31D51E577D06C"
+				item: "gtceu:nichrome_ingot"
+				type: "item"
+			}]
+			x: 4.326d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["6843AB3573F42310"]
+			description: ["§fThe §bKanthal Coil Blocks§f taken off the blast furnace\nfit the desulfurizer."]
+			id: "42E88FC72902FC0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C2BC13971660863"
+				item: "gtceu:platinum_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "25491710B97DE83B"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			title: "Nichrome coils"
+			x: 6.2976d
+			y: -1.9055d
+		}
+		{
+			dependencies: ["74D9136DE32F9129"]
+			description: ["§f§bEV Machine Hulls§f need aluminium cables and polyethylene;\nsee JEI for the recipe."]
+			id: "1EC6366E9611F2AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "797DDD6D591D0FFA"
+				item: "gtceu:osmium_credit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "0B078D6B5E8ADED5"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			x: 8.2692d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["7940CFD732610594"]
+			description: ["§fThis rocket cannot fly. Claim the §bMoon fragments§f and run them in a collector for rutile."]
+			icon: {
+				Count: 1
+				id: "kubejs:disabled_rocket_tier_1"
+				tag: { }
+			}
+			id: "0931ECBAAD9252C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "31586B20B8D96BB5"
+				item: "gtlcore:world_fragments_moon"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A00D926C53F953B"
+				item: {
+					Count: 1
+					id: "kubejs:disabled_rocket_tier_1"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Tier 1 rocket"
+			x: 2.3544d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["0931ECBAAD9252C7"]
+			description: ["§fProcess rutile into titanium tetrachloride first."]
+			id: "360787FE602FBF66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2E4680FA75010FFB"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FE53B164E07E8FA"
+				item: "gtceu:rutile_dust"
+				type: "item"
+			}]
+			x: 4.326d
+			y: 1.0825d
+		}
+		{
+			dependencies: [
+				"027197A71E630966"
+				"360787FE602FBF66"
+			]
+			description: ["§fProduce hot titanium ingots from titanium tetrachloride,\n§fcool them in a vacuum freezer, then bend them into plates."]
+			id: "74D9136DE32F9129"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11EC0893B4B00754"
+				item: "gtceu:nano_saber"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.32d
+			tasks: [{
+				id: "18D78F45AECF373E"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			x: 6.2976d
+			y: 1.0825d
+		}
+		{
+			dependencies: ["1A48D2DB936FF632"]
+			description: ["§fPlace an §bEnd Crystal§f above the §bHV End Crystal Resonator§f; it is not consumed.\nRated 64 A at HV, well above the lower tiers."]
+			id: "33B057D830449C50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "2B82484BABA9D124"
+				item: "minecraft:end_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C26202B6950F6F0"
+				item: "gtl_enhancedcore:hv_crystal_resonator"
+				type: "item"
+			}]
+			x: -11.7391d
+			y: -7.856d
+		}
+		{
+			dependencies: ["26FA6E064EF9FF5B"]
+			description: ["§fSet a frequency and register your fingerprint in the terminal,\n§fthen left-click it with a network configuration flash drive to pair.", "§fOnce paired, place matching Grid Energy Hatches;\nbound §bAdaptive Grid Energy Hatches§f\nsync voltage and amperage automatically.", "§fIf you change hatches or networks, simply pair it again."]
+			icon: "gtmadvancedhatch:adaptive_net_energy_terminal"
+			id: "54B19A2CBD34CB97"
+			min_width: 250
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27C3E734EA055094"
+				item: {
+					Count: 1
+					id: "gtmadvancedhatch:net_data_stick"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "72640FE79F149B44"
+				item: "gtmadvancedhatch:adaptive_net_energy_terminal"
+				type: "item"
+			}]
+			title: "Adaptive energy terminal"
+			x: -8.1591d
+			y: -7.856d
+		}
+		{
+			dependencies: [
+				"75DAAFAD21F1451C"
+				"42E88FC72902FC0B"
+			]
+			description: ["§fKeep the bound network configuration stick in your inventory.\nA placed §bAdaptive Grid Energy Hatch§f will pick up that frequency."]
+			id: "3249900DD92CA69E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "38ECCC9007867CC5"
+				item: "gtmadvancedhatch:adaptive_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "Adaptive Grid Energy Hatch"
+			x: -1.5191d
+			y: -7.856d
+		}
+		{
+			dependencies: ["5E9EA7E22BE663AF"]
+			description: ["§fFour single-choice questions. The §6three-minute§f timer starts on click and includes reading time.", "§fEach question allows one attempt. A wrong answer or timeout forfeits the perfect-score reward.", "§fStart only when you are ready."]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "6C41B053B31153E2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "464526990AD89B1A"
+				item: {
+					Count: 1
+					id: "minecraft:paper"
+					tag: {
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"Exam Admission Ticket\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "115B22C9B397E881"
+				item: { Count: 16, id: "gtceu:cleaning_maintenance_hatch" }
+				type: "item"
+			}]
+			title: "Maintenance quiz"
+			x: -11.039d
+			y: 4.674d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fA. Sterile maintenance hatch"]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:cleaning_configuration_maintenance_hatch"
+			id: "1D20243A62E68499"
+			incompatible: [
+				"7FF1F735FF45A608"
+				"0B34ACA2402A0058"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "436D0FD40631FDA5"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Question 1 · A"
+			x: -5.0856d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fB. Cleanroom maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7FF1F735FF45A608"
+			incompatible: [
+				"1D20243A62E68499"
+				"0B34ACA2402A0058"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "1B2ECC522EACA2A8"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Question 1 · B"
+			x: -3.0768d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["41DF2F11B50D215C"]
+			description: ["§fPerfect! Claim your prize before time runs out.", "§fThe adaptive hatch supplies both gravity conditions and all cleanroom grades."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
+			id: "4E5AA22F3C3B4A51"
+			incompatible: [
+				"3C4A8E129BB1855D"
+				"228C153CC7079886"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 128
+					id: "38CB8B04F0BB7363"
+					item: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "16A49F8E64B23BFC"
+					item: "gtl_enhancedcore:adaptive_maintenance_hatch"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				id: "57D69B2AC51AEFF8"
+				title: "Reward"
+				type: "checkmark"
+			}]
+			title: "Four out of four"
+			x: -11.039d
+			y: 6.614d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fC. Zero-gravity maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:auto_configuration_maintenance_hatch"
+			id: "0B34ACA2402A0058"
+			incompatible: [
+				"1D20243A62E68499"
+				"7FF1F735FF45A608"
+				"4D2D733A89405697"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "6EAA7B5889C14A4B"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Question 1 · C"
+			x: -5.0856d
+			y: 7.981d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fD. High-gravity maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_maintenance_hatch"
+			id: "4D2D733A89405697"
+			incompatible: [
+				"1D20243A62E68499"
+				"7FF1F735FF45A608"
+				"0B34ACA2402A0058"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5F775603DFC59C2C"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Question 1 · D"
+			x: -3.0768d
+			y: 7.981d
+		}
+		{
+			dependencies: [
+				"0B34ACA2402A0058"
+				"7FF1F735FF45A608"
+				"4D2D733A89405697"
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"4B50C879B044D374"
+				"6628385026F4B686"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+			]
+			dependency_requirement: "one_completed"
+			description: ["§fThat ends the run, but there's a consolation prize.", "§7Check the recipe conditions next time you fit a hatch."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:cleaning_maintenance_hatch"
+			id: "3C4A8E129BB1855D"
+			incompatible: ["4E5AA22F3C3B4A51"]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 128
+				id: "16257AE7B6006EE0"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				id: "04D6BD5714F306E9"
+				title: "Reward"
+				type: "checkmark"
+			}]
+			title: "Almost"
+			x: -8.949d
+			y: 6.614d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fA. Configurable maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7FCCB498E4C0FD04"
+			incompatible: [
+				"7F954101EBB387D4"
+				"768283F86ADDF8E8"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "37C72A4B9C55530B"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Question 2 · A"
+			x: -0.1938d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fB. Configurable auto-maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "7F954101EBB387D4"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"768283F86ADDF8E8"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5CF99E7DE3ABEF8A"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Question 2 · B"
+			x: 1.815d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fC. Gravity maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "768283F86ADDF8E8"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"4B50C879B044D374"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "7ECB579F0B71009A"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Question 2 · C"
+			x: -0.1938d
+			y: 7.981d
+		}
+		{
+			dependencies: ["2A7F74D29E912B5E"]
+			description: ["§fD. Cleanroom maintenance hatch"]
+			hide_until_deps_complete: true
+			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
+			id: "4B50C879B044D374"
+			incompatible: [
+				"7FCCB498E4C0FD04"
+				"7F954101EBB387D4"
+				"768283F86ADDF8E8"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "43541281BDC5AA70"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Question 2 · D"
+			x: 1.815d
+			y: 7.981d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fA. Sterile maintenance hatch"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "6628385026F4B686"
+			incompatible: [
+				"49888F4FF504A796"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "07A97DD978FF1405"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Question 3 · A"
+			x: 4.698d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fB. Absolute-clean maintenance hatch"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "49888F4FF504A796"
+			incompatible: [
+				"6628385026F4B686"
+				"1FB02DDE8D7FF6D4"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "613560704EFE96A4"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Question 3 · B"
+			x: 6.7068d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fC. High-gravity maintenance hatch"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "1FB02DDE8D7FF6D4"
+			incompatible: [
+				"6628385026F4B686"
+				"49888F4FF504A796"
+				"62B500DFE9BD61F7"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "22EE672C93C1DA35"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Question 3 · C"
+			x: 4.698d
+			y: 7.981d
+		}
+		{
+			dependencies: ["7C620702BAD41178"]
+			description: ["§fD. Cleanroom maintenance hatch"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
+			id: "62B500DFE9BD61F7"
+			incompatible: [
+				"6628385026F4B686"
+				"49888F4FF504A796"
+				"1FB02DDE8D7FF6D4"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "55DE56C82084EA46"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Question 3 · D"
+			x: 6.7068d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fA. Wait for the machine to change its mind."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "02806A301FD57BC4"
+			incompatible: [
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "76D01D49A0E50FDE"
+				title: "A"
+				type: "checkmark"
+			}]
+			title: "Question 4 · A"
+			x: 9.5899d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fB. Fit two gravity controllers and set one to each condition."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "2636E56373D232F3"
+			incompatible: [
+				"02806A301FD57BC4"
+				"5DD9242438F6E9AA"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "335400B91BEC03FE"
+				title: "B"
+				type: "checkmark"
+			}]
+			title: "Question 4 · B"
+			x: 11.5986d
+			y: 6.0375d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fC. Start with zero gravity and switch halfway."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "5DD9242438F6E9AA"
+			incompatible: [
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"41DF2F11B50D215C"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "03AFDCD9A2178F04"
+				title: "C"
+				type: "checkmark"
+			}]
+			title: "Question 4 · C"
+			x: 9.5899d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6BC7FCCE9104490D"]
+			description: ["§fD. Build in zero gravity and supply high gravity with a hatch."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
+			id: "41DF2F11B50D215C"
+			incompatible: [
+				"02806A301FD57BC4"
+				"2636E56373D232F3"
+				"5DD9242438F6E9AA"
+			]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5D154A64D50B488E"
+				title: "D"
+				type: "checkmark"
+			}]
+			title: "Question 4 · D"
+			x: 11.5986d
+			y: 7.981d
+		}
+		{
+			dependencies: ["6C41B053B31153E2"]
+			description: ["§fWhich hatch provides the conditions for biological production?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "06D09E8BC43510E8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [
+				{
+					id: "4162AAD6D450A82F"
+					title: "Question 1"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "0294DF2CEA23BB07"
+					item: {
+						Count: 1
+						id: "minecraft:paper"
+						tag: {
+							RepairCost: 0
+							display: {
+								Name: "{\"text\":\"Exam Admission Ticket\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Question 1 · Biology"
+			x: -4.0812d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["1D20243A62E68499"]
+			description: ["§fWhich hatch lets you adjust gravity manually?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "2A7F74D29E912B5E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "05E351121E513ABE"
+				title: "Question 2"
+				type: "checkmark"
+			}]
+			title: "Question 2 · Gravity"
+			x: 0.8106d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["768283F86ADDF8E8"]
+			description: ["§fWhich hatch grade is needed for the UEV echo line?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "7C620702BAD41178"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "18925EF144CC4BCE"
+				title: "Question 3"
+				type: "checkmark"
+			}]
+			title: "Question 3 · Echo"
+			x: 5.7024d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["49888F4FF504A796"]
+			description: ["§fWithout the adaptive hatch, how do you meet both gravity requirements at once?"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_hanging_sign"
+			id: "6BC7FCCE9104490D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "421D16CDB0C183A6"
+				title: "Question 4"
+				type: "checkmark"
+			}]
+			title: "Question 4 · Two gravities"
+			x: 10.5942d
+			y: 4.2968d
+		}
+		{
+			dependencies: ["06D09E8BC43510E8"]
+			description: ["§fYou have §e180 seconds§f from the start.", "§7Still here? The clock is ticking."]
+			hide_until_deps_complete: true
+			id: "0360318478BF8B97"
+			incompatible: ["4E5AA22F3C3B4A51"]
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			tasks: [{
+				elapsedTime: 180L
+				id: "228C153CC7079886"
+				type: "questsadditions:time"
+			}]
+			title: "Time left"
+			x: -8.949d
+			y: 4.674d
+		}
+	]
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.hv\",\"fallback\":\"Tier 3 · HV\"}"]
+	title: "High Voltage · HV"
+}

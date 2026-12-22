@@ -1,0 +1,993 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_06"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_qcv"
+	id: "4B515114941CD050"
+	order_index: 21
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B531C5843C8CA9D"]
+			description: ["The conductor microgrid must be coated with a cryogenic dielectric before isolated encapsulation. The resulting plates, frames, and rings retrofit QSV casings.", "This chapter's Tier 3 Collection Tower handles Gaseous Honkai Energy, so switch to the matching Tier 3 detector as well."]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B5A4EE36C5768ED"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Coherent microgrids and cryogenic packaging"
+			tasks: [{
+				consume_items: false
+				id: "4B590A81896539BC"
+				item: "hk3gtl:voltage_machine_casing_qsv"
+				type: "item"
+			}]
+			title: "From QSV to QCV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5CF6430127290A"
+				"4B54610F11B937EC"
+				"4B59AFFCBEEBAFF8"
+			]
+			description: ["Fabricate the optical-path grid on the previous-tier interface, leaving alignment windows. Reference and working signals enter the downstream decoder via separate optical paths."]
+			icon: "hk3gtl:interferometric_path_router"
+			id: "4B5F27DFD542861F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange equal length optical paths and alignment windows"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5FD6931665DA56"
+				item: "hk3gtl:interferometric_path_router"
+				type: "item"
+			}]
+			title: "Interference Optical-Path Routing Chip"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5F27DFD542861F"
+				"4B5BC89DB94CBBA1"
+				"4B5FB4B284823B4C"
+			]
+			description: ["Connect the routing chip to local compute, memory, and timing parts to seal the Phase-Difference Decoder Module. Later circuits and actuators read phase shifts from it."]
+			icon: "hk3gtl:phase_difference_decoder"
+			id: "4B560E71B07461A1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Read the optical path difference and unfold the phase change"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5E95434497E6CE"
+				item: "hk3gtl:phase_difference_decoder"
+				type: "item"
+			}]
+			title: "Phase-Difference Decoding Module"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B52A38ECBBC7D1B"
+				"4B5A550E2AF96DEE"
+			]
+			description: ["Add grating encoding and closed-loop actuator parts to the previous-tier support to build a standalone installable drive pack."]
+			icon: "hk3gtl:optical_encoder_drive_pack"
+			id: "4B51D710544E9513"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use grating readings for positioning"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5C65BBAA6995FD"
+				item: "hk3gtl:optical_encoder_drive_pack"
+				type: "item"
+			}]
+			title: "Grating Closed-Loop Drive Package"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5BC89DB94CBBA1"
+				"4B5CF6430127290A"
+				"4B545B327CB61E76"
+			]
+			description: ["Add an independent return branch and bulkhead to the previous tier's piping. Seal the hermetic ports to supply dedicated temperature-control paths for circuits and actuators."]
+			icon: "hk3gtl:vacuum_return_flow_manifold"
+			id: "4B578111155CA2B0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Isolate reflux and maintain airtight uniform temperature"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5CA62F434F0B03"
+				item: "hk3gtl:vacuum_return_flow_manifold"
+				type: "item"
+			}]
+			title: "Vacuum Return-Flow Isolation Manifold"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+				"4B50F0CCA9C3439A"
+			]
+			description: ["Main components: Honkai-Resonant Supercomputer × 2.", "Supporting materials: Quantum-Coherent RAM Chip × 512, Quantum-Coherent CPU × 32, Coherent Interconnect Grid Material Plate × 128, Acousto-Optic Resonant Tuning Array × 16.", "Uses: Quadrature Phase Receiver Assembly Crafting, Quantum Anomaly Observation Array Controller Final Assembly."]
+			icon: "hk3gtl:honkai_resonance_processor_mainframe"
+			id: "4B5193E0D06811F7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Hyperspace Assembly Line · QSV Power · QCV:C05"
+			tasks: [{
+				consume_items: false
+				id: "4B5C4E52F21F4DFC"
+				item: "hk3gtl:honkai_resonance_processor_mainframe"
+				type: "item"
+			}]
+			title: "QCV Honkai Energy Resonance Processor Mainframe"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+				"4B5448698C68C1AF"
+			]
+			description: ["Main parts: Quantum Bridge Processor Assembly × 2.", "Supporting materials: Quantum Coherence RAM Chip × 256, Coherent Interconnect Grid Material Composite Fine Wire × 512, Hermetic Differential Optical Bus × 8.", "Used for: Final assembly of the Quantum Bridge Processor Mainframe."]
+			icon: "hk3gtl:quantum_bridge_computer"
+			id: "4B5FD77A9DD44CF7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · QSV Power · QCV:C06"
+			tasks: [{
+				consume_items: false
+				id: "4B599B2FDFA485D3"
+				item: "hk3gtl:quantum_bridge_computer"
+				type: "item"
+			}]
+			title: "QCV Quantum Bridge Supercomputer"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+			]
+			description: ["Main components: Quantum Coherence Processor × 2.", "Supporting materials: Quantum Coherent RAM Chip × 128, Coherent Interconnect Grid Plate × 64, Vacuum-Shielded Quantum Socket × 4.", "Used for: Integrated assembly of the QCV Electric Motor and QCV Electric Piston."]
+			icon: "hk3gtl:qcv_assembly"
+			id: "4B512C65CEF4309B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · QSV Power · QCV:C07"
+			tasks: [{
+				consume_items: false
+				id: "4B53D41D0D7716A5"
+				item: "hk3gtl:qcv_assembly"
+				type: "item"
+			}]
+			title: "QCV Quantum-Coherent Processor Assembly"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B560E71B07461A1"
+				"4B578111155CA2B0"
+				"4B52A38ECBBC7D1B"
+			]
+			description: ["Main components: Quantum Coherence Processor × 2.", "Supporting materials: Quantum Coherence RAM Wafer × 128, Quantum Coherence CPU × 8, Quantum Coherence Logic Die × 32.", "Usage: Final assembly of the Quantum-Interference Processor Assembly."]
+			icon: "hk3gtl:quantum_interference_processor"
+			id: "4B520FFA3A70A471"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · QSV Power · QCV:C08"
+			tasks: [{
+				consume_items: false
+				id: "4B5C00D925CF6E80"
+				item: "hk3gtl:quantum_interference_processor"
+				type: "item"
+			}]
+			title: "QCV Quantum Interference Processor"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B51D710544E9513"
+				"4B512C65CEF4309B"
+				"4B540596FFF57D7E"
+			]
+			description: ["Main components: QSV Electric Motor × 2, Quantum Coherent Processor Assembly × 2.", "Supporting materials: Vacuum Reflux Isolation Manifold × 4, Coherent Interconnect Lattice Fine Wire × 512, Coherent Interconnect Lattice Rod × 32, Coherent Interconnect Lattice Ring × 32.", "Usage: Integrated QCV Electric Piston assembly, Integrated QCV Electric Pump assembly."]
+			icon: "hk3gtl:electric_motor_qcv"
+			id: "4B510190BA9A5D97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B56FF42AC39B6F7"
+				item: "hk3gtl:electric_motor_qcv"
+				type: "item"
+			}]
+			title: "QCV Electric Motor"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B56A2D62637B307"
+			]
+			description: ["Main components: Quantum Coherence Processor Assembly × 2, QCV Electric Motor × 1.", "Supporting materials: Vacuum Return Isolation Manifold × 4, Coherent-Interconnect Grid Material Rod × 32, Coherent-Interconnect Grid Material Plate × 32, Coherent-Interconnect Grid Material Ring × 32.", "Used for: QCV Robot Arm Integrated Assembly, QEV Electric Piston Integrated Assembly."]
+			icon: "hk3gtl:electric_piston_qcv"
+			id: "4B55A44A3D4741F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B58E8875AA6379C"
+				item: "hk3gtl:electric_piston_qcv"
+				type: "item"
+			}]
+			title: "QCV Electric Piston"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B540D45EA680892"
+			]
+			description: ["Main components: QSV Electric Pump × 2, Quantum-Coherent Processor Assembly × 2, QCV Electric Motor × 1.", "Supporting materials: Phase-Difference Decoding Module × 2, Coherent Interconnect Grid Material Plate × 32, Coherent Interconnect Grid Material Ring × 64, Coherent Interconnect Grid Material Foil × 256.", "Uses: QEV Electric Pump Integrated Assembly, Quadrature Phase Receiver Assembly Crafting."]
+			icon: "hk3gtl:electric_pump_qcv"
+			id: "4B57494A173A8C55"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B5299EC958CDC0C"
+				item: "hk3gtl:electric_pump_qcv"
+				type: "item"
+			}]
+			title: "QCV Electric Pump"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B510190BA9A5D97"
+				"4B55D47F3B4611E4"
+			]
+			description: ["Main components: QSV Conveyor Module × 2, Quantum Coherence Processor Assembly × 2, QCV Electric Motor × 2.", "Supporting materials: Interferometric Optical-Path Router × 4, Phase-Difference Decoder Module × 2, Coherent Interconnect Grid Plate × 32, Coherent Interconnect Grid Foil × 256.", "Usage: Integrated QEV Conveyor Module assembly."]
+			icon: "hk3gtl:conveyor_module_qcv"
+			id: "4B510E092A9EA041"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B5DC7F96F1A9305"
+				item: "hk3gtl:conveyor_module_qcv"
+				type: "item"
+			}]
+			title: "QCV Conveyor Module"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B55A44A3D4741F4"
+				"4B5A4C311E407536"
+			]
+			description: ["Main components: QSV Robot Arm × 2, Quantum Coherent Processor Assembly × 2, QCV Electric Motor × 2.", "Supporting materials: Phase-Difference Decoder Module × 4, Interferometric Optical-Path Routing Sheet × 8, Coherent Interconnect Grid Material Frame Assembly × 8, Coherent Interconnect Grid Material Rod × 32.", "Used for: QEV Robot Arm Integrated Assembly, Quantum Anomaly Observation Array Controller final assembly."]
+			icon: "hk3gtl:robot_arm_qcv"
+			id: "4B50C62B53949BDD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B59594949AA6B83"
+				item: "hk3gtl:robot_arm_qcv"
+				type: "item"
+			}]
+			title: "QCV Robot Arm"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B512C65CEF4309B"
+				"4B5DBB54FFD6AAAB"
+			]
+			description: ["Main components: QSV Sensor × 2, Quantum Coherence Processor Assembly × 2.", "Supporting materials: Vacuum Return Isolation Manifold × 4, Coherent-Interconnect Grid Material Plate × 32, Coherent-Interconnect Grid Material Ring × 32, Coherent-Interconnect Grid Material Foil × 256.", "Used for: QCV Field Generator integrated assembly, QEV Sensor integrated assembly."]
+			icon: "hk3gtl:sensor_qcv"
+			id: "4B5934F5CF3D7D6B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B5B1C126FE609C9"
+				item: "hk3gtl:sensor_qcv"
+				type: "item"
+			}]
+			title: "QCV Sensor"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B512C65CEF4309B"
+				"4B59BB6EDF618991"
+			]
+			description: ["Key components: QSV Emitter × 2, Quantum Coherent Processor Assembly × 2.", "Supporting materials: Phase-Difference Decoder Module × 4, Vacuum Reflux Isolation Manifold × 4, Coherent Interconnect Lattice Rod × 32, Coherent Interconnect Lattice Fine Wire × 256.", "Used for: QCV Field Generator Integrated Assembly, QEV Emitter Integrated Assembly."]
+			icon: "hk3gtl:emitter_qcv"
+			id: "4B5CE40EEEBE5CBD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B56175A8B4353A1"
+				item: "hk3gtl:emitter_qcv"
+				type: "item"
+			}]
+			title: "QCV Emitter"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5934F5CF3D7D6B"
+				"4B5CE40EEEBE5CBD"
+				"4B51555675FC5DC0"
+			]
+			description: ["Main components: QSV Field Generator × 2, Quantum Coherence Processor Assembly × 2, QCV Emitter × 4, QCV Sensor × 2.", "Supporting materials: Vacuum Reflux Isolation Manifold × 8, Coherent Interconnect Grid Frame × 16, Coherent Interconnect Grid Composite Fine Wire × 1024, Coherent Interconnect Grid Foil × 512.", "Usage: Integrated QEV Field Generator assembly, Orthogonal-Phase Receiver Assembly manufacturing."]
+			icon: "hk3gtl:field_generator_qcv"
+			id: "4B54A60A7117D269"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · QSV Power · QCV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B53954CC3037FE1"
+				item: "hk3gtl:field_generator_qcv"
+				type: "item"
+			}]
+			title: "QCV Force Field Generator"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+				"4B5012D169BAEF41"
+			]
+			description: ["Make standalone spacers from previous-tier materials. They are consumed during the main material process to fix the distance between micro-grids."]
+			icon: "hk3gtl:phase_matched_mesh_spacer"
+			id: "4B5E91E8EB7C1BE8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First lock in the spacing between adjacent guides"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59592FE1BBC3A1"
+				item: "hk3gtl:phase_matched_mesh_spacer"
+				type: "item"
+			}]
+			title: "Phase-Matching Microgrid Spacer"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Prepare the wetting liquid from fresh material for the microgrid interface process. Connect supply and drain lines separately before starting continuous coating."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5CA675A5D88771"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare fresh fluid for micropore and dielectric coating"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B530938400DA574"
+				tags: ["hk3gtl_quest_qcv_n02"]
+				title: "Complete 1 batch: Cryogenic Microgrid Wetting Fluid"
+				type: "custom"
+			}]
+			title: "Cryogenic Microgrid Impregnation Fluid"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5E91E8EB7C1BE8"]
+			description: ["Use the complete QSV laminated substrate as load-bearing support, arranging and bonding the guideways one by one. Spacers lock the pitch before the cryogenic dielectric layer is processed."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_1"
+			id: "4B58F3AE0A156170"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange independent conductors on the laminate substrate"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F3C8F6750345C"
+				item: "hk3gtl:coherent_interconnect_grid_stage_1"
+				type: "item"
+			}]
+			title: "Coherent Conductor Microgrid"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5CA675A5D88771"
+				"4B58F3AE0A156170"
+			]
+			description: ["Treat the micropores in the microgrid and finish dielectric coating and lamination. Collect vented gases, process wastewater, and spent interface carrier fluid separately."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_2"
+			id: "4B52D241D26A10D2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First soak the micropores and then apply the insulation film"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55DE9BC185E438"
+				item: "hk3gtl:coherent_interconnect_grid_stage_2"
+				type: "item"
+			}]
+			title: "Cryogenic Dielectric-Coated Blank"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B52D241D26A10D2"]
+			description: ["Wire up the independent through-via array and partitioned shielding to encapsulate the conductor microgrid. Keep all conductive paths separated after encapsulation, then finish with slow cooling and sizing."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_3"
+			id: "4B5EA01A941CA282"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Each partition retains its own through-connections"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55EAF2ADDBDA78"
+				item: "hk3gtl:coherent_interconnect_grid_stage_3"
+				type: "item"
+			}]
+			title: "Isolated-Package Grid Blank"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5EA01A941CA282"]
+			description: ["Slow-cool the grid blank, reinforce it, and seal the sized ends. The standard blank is then machined into six engineering forms, while hot coolant is routed back for processing."]
+			icon: "hk3gtl:coherent_interconnect_grid_billet"
+			id: "4B506BABD8501C6F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Inspect the ends, then complete slow cooling and cutting to length"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5844B6DACA9C6E"
+				item: "hk3gtl:coherent_interconnect_grid_billet"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Standard Blank"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B506BABD8501C6F"]
+			description: ["Press the standard blank and attach the backing and independent contacts. Keep parallel conductive paths across the plate for casing and platform structures."]
+			icon: "hk3gtl:coherent_interconnect_grid_plate"
+			id: "4B5C19467E9C025E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Side-by-side micro-grids that retain panel surface"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5D5B6A33B2BF51"
+				item: "hk3gtl:coherent_interconnect_grid_plate"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Plate"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B506BABD8501C6F"
+				"4B55AA0198FA5388"
+			]
+			description: ["Composite the standard billet with the previous-tier rod, arranging the microgrid axially with outer insulation. Frames, rings, and fine wires proceed from this stock."]
+			icon: "hk3gtl:coherent_interconnect_grid_rod"
+			id: "4B50A4D83DED0382"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Maintain through-guides along the rod core"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A9370475589F5"
+				item: "hk3gtl:coherent_interconnect_grid_rod"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Rod"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Connect the rods to the previous-tier frame and fit pass-through arrays at the corner joints. Let the complete frame bear the load while keeping each guideway separate."]
+			icon: "hk3gtl:coherent_interconnect_grid_frame"
+			id: "4B52A38ECBBC7D1B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Corner joints must also retain independent through-openings"
+			tasks: [{
+				consume_items: false
+				id: "4B5A07DE878DF16D"
+				item: "hk3gtl:coherent_interconnect_grid_frame"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Frame"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B5451646EFDB638"
+			]
+			description: ["Arrange independent conductive tracks around the interface ring, separated by spacers and dielectric layers. Once contacts are finished, send it to casing assembly."]
+			icon: "hk3gtl:coherent_interconnect_grid_ring"
+			id: "4B5BC89DB94CBBA1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate rings by radial spacing"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A1C4EB8A1376E"
+				item: "hk3gtl:coherent_interconnect_grid_ring"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Ring"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C19467E9C025E"
+				"4B59C3326165143C"
+			]
+			description: ["Laminate and roll-thin the isolation film with microgrid sheets, keeping connection windows open where required. The resulting foil feeds back into packaging and interconnects."]
+			icon: "hk3gtl:coherent_interconnect_grid_foil"
+			id: "4B5CF6430127290A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave the connection window open after lamination"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5497E05B2CE572"
+				item: "hk3gtl:coherent_interconnect_grid_foil"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Foil"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B50A4D83DED0382"
+				"4B599500704705FB"
+			]
+			description: ["Keep the continuous metal conductor and add a thin micro-grid layer with independent insulation, producing composite fine wire suitable for downstream component assembly."]
+			icon: "hk3gtl:coherent_interconnect_grid_fine_wire"
+			id: "4B54610F11B937EC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Provide shunt insulation around metal core"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5230AC85B87518"
+				item: "hk3gtl:coherent_interconnect_grid_fine_wire"
+				type: "item"
+			}]
+			title: "Coherent Interconnect Grid Material Composite Fine Wire"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C19467E9C025E"
+				"4B52A38ECBBC7D1B"
+				"4B5BC89DB94CBBA1"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Gather this tier's plates, frames, and rings and mount them onto an intact QSV Machine Block. Seal all channels and cryogenic interfaces to produce your first QCV casings."]
+			icon: "hk3gtl:voltage_machine_casing_qcv"
+			id: "4B5216D08D96321D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install the microgrid structure into the complete QSV casing"
+			tasks: [{
+				consume_items: false
+				id: "4B50B7D17E0F8FE0"
+				item: "hk3gtl:voltage_machine_casing_qcv"
+				type: "item"
+			}]
+			title: "First Batch of QCV Machine Casings"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5216D08D96321D"]
+			description: ["Extract the intact QSV core and recover directly reusable plates, frames, and rings of this tier. The remainder becomes sorted scrap for quantitative separation."]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B55EA59B981CD84"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover the previous-tier core and part of the outer layer"
+			tasks: [{
+				consume_items: false
+				id: "4B5589C8DB455F1C"
+				item: "hk3gtl:voltage_machine_casing_qsv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n14"]
+				type: "item"
+			}]
+			title: "QCV Casing Layered Disassembly"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Process the sorted scrap in process solvent, then centrifuge to separate the recoverable fraction from non-recoverable tailings. The two streams proceed to reconstruction and solidification respectively."]
+			icon: "hk3gtl:coherent_interconnect_grid_recovered_fraction"
+			id: "4B5E9A5DC86C96FB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Elute adhering deposits and separate the usable main body"
+			tasks: [{
+				consume_items: false
+				id: "4B59F203A7D9CB88"
+				item: "hk3gtl:coherent_interconnect_grid_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n15"]
+				type: "item"
+			}]
+			title: "QCV Classified Waste Separation"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E91E8EB7C1BE8"]
+			description: ["Blend the recovered body with fresh prior-tier matrix and add back spacers, traces, and other functional additives. Rebuild the conductive microgrid, then return it to coating, sealing, and sizing."]
+			icon: "hk3gtl:coherent_interconnect_grid_stage_1"
+			id: "4B5DA535DF89269D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reprocessing from conductor microgrids"
+			tasks: [{
+				consume_items: false
+				id: "4B52E55325AC1F3D"
+				item: "hk3gtl:coherent_interconnect_grid_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n16"]
+				type: "item"
+			}]
+			title: "QCV Recycled Component Replenishment Reconstruction"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B54533414333ADC"
+			]
+			description: ["Encapsulate tailings into inert residue and extract the ash to complete end-of-line processing for this fraction of grid material."]
+			icon: "gtceu:ash_dust"
+			id: "4B56218873596DA3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ending the processing of non-recyclable materials"
+			tasks: [{
+				consume_items: false
+				id: "4B51901E4A971BA2"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qcv_n17"]
+				type: "item"
+			}]
+			title: "QCV Tailings Solidification"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5B95EB3F6F296A"
+				"4B540D45EA680892"
+				"4B51555675FC5DC0"
+			]
+			description: ["First fabricate the isolation manifold in your existing equipment, complete with bypass and metering ports. Downstream phase-change energy release units draw their dedicated piping from here."]
+			icon: "hk3gtl:cryogenic_pressure_header"
+			id: "4B5F972343DAAF05"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate the hot and cold branches from the phase change pressure difference"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B507F0F0680CB46"
+				item: "hk3gtl:cryogenic_pressure_header"
+				type: "item"
+			}]
+			title: "Cryogenic Differential-Pressure Isolation Manifold"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B50866329B1DB0E"
+				"4B5F972343DAAF05"
+				"4B5A4C311E407536"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Complete phase-change engineering research and assemble the Energy Releaser controller. Use the isolation manifold to manage pressure differentials and flow paths during gas-solid phase transition."]
+			icon: "hk3gtl:i23_honkai_phase_transition_generator"
+			id: "4B5E7CF4C392AABC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect phase change conditions to independent equipment"
+			tasks: [{
+				consume_items: false
+				id: "4B5D2FBF76D06864"
+				item: "hk3gtl:i23_honkai_phase_transition_generator"
+				type: "item"
+			}]
+			title: "Honkai Energy Phase-Transition Release Machine"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5F116FA97D7110"
+				"4B5F972343DAAF05"
+				"4B5A4C311E407536"
+				"4B531C5843C8CA9D"
+			]
+			description: ["After finishing the prerequisite research, gather the dedicated manifold and previous-tier engineering parts to craft the Assembly Center controller and proceed to Divine Key precision assembly."]
+			icon: "hk3gtl:i33_imitation_divine_key_assembly_center"
+			id: "4B5B36362C6BF5DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare assembly equipment for replica cores and Soulsteel components"
+			tasks: [{
+				consume_items: false
+				id: "4B5FB7BFB5CD343C"
+				item: "hk3gtl:i33_imitation_divine_key_assembly_center"
+				type: "item"
+			}]
+			title: "Replica Divine Key Assembly Center"
+			x: 50.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B535AC10CB8CB3B"]
+			description: ["After finishing Cosmic Juggernaut-related research, craft the beacon controller and hook up the engineering components required for coordinate synchronization."]
+			icon: "hk3gtl:i44_imitation_thousand_realms_beacon"
+			id: "4B57D65F2C2B4B06"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Set up independent beacons for coordinate synchronization"
+			tasks: [{
+				consume_items: false
+				id: "4B53AFB9425F344D"
+				item: "hk3gtl:i44_imitation_thousand_realms_beacon"
+				type: "item"
+			}]
+			title: "Replica Cosmic Juggernaut · Beacon"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B535AC10CB8CB3B"]
+			description: ["Craft the Stationary Train controller, gather the spatial linkage and return-positioning components, and continue preparing the Cosmic Juggernaut engineering facilities."]
+			icon: "hk3gtl:i45_imitation_thousand_realms_train"
+			id: "4B5A3E4A2B3E1509"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect the spatial link and return positioning"
+			tasks: [{
+				consume_items: false
+				id: "4B5E59A71D4F54C2"
+				item: "hk3gtl:i45_imitation_thousand_realms_train"
+				type: "item"
+			}]
+			title: "Replica Cosmic Juggernaut · Train"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5D74C9ED85BF0E"
+				"4B5B95EB3F6F296A"
+				"4B540D45EA680892"
+				"4B51555675FC5DC0"
+				"4B56099C65254689"
+			]
+			description: ["Combine the complete previous-tier detector with this stage's components to craft the gaseous detector. Finish the detector before assembling the Tier-3 Collection Tower."]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5814457AA6BFBC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Continue to upgrade sampling capabilities from solid-state detection"
+			tasks: [{
+				consume_items: false
+				id: "4B5A1C71083B7E80"
+				item: "hk3gtl:gaseous_honkai_detector"
+				type: "item"
+			}]
+			title: "Tier III Gaseous Honkai Energy Detector"
+			x: 42.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5814457AA6BFBC"
+				"4B5F972343DAAF05"
+				"4B531C5843C8CA9D"
+			]
+			description: ["Install the finished Gaseous Probe into the Tier 3 Collection Tower controller to resume gaseous Honkai Energy harvesting."]
+			icon: "hk3gtl:i01_3_honkai_collection_tower"
+			id: "4B5351CD3A7AF772"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Establish an independent production line for gaseous collection"
+			tasks: [{
+				consume_items: false
+				id: "4B5CE7D47E2F1D62"
+				item: "hk3gtl:i01_3_honkai_collection_tower"
+				type: "item"
+			}]
+			title: "Tier 3 Honkai Energy Harvesting Tower"
+			x: 54.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5F2FBB98E65C9E"]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Control heat input and retest the test crystal's thermal response. The sample is consumed or sealed; the actual Replica Flame Core must be crafted separately and can heat specialty metals.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_flame_core"
+			id: "4B59EE579EB6CE9A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-FCA · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 2 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_flame_core"
+				id: "4B559152F70FDE72"
+				tags: ["hk3gtl_quest_rn_fca"]
+				title: "Complete the Replica Flame Core"
+				type: "custom"
+			}]
+			title: "Replica Flame Core"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5D74C9ED85BF0E"]
+			description: ["Submit for inspection: Spent Process Gas Filter × 1 (returned), Paper × 2. The reference sample is reusable.", "Start with fresh gas and compare inlet, exhaust, and filtration residue from the same batch. After researching, you can purify by gas species and reuse filter media in the Stabilizing Medium Regeneration Tower; gases and liquids each use separate recipes.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:process_gas_filter"
+			id: "4B528AA97B0DF3A7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GPR · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 30 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:process_gas_filter"
+				id: "4B541EC17E442C80"
+				tags: ["hk3gtl_quest_rn_gpr"]
+				title: "Complete heterogeneous process gas purification"
+				type: "custom"
+			}]
+			title: "Heterogeneous Process Gas Purification"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B544DD9CC0A571D"]
+			description: ["Submission: Soulsteel Anchoring Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Use liquid and solid collection logs to compare specimen response in a closed field. This test measures response only—gaseous Honkai energy requires the Tier 3 tower and gas detector unlocked by research.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5D74C9ED85BF0E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GSC · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 2 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:gaseous_honkai_detector"
+				id: "4B5A3D3173B11772"
+				tags: ["hk3gtl_quest_rn_gsc"]
+				title: "Complete gaseous Honkai Energy harvesting"
+				type: "custom"
+			}]
+			title: "Gaseous Honkai Energy Harvesting"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5F2FBB98E65C9E"]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Record the test crystal's response during cooling and warming, verifying coolant consumption per batch. After researching, you can use the Replica Core of Ice to cool special metals.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_ice_core"
+			id: "4B54533414333ADC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ICA · Honkai Sample Spectral Analysis Array · Programmed Circuit 3 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_ice_core"
+				id: "4B581CD48F2AF075"
+				tags: ["hk3gtl_quest_rn_ica"]
+				title: "Complete the Replica Ice Core"
+				type: "custom"
+			}]
+			title: "Replica Ice Core"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5D74C9ED85BF0E"]
+			description: ["Submit for inspection: Process Gas Filter Cartridge × 1 (returned), Paper × 2. Reference samples are reusable.", "Measure the energy loss as the sealed gaseous sample changes phase. Test power is not returned to the grid. Completing the research unlocks gas-solid conversion and loss metering in the Phase-Change Energy Releaser.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B50866329B1DB0E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-PCE · Honkai Sample Spectroscopic Analysis Array · Programmed Circuit #29 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B560E4BF3C43852"
+				tags: ["hk3gtl_quest_rn_pce"]
+				title: "Complete phase-change energy release engineering"
+				type: "custom"
+			}]
+			title: "Phase-Change Energy Release Engineering"
+			x: 20.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Apply the specified input pulse and measure the output response. The test consumes power normally. Completing the research unlocks the Replica Thunder Core and Electromagnetic Process Module.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_thunder_core"
+			id: "4B524978C39A250C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-TCA · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 9 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_thunder_core"
+				id: "4B5868B66D7CD30B"
+				tags: ["hk3gtl_quest_rn_tca"]
+				title: "Complete the Replica Thunder Core"
+				type: "custom"
+			}]
+			title: "Replica Thunder Core"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5D74C9ED85BF0E"
+			]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Measure pressure drop and flow rate, recording the test medium's recovery and loss separately. After researching, you can craft the Imitation Wind Core and ideal-fluid process modules.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:imitation_wind_core"
+			id: "4B55C2FACF1A9B92"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WCA · Honkai Sample Spectral Analysis Array · Programmed Circuit #10 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_wind_core"
+				id: "4B52A21B8C56836C"
+				tags: ["hk3gtl_quest_rn_wca"]
+				title: "Complete the Replica Wind Core"
+				type: "custom"
+			}]
+			title: "Replica Wind Core"
+			x: 24.0d
+			y: 32.0d
+		}
+	]
+	subtitle: ["Tier20-QCV"]
+	title: "Coherence Voltage QCV"
+}

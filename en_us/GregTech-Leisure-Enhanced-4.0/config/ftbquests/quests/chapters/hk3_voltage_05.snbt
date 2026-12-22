@@ -1,0 +1,2233 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_05"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_qsv"
+	id: "4B5B07085C1D7A33"
+	order_index: 20
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B5FD3C3095F875E"]
+			description: ["Superposed Laminated Base Material requires conductor foil-mesh layers and insulating dielectric layers. Prepare both separately, then laminate in sequence and cure.", "Keep intact HDV Machine Blocks for casing assembly; quantum coherent circuits also need the newly made laminate."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5E19060E663CF3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alternating lamination of conductor and insulating layers"
+			tasks: [{
+				consume_items: false
+				id: "4B5F249503B52BB8"
+				item: "hk3gtl:voltage_machine_casing_hdv"
+				type: "item"
+			}]
+			title: "From HDV to QSV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B5A12474D1E5596"]
+			description: ["Shape the thin-foil contact fingers first, then bond them to the load-bearing backplate. Flexible contacts bridge the die and thick package while allowing thermal expansion clearance."]
+			icon: "hk3gtl:compliant_soulium_contact_array"
+			id: "4B5AE1A786912BB0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let flexible contact fingers absorb thermal expansion differences"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5BDC71D5B60306"
+				item: "hk3gtl:compliant_soulium_contact_array"
+				type: "item"
+			}]
+			title: "Stress-Compensated Soul Steel Contact Array"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B59A30068C58620"
+				"4B5151BB1D92DDC7"
+				"4B585D568969A0FC"
+				"4B5AE1A786912BB0"
+			]
+			description: ["Package dual optical paths and optoelectronic conversion ends while preserving equal-length electrical interconnects. Cross-module communication runs over the optical path, keeping both ends electrically isolated."]
+			icon: "hk3gtl:hermetic_differential_optical_bus"
+			id: "4B5607208A268718"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use dual optical paths to connect different modules"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B51F2FCC5DF9E25"
+				item: "hk3gtl:hermetic_differential_optical_bus"
+				type: "item"
+			}]
+			title: "Hermetic Differential Optical Bus"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B50C8565E0A1B4E"
+				"4B5E991A148AC249"
+				"4B5AE1A786912BB0"
+			]
+			description: ["Assemble the vacuum isolation, confinement shielding, cold end, and flexible lead-out into a physical socket. Once the socket is installed, perform final assembly of the corresponding processor."]
+			icon: "hk3gtl:vacuum_screened_quantum_socket"
+			id: "4B53F12ABED75633"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare the mount for the Quantum Bridge Processor"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B53442093E3BDE9"
+				item: "hk3gtl:vacuum_screened_quantum_socket"
+				type: "item"
+			}]
+			title: "Vacuum-Shielded Quantum Socket"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B59A30068C58620"
+				"4B5E991A148AC249"
+				"4B5783CCFC1B8D2D"
+				"4B5AE1A786912BB0"
+			]
+			description: ["Load with a pressure reference fixture while HRV sensors simultaneously read both the working and reference branches. Save the compensation table to provide feedback for servo valves, pistons, and layer-sequence positioning fixtures."]
+			icon: "hk3gtl:resonant_load_feedback_unit"
+			id: "4B58003BA8443879"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Apply load and save the compensation reading"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B566862334FA594"
+				item: "hk3gtl:resonant_load_feedback_unit"
+				type: "item"
+			}]
+			title: "Resonant Load Feedback Unit"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5E991A148AC249"
+				"4B5A12474D1E5596"
+			]
+			description: ["Machine the diaphragm flex zone, relieve bonding stress, and apply coaxial preload. Fit the coupling into actuators and stacking fixtures to coordinate drive and alignment."]
+			icon: "hk3gtl:torsion_decoupling_flexure_coupling"
+			id: "4B5073B91DAA0A35"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Transmits torque while allowing a small offset"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B554E2CBAA7EDF5"
+				item: "hk3gtl:torsion_decoupling_flexure_coupling"
+				type: "item"
+			}]
+			title: "Torsional Decoupling Flexible Coupling"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B577686A332F134"
+				"4B5783CCFC1B8D2D"
+				"4B5607208A268718"
+			]
+			description: ["Install the bidirectional current and braking branches and wire them to existing compute parts. HDV actuators source their independently mountable servo drive here."]
+			icon: "hk3gtl:four_quadrant_servo_drive_module"
+			id: "4B5F58E6DA96A1B5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Turn bidirectional drive and braking into independent modules"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B51FD9A3B296642"
+				item: "hk3gtl:four_quadrant_servo_drive_module"
+				type: "item"
+			}]
+			title: "Four-Quadrant Servo Drive Module"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B54CE973A2C82F9"
+				"4B58003BA8443879"
+				"4B5F58E6DA96A1B5"
+			]
+			description: ["Link the valve spool to feedback and drive modules to modulate flow by differential pressure. The damping valve keeps handling pulsations while the servo valve performs active regulation."]
+			icon: "hk3gtl:electrohydraulic_servo_spool"
+			id: "4B5786FC3EEB8ACA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Actively adjust flow rate according to feedback pressure difference"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5E1A75057E7618"
+				item: "hk3gtl:electrohydraulic_servo_spool"
+				type: "item"
+			}]
+			title: "Electro-Hydraulic Servo Valve Core Assembly"
+			x: 54.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B5607208A268718"
+				"4B53F12ABED75633"
+			]
+			description: ["Main components: Soulium Lattice Supercomputer × 2.", "Supporting materials: Honkai Lattice CPU × 16, Honkai Lattice RAM Chip × 512, Stress-Compensated Soulium Contact Array × 16, Hermetic Differential Optical Bus × 16, Vacuum-Shielded Quantum Socket × 8.", "Used for: HDV Electric Motor, HDV Electric Piston."]
+			icon: "hk3gtl:hdv_processor_mainframe"
+			id: "4B580BC98CE4BCC7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HRV Power · QSV:E08"
+			tasks: [{
+				consume_items: false
+				id: "4B552D6D275217BF"
+				item: "hk3gtl:hdv_processor_mainframe"
+				type: "item"
+			}]
+			title: "HDV Soulsteel Lattice Processor Mainframe"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B577686A332F134"
+				"4B50C8565E0A1B4E"
+				"4B5783CCFC1B8D2D"
+				"4B5607208A268718"
+			]
+			description: ["Main components: Rhythmic Coupling Processor Assembly × 2, HCV Field Generator × 8, HCV Emitter × 8, HCV Sensor × 8.", "Supporting materials: Honkai Lattice CPU × 16, Honkai Lattice RAM Wafer × 512, Acousto-Optic Resonance Tuning Array × 16, Stress-Compensated Soul Steel Contact Array × 8, Airtight Differential Optical Bus × 8.", "Used for: Final assembly of the Harmonic-Coupled Processor Mainframe."]
+			icon: "hk3gtl:rhythmic_coupling_computer"
+			id: "4B589CECF1F7F4F2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HRV Power · QSV:E09"
+			tasks: [{
+				consume_items: false
+				id: "4B5E5B300EA7128D"
+				item: "hk3gtl:rhythmic_coupling_computer"
+				type: "item"
+			}]
+			title: "HDV Rhythm Coupling Supercomputer"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5E81E604C4DFC4"
+				"4B50C8565E0A1B4E"
+				"4B5607208A268718"
+			]
+			description: ["Key components: Honkai Resonance Processor × 2.", "Supporting materials: Honkai Lattice CPU × 16, Honkai Lattice RAM Wafer × 512, Acousto-Optic Resonance Tuning Array × 32, Stress-Compensated Soulium Contact Array × 8, Hermetic Differential Optical Bus × 8.", "Uses: Honkai Resonance Supercomputer Final Assembly."]
+			icon: "hk3gtl:honkai_resonance_assembly"
+			id: "4B548015C598929D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HRV Power · QSV:E10"
+			tasks: [{
+				consume_items: false
+				id: "4B5B9BEFC30E8958"
+				item: "hk3gtl:honkai_resonance_assembly"
+				type: "item"
+			}]
+			title: "HDV Honkai Energy Resonance Processor Assembly"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5607208A268718"
+				"4B53F12ABED75633"
+			]
+			description: ["Main components: Soulium Lattice Supercomputer × 2.", "Supporting materials: Honkai Lattice CPU × 16, Honkai Lattice RAM Chip × 512, Stress-Compensated Soulsteel Contact Array × 8, Hermetic Differential Optical Bus × 8, Vacuum-Shielded Quantum Socket × 8.", "Used for: Quantum Bridge Processor Assembly final assembly, Independent Cognitive System Module partitioned readout."]
+			icon: "hk3gtl:quantum_bridge_processor"
+			id: "4B5A5BCCF8B2233C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulium Precision Machining Center · HRV Power · QSV:E11"
+			tasks: [{
+				consume_items: false
+				id: "4B5463610BB00745"
+				item: "hk3gtl:quantum_bridge_processor"
+				type: "item"
+			}]
+			title: "HDV Quantum Bridge Processor"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B529A3F20959D18"
+				"4B5073B91DAA0A35"
+				"4B5F58E6DA96A1B5"
+				"4B580BC98CE4BCC7"
+			]
+			description: ["Main components: HRV Electric Motor × 2, Soulsteel Lattice Processor Mainframe × 2.", "Supporting materials: Clock Phase Recovery Assembly × 4, Four-Quadrant Servo Drive Module × 4, Torsional Decoupling Flexible Coupling × 4, Stress-Compensated Soul Steel Contact Array × 8.", "Usage: HDV Electric Piston, HDV Electric Pump."]
+			icon: "hk3gtl:electric_motor_hdv"
+			id: "4B5581A471AF8770"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HDV Power · QSV:E12"
+			tasks: [{
+				consume_items: false
+				id: "4B50DB2F164CFFE8"
+				item: "hk3gtl:electric_motor_hdv"
+				type: "item"
+			}]
+			title: "HDV Electric Motor"
+			x: 50.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B5C3D8FE272F427"
+				"4B5786FC3EEB8ACA"
+				"4B5581A471AF8770"
+			]
+			description: ["Main components: Soulium Lattice Processor Mainframe × 2, HDV Electric Motor × 1.", "Supporting materials: Differential Resonant Measurement Bridge × 2, Electro-Hydraulic Servo Spool Assembly × 4, Resonant Load Feedback Unit × 4, Torsion-Decoupling Flexible Coupling × 4.", "Used for: HDV Robot Arm, integrated assembly of the QSV Electric Piston."]
+			icon: "hk3gtl:electric_piston_hdv"
+			id: "4B5826E04A2AEC8D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HDV Power · QSV:E13"
+			tasks: [{
+				consume_items: false
+				id: "4B52DAB82F3CF023"
+				item: "hk3gtl:electric_piston_hdv"
+				type: "item"
+			}]
+			title: "HDV Electric Piston"
+			x: 30.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5786FC3EEB8ACA"
+				"4B5581A471AF8770"
+			]
+			description: ["Main components: HRV Electric Pump × 2, Soulium Lattice Processor Mainframe × 2, HDV Electric Motor × 1.", "Supporting materials: Differential Resonance Measurement Bridge × 4, Electro-Hydraulic Servo Spool Assembly × 4, Resonant Load Feedback Unit × 4, Stress-Compensated Soulsteel Contact Array × 4.", "Usage: Integrated QSV Electric Pump assembly, Sectorized Reactor I&C Manifold manufacturing."]
+			icon: "hk3gtl:electric_pump_hdv"
+			id: "4B56E43CD5646D21"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HDV Power · QSV:E14"
+			tasks: [{
+				consume_items: false
+				id: "4B5EBFDF64C8C56C"
+				item: "hk3gtl:electric_pump_hdv"
+				type: "item"
+			}]
+			title: "HDV Electric Pump"
+			x: 34.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5E82E7D09B0BC6"
+				"4B5581A471AF8770"
+			]
+			description: ["Main parts: HRV Conveyor Module × 2, Soul Steel Lattice Processor Mainframe × 2, HDV Electric Motor × 2.", "Supporting materials: Clock Phase Recovery Assembly × 4, Four-Quadrant Servo Drive Module × 4, Torsion-Decoupling Flexible Coupling × 4, Hermetic Differential Optical Bus × 4.", "Usage: Integrated QSV Conveyor Module assembly."]
+			icon: "hk3gtl:conveyor_module_hdv"
+			id: "4B521803CFDA2528"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soulsteel Precision Machining Center · HDV Power · QSV:E15"
+			tasks: [{
+				consume_items: false
+				id: "4B57A456CB4E8EF7"
+				item: "hk3gtl:conveyor_module_hdv"
+				type: "item"
+			}]
+			title: "HDV Conveyor Module"
+			x: 38.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B53882AB0A61FC3"
+				"4B5826E04A2AEC8D"
+			]
+			description: ["Main components: HRV Robot Arm × 2, Soulium Lattice Processor Mainframe × 2, HDV Electric Motor × 2.", "Supporting materials: Resonant Load Feedback Unit × 4, Torsional-Decoupling Flexible Coupling × 4, Four-Quadrant Servo Drive Module × 4, Hermetic Differential Optical Bus × 4.", "Used for: QSV Robot Arm Integrated Assembly, Medium Honkai Energy Reactor Controller final assembly."]
+			icon: "hk3gtl:robot_arm_hdv"
+			id: "4B5BF2B664146748"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Nanorobot Assembly Array · HDV Power · QSV:E16"
+			tasks: [{
+				consume_items: false
+				id: "4B579C993E36E207"
+				item: "hk3gtl:robot_arm_hdv"
+				type: "item"
+			}]
+			title: "HDV Robot Arm"
+			x: 54.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B58003BA8443879"
+				"4B580BC98CE4BCC7"
+			]
+			description: ["Main components: HRV Sensor × 2, Soulsteel Lattice Processor Mainframe × 2.", "Supporting materials: Differential Resonance Measurement Bridge × 4, Resonant Load Feedback Unit × 8, Airtight Differential Optical Bus × 8, Vacuum-Shielded Quantum Socket × 4.", "Use: HDV Field Generator, QSV Sensor Integrated Assembly."]
+			icon: "hk3gtl:sensor_hdv"
+			id: "4B5F799023731291"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Nanorobot Assembly Array · HDV Power · QSV:E17"
+			tasks: [{
+				consume_items: false
+				id: "4B5F2C3AE52CEE91"
+				item: "hk3gtl:sensor_hdv"
+				type: "item"
+			}]
+			title: "HDV Sensor"
+			x: 46.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B580BC98CE4BCC7"]
+			description: ["Main components: HRV Emitter × 2, Soulium Lattice Processor Mainframe × 2.", "Supporting materials: Symmetric Multi-Chip Interconnect Bridge × 4, Hermetic Differential Optical Bus × 8, Stress-Compensated Soulsteel Contact Array × 8, Vacuum-Shielded Quantum Socket × 2.", "Usage: HDV Field Generator, Integrated QSV Emitter assembly."]
+			icon: "hk3gtl:emitter_hdv"
+			id: "4B5448B56EC161A9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Nanobot Assembly Array · HDV Power · QSV:E18"
+			tasks: [{
+				consume_items: false
+				id: "4B5CD2A084FC7F37"
+				item: "hk3gtl:emitter_hdv"
+				type: "item"
+			}]
+			title: "HDV Emitter"
+			x: 42.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B58ACB0B3D42869"
+				"4B5F799023731291"
+				"4B5448B56EC161A9"
+			]
+			description: ["Key components: HRV Field Generator × 2, Soulsteel Lattice Processor Mainframe × 2, HDV Emitter × 4, HDV Sensor × 2.", "Supporting materials: Acousto-Optic Resonance Tuning Array × 8, Stress-Compensated Soulium Contact Array × 8, Hermetic Differential Optical Bus × 8, Vacuum-Shielded Quantum Socket × 4.", "Usage: Integrated QSV Field Generator assembly, Sectorized Reactor I&C Manifold manufacturing."]
+			icon: "hk3gtl:field_generator_hdv"
+			id: "4B527B01CFCEA646"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Nanobot Assembly Array · HDV Power · QSV:E19"
+			tasks: [{
+				consume_items: false
+				id: "4B5D9C7462FE342C"
+				item: "hk3gtl:field_generator_hdv"
+				type: "item"
+			}]
+			title: "HDV Force Field Generator"
+			x: 42.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B52023452A874DC"
+				"4B54B1712D2ED530"
+				"4B5972DD84BD42B0"
+				"4B598A27F82005CB"
+				"4B5EFEF2E69D12F9"
+				"4B5040611BF12E64"
+				"4B5CBD6067065B87"
+			]
+			description: ["Keep the substrate growth and Soul Steel machining logs, then submit the substrate and etched layer for inspection (returned intact). Completing this research unlocks multilayer etching in the Soul Steel Precision Machining Center. Initial packaging may reuse the prior GTL recipe without waiting for circuit packaging or operating-condition tests.", "Research cost: 210 Research Points, or MAX Circuit × 2 and Steel Plate × 48 (advanced research institutes scale by material pressure).", "Formal research: 300 ticks, 128,849,018,880 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:etched_circuit_layer"
+			id: "4B50CFC15772EED2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-MCE · Honkai Sample Spectroscopic Analysis Array · Programmed Circuit #26 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:etched_circuit_layer"
+				id: "4B510573473D4502"
+				tags: ["hk3gtl_quest_rn_mce"]
+				title: "Complete multilayer circuit etching"
+				type: "custom"
+			}]
+			title: "Multilayer Circuit Etching"
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B59A30068C58620"
+			]
+			description: ["Feed the etched layer, Soulsteel plate, Soulsteel fine wire, and HRV Sensor into the Honkai Phenomena Research Institute and keep it powered for the constrained load test. All four samples are returned in full. The research finishes here and unlocks the Tier 2 Matter Reconstruction Institute.", "Research cost: 210 Research Points, or MAX Circuit × 2 and Steel Plate × 48 (advanced research institutes scale by material pressure).", "Formal research: 300 ticks, 128,849,018,880 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:abyss_data_core"
+			id: "4B5DF2FDA879723E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ALE · Honkai Phenomena Research Institute"
+			tasks: [{
+				icon: "hk3gtl:abyss_data_core"
+				id: "4B5A17A37D441B35"
+				tags: ["hk3gtl_quest_rn_ale"]
+				title: "Complete the Advanced Materials Research Institute project"
+				type: "custom"
+			}]
+			title: "Advanced Materials Research Institute Engineering"
+			x: 16.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5DF2FDA879723E"
+				"4B5151BB1D92DDC7"
+				"4B5D1F7A868BD402"
+				"4B50C8565E0A1B4E"
+			]
+			description: ["Upgrade to the Matter Reconstruction Research Institute using your existing Honkai Phenomena Research Institute controller, electronics, and pressure-bearing materials. Once built, it handles all subsequent research."]
+			icon: "hk3gtl:s02_matter_reconstruction_institute"
+			id: "4B5FDF3E5109ECC9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Continue expanding research capabilities from the Honkai Phenomenon Research Institute"
+			tasks: [{
+				consume_items: false
+				id: "4B5874C57132F8EC"
+				item: "hk3gtl:s02_matter_reconstruction_institute"
+				type: "item"
+			}]
+			title: "Upgrade the Material Reconstruction Institute"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5FDF3E5109ECC9"]
+			description: ["After your team finishes one batch each of polymerization, reconstruction, and precision finishing, submit the Soulsteel Data Substrate, crude billet, and stabilized billet for inspection. Retrieve the samples and complete the topic at the Matter Reconstruction Research Institute. This research applies to superposed laminated materials and only improves yields under specified operating modes.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5DA9B39AA3192A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SSQ · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 27 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_data_substrate"
+				id: "4B57CD5C3173E28B"
+				tags: ["hk3gtl_quest_rn_ssq"]
+				title: "Complete Soulsteel quality control"
+				type: "custom"
+			}]
+			title: "Soulsteel Quality Control"
+			x: 4.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B5D1F7A868BD402"
+			]
+			description: ["Craft a conductive frame from fresh material to keep the conductor foil mesh under tension. The frame enters lamination with the conductor layer and is sent for repair after detaching from the product."]
+			icon: "hk3gtl:lamination_busbar_carrier"
+			id: "4B53B6D07EDB738A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Clamp the foil mesh first, then release it after pressing."
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FC8BCEDA5BCE7"
+				item: "hk3gtl:lamination_busbar_carrier"
+				type: "item"
+			}]
+			title: "Peelable Conductive Frame"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B5A12474D1E5596"
+			]
+			description: ["Composite the standalone edge-sealing strip to isolate the conductive foil mesh from external structures. The prepreg handles broad-area bonding while edge seams draw from this material."]
+			icon: "hk3gtl:dielectric_edge_sealing_strip"
+			id: "4B56A77C2A4F4732"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal the laminated edges section by section"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "4B5B8EAB1B9ACEB3"
+				item: "hk3gtl:dielectric_edge_sealing_strip"
+				type: "item"
+			}]
+			title: "Dielectric Edge-Sealing Tape"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B523989720A35A7"
+			]
+			description: ["Mix laminating resin from fresh inputs for both the conductor and dielectric branches. Collect spent resin drained from the coating bath separately for later filtration and replenishment."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B54CF51446B10A0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare adhesive materials for impregnation, lamination, and edge sealing"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B5A7D7FBA727182"
+				tags: ["hk3gtl_quest_qsv_m03"]
+				title: "Complete one batch: Low-Volatility Laminating Resin"
+				type: "custom"
+			}]
+			title: "Low-Volatility Laminating Resin"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B529A3F20959D18"
+				"4B50C8565E0A1B4E"
+				"4B58003BA8443879"
+				"4B5073B91DAA0A35"
+			]
+			description: ["Install the feedback unit and flexible coupling to craft the Layer Alignment Jig. It aligns parts and controls clamping force during lamination, and is kept after use."]
+			icon: "hk3gtl:laminate_registration_fixture"
+			id: "4B56640615ADD916"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use previous-tier materials to fix the layer sequence and clamping force"
+			tasks: [{
+				consume_items: false
+				id: "4B50BB9BD468659A"
+				item: "hk3gtl:laminate_registration_fixture"
+				type: "item"
+			}]
+			title: "Layer-Sequence Positioning Tooling"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5DA9B39AA3192A"
+				"4B53B6D07EDB738A"
+				"4B56640615ADD916"
+			]
+			description: ["Anchor the conductor foil mesh onto the peelable frame and complete wetting and impregnation. Prepare the conductor layer independently before joining it with the dielectric layer."]
+			icon: "hk3gtl:superposed_laminate_matrix_stage_1"
+			id: "4B5426DBB770D474"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let the conductor maintain tension in the frame"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B58D11EFD0745C2"
+				item: "hk3gtl:superposed_laminate_matrix_stage_1"
+				type: "item"
+			}]
+			title: "Conductor Foil Mesh Layer"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5DA9B39AA3192A"
+				"4B56A77C2A4F4732"
+				"4B54CF51446B10A0"
+				"4B56640615ADD916"
+			]
+			description: ["Form an independent dielectric layer from ceramic, isolation film, and edge-sealing tape, controlling insulation across both the face and edges. Collect the spent resin discharged from the tank, then send the dielectric layer to lamination."]
+			icon: "hk3gtl:superposed_laminate_matrix_stage_2"
+			id: "4B5CAA0B105283A1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "and conductor branches are manufactured separately"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5DDE6144035B85"
+				item: "hk3gtl:superposed_laminate_matrix_stage_2"
+				type: "item"
+			}]
+			title: "Insulating Dielectric Layer"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5426DBB770D474"
+				"4B5CAA0B105283A1"
+			]
+			description: ["Alternate conductor and dielectric layers in sequence, align with locating fixtures, and press together. Recover the detached border frame and send the laminated blank on to curing."]
+			icon: "hk3gtl:superposed_laminate_matrix_stage_3"
+			id: "4B547C102F039B93"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conductor and dielectric meet here"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5B49EE76C91E5C"
+				item: "hk3gtl:superposed_laminate_matrix_stage_3"
+				type: "item"
+			}]
+			title: "Alternating-Layer Pressed Blank"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B547C102F039B93"]
+			description: ["Perform controlled slow cooling and curing, then seal the sized edges with insulation. The main material branches into six engineering forms from here, while hot coolant and spent resin are recovered separately."]
+			icon: "hk3gtl:superposed_laminate_matrix_billet"
+			id: "4B54A8CE765D81C1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Slowly cool to cure, then seal the cut-to-length edges."
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B54093A8FA8AFB4"
+				item: "hk3gtl:superposed_laminate_matrix_billet"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Standard Blank"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B54A8CE765D81C1"]
+			description: ["Re-press the standard blank with a pressure backing and prepreg layer, then trim the edges. The plates are used for Casing walls and the structural base of subsequent platforms."]
+			icon: "hk3gtl:superposed_laminate_matrix_plate"
+			id: "4B5012D169BAEF41"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve the bonding and sealing layer of the large surface"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B593F405D5279AC"
+				item: "hk3gtl:superposed_laminate_matrix_plate"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Plate"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B54A8CE765D81C1"]
+			description: ["Machine the axial core and apply hoop winding while preserving the composite's primary fiber direction. Frames, interface rings, and composite fine wire are all drawn from this batch of rods."]
+			icon: "hk3gtl:superposed_laminate_matrix_rod"
+			id: "4B55AA0198FA5388"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange the load-bearing direction along the rod axis"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5B90815C4590F5"
+				item: "hk3gtl:superposed_laminate_matrix_rod"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Rod"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B55AA0198FA5388"]
+			description: ["Join the composite rods with serviceable metal nodes, separating the conductor foil mesh from the outer frame. Once tightened, the full frame continues into casing assembly."]
+			icon: "hk3gtl:superposed_laminate_matrix_frame"
+			id: "4B55E5EFF3DE4A90"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let the nodes bear the load and the edge-sealing tape provide insulation."
+			tasks: [{
+				consume_items: false
+				id: "4B5B68B16AEF9BB0"
+				item: "hk3gtl:superposed_laminate_matrix_frame"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Frame"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B55AA0198FA5388"]
+			description: ["Roll rods into interface rings, leave insulating gaps, then add elastic seals and sealed lead-outs. The rings are used in layered shells and fluid interfaces."]
+			icon: "hk3gtl:superposed_laminate_matrix_ring"
+			id: "4B5451646EFDB638"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Treat the insulation seams after coiling"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5089FC82F95A9E"
+				item: "hk3gtl:superposed_laminate_matrix_ring"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Ring"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5012D169BAEF41"]
+			description: ["Thin the sheet along the layer stack, add a flexible protective layer, and finish the edges. Keep each conductor and dielectric properly connected and insulated."]
+			icon: "hk3gtl:superposed_laminate_matrix_foil"
+			id: "4B59C3326165143C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve alternating sequence when thinning"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5331C2C708178E"
+				item: "hk3gtl:superposed_laminate_matrix_foil"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Foil"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B55AA0198FA5388"]
+			description: ["Combine an independent metal core, tension-bearing carrier wire, and laminated dielectric into a fine wire. Each layer handles conduction, load-bearing, and jacketing respectively."]
+			icon: "hk3gtl:superposed_laminate_matrix_fine_wire"
+			id: "4B599500704705FB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Metal core conductive, laminate dielectric covered"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5EF9361D2CA365"
+				item: "hk3gtl:superposed_laminate_matrix_fine_wire"
+				type: "item"
+			}]
+			title: "Stacked-State Laminated Base Material Composite Fine Wire"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+				"4B5012D169BAEF41"
+				"4B55E5EFF3DE4A90"
+				"4B5451646EFDB638"
+			]
+			description: ["Assemble a complete HDV Machine Casing with this tier's plates, frames, and rings. Hook up clamping-load feedback and seal the laminated conductor edges to obtain the first batch of QSV casings."]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B531C5843C8CA9D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Wrap the HDV core with a laminate structure"
+			tasks: [{
+				consume_items: false
+				id: "4B591024F0301E44"
+				item: "hk3gtl:voltage_machine_casing_qsv"
+				type: "item"
+			}]
+			title: "First Batch of QSV Machine Casings"
+			x: 4.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B531C5843C8CA9D"]
+			description: ["Disassemble the laminated shell while keeping the HDV core intact. Usable plates, frames, and rings are recovered directly; sorted scrap proceeds to delamination separation."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5DEE87B3588CA4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The previous-tier core and outer-layer materials are recycled separately."
+			tasks: [{
+				consume_items: false
+				id: "4B5F3AC4573B9229"
+				item: "hk3gtl:voltage_machine_casing_hdv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m16"]
+				type: "item"
+			}]
+			title: "QSV Casing Inspection and Disassembly"
+			x: 30.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5DA9B39AA3192A"]
+			description: ["Separate sorted scrap, collecting recovered fractions and tailings separately. Recovered fractions feed back into both conductor and dielectric branches while tailings go to inertization."]
+			icon: "hk3gtl:superposed_laminate_matrix_recovered_fraction"
+			id: "4B5239DF93F013EF"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Remove available conductor and dielectric fragments"
+			tasks: [{
+				consume_items: false
+				id: "4B53AC758D704792"
+				item: "hk3gtl:superposed_laminate_matrix_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m17"]
+				type: "item"
+			}]
+			title: "QSV Classified Waste Separation"
+			x: 34.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5DA9B39AA3192A"
+				"4B53B6D07EDB738A"
+				"4B56A77C2A4F4732"
+				"4B54CF51446B10A0"
+				"4B56640615ADD916"
+			]
+			description: ["Add recovered components and fresh material separately to the conductor and dielectric branches to rebuild both physical layers. Afterward, proceed with the standard lamination, curing, and sizing steps."]
+			icon: "hk3gtl:superposed_laminate_matrix_stage_1"
+			id: "4B553F7D85CD763F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Re-prepare both branch lines, then press them together"
+			tasks: [{
+				consume_items: false
+				id: "4B5F3AA9FBF27593"
+				item: "hk3gtl:superposed_laminate_matrix_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m18"]
+				type: "item"
+			}]
+			title: "QSV Recycled Fragment Replenishment Reconstruction"
+			x: 38.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B5D1F7A868BD402"
+			]
+			description: ["Inspect frames stripped after lamination and replenish damaged metal and solder layers. Some frames are retired during repair; the new production line continues to cover initial units and losses."]
+			icon: "hk3gtl:lamination_busbar_carrier"
+			id: "4B51741762CFFB5C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Restore actually used frames back to a usable condition"
+			tasks: [{
+				consume_items: false
+				id: "4B5DF5A0EFEE29F5"
+				item: "hk3gtl:lamination_busbar_carrier"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m19"]
+				type: "item"
+			}]
+			title: "Peelable Conductive Frame Repair"
+			x: 42.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B5A8BA1982E056E"
+				"4B523989720A35A7"
+			]
+			description: ["Process the spent resin drained from production, filter it, and replenish active ingredients. Return recovered resin to lamination and drain spent interface carrier fluid separately."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5798995F334AC7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Filter the uncured residual liquid discharged from the coating tank"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B50A68DD96B2C36"
+				tags: ["hk3gtl_quest_qsv_m20"]
+				title: "Complete 1 batch: Used Laminate Resin Reconstitution"
+				type: "custom"
+			}]
+			title: "Used Laminating Resin Makeup"
+			x: 46.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5DA9B39AA3192A"]
+			description: ["Break down stockpiled rejected batches into sorted scrap and tailings, sending each to downstream processing. Fresh material continues being pressed into standard blanks along two independent lines."]
+			icon: "hk3gtl:superposed_laminate_matrix_classified_scrap"
+			id: "4B548CC965ACFCE8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Handle rejected materials in inventory"
+			tasks: [{
+				consume_items: false
+				id: "4B5AD6F9A5AD692A"
+				item: "hk3gtl:superposed_laminate_matrix_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m21"]
+				type: "item"
+			}]
+			title: "Old QSV Rejected Batch Processing"
+			x: 30.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B531C5843C8CA9D"]
+			description: ["Once you obtain QSV machine blocks and power, merge sequential pressing, curing, and sizing. All original inputs remain, and frames, spent resin, and hot coolant still output separately."]
+			icon: "hk3gtl:superposed_laminate_matrix_billet"
+			id: "4B58A8456F326C13"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Shortened turnaround after the first batch of casings"
+			tasks: [{
+				consume_items: false
+				id: "4B586904E2E38E10"
+				item: "hk3gtl:superposed_laminate_matrix_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m22"]
+				type: "item"
+			}]
+			title: "QSV Integrated Pressing and Curing"
+			x: 0.0d
+			y: 60.0d
+		}
+		{
+			dependencies: ["4B5DA9B39AA3192A"]
+			description: ["Inertize non-recyclable tailings into ash to complete end-of-life treatment for this fraction of laminate material."]
+			icon: "gtceu:ash_dust"
+			id: "4B5BC918DBFA2C25"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Handle failed adhesive phases and contaminated fines"
+			tasks: [{
+				consume_items: false
+				id: "4B525EC6D912DB76"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_qsv_m23"]
+				type: "item"
+			}]
+			title: "QSV Tailings Inerting"
+			x: 50.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B59C3326165143C"]
+			description: ["Using the previous-platform film as a base layer, laminate the new primary material and dielectric coating. Keep the reference and working branches isolated so the new platform substrate can proceed to further lamination."]
+			icon: "hk3gtl:quantum_coherence_dielectric_film"
+			id: "4B52DDB7DCD9D9D9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Add a separate layer of insulation to the new work surface"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5E6DC38491AFCB"
+				item: "hk3gtl:quantum_coherence_dielectric_film"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Dielectric Isolation Film"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B52DDB7DCD9D9D9"
+				"4B599500704705FB"
+			]
+			description: ["Add independent conductors and isolation structures to the existing interconnect mesh. Provide dual reference and working signal paths for the new platform."]
+			icon: "hk3gtl:quantum_coherence_interconnect_mesh"
+			id: "4B521951BBDA3CB5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep old connections and lay out new branches"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B556739F4A60E75"
+				item: "hk3gtl:quantum_coherence_interconnect_mesh"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Directional Interconnect Network"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Laminate the previous platform substrate, printed board, and this tier's isolation layer into a new substrate. Then develop this tier's traces to finish the standalone printed circuit board."]
+			icon: "hk3gtl:quantum_coherence_circuit_substrate"
+			id: "4B5843D53E11662C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The structural base is retained along with the old connections"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B54942156D109D0"
+				item: "hk3gtl:quantum_coherence_circuit_substrate"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Circuit Substrate"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B5843D53E11662C"]
+			description: ["Develop the traces on the new substrate and rinse it clean. Collect spent etching fluid, then send the printed board to module packaging and circuit assembly."]
+			icon: "hk3gtl:quantum_coherence_printed_circuit_board"
+			id: "4B58448C233249F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Develop the circuit after lamination is complete"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B57340DA8F5FD64"
+				item: "hk3gtl:quantum_coherence_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Printed Circuit Substrate"
+			x: 38.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B52DDB7DCD9D9D9"]
+			description: ["Retain the readout structure of the previous platform's logic die when preparing this tier's epitaxial wafer. Both the logic and memory lines draw from this batch of wafers."]
+			icon: "hk3gtl:quantum_coherence_epitaxial_wafer"
+			id: "4B5F442313D9F492"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Grow a new workspace on an existing readout island"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5504B2C82E8404"
+				item: "hk3gtl:quantum_coherence_epitaxial_wafer"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Epitaxial Wafer"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B5F442313D9F492"]
+			description: ["Expose the epitaxial wafer through a reusable mask to obtain a finished logic wafer. The mask is retained and the wafer moves on to dicing."]
+			icon: "hk3gtl:quantum_coherence_logic_wafer"
+			id: "4B50EB2C5866DA41"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use masks to pattern the logic layout for this tier"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5E45EA1A574B73"
+				item: "hk3gtl:quantum_coherence_logic_wafer"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Logic Wafer"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B50EB2C5866DA41"]
+			description: ["Dice the logic wafer and keep intact bare dies for CPU packaging. Route hot coolant back to the existing coolant reconditioning line."]
+			icon: "hk3gtl:quantum_coherence_logic_die"
+			id: "4B5B98B637012C23"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Eight dies are cut from a single logic wafer"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5976431D765933"
+				item: "hk3gtl:quantum_coherence_logic_die"
+				type: "item"
+			}]
+			title: "Quantum-Coherent Logic Die"
+			x: 34.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5F442313D9F492"]
+			description: ["Bond the previous platform's memory array with this tier's epitaxial structure to form a new RAM wafer. Storage and readout each occupy a dedicated physical layer."]
+			icon: "hk3gtl:quantum_coherence_ram_wafer"
+			id: "4B546E5F57A89AF1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Existing storage array connected to new readout structure"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B55E125251B37CA"
+				item: "hk3gtl:quantum_coherence_ram_wafer"
+				type: "item"
+			}]
+			title: "Quantum-Coherent RAM Wafer"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B546E5F57A89AF1"]
+			description: ["Dice the RAM wafer into individual chips. Local readout modules and the shared memory of full circuits each consume the corresponding chips."]
+			icon: "hk3gtl:quantum_coherence_ram_chip"
+			id: "4B5629C1A06C85A8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare chips for modules and shared memory"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5473AB8247EC8F"
+				item: "hk3gtl:quantum_coherence_ram_chip"
+				type: "item"
+			}]
+			title: "Quantum-Coherent RAM Chip"
+			x: 30.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Keep the previous capacitor's electrical structure and add this tier's interface and functional layer. The finished capacitor pairs with the other four SMD component types."]
+			icon: "hk3gtl:quantum_coherence_smd_capacitor"
+			id: "4B55CE93B7ECE052"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Energy storage for local power supply at this level"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5DB0AEA8A4BD30"
+				item: "hk3gtl:quantum_coherence_smd_capacitor"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Capacitor"
+			x: 38.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Package the diode's original active structure with this tier's interface layer to supply unidirectional conducting devices for the functional array."]
+			icon: "hk3gtl:quantum_coherence_smd_diode"
+			id: "4B5F7AEC9BBCFCEC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Integrate unidirectional conduction into the new platform"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5CAD2D261EBC8E"
+				item: "hk3gtl:quantum_coherence_smd_diode"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Diode"
+			x: 42.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Mount the previous-tier resistor into this tier's interface and functional layers to produce an SMD resistor ready for array assembly."]
+			icon: "hk3gtl:quantum_coherence_smd_resistor"
+			id: "4B512EA74DA29FBC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Arrange current limiting and biasing for this level array"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52A1C3B5D39A03"
+				item: "hk3gtl:quantum_coherence_smd_resistor"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Resistor"
+			x: 46.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Retain the working transistor structure and add this tier's packaging interface so the functional array gains independent active devices."]
+			icon: "hk3gtl:quantum_coherence_smd_transistor"
+			id: "4B5F624842572297"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect switches and amplifier components"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B52F25CE484CEC4"
+				item: "hk3gtl:quantum_coherence_smd_transistor"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Transistor"
+			x: 50.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B521951BBDA3CB5"]
+			description: ["Combine the inductive working structure with this tier's isolation and interface layers for downstream filtering and local power assembly."]
+			icon: "hk3gtl:quantum_coherence_smd_inductor"
+			id: "4B59AE91C7D1308E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preparing inductive components for local circuits"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B54909C30EA9CD9"
+				item: "hk3gtl:quantum_coherence_smd_inductor"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Inductor"
+			x: 54.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B58448C233249F4"
+				"4B55CE93B7ECE052"
+				"4B5F7AEC9BBCFCEC"
+				"4B512EA74DA29FBC"
+				"4B5F624842572297"
+				"4B59AE91C7D1308E"
+			]
+			description: ["Combine capacitors, diodes, resistors, transistors, and inductors into a functional array. Every component type goes in whole, and the array proceeds to module and CPU packaging."]
+			icon: "hk3gtl:quantum_coherence_smd_array"
+			id: "4B5DDF0A75C1462D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Five types of devices perform their roles in the same array"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A791F542E9C00"
+				item: "hk3gtl:quantum_coherence_smd_array"
+				type: "item"
+			}]
+			title: "Quantum-Coherent SMD Functional Array"
+			x: 46.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5B98B637012C23"
+				"4B5629C1A06C85A8"
+				"4B5DDF0A75C1462D"
+			]
+			description: ["Package the logic die together with its internal cache and local power delivery. Later final assembly adds cross-chiplet shared RAM and the carrier functional array."]
+			icon: "hk3gtl:quantum_coherence_cpu"
+			id: "4B51D216A73E0342"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Package the logic die into independent computing chiplets"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B533B52E560FA7E"
+				item: "hk3gtl:quantum_coherence_cpu"
+				type: "item"
+			}]
+			title: "Quantum-Coherent CPU"
+			x: 50.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B58448C233249F4"
+				"4B53F12ABED75633"
+			]
+			description: ["Combine the previous tier's interface, this platform's printed board, and insulating film into a double-sided interposer. Connect the reference and active branches before moving to readout and final assembly."]
+			icon: "hk3gtl:coherence_isolation_interposer"
+			id: "4B59AFFCBEEBAFF8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Route dual input domains to independent working branches"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5DEF123492E1B2"
+				item: "hk3gtl:coherence_isolation_interposer"
+				type: "item"
+			}]
+			title: "Coherent Isolation Interposer"
+			x: 50.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B51D216A73E0342"
+				"4B59AFFCBEEBAFF8"
+				"4B580BC98CE4BCC7"
+				"4B5451646EFDB638"
+			]
+			description: ["Package the local CPU, RAM, and clock to compare paired sampling results. The readout chip handles interface and status, leaving main compute to the primary circuit."]
+			icon: "hk3gtl:balanced_coherent_readout_tile"
+			id: "4B5B3D133C93EF51"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Pack paired sampling and background difference into modules"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B523B8E7E6D5363"
+				item: "hk3gtl:balanced_coherent_readout_tile"
+				type: "item"
+			}]
+			title: "Balanced Coherent Readout Chip"
+			x: 46.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Retain the previous-tier support structure and add the current working branch and feedback path. The finished support barrel installs into QSV actuator components."]
+			icon: "hk3gtl:active_quiet_bearing_cartridge"
+			id: "4B5A550E2AF96DEE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install an independent feedback support on the actuator"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5B6C7FAA65DD5A"
+				item: "hk3gtl:active_quiet_bearing_cartridge"
+				type: "item"
+			}]
+			title: "Low-Noise Active Support Cylinder"
+			x: 42.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5786FC3EEB8ACA"
+				"4B5451646EFDB638"
+				"4B59C3326165143C"
+			]
+			description: ["Install the expanded pipe segments and baffles into the manifold to separate supply and return flows while maintaining even temperature. After collecting hot coolant, the manifold continues into circuit and actuator assembly."]
+			icon: "hk3gtl:separated_phase_manifold"
+			id: "4B545B327CB61E76"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Liquid inlet and liquid return take independent branches."
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B56625AF325540E"
+				item: "hk3gtl:separated_phase_manifold"
+				type: "item"
+			}]
+			title: "Shunt Phase-Equalization Manifold"
+			x: 54.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+				"4B545B327CB61E76"
+				"4B589CECF1F7F4F2"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Main components: Harmonic-Coupled Supercomputer × 2.", "Supporting materials: Quantum Coherence RAM Wafer × 512, Quantum Coherence CPU × 32, Superposed Laminate Matrix Plate × 128, Resonant Load Feedback Unit × 16.", "Used for: Manufacturing the Cryogenic Differential-Pressure Isolation Manifold and final assembly of the Honkai Phase-Change Energy Releaser controller."]
+			icon: "hk3gtl:rhythmic_coupling_processor_mainframe"
+			id: "4B5B95EB3F6F296A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HDV Power · QSV:C21"
+			tasks: [{
+				consume_items: false
+				id: "4B551DB7ACDC3625"
+				item: "hk3gtl:rhythmic_coupling_processor_mainframe"
+				type: "item"
+			}]
+			title: "QSV Rhythm Coupling Processor Mainframe"
+			x: 38.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+				"4B545B327CB61E76"
+				"4B548015C598929D"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Main components: Honkai-Resonant Processor Assembly × 2.", "Supporting materials: Quantum-Coherent RAM Chip × 256, Superposed Laminated Base Material Composite Fine Wire × 512, Acousto-Optic Resonant Tuning Array × 8.", "Uses: Honkai Resonance Processor Mainframe Final Assembly."]
+			icon: "hk3gtl:honkai_resonance_computer"
+			id: "4B50F0CCA9C3439A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · HDV Power · QSV:C22"
+			tasks: [{
+				consume_items: false
+				id: "4B59AF5E7B62812B"
+				item: "hk3gtl:honkai_resonance_computer"
+				type: "item"
+			}]
+			title: "QSV Honkai Energy Resonance Supercomputer"
+			x: 34.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+				"4B545B327CB61E76"
+				"4B5A5BCCF8B2233C"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Main components: Quantum Bridge Processor × 2.", "Supporting materials: Quantum Coherence RAM Chip × 128, Superposed Laminated Base Plate × 64, Hermetic Differential Optical Bus × 4.", "Uses: Quantum Bridging Supercomputer Final Assembly."]
+			icon: "hk3gtl:quantum_bridge_assembly"
+			id: "4B5448698C68C1AF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · HDV Powered · QSV:C23"
+			tasks: [{
+				consume_items: false
+				id: "4B50239D6D6B0EC2"
+				item: "hk3gtl:quantum_bridge_assembly"
+				type: "item"
+			}]
+			title: "QSV Quantum Bridge Processor Assembly"
+			x: 30.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+				"4B545B327CB61E76"
+				"4B55E5EFF3DE4A90"
+			]
+			description: ["Main components: Soulsteel Lattice Processor Mainframe × 2.", "Supporting materials: Quantum Coherent RAM Chip × 128, Quantum Coherent CPU × 8, Quantum Coherent Logic Die × 32, Vacuum-Shielded Quantum Socket × 4.", "Used for: QSV Electric Motor Integrated Assembly, QSV Electric Piston Integrated Assembly."]
+			icon: "hk3gtl:qsv_processor"
+			id: "4B5FB4B284823B4C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Circuit Assembly Line · HDV Power · QSV:C24"
+			tasks: [{
+				consume_items: false
+				id: "4B5CED6ED54A5108"
+				item: "hk3gtl:qsv_processor"
+				type: "item"
+			}]
+			title: "QSV Quantum-Coherent Processor"
+			x: 30.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5A550E2AF96DEE"
+				"4B5FB4B284823B4C"
+				"4B5581A471AF8770"
+			]
+			description: ["Main components: HDV Electric Motor × 2, Quantum Coherent Processor × 2.", "Supporting materials: Branch Phase-Equalizing Manifold × 4, Stacked-State Laminated Base Fine Wire × 512, Stacked-State Laminated Base Rod × 32, Stacked-State Laminated Base Ring × 32.", "Used for: QSV Electric Piston integrated assembly, QSV Electric Pump integrated assembly."]
+			icon: "hk3gtl:electric_motor_qsv"
+			id: "4B540596FFF57D7E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C25"
+			tasks: [{
+				consume_items: false
+				id: "4B55067D65085F4A"
+				item: "hk3gtl:electric_motor_qsv"
+				type: "item"
+			}]
+			title: "QSV Electric Motor"
+			x: 34.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B540596FFF57D7E"
+				"4B5826E04A2AEC8D"
+			]
+			description: ["Main components: Quantum-Coherent Processor × 2, QSV Electric Motor × 1.", "Supporting materials: Split-Path Phase Equalization Manifold × 4, Superposition-Laminate Base Material Rod × 32, Superposition-Laminate Base Material Plate × 32, Superposition-Laminate Base Material Ring × 32.", "Used for: QSV Robot Arm integrated assembly, QCV Electric Piston integrated assembly."]
+			icon: "hk3gtl:electric_piston_qsv"
+			id: "4B56A2D62637B307"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C26"
+			tasks: [{
+				consume_items: false
+				id: "4B5623AA184042E6"
+				item: "hk3gtl:electric_piston_qsv"
+				type: "item"
+			}]
+			title: "QSV Electric Piston"
+			x: 46.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B540596FFF57D7E"
+				"4B56E43CD5646D21"
+			]
+			description: ["Key components: HDV Electric Pump × 2, Quantum Coherent Processor × 2, QSV Electric Motor × 1.", "Supporting materials: Balanced Coherent Readout Sheet × 2, Superposed Laminated Base Material Plate × 32, Superposed Laminated Base Material Ring × 64, Superposed Laminated Base Material Foil × 256.", "Use: QCV Electric Pump Integrated Assembly, Cryogenic Differential-Pressure Isolation Manifold crafting."]
+			icon: "hk3gtl:electric_pump_qsv"
+			id: "4B540D45EA680892"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C27"
+			tasks: [{
+				consume_items: false
+				id: "4B54F9EBC60BE62D"
+				item: "hk3gtl:electric_pump_qsv"
+				type: "item"
+			}]
+			title: "QSV Electric Pump"
+			x: 50.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B540596FFF57D7E"
+				"4B521803CFDA2528"
+			]
+			description: ["Main parts: HDV Conveyor Module × 2, Quantum Coherence Processor × 2, QSV Electric Motor × 2.", "Supporting materials: Coherent-Isolation Interposer × 4, Balanced Coherent Readout Wafer × 2, Superposition-Laminate Base Material Plate × 32, Superposition-Laminate Base Material Foil × 256.", "Used for: QCV Conveyor Module integrated assembly."]
+			icon: "hk3gtl:conveyor_module_qsv"
+			id: "4B55D47F3B4611E4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C28"
+			tasks: [{
+				consume_items: false
+				id: "4B5E0CC4E98E38B8"
+				item: "hk3gtl:conveyor_module_qsv"
+				type: "item"
+			}]
+			title: "QSV Conveyor Module"
+			x: 54.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B56A2D62637B307"
+				"4B5BF2B664146748"
+			]
+			description: ["Key components: HDV Robot Arm × 2, Quantum Coherent Processor × 2, QSV Electric Motor × 2.", "Supporting materials: Balanced Coherent Readout Wafer × 4, Coherent Isolation Interposer × 8, Superposed Laminated Base Frame Assembly × 8, Superposed Laminated Base Rod × 32.", "Used for: QCV Robot Arm Integrated Assembly, Honkai Phase-Transition Energy Releaser Controller final assembly."]
+			icon: "hk3gtl:robot_arm_qsv"
+			id: "4B5A4C311E407536"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C29"
+			tasks: [{
+				consume_items: false
+				id: "4B5A905A02CF6665"
+				item: "hk3gtl:robot_arm_qsv"
+				type: "item"
+			}]
+			title: "QSV Robot Arm"
+			x: 50.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5FB4B284823B4C"
+				"4B5F799023731291"
+			]
+			description: ["Main components: HDV Sensor × 2, Quantum-Coherent Processor × 2.", "Supporting materials: Branch Phase-Equalizing Manifold × 4, Stacked-State Laminated Base Plate × 32, Stacked-State Laminated Base Ring × 32, Stacked-State Laminated Base Foil × 256.", "Uses: QSV Field Generator Integrated Assembly, QCV Sensor Integrated Assembly."]
+			icon: "hk3gtl:sensor_qsv"
+			id: "4B5DBB54FFD6AAAB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C30"
+			tasks: [{
+				consume_items: false
+				id: "4B59D782A29B652E"
+				item: "hk3gtl:sensor_qsv"
+				type: "item"
+			}]
+			title: "QSV Sensor"
+			x: 38.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5FB4B284823B4C"
+				"4B5448B56EC161A9"
+			]
+			description: ["Main components: HDV Emitter × 2, Quantum-Coherent Processor × 2.", "Supporting materials: Balanced Coherent Readout Wafer × 4, Split-Path Phase Equalization Manifold × 4, Superposition-Laminate Base Material Rod × 32, Superposition-Laminate Base Material Composite Fine Wire × 256.", "Used for: QSV Field Generator Integrated Assembly, QCV Emitter Integrated Assembly."]
+			icon: "hk3gtl:emitter_qsv"
+			id: "4B59BB6EDF618991"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C31"
+			tasks: [{
+				consume_items: false
+				id: "4B5135CF8D9FFA7A"
+				item: "hk3gtl:emitter_qsv"
+				type: "item"
+			}]
+			title: "QSV Emitter"
+			x: 42.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5DBB54FFD6AAAB"
+				"4B59BB6EDF618991"
+				"4B527B01CFCEA646"
+			]
+			description: ["Main components: HDV Field Generator × 2, Quantum Coherence Processor × 2, QSV Emitter × 4, QSV Sensor × 2.", "Supporting materials: Branch Phase-Equalization Manifold × 8, Superposed Laminated Base Material Frame Assembly × 16, Superposed Laminated Base Material Composite Fine Wire × 1024, Superposed Laminated Base Material Foil × 512.", "Uses: QCV Field Generator Integrated Assembly, Cryogenic Differential-Pressure Isolation Manifold Crafting."]
+			icon: "hk3gtl:field_generator_qsv"
+			id: "4B51555675FC5DC0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assembler · HDV Power · QSV:C32"
+			tasks: [{
+				consume_items: false
+				id: "4B55A3ADDF2D5B20"
+				item: "hk3gtl:field_generator_qsv"
+				type: "item"
+			}]
+			title: "QSV Force Field Generator"
+			x: 54.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B56E43CD5646D21"
+				"4B527B01CFCEA646"
+			]
+			description: ["Assemble each zone's measurement and control channels into a dedicated manifold. Build it in existing machines first, then craft the Medium Reactor controller."]
+			icon: "hk3gtl:reactor_instrumentation_header"
+			id: "4B524A7EBD920FBD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Read hot zone, rod position and leakage signals separately"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5323BC2E214E14"
+				item: "hk3gtl:reactor_instrumentation_header"
+				type: "item"
+			}]
+			title: "Zoned Reactor Instrumentation and Control Manifold"
+			x: 0.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B544DD9CC0A571D"
+				"4B5FD3C3095F875E"
+				"4B5BF2B664146748"
+				"4B524A7EBD920FBD"
+			]
+			description: ["After completing the corresponding research, craft the Medium Reactor controller. The instrumentation manifold connects to each zone to manage fuel channels alongside independent temperature control."]
+			icon: "hk3gtl:i20_medium_honkai_reactor"
+			id: "4B5F95C3A9ADC01B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Partition the fuel channel and temperature control loop"
+			tasks: [{
+				consume_items: false
+				id: "4B5A57E8A9208BF6"
+				item: "hk3gtl:i20_medium_honkai_reactor"
+				type: "item"
+			}]
+			title: "Medium Honkai Energy Reactor"
+			x: 8.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5E4351A34E6E51"
+				"4B5FD3C3095F875E"
+				"4B5BF2B664146748"
+				"4B524A7EBD920FBD"
+			]
+			description: ["Gather the instrumentation and previous-tier engineering parts to craft the Reality Anchor controller. Ongoing stabilization runs through the machine's multi-point feedback system."]
+			icon: "hk3gtl:i36_honkai_reality_stability_anchor"
+			id: "4B5FE143B2CE31BD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect multi-point feedback into reality-stabilization equipment"
+			tasks: [{
+				consume_items: false
+				id: "4B5C72E430C4E180"
+				item: "hk3gtl:i36_honkai_reality_stability_anchor"
+				type: "item"
+			}]
+			title: "Honkai Energy Reality Anchor"
+			x: 12.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5BD9A686D81920"
+				"4B56E43CD5646D21"
+				"4B527B01CFCEA646"
+			]
+			description: ["Combine the previous-tier probe with this stage's sampling, differential, and isolation parts to build the Solid-State Probe, then install it in the matching Collection Tower."]
+			icon: "hk3gtl:solid_honkai_detector"
+			id: "4B56099C65254689"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Full upgrade from the previous-tier detector"
+			tasks: [{
+				consume_items: false
+				id: "4B52F4D073CDEEF0"
+				item: "hk3gtl:solid_honkai_detector"
+				type: "item"
+			}]
+			title: "Tier II Solid-State Honkai Energy Detector"
+			x: 4.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+				"4B56099C65254689"
+				"4B524A7EBD920FBD"
+			]
+			description: ["Assemble the Tier 2 Collection Tower using your completed solid-state detector. Collection lines for each phase can remain separate to continuously supply different processes."]
+			icon: "hk3gtl:i01_2_honkai_collection_tower"
+			id: "4B5407FE468C06F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Build separate lines for solid-state acquisition"
+			tasks: [{
+				consume_items: false
+				id: "4B5A5BDA54B47F4E"
+				item: "hk3gtl:i01_2_honkai_collection_tower"
+				type: "item"
+			}]
+			title: "Tier 2 Honkai Energy Harvesting Tower"
+			x: 16.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B544DD9CC0A571D"]
+			description: ["When formulating supercritical Honkai fuel, place the jig in the tooling slot of the Enriched Honkai Fuel Refinery. It stays intact after each batch for continuous reuse."]
+			icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+			id: "4B5BAE40F5AFC07D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Durable tooling for the Enriched Honkai Fuel Refinery"
+			tasks: [{
+				consume_items: false
+				id: "4B59A313473024CD"
+				item: "hk3gtl:supercritical_fuel_pressure_fixture"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_energy_t02"]
+				type: "item"
+			}]
+			title: "Supercritical Fuel Pressure-Bearing Tooling Assembly"
+			x: 30.0d
+			y: 66.0d
+		}
+		{
+			dependencies: ["4B5BAE40F5AFC07D"]
+			description: ["The Enriched Honkai Fuel Refinery produces 32,000 mB of Supercritical Honkai Fuel per batch. Route the refining residue to a separate output.", "Prepare 2 mB of makeup fluid per fuel rod. When using bundled rods, calculate based on the actual rod count inside the bundle."]
+			icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+			id: "4B5F99569660B4DB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "High-energy regime of the Medium Honkai Reactor"
+			tasks: [{
+				icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+				id: "4B56C7A2F1A50E09"
+				tags: ["hk3gtl_quest_energy_f02"]
+				title: "Complete 1 batch: Fresh Supercritical Honkai Fuel Synthesis"
+				type: "custom"
+			}]
+			title: "Fresh Supercritical Honkai Fuel Preparation"
+			x: 34.0d
+			y: 66.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 2 bundles of Honkai Fuel Rods per batch; complete one batch using any specification.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B540C3CD6E1C789"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Standard rods are low-cost and ideal for initial power generation"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B5EFF06B2155DF7"
+				tags: ["hk3gtl_quest_energy_i20_01"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Honkai Fuel Rod"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Honkai Fuel Rod"
+			x: 0.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Medium Honkai Reactor. Each batch loads 2 sets of enriched Honkai fuel rods; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:dense_honkai_fuel_rod"
+			id: "4B58A5775A7230DA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Enriched rods have a long cycle and the highest thermal load"
+			tasks: [{
+				icon: "hk3gtl:dense_honkai_fuel_rod"
+				id: "4B5BBD878E3D2871"
+				tags: ["hk3gtl_quest_energy_i20_02"]
+				title: "Complete one batch: Medium Honkai Reactor · Enriched Honkai Fuel Rod"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Concentrated Honkai Fuel Rod"
+			x: 4.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 sets of adsorbed-carbon-core Honkai fuel cartridges per batch; pick any bundle size to finish one batch.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_carbon_fuel"
+			id: "4B5BB623214E3C62"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Porous carbon carriers have lower thermal load"
+			tasks: [{
+				icon: "hk3gtl:honkai_carbon_fuel"
+				id: "4B5F63F93E4E3276"
+				tags: ["hk3gtl_quest_energy_i20_03"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Adsorptive Carbon-Core Honkai Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Adsorbed Carbon-Core Honkai Fuel Cartridge"
+			x: 8.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 2 bundles of Molecular-Sieve Directional Energy-Carrier Rods per batch; complete one batch using any specification.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_zeolite_fuel"
+			id: "4B57AB116142B3B6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Molecular sieves run at lower power with steady energy release"
+			tasks: [{
+				icon: "hk3gtl:honkai_zeolite_fuel"
+				id: "4B5E4BADE13EDCED"
+				tags: ["hk3gtl_quest_energy_i20_04"]
+				title: "Complete one batch: Medium Honkai Reactor · Molecular-Sieve Oriented Energy Rod"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Molecular-Sieve Directional Energy-Carrying Rod"
+			x: 12.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 batches of silica-gel solidified Honkai fuel pellets per run; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_silica_gel_fuel"
+			id: "4B58F179C19823AE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Uniform gel dispersion, suited for long-cycle operation"
+			tasks: [{
+				icon: "hk3gtl:honkai_silica_gel_fuel"
+				id: "4B51C5909CFE69E3"
+				tags: ["hk3gtl_quest_energy_i20_05"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Silica-Gel Solidified Honkai Fuel Particle"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Silica-Gel Solidified Honkai Fuel Particles"
+			x: 16.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Medium Honkai Reactor. Each batch loads 2 sets of porous silicon carbide ceramic fuel rods; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_silicon_carbide_fuel"
+			id: "4B588E0EF334DB23"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Heat-resistant ceramic balances power output and heat dissipation"
+			tasks: [{
+				icon: "hk3gtl:honkai_silicon_carbide_fuel"
+				id: "4B57DBE26C5982D3"
+				tags: ["hk3gtl_quest_energy_i20_06"]
+				title: "Complete one batch: Medium Honkai Reactor · Silicon Carbide Porous Ceramic Fuel Rod"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Silicon Carbide Porous Ceramic Fuel Rod"
+			x: 20.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 sets of boron-carbide gradient granular fuel cartridges per batch; pick any bundle size to finish one batch.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_boron_carbide_fuel"
+			id: "4B59F2737629294D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gradient particles confine energy locally, yielding higher HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_boron_carbide_fuel"
+				id: "4B5F0447668E5DDB"
+				tags: ["hk3gtl_quest_energy_i20_07"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Boron Carbide Gradient Particle Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Boron Carbide Gradient-Particle Fuel Cartridge"
+			x: 24.0d
+			y: 70.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 2 bundles of Zirconia Gradient Ceramic Fuel Beads per batch; complete one batch using any specification.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_zirconia_fuel"
+			id: "4B5DBAA8EF6B7BDC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ceramic beads withstand high temperatures and require stronger cooling"
+			tasks: [{
+				icon: "hk3gtl:honkai_zirconia_fuel"
+				id: "4B5E44AC65B06A37"
+				tags: ["hk3gtl_quest_energy_i20_08"]
+				title: "Complete one batch: Medium Honkai Reactor · Zirconia Gradient Ceramic Fuel Beads"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Zirconium Oxide Gradient Ceramic Fuel Bead"
+			x: 24.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 batches of diamond-copper skeleton Honkai fuel cores per run; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_diamond_copper_fuel"
+			id: "4B5CF9B3E6C83416"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "High-conductivity skeletons reduce coolant consumption"
+			tasks: [{
+				icon: "hk3gtl:honkai_diamond_copper_fuel"
+				id: "4B558A2B8F2A9A84"
+				tags: ["hk3gtl_quest_energy_i20_09"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Diamond-Copper Skeleton Honkai Fuel Core"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Diamond-Copper Skeleton Honkai Fuel Core"
+			x: 20.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Medium Honkai Reactor. Each batch loads 2 sets of graphene-intercalated Honkai fuel sheets; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_graphene_fuel"
+			id: "4B5C875F0F840506"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The interlayer heat-conducting mesh balances power generation and HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_graphene_fuel"
+				id: "4B5B9CD2E8F5FA32"
+				tags: ["hk3gtl_quest_energy_i20_10"]
+				title: "Complete one batch: Medium Honkai Reactor · Graphene-Intercalated Honkai Fuel Sheet"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Graphene-Intercalated Honkai Fuel Sheet"
+			x: 16.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 sets of titanium-carbide cermet fuel blocks per batch; pick any bundle size to finish one batch.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_titanium_carbide_fuel"
+			id: "4B5F816F94FE7BFE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Highest power output and shortest cycle, with the highest fuel and cooling consumption"
+			tasks: [{
+				icon: "hk3gtl:honkai_titanium_carbide_fuel"
+				id: "4B5288B782F1C2B8"
+				tags: ["hk3gtl_quest_energy_i20_11"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Titanium Carbide Cermet Fuel Block"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Titanium Carbide Cermet Fuel Block"
+			x: 12.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 2 bundles of Alumina-Insulated Microbead Fuel Beds per batch; complete one batch using any specification.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_alumina_fuel"
+			id: "4B5B82EECA40B5BD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ceramic microbeads deliver high output over a longer runtime cycle"
+			tasks: [{
+				icon: "hk3gtl:honkai_alumina_fuel"
+				id: "4B56F96A6A65DCC3"
+				tags: ["hk3gtl_quest_energy_i20_12"]
+				title: "Complete one batch: Medium Honkai Reactor · Alumina Insulating Microbead Fuel Bed"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Alumina-Insulated Microbead Fuel Bed"
+			x: 8.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 batches of tungsten microchannel Honkai fuel cassettes per run; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_tungsten_fuel"
+			id: "4B51A7449D9CEBE5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Tungsten skeletons are suited for high-power generation and also supply more HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_tungsten_fuel"
+				id: "4B5E1D1F45D8966F"
+				tags: ["hk3gtl_quest_energy_i20_13"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · Tungsten Microchannel Honkai Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · Tungsten Microchannel Honkai Fuel Cartridge"
+			x: 4.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Medium Honkai Reactor. Each batch loads 2 sets of PTFE cold-end membrane fuel cartridges; any variant counts.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+			id: "4B5E3495D5B76DBB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The low-heat membrane carrier favors HW output with lower cooling demand"
+			tasks: [{
+				icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+				id: "4B5E43D95DB597AF"
+				tags: ["hk3gtl_quest_energy_i20_14"]
+				title: "Complete one batch: Medium Honkai Reactor · PTFE Cold-End Membrane Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · PTFE Cold-End Membrane Fuel Cartridge"
+			x: 0.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: ["Set the Medium Honkai Reactor to Programmed Circuit #2 (not consumed). Load 2 sets of PBI cold-end microcapsule fuel pellets per batch; pick any bundle size to finish one batch.", "Supercritical Honkai fuel usage: single rod 4 mB, 4-bundle 16 mB, 8-bundle 32 mB, 16-bundle 64 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+			id: "4B5CEE063BAA2B6B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Microcapsules have the longest operating cycle and high HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+				id: "4B5DE68BC22B03C3"
+				tags: ["hk3gtl_quest_energy_i20_15"]
+				title: "Complete 1 batch: Medium Honkai Energy Reactor · PBI Cold-End Microcapsule Fuel Particle"
+				type: "custom"
+			}]
+			title: "Medium Honkai Energy Reactor · PBI Cold-End Microcapsule Fuel Particles"
+			x: 0.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BD9A686D81920"]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Check the composition and crystal lattice of the test crystal. After researching, you can prepare basic crystals in the Imitation Core Crystallization Chamber; each core's abilities must be researched separately.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:honkai_crystal_seed"
+			id: "4B5F2FBB98E65C9E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CCE · Honkai Energy Sample Spectroscopic Array · Programmed Circuit #1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:honkai_crystal_seed"
+				id: "4B564984203AB291"
+				tags: ["hk3gtl_quest_rn_cce"]
+				title: "Complete replica core crystallization"
+				type: "custom"
+			}]
+			title: "Replica Core Crystallization"
+			x: 20.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5BD9A686D81920"]
+			description: ["After completing HFB, you can run one enrichment batch using liquid fuel and existing consumables. Any successful output records it; formal research also requires SSC, HFB, and FRP. Completing it unlocks enriched fuel rods and seven advanced-material fuel cores.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:dense_honkai_fuel_rod"
+			id: "4B5BC3C3E40F76B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CFR · Enriched Honkai Fuel Refinery · Programmed Circuit #6 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:dense_honkai_fuel_rod"
+				id: "4B581BD8C7D3D831"
+				tags: ["hk3gtl_quest_rn_cfr"]
+				title: "Complete advanced fuel rods and enriched fuel refining"
+				type: "custom"
+			}]
+			title: "Advanced Fuel Rods and Enriched Fuel Refining"
+			x: 24.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B5BD9A686D81920"]
+			description: ["Submit for inspection: Etched Circuit Layer × 1 (returned), Paper × 2. Reference samples are reusable.", "Use previous-tier circuits to test package continuity, insulation, and thermal cycling. The test piece is for inspection only. After researching, run precision packaging and final electrical inspection separately in the Soulium Precision Machining Center.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:circuit_encapsulation_part"
+			id: "4B5407261AA82797"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CPT · Honkai Energy Sample Spectroscopic Array · Programmed Circuit #28 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:circuit_encapsulation_part"
+				id: "4B59B4E567513E34"
+				tags: ["hk3gtl_quest_rn_cpt"]
+				title: "Complete circuit packaging and operating condition testing"
+				type: "custom"
+			}]
+			title: "Circuit Packaging and Operating Condition Testing"
+			x: 24.0d
+			y: 50.0d
+		}
+		{
+			dependencies: ["4B5F2FBB98E65C9E"]
+			description: ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Compare the response of the same batch of specimens under field and baseline conditions. After researching, you can craft the Imitation Earth Core and begin gravitational compression research.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:imitation_rock_core"
+			id: "4B54FB191FF02254"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-GCA · Honkai Sample Spectroscopic Analysis Array · Programmed Circuit #7 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:imitation_rock_core"
+				id: "4B5410C4DC16EC16"
+				tags: ["hk3gtl_quest_rn_gca"]
+				title: "Complete the Replica Rock Core"
+				type: "custom"
+			}]
+			title: "Replica Rock Core"
+			x: 20.0d
+			y: 50.0d
+		}
+		{
+			dependencies: [
+				"4B5BC3C3E40F76B6"
+				"4B5FCABEEB611F12"
+			]
+			description: ["Submit for inspection: Fuel Encapsulation Assembly × 1 (returned), Paper × 2. Fixtures are not consumed.", "Gather the power generation, heat exchange, and reprocessing logs first, then test the encapsulation assembly's thermal response and sealing. Completing the research unlocks building and powering the Medium Honkai Reactor.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B544DD9CC0A571D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-MRE · Honkai Sample Spectral Analysis Array · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:reactor_stabilizer"
+				id: "4B570D1C8B682F0B"
+				tags: ["hk3gtl_quest_rn_mre"]
+				title: "Complete the medium reactor project"
+				type: "custom"
+			}]
+			title: "Medium Reactor Engineering"
+			x: 16.0d
+			y: 50.0d
+		}
+		{
+			dependencies: ["4B5BE03D48DB244E"]
+			description: ["Inspection input: Standard Honkai Energy Sample × 1 (returned), Paper × 2. The baseline sample is reusable.", "Measure readings before and after interference on the same specimen. Research unlocks crafting and operating the Honkai Reality Stability Anchor.", "Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (advanced institutes adjust based on material pressure).", "Formal research: 180 ticks, 8,053,063,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5E4351A34E6E51"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-RAT · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 11 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_anchor_component"
+				id: "4B5E873D88DE2073"
+				tags: ["hk3gtl_quest_rn_rat"]
+				title: "Complete the Reality Stabilization Anchor Principle"
+				type: "custom"
+			}]
+			title: "Reality Stabilization Anchor Principle"
+			x: 8.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B5AFD2871AE846D"
+				"4B5FDF3E5109ECC9"
+			]
+			description: ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Compare the response of liquid samples and confined specimens while keeping the original collection and preparation records. After researching, you can build the Tier 2 tower and craft solid-state detectors; no solid sample is required before building the tower.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:solid_honkai_detector"
+			id: "4B5BD9A686D81920"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SSC · Honkai Sample Spectral Analysis Array · Programmed Circuit #1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:solid_honkai_detector"
+				id: "4B53CE09282E5F84"
+				tags: ["hk3gtl_quest_rn_ssc"]
+				title: "Complete solid-state Honkai Energy harvesting"
+				type: "custom"
+			}]
+			title: "Solid-State Honkai Energy Harvesting"
+			x: 12.0d
+			y: 46.0d
+		}
+	]
+	subtitle: ["Tier19-QSV"]
+	title: "Superposition Voltage QSV"
+}

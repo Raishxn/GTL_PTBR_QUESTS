@@ -1,0 +1,731 @@
+{
+  filename: "gtlel",
+  id: "6E2C44E100000001",
+  title: "gtlel",
+  subtitle: [
+    "A fileira superior contém os suprimentos iniciais. Marque para receber a caixa automaticamente.",
+    "Abaixo está o registro de alterações, comparado ao Enhanced {pack} sem o GTL-EL instalado."
+  ],
+  icon: "minecraft:book",
+  order_index: 999,
+  default_quest_shape: "rsquare",
+  quests: [
+    {
+      id: "6E2C44E100000301",
+      title: "Fábrica Combinada Universal — Estrutura Completa",
+      description: [
+        "Conteúdo do suprimento: controlador da Fábrica Combinada Universal, conjunto completo de blocos estruturais, 24 Super Buffers de Padrões, 1 Terminal de Entrada da Rede de Energia Sem Fio e 1 Escotilha de Manutenção Adaptativa.",
+        "Diferença para a base: no pacote base, os materiais estruturais são desbloqueados ao longo das missões de tecnologia. Aqui você pode resgatar a caixa inteira — incluindo o controlador — logo no início."
+      ],
+      icon: "gtl_enhancedcore:universal_joint_factory",
+      modern: {
+        description: [
+          "Conteúdo do suprimento: controlador da Fábrica Combinada Universal, conjunto completo de blocos estruturais, 24 Super Buffers de Padrões, 1 Terminal de Entrada da Rede Elétrica Sem Fio e 1 Escotilha de Manutenção Adaptativa. Reserve um espaço de 49×31×49.",
+          "No painel frontal 11×13, substitua 25 Revestimentos Multifuncionais pelos buffers de padrões e pelo terminal de energia. A Escotilha de Manutenção Adaptativa inclusa é opcional (máx. 1).",
+          "Diferença para a base: a missão base exige fabricar o controlador primeiro. Aqui você pode resgatar o controlador e todos os materiais logo no início."
+        ]
+      },
+      x: 0, y: 0,
+      tasks: [{ id: "6E2C44E100000401", type: "checkmark", title: "Resgatar Suprimentos" }],
+      rewards: [{
+        id: "6E2C44E100000501", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Fábrica Combinada Universal - Estrutura Completa"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 56b, Slot: 0, id: "gtceu:mv_machine_casing", realCount: 824},
+                      {Count: -14b, Slot: 1, id: "gtlcore:multi_functional_casing", realCount: 18162},
+                      {Count: 4b, Slot: 2, id: "gtceu:white_lamp", realCount: 4, tag: {bloom: 0b, inverted: 1b, lit: 1b}},
+                      {Count: 14b, Slot: 3, id: "gtceu:cupronickel_coil_block", realCount: 14},
+                      {Count: -100b, Slot: 4, id: "ae2:quartz_glass", realCount: 924},
+                      {Count: -12b, Slot: 5, id: "gtceu:solid_machine_casing", realCount: 244},
+                      {Count: 32b, Slot: 6, id: "gtceu:steel_pipe_casing", realCount: 32},
+                      {Count: -96b, Slot: 7, id: "gtceu:steel_gearbox", realCount: 416},
+                      {Count: 1b, Slot: 8, id: "gtl_enhancedcore:universal_joint_factory", realCount: 1},
+                      {Count: 1b, Slot: 9, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 24b, Slot: 10, id: "gtladditions:me_super_pattern_buffer", realCount: 24}
+                    ],
+                    modern: {
+                      Items: [
+                        {Count: -64b, Slot: 0, id: "gtceu:polished_red_granite", realCount: 4288},
+                        {Count: -64b, Slot: 1, id: "gtceu:polished_marble", realCount: 3776},
+                        {Count: -15b, Slot: 2, id: "gtceu:solid_machine_casing", realCount: 753},
+                        {Count: -106b, Slot: 3, id: "gtlcore:multi_functional_casing", realCount: 150},
+                        {Count: 1b, Slot: 8, id: "gtl_enhancedcore:universal_joint_factory", realCount: 1},
+                        {Count: 1b, Slot: 9, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                        {Count: 24b, Slot: 10, id: "gtladditions:me_super_pattern_buffer", realCount: 24}
+                      ]
+                    },
+                    extraItems: [{Count: 1b, Slot: 11, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1}],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Fábrica Combinada Universal — Estrutura Completa"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000302",
+      title: "Processador de Minérios Integrado — Estrutura Completa",
+      description: [
+        "Conteúdo do suprimento: 1 caixa com a estrutura completa do Processador de Minérios Integrado, incluindo controlador, blocos estruturais, escotilha paralela e escotilhas auxiliares.",
+        "Diferença para a base: você pode resgatar o kit completo logo no início, economizando o tempo de reunir a estrutura e as escotilhas peça por peça."
+      ],
+      icon: "gtceu:integrated_ore_processor",
+      x: 3, y: 0,
+      tasks: [{ id: "6E2C44E100000402", type: "checkmark", title: "Resgatar Suprimentos" }],
+      rewards: [{
+        id: "6E2C44E100000502", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Processador de Minérios Integrado"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 1b, Slot: 0, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 1b, Slot: 1, id: "gtceu:integrated_ore_processor", realCount: 1},
+                      {Count: 16b, Slot: 2, id: "gtceu:blue_steel_frame", realCount: 16},
+                      {Count: 34b, Slot: 3, id: "gtceu:tungstensteel_pipe_casing", realCount: 34},
+                      {Count: 16b, Slot: 4, id: "gtceu:tungstensteel_gearbox", realCount: 16},
+                      {Count: 48b, Slot: 5, id: "gtceu:laminated_glass", realCount: 48},
+                      {Count: -128b, Slot: 6, id: "gtceu:sturdy_machine_casing", realCount: 128},
+                      {Count: -128b, Slot: 7, id: "gtceu:clean_machine_casing", realCount: 128},
+                      {Count: 1b, Slot: 8, id: "gtladditions:super_parallel_hatch", realCount: 1},
+                      {Count: 1b, Slot: 9, id: "gtladditions:spectral_analysis_hatch", realCount: 1, tag: {blue: 253, color: -13400326, green: 132, "gtlcore:renderDisabled": 0b, red: 54}},
+                      {Count: 1b, Slot: 10, id: "gtceu:me_dual_hatch_stock_part_machine", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "gtceu:me_extended_export_buffer", realCount: 1},
+                      {Count: 2b, Slot: 12, id: "gtceu:tag_filter_me_stock_bus_part_machine", realCount: 2},
+                      {Count: 1b, Slot: 13, id: "gtceu:zpm_muffler_hatch", realCount: 1},
+                      {Count: 1b, Slot: 14, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1}
+                    ],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Processador de Minérios Integrado — Estrutura Completa"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000303",
+      title: "Ferramentas Básicas",
+      description: [
+        "Conteúdo do suprimento: 1 caixa de ferramentas básicas contendo terminais, equipamentos de padrões AE e componentes da Ponte Quântica. Itens de integração, como a Ferramenta de Posicionamento de Multiblocos, são entregues conforme os mods instalados.",
+        "Diferença para a base: você pode resgatar todas essas ferramentas de uma só vez no início. O Terminal Supremo vem com o modo AE desativado por padrão — vincule-o à sua própria rede AE antes de ativar."
+      ],
+      icon: "meplacementtool:multiblock_placement_tool",
+      modern: {
+        icon: "gtl_enhancedcore:multiblock_builder",
+        description: [
+          "Conteúdo do suprimento: a caixa de ferramentas básicas contém um Construtor de Multiblocos, terminais, equipamentos de padrões AE e componentes da Ponte Quântica. Itens de integração são entregues conforme os mods instalados.",
+          "Diferença para a base: você já pode construir fábricas com o Construtor de Multiblocos desde o início. O Terminal Supremo vem com o modo AE desativado por padrão; vincule sua própria rede AE antes de ativar."
+        ]
+      },
+      x: 6, y: 0,
+      tasks: [{ id: "6E2C44E100000403", type: "checkmark", title: "Resgatar Suprimentos" }],
+      rewards: [{
+        id: "6E2C44E100000503", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Ferramentas Básicas"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 1b, Slot: 0, id: "meplacementtool:multiblock_placement_tool", realCount: 1, tag: {internalCurrentPower: 3200000.0d}},
+                      {Count: 1b, Slot: 1, id: "ae2_ftbquest_detector:me_quests_detector", realCount: 1},
+                      {Count: 64b, Slot: 3, id: "expatternprovider:ex_pattern_provider", realCount: 64},
+                      {Count: 1b, Slot: 4, id: "expatternprovider:infinity_cell", realCount: 1, tag: {record: {"#c": "ae2:i", id: "minecraft:cobblestone"}}},
+                      {Count: 1b, Slot: 6, id: "expatternprovider:infinity_cell", realCount: 1, tag: {record: {"#c": "ae2:i", id: "ae2:blank_pattern"}}},
+                      {Count: 1b, Slot: 7, id: "ae2:pattern_access_terminal", realCount: 1},
+                      {Count: 8b, Slot: 8, id: "ae2:quantum_ring", realCount: 8},
+                      {Count: 1b, Slot: 9, id: "ae2:quantum_link", realCount: 1},
+                      {Count: 1b, Slot: 13, id: "ae2wtlib:wireless_pattern_encoding_terminal", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 1b, Slot: 14, id: "gtmthings:wireless_energy_monitor", realCount: 1},
+                      {Count: 1b, Slot: 15, id: "ae2wtlib:magnet_card", realCount: 1},
+                      {Count: 1b, Slot: 16, id: "wmp:hov", realCount: 1},
+                      {Count: 0b, Slot: 17, id: "ae2:purple_smart_cable", realCount: 256},
+                      {Count: 1b, Slot: 18, id: "gtlcore:ultimate_terminal", realCount: 1, tag: {
+                        AEMode: 0b,
+                        DismantleMode: 0b, NoHatchMode: 1b, RepeatCount: 0, ReplaceMode: 1b, Tier: 6,
+                        TierSelections: {coil: "kubejs:eternity_coil_block", sc: "gtlcore:ultimate_stellar_containment_casing", sepm: "gtlcore:power_module_7"}, blocks: "sepm"
+                      }},
+                      {Count: 64b, Slot: 19, id: "wmp:zijizhezhongxigua", realCount: 64},
+                      {Count: 1b, Slot: 20, id: "wmp:watermelon_generator", realCount: 1},
+                      {Count: 1b, Slot: 21, id: "ae2wtlib:quantum_bridge_card", realCount: 1},
+                      {Count: 2b, Slot: 22, id: "ae2:quantum_entangled_singularity", realCount: 2, tag: {freq: 179700910960700L}},
+                      {Count: 1b, Slot: 23, id: "gtl_enhancedcore:claim_replacement_terminal", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "ae2:wireless_crafting_terminal", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 64b, Slot: 2, id: "expatternprovider:ex_interface", realCount: 64},
+                      {Count: 1b, Slot: 5, id: "expatternprovider:infinity_cell", realCount: 1},
+                      {Count: 1b, Slot: 10, id: "sov:spear_of_void", realCount: 1, tag: {Enchantments: [{id: "minecraft:silk_touch", lvl: 1s}], "GT.Behaviours": {}, sov_tool_mode: "universal"}},
+                      {Count: 1b, Slot: 12, id: "expatternprovider:wireless_ex_pat", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 1b, Slot: 24, id: "ae2:wireless_access_point", realCount: 1}
+                    ],
+                    modern: {
+                      extraItems: [{Count: 1b, Slot: 25, id: "gtl_enhancedcore:multiblock_builder", realCount: 1}]
+                    },
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Ferramentas Básicas"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000304",
+      title: "Forno Grande — Estrutura Completa",
+      subtitle: "0.2.2 · Enhanced {pack}",
+      description: [
+        "Conteúdo do suprimento: controlador do Forno Grande e todos os materiais estruturais do projeto sem escotilhas. A lava é fornecida em baldes conforme a quantidade de blocos fonte necessários.",
+        "Também inclui 1 unidade de cada: Escotilha de Controle Paralelo Super, Escotilha de Manutenção Adaptativa, Terminal de Entrada da Rede Elétrica Sem Fio, Buffer de Saída ME Estendido, Buffer de Entrada de Estoque ME e Super Buffer de Padrões.",
+        "Diferença para a base: marque a missão no início para resgatar a caixa completa. Ao instalar as escotilhas, substitua os revestimentos nas posições correspondentes."
+      ],
+      icon: "gtl_enhancedcore:large_furnace",
+      x: 9, y: 0,
+      tasks: [{ id: "6E2C44E100000404", type: "checkmark", title: "Resgatar Suprimentos" }],
+      rewards: [{
+        id: "6E2C44E100000504", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Forno Grande — Estrutura Completa"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 2b, Slot: 1, id: "gtceu:solid_machine_casing", realCount: 258},
+                      {Count: -110b, Slot: 2, id: "gtceu:steel_block", realCount: 146},
+                      {Count: 102b, Slot: 3, id: "gtceu:firebricks", realCount: 102},
+                      {Count: 56b, Slot: 4, id: "minecraft:lava_bucket", realCount: 56}
+                    ],
+                    modern: {
+                      Items: [
+                        {Count: -5b, Slot: 1, id: "gtceu:solid_machine_casing", realCount: 251},
+                        {Count: -115b, Slot: 2, id: "gtceu:steel_block", realCount: 141},
+                        {Count: 100b, Slot: 3, id: "gtceu:firebricks", realCount: 100},
+                        {Count: 42b, Slot: 4, id: "minecraft:lava_bucket", realCount: 42}
+                      ]
+                    },
+                    extraItems: [
+                      {Count: 1b, Slot: 0, id: "gtl_enhancedcore:large_furnace", realCount: 1},
+                      {Count: 64b, Slot: 5, id: "gtceu:coke_oven_bricks", realCount: 64},
+                      {Count: 89b, Slot: 6, id: "minecraft:iron_bars", realCount: 89},
+                      {Count: 1b, Slot: 9, id: "gtladditions:super_parallel_hatch", realCount: 1},
+                      {Count: 1b, Slot: 10, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 1b, Slot: 12, id: "gtceu:me_extended_export_buffer", realCount: 1},
+                      {Count: 1b, Slot: 13, id: "gtceu:me_dual_hatch_stock_part_machine", realCount: 1},
+                      {Count: 1b, Slot: 14, id: "gtladditions:me_super_pattern_buffer", realCount: 1}
+                    ],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Forno Grande — Estrutura Completa"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000101",
+      title: "Circuito 5: Overclock Extremo",
+      subtitle: "0.1.0 · Olho da Harmonia e Astrógrafo Arcano",
+      description: [
+        "Atualização: com enhanceOriginalMachines ativado, defina o circuito do barramento de entrada para 5 para que cada lote de Simulação Cósmica leve exatamente 20 ticks (1 segundo), sem ser afetado pelo multiplicador de duração do GTL Core.",
+        "Diferença para a base: o pacote base vai até o overclock triplo do Circuito 4. Com a mesma receita e o mesmo paralelo, o Circuito 5 gera o dobro de itens e fluidos do Circuito 4."
+      ],
+      tasks: [{ id: "6E2C44E100000201", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 4,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E100000102",
+      title: "Dicas de Itens de Máquinas",
+      subtitle: "0.1.0–0.1.1 · Olho da Harmonia e Astrógrafo Arcano",
+      description: [
+        "Atualização: adicionada a explicação do Circuito 5 às dicas do Olho da Harmonia e do Astrógrafo Arcano. A versão 0.1.1 completou os metadados do pacote de recursos para que o texto apareça corretamente.",
+        "Diferença para a base: as dicas originais não mencionam o Circuito 5; agora, ao passar o mouse, você vê a duração fixa, os fluidos dispensados e o multiplicador de saída."
+      ],
+      tasks: [{ id: "6E2C44E100000202", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 4,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000103",
+      title: "Bloco de Comando em Cadeia: Restrições Removidas",
+      subtitle: "0.1.2 · Agregador Criativo",
+      description: [
+        "Atualização: removidos o requisito de dimensão e o consumo de computação da receita do Bloco de Comando em Cadeia. Ingredientes, energia e duração permanecem iguais.",
+        "Diferença para a base: o pacote base exige rodar na dimensão Criativa com fornecimento contínuo de computação. Agora a receita funciona em outras dimensões e sem precisar de computação."
+      ],
+      tasks: [{ id: "6E2C44E100000203", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 4,
+      icon: "minecraft:chain_command_block"
+    },
+    {
+      id: "6E2C44E100000104",
+      title: "Bloco de Comando de Repetição: Restrições Removidas",
+      subtitle: "0.1.2 · Agregador Criativo",
+      description: [
+        "Atualização: removidos o requisito de dimensão e o consumo de computação da receita do Bloco de Comando de Repetição. Ingredientes, energia e duração permanecem iguais.",
+        "Diferença para a base: o pacote base exige fornecer computação dentro da dimensão Criativa. Agora ambos os requisitos foram removidos; a receita de conversão direta do Circuito 1 permanece inalterada."
+      ],
+      tasks: [{ id: "6E2C44E100000204", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 7,
+      icon: "minecraft:repeating_command_block"
+    },
+    {
+      id: "6E2C44E100000105",
+      title: "Circuito 5: Dispensa Três Entradas de Fluido",
+      subtitle: "0.1.3 · Olho da Harmonia e Astrógrafo Arcano",
+      description: [
+        "Atualização: o Circuito 5 dispensa as entradas de Hidrogênio, Hélio e Elemento Cósmico. O débito de EU sem fio e os demais insumos seguem o padrão do Circuito 4.",
+        "Diferença para a base: o Circuito 4 original ainda exige repor Hidrogênio, Hélio e Elemento Cósmico quando necessário. Com o Circuito 5, esses três fluidos não limitam mais a operação contínua."
+      ],
+      tasks: [{ id: "6E2C44E100000205", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 7,
+      icon: "minecraft:glass_bottle"
+    },
+    {
+      id: "6E2C44E100000106",
+      title: "Plasma de Mistura Estelar Bruta: Receita Dedicada",
+      subtitle: "0.1.4 · Olho da Harmonia e Astrógrafo Arcano",
+      description: [
+        "Atualização: adicionada uma receita dedicada sem subprodutos. Cada fabricação consome 1 Bomba de Naquadria e 1.024.000 mB de Elemento Cósmico para produzir 31.457.280 mB. Os Dados da Dimensão Criativa podem permanecer no controlador sem alterar a saída dedicada.",
+        "Diferença para a base: a Simulação Cósmica original de múltiplas saídas rende 1.310.720 mB por receita; a receita dedicada tem rendimento base 24× maior. Com o Circuito 5, cada receita consome apenas 1 bomba e produz 62.914.560 mB em 20 ticks fixos (sem contar paralelo)."
+      ],
+      tasks: [{ id: "6E2C44E100000206", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 7,
+      icon: "kubejs:naquadria_charge"
+    },
+    {
+      id: "6E2C44E100000107",
+      title: "Fragmento Temporal: Saída Garantida",
+      subtitle: "0.1.5–0.1.6 · Manipulador Quântico",
+      description: [
+        "Atualização: defina o Circuito 2 para consumir 400 mB de Elemento Cósmico por receita e garantir 1 Fragmento Temporal. Exige 1 Fio de Espaço-Tempo 16x, 1 Nanoenxame de Matéria de Anã Branca e 1 Nanoenxame de Matéria de Anã Negra — todos atuam como catalisadores e não são consumidos.",
+        "Diferença para a base: a receita original consome 100 mB de Elemento Cósmico por receita com 25% de chance base. A nova receita cobra exatamente o custo médio esperado por fragmento, sem depender de sorte. Remova o Circuito 2 para usar a receita probabilística original."
+      ],
+      tasks: [{ id: "6E2C44E100000207", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 10,
+      icon: "kubejs:timepiece"
+    },
+    {
+      id: "6E2C44E100000108",
+      title: "Simulação Cósmica: Exibição de Slots de Saída de Fluido",
+      subtitle: "0.1.7 · Interface de Receitas",
+      description: [
+        "Atualização: a interface de receitas da Simulação Cósmica agora reserva pelo menos 24 slots de saída de fluido.",
+        "Diferença para a base: o pacote base aloca slots de exibição pelo limite registrado do tipo de receita, podendo ocultar parte das saídas quando há muitos fluidos. Essa mudança afeta apenas a interface; as saídas reais e a capacidade da máquina permanecem iguais."
+      ],
+      tasks: [{ id: "6E2C44E100000208", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 10,
+      icon: "minecraft:bucket"
+    },
+    {
+      id: "6E2C44E100000109",
+      title: "Anomalia Quântica: Saída Garantida",
+      subtitle: "0.1.8–0.1.9 · Manipulador Quântico",
+      description: [
+        "Atualização: defina o Circuito 1 para consumir 10 Singularidades Entrelaçadas, 1.440 mB de Durânio e 1.000 mB de Catalisador Hiperdimensional Exótico Excitado por receita, garantindo 1 Anomalia Quântica. Exige 1 Nanoenxame de Dracônio (não consumido).",
+        "Diferença para a base: a receita original tem 10% de chance base (média de 10 execuções para 1 unidade). A nova receita agrupa os consumíveis de 10 execuções e garante a saída em uma única vez. Remova o Circuito 1 para voltar à receita original."
+      ],
+      tasks: [{ id: "6E2C44E100000209", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 10,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E10000010A",
+      title: "Cristal do Milagre: Célula Infinita",
+      subtitle: "0.1.9–0.1.11 · Compressor de Singularidade Infinita",
+      description: [
+        "Atualização: consome 2.147.483.647 Cristais do Milagre no Compressor de Singularidade Infinita para produzir 1 Célula Infinita correspondente. A versão 0.1.11 ajustou o valor original de 10 bilhões para o limite de int.",
+        "Diferença para a base: o Compressor de Singularidade Infinita original não possui receita de Célula Infinita para Cristal do Milagre; agora você pode usar seus cristais para fabricá-la."
+      ],
+      tasks: [{ id: "6E2C44E10000020A", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 13,
+      icon: "gtlcore:miracle_crystal"
+    },
+    {
+      id: "6E2C44E10000010B",
+      title: "Pasta de Cristal de Stargate: Célula Infinita",
+      subtitle: "0.1.9–0.1.11 · Compressor de Singularidade Infinita",
+      description: [
+        "Atualização: consome 2.147.483.647 mB de Pasta de Cristal de Stargate (2.147.483 baldes + 647 mB) no Compressor de Singularidade Infinita para produzir 1 Célula Infinita correspondente. A versão 0.1.11 ajustou o valor original de 1,024 bilhão de baldes para o limite de int em mB.",
+        "Diferença para a base: o Compressor de Singularidade Infinita original não possui receita de Célula Infinita para Pasta de Cristal de Stargate; agora é possível inserir a pasta diretamente para fabricá-la."
+      ],
+      tasks: [{ id: "6E2C44E10000020B", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 13,
+      icon: "minecraft:amethyst_shard"
+    },
+    {
+      id: "6E2C44E10000010C",
+      title: "Matéria UU: Célula Infinita",
+      subtitle: "0.1.15 · Compressor de Singularidade Infinita",
+      description: [
+        "Atualização: insira 2.147.483.647 mB de Matéria UU no Compressor de Singularidade Infinita para fabricar 1 Célula Infinita de Matéria UU.",
+        "Diferença para a base: o compressor original não possui receita de Célula Infinita para Matéria UU. A quantidade, energia e duração são iguais às da receita de Pasta de Cristal de Stargate."
+      ],
+      tasks: [{ id: "6E2C44E10000020C", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 16,
+      icon: "gtceu:uu_matter_bucket"
+    },
+    {
+      id: "6E2C44E10000010D",
+      title: "Amplificador UU: Célula Infinita",
+      subtitle: "0.1.15 · Compressor de Singularidade Infinita",
+      description: [
+        "Atualização: insira 2.147.483.647 mB de Amplificador UU no Compressor de Singularidade Infinita para fabricar 1 Célula Infinita de Amplificador UU.",
+        "Diferença para a base: o compressor original não possui receita de Célula Infinita para Amplificador UU. A quantidade, energia e duração são iguais às da receita de Pasta de Cristal de Stargate."
+      ],
+      tasks: [{ id: "6E2C44E10000020D", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 16,
+      icon: "gtceu:uu_amplifier_bucket"
+    },
+    {
+      id: "6E2C44E10000010E",
+      title: "Simulação Cósmica: Busca de Receitas",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: o Circuito 5 busca receitas usando os itens e padrões disponíveis, reutilizando a lista filtrada de entradas para reduzir o custo de copiar repetidamente grandes quantidades de saídas.",
+        "Diferença para a base: o pacote base verifica os fluidos reais na busca. Agora o Circuito 5 encontra a receita correspondente mesmo sem Hidrogênio, Hélio ou Elemento Cósmico."
+      ],
+      tasks: [{ id: "6E2C44E10000020E", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 19,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E10000010F",
+      title: "Fragmento Temporal: Circuito 2",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: insira o Circuito 2 para selecionar a saída garantida. Se houver menos de 400 mB de Elemento Cósmico, a máquina aguarda reposição em vez de mudar para a receita probabilística.",
+        "Diferença para a base: o pacote base oferece apenas a receita probabilística de 100 mB de Elemento Cósmico por execução. Remova o Circuito 2 para voltar."
+      ],
+      tasks: [{ id: "6E2C44E10000020F", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 19,
+      icon: "kubejs:timepiece"
+    },
+    {
+      id: "6E2C44E100000110",
+      title: "Capítulo de Missões: Atualizações e Backups",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: sempre que o capítulo ou os suprimentos mudam, um backup é feito antes de atualizar. Capítulos editados por administradores preservam o texto original para mesclagem manual.",
+        "Diferença para a base: o pacote base não inclui o capítulo gtlel. Este capítulo mantém os IDs de missões e recompensas existentes para preservar o progresso após atualizações."
+      ],
+      tasks: [{ id: "6E2C44E100000210", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 19,
+      icon: "minecraft:writable_book"
+    },
+    {
+      id: "6E2C44E100000111",
+      title: "Células Infinitas: Lista de Materiais",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: Cristal do Milagre, Pasta de Cristal de Stargate, Matéria UU e Amplificador UU são registrados pela lista de materiais do Enhanced. Caso o administrador já tenha configurado algum deles, a quantidade personalizada é mantida.",
+        "Diferença para a base: a lista padrão não inclui esses quatro itens. Agora tanto as receitas do compressor quanto a lista de células do ExtendedAE compartilham esse registro."
+      ],
+      tasks: [{ id: "6E2C44E100000211", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 22,
+      icon: "expatternprovider:infinity_cell"
+    },
+    {
+      id: "6E2C44E100000112",
+      title: "Overclock Extremo: Troca de Circuitos",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: o Circuito 5 é verificado sempre que um novo lote de Simulação Cósmica busca uma receita. Ao voltar para um circuito comum, a mudança vale para o próximo lote, mantendo o lote atual intacto.",
+        "Diferença para a base: o pacote base atualiza o circuito a cada 20 ticks. Agora, ao alternar o Overclock Extremo, o próximo lote já aplica a mudança sem esperar a atualização periódica."
+      ],
+      tasks: [{ id: "6E2C44E100000212", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 22,
+      icon: "gtceu:programmed_circuit"
+    },
+    {
+      id: "6E2C44E100000113",
+      title: "Overclock Extremo: Painel da Máquina",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: o painel da máquina exibe a duração fixa, a saída dobrada e os três fluidos dispensados do Overclock Extremo. Quando enhanceOriginalMachines está desativado, as dicas deixam de recomendar o Circuito 5.",
+        "Diferença para a base: o painel original mostra apenas os custos padrão de inicialização e buffers. Agora é possível confirmar no próprio painel se o lote atual usa o Circuito 5."
+      ],
+      tasks: [{ id: "6E2C44E100000213", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 22,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000114",
+      title: "Plasma Dedicado: Mantém Dados da Dimensão Criativa",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: a receita dedicada não é mais alterada pelos Dados da Dimensão Criativa no controlador. Circuitos normais produzem 31.457.280 mB por receita e o Circuito 5 produz 62.914.560 mB.",
+        "Diferença para a base: os Dados da Dimensão Criativa normalmente substituem a saída da Simulação Cósmica por 15.728.640 mB de plasma. As demais receitas de Simulação Cósmica mantêm esse comportamento."
+      ],
+      tasks: [{ id: "6E2C44E100000214", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 25,
+      icon: "kubejs:naquadria_charge"
+    },
+    {
+      id: "6E2C44E100000115",
+      title: "Terminal Supremo: Vinculação AE Própria",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: Terminais Supremos recém-resgatados vêm sem coordenadas predefinidas e com o modo AE desativado. Vincule à sua rede antes de ativar; o nível de construção e a seleção de bobinas permanecem iguais.",
+        "Diferença para a base: o pacote base não possui esta caixa de ferramentas iniciais. Agora você pode configurar o terminal diretamente para a posição da sua base."
+      ],
+      tasks: [{ id: "6E2C44E100000215", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 25,
+      icon: "gtlcore:ultimate_terminal"
+    },
+    {
+      id: "6E2C44E100000116",
+      title: "Manipulador Quântico: Seleção de Receitas",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: o Circuito 1 garante Anomalia Quântica, o Circuito 2 garante Fragmento Temporal e a receita do Circuito 3 (adicionada na 0.1.17) consome 1 Singularidade Cósmica para produzir 10 Lingotes Cósmicos.",
+        "Diferença para a base: os circuitos afetam apenas suas respectivas receitas probabilísticas. Remova o circuito para usar a receita original; as demais receitas mantêm as condições originais."
+      ],
+      tasks: [{ id: "6E2C44E100000216", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 25,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E100000117",
+      title: "Ferramentas Básicas: Integrações Opcionais",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: a caixa de suprimentos entrega apenas itens registrados no modpack atual. Se o item usado como ícone da missão estiver ausente, um ícone de baú será usado no lugar.",
+        "Diferença para a base: o pacote base não tem este suprimento inicial. Mesmo sem algum mod de integração instalado, as demais ferramentas podem ser resgatadas normalmente."
+      ],
+      tasks: [{ id: "6E2C44E100000217", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 28,
+      icon: "minecraft:chest"
+    },
+    {
+      id: "6E2C44E100000118",
+      title: "Overclock Extremo: Energia de Inicialização",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: o Circuito 5 desconta EU sem fio usando o padrão do Circuito 4. A máquina não inicia se não houver usuário vinculado ou energia suficiente.",
+        "Diferença para a base: a inicialização original também verifica e consome Hidrogênio e Hélio. O Circuito 5 pula ambos; os Circuitos 1 a 4 mantêm o processo original."
+      ],
+      tasks: [{ id: "6E2C44E100000218", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 28,
+      icon: "minecraft:redstone"
+    },
+    {
+      id: "6E2C44E100000119",
+      title: "Ambiente de Compilação: Versão do Java",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Atualização: a compilação no Windows prioriza JAVA_HOME e, se não definido, usa o Java do PATH. Utilize JDK 21 ao compilar por conta própria.",
+        "Diferença para a base: essa alteração afeta apenas a compilação do GTL-EL. Os argumentos de inicialização, mundos e valores de receitas do Enhanced não mudam."
+      ],
+      tasks: [{ id: "6E2C44E100000219", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 28,
+      icon: "minecraft:book"
+    },
+    {
+      id: "6E2C44E10000011A",
+      title: "Fabricação em Lote de Lingotes Cósmicos",
+      subtitle: "0.1.17 · GTL-EL",
+      description: [
+        "Com o Circuito 3, o Manipulador Quântico leva 200 ticks (10 segundos) base, consumindo 1 Singularidade Cósmica para garantir 10 Lingotes Cósmicos. Nem o circuito nem o Nanoenxame de Neutrônio Cósmico são consumidos.",
+        "Cada lote também exige 10 Hipercubos, 10 Lingotes do Infinito, 5.760 mB de Matéria de Anã Branca, 5.760 mB de Matéria de Anã Negra e 5.000 mB de Fluido de Matéria Primordial.",
+        "No pacote base, cada Lingote Cósmico tem 10% de chance de consumir 1 Singularidade Cósmica. A nova receita cobra a média exata de 10 fabricações; remova o Circuito 3 para usar a receita original."
+      ],
+      tasks: [{ id: "6E2C44E10000021A", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 31,
+      icon: "gtceu:cosmic_ingot"
+    },
+    {
+      id: "6E2C44E10000011B",
+      title: "Suprimentos Iniciais: Projetos de Fábricas",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Atualização: a Fábrica Combinada Universal mantém o projeto da 3.9.5, ainda contendo Lâmpadas Brancas, Bobinas de Cuproníquel e Vidro de Quartzo. O Processador de Minérios Integrado comum mantém sua caixa estrutural original.",
+        "Diferença para a base: os controladores e materiais de ambas as fábricas podem ser resgatados logo no início. A Fábrica Combinada Universal também inclui 24 Super Buffers de Padrões e 1 Terminal de Entrada da Rede de Energia Sem Fio."
+      ],
+      modern: {
+        description: [
+          "Atualização: a Fábrica Combinada Universal segue o projeto da 4.0 com 4.288 blocos de Granito Vermelho Polido, 3.776 de Mármore Polido, 753 Revestimentos de Máquina Sólidos e 150 Revestimentos Multifuncionais. O Processador de Minérios Integrado comum mantém sua caixa estrutural original.",
+          "Diferença para a base: você pode resgatar o controlador e todos os materiais logo no início. Após instalar os 24 Super Buffers de Padrões e o 1 Terminal de Entrada da Rede Elétrica Sem Fio inclusos, sobrarão 25 Revestimentos Multifuncionais."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021B", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 31,
+      icon: "gtl_enhancedcore:universal_joint_factory"
+    },
+    {
+      id: "6E2C44E10000011C",
+      title: "Ferramentas Básicas: Construção de Multiblocos",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Atualização: a 3.9.5 mantém a caixa de ferramentas original, com ambas as Singularidades Entrelaçadas na mesma frequência. Se faltar algum mod de integração, apenas os itens correspondentes são ignorados.",
+        "Diferença para a base: você pode resgatar o Terminal Supremo logo no início. Com o mod de integração correspondente ativo, a caixa também traz uma Ferramenta de Posicionamento de Multiblocos carregada."
+      ],
+      modern: {
+        icon: "gtl_enhancedcore:multiblock_builder",
+        description: [
+          "Atualização: a caixa de ferramentas da 4.0 adiciona o Construtor de Multiblocos. Coloque o controlador primeiro, depois escaneie e visualize com o construtor. Quando o corpo principal estiver pronto, instale as escotilhas e barramentos manualmente.",
+          "Diferença para a base: você pode resgatar o construtor e um par de Singularidades Entrelaçadas na mesma frequência logo no início. Se faltar algum mod de integração, apenas os itens correspondentes são ignorados."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021C", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 31,
+      icon: "meplacementtool:multiblock_placement_tool"
+    },
+    {
+      id: "6E2C44E10000011D",
+      title: "Manipulador Quântico: Duração das Receitas",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Atualização: a Anomalia Quântica do Circuito 1 continua com 10 ticks. O Fragmento Temporal (Circuito 2) e o Lingote Cósmico (Circuito 3) têm duração base de 200 ticks cada.",
+        "Diferença para a base: a receita original tem 10% de chance por execução de produzir uma Anomalia Quântica. O Circuito 1 junta os materiais de 10 execuções para garantir 1 unidade."
+      ],
+      modern: {
+        description: [
+          "Atualização: a Anomalia Quântica do Circuito 1 agora leva 10× a duração da receita original (escalada pelo multiplicador do pacote; 800 ticks / 40 segundos por padrão). O Fragmento Temporal (Circuito 2) e o Lingote Cósmico (Circuito 3) continuam com 200 ticks base.",
+          "Diferença para a base: a receita original tem 10% de chance por execução de produzir uma Anomalia Quântica. O Circuito 1 junta tanto os materiais quanto a duração de 10 execuções para garantir 1 unidade."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021D", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 34,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E10000011E",
+      title: "Olho da Harmonia: Energia de Inicialização",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Atualização: a 3.9.5 mantém o método de inicialização original. Com o Circuito 5, o Olho da Harmonia desconta EU sem fio segundo o padrão do Circuito 4.",
+        "Diferença para a base: Hidrogênio e Hélio são dispensados na inicialização e Elemento Cósmico na receita. Cada lote leva 20 ticks e dobra tanto as saídas de itens quanto as de fluidos no mesmo paralelo."
+      ],
+      modern: {
+        title: "Olho da Harmonia: Execução em Duas Threads",
+        description: [
+          "Atualização: o Circuito 5 mantém as duas threads da 4.0. Cada lote executa até duas receitas diferentes de Simulação Cósmica, descontando EU sem fio e materiais individualmente e combinando os resultados na saída.",
+          "Diferença para a base: ambas as receitas dispensam Hidrogênio, Hélio e Elemento Cósmico, concluindo juntas em 20 ticks. Cada receita gera o dobro de itens e fluidos do Circuito 4 no mesmo paralelo."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021E", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 34,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E10000011F",
+      title: "Astrógrafo Arcano: Simulação Cósmica",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Atualização: na 3.9.5, o Astrógrafo Arcano compartilha as regras de inicialização com o Olho da Harmonia. Defina o barramento de entrada para o Circuito 5 para ativar o Overclock Extremo.",
+        "Diferença para a base: cada lote de Simulação Cósmica leva 20 ticks fixos, dispensando Hidrogênio, Hélio e Elemento Cósmico. Ainda é necessário vincular uma rede de energia sem fio com carga suficiente para iniciar."
+      ],
+      modern: {
+        title: "Astrógrafo Arcano: Execução Independente",
+        description: [
+          "Atualização: na 4.0, o Astrógrafo Arcano resolve a Simulação Cósmica de forma independente. Cada lote escolhe uma receita e calcula a energia de inicialização pelo paralelo real e pela prontidão da Esfera Armilar Arcana. Com o Circuito 5, se faltar espaço na saída ao concluir, ele aguarda espaço livre para despejar os itens.",
+          "Diferença para a base: o Circuito 5 desconta EU sem fio normalmente, dispensando Hidrogênio, Hélio e Elemento Cósmico. Cada lote leva 20 ticks e gera o dobro de itens e fluidos do Circuito 4 no mesmo paralelo."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021F", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 34,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000120",
+      title: "Restauração de Marcador Virtual",
+      subtitle: "0.2.1 Adicionado · 0.2.2 Corrigido · 0.2.3 Ajuste de Sincronia · Enhanced {pack}",
+      description: [
+        "Atualização: ao quebrar um controlador de multibloco em um terreno predefinido, o Marcador Virtual é restaurado se o local permanecer vazio. Suporta quebra com a mão vazia no modo Criativo e posições de expansão do HK3GTL.",
+        "0.2.3: confirma primeiro a remoção do controlador e sincroniza o bloco marcador e os dados da máquina no tick seguinte, evitando que o marcador apareça incorretamente como não atribuído com tamanho 1×1×1.",
+        "Ao posicionar o controlador, o marcador original é salvo; na 4.0 a orientação também é registrada. Em mundos antigos com posições já vazias, coloque o controlador novamente nas coordenadas originais e quebre-o outra vez.",
+        "Diferença para a base: no pacote base, o marcador desaparece ao colocar o controlador e não volta ao quebrá-lo. Agora você pode se orientar pelo marcador novamente ou simplesmente quebrá-lo se quiser deixar o espaço livre."
+      ],
+      tasks: [{ id: "6E2C44E100000220", type: "checkmark", title: "Marcar como Lido" }],
+      x: 0, y: 37,
+      icon: "gtl_enhancedcore:virtual_marker"
+    }
+  ],
+  modernQuests: [
+    {
+      id: "6E2C44E100000121",
+      title: "Coletor de Mundo de Fragmentos: Modo por Circuito",
+      subtitle: "0.2.4 · Correção Temporária Enhanced 4.0",
+      description: [
+        "Circuito 1 minera minérios; Circuito 2 coleta fluidos com uma broca. Os circuitos não são consumidos. É necessário definir o circuito tanto no Coletor comum quanto no Grande.",
+        "Diferença para a base: após a mesclagem de receitas no pacote base, a coleta de fluidos podia acionar receitas de mineração. Agora o Circuito 2 aguarda quando falta a broca, em vez de mudar para mineração.",
+        "Receitas do mesmo tipo continuam sendo mescladas. A mineração ainda pode gerar os subprodutos fluidos originais."
+      ],
+      tasks: [{ id: "6E2C44E100000221", type: "checkmark", title: "Marcar como Lido" }],
+      x: 3, y: 37,
+      icon: "gtceu:large_fragment_world_collection_machine"
+    },
+    {
+      id: "6E2C44E100000122",
+      title: "Reator de Fusão: Preserva Progresso de Melhorias",
+      subtitle: "0.2.4 · Correção Temporária Enhanced 4.0",
+      description: [
+        "Os Reatores de Fusão comuns e compactos salvam separadamente os níveis desbloqueados e ativos. Ao recarregar o mundo, a estrutura e as escotilhas de energia ainda precisam atender aos requisitos do nível correspondente.",
+        "Diferença para a base: ao reformar o multibloco no pacote base, melhorias já pagas podiam ser perdidas. Agora níveis já desbloqueados não exigem entregar os materiais novamente.",
+        "Registros de melhorias já perdidos antes da instalação desta correção não podem ser recuperados automaticamente."
+      ],
+      tasks: [{ id: "6E2C44E100000222", type: "checkmark", title: "Marcar como Lido" }],
+      x: 6, y: 37,
+      icon: "gtl_enhancedcore:fusion_reactor_series"
+    }
+  ]
+}

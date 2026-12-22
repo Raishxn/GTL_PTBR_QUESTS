@@ -1,0 +1,1021 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_12"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_iwv"
+	id: "4B543F89AF0A5106"
+	order_index: 27
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B5047CFCF54095D"]
+			description: ["As camadas cerâmica, condutora, portante e de reparo devem ser preparadas separadamente. Com as quatro prontas, faça a cocura multiaxial; o produto é usado para usinar carcaças Tecelão de Mundos.", "A Central de Despacho de Energia da Civilização precisa permanecer formada e carregada para que o consumo de EU dos multiblocos da equipe seja reduzido pela metade."]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B550793D401AB93"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Quatro camadas de reforço e despacho energético"
+			tasks: [{
+				consume_items: false
+				id: "4B512C34237CF11D"
+				item: "hk3gtl:voltage_machine_casing_irv"
+				type: "item"
+			}]
+			title: "De IRV para IWV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5A107779BBFE70"
+				"4B5D72A8038355BA"
+				"4B583341EE7E3E10"
+			]
+			description: ["Monte os Chips de Mapeamento de Reconstrução junto com placas, folhas e fios de tecelagem dimensional em um backplane. Cada domínio sai de forma independente mantendo o isolamento de sinais."]
+			icon: "hk3gtl:multiaxial_worldweave_backplane"
+			id: "4B554BB5535995AC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte as interconexões multiaxiais ao mesmo painel traseiro"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5FE8336857F40E"
+				item: "hk3gtl:multiaxial_worldweave_backplane"
+				type: "item"
+			}]
+			title: "Backplane Multiaxial de Tecelagem do Mundo"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5D33359A605FEA"
+				"4B554BB5535995AC"
+				"4B58EE1A2B76080E"
+			]
+			description: ["Adicione um backplane multiaxial e armazenamento de computação local ao escalonador topológico para encapsular o Núcleo de Monitoramento de Quatro Domínios. Esse núcleo centraliza a conferência de estados e discrepâncias entre os domínios."]
+			icon: "hk3gtl:four_domain_consensus_core"
+			id: "4B5AA85D77721DC8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Permita que os quatro domínios de execução confirmem o estado em conjunto"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B51E80F49B00BE6"
+				item: "hk3gtl:four_domain_consensus_core"
+				type: "item"
+			}]
+			title: "Núcleo de Monitoramento de Consenso de Quatro Domínios"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B51D732F51F5539"
+				"4B5AA85D77721DC8"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Reutilize a estrutura de posicionamento da junta remanufaturada e adicione barras/anéis Tecelão-de-Fronteiras e monitoramento de quatro domínios. O atuador ajusta a tensão dos feixes de fibra para acionamento e teares desta tier."]
+			icon: "hk3gtl:tendon_balance_actuator"
+			id: "4B56CBBB9B1BB35A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Defina um atuador independente para a tensão dos feixes de fibras"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5E1B8BCC3C8B31"
+				item: "hk3gtl:tendon_balance_actuator"
+				type: "item"
+			}]
+			title: "Atuador de Equalização de Tensão de Feixe de Fibras"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5ACE2380A763DC"
+				"4B58EE1A2B76080E"
+				"4B5D72A8038355BA"
+			]
+			description: ["Expanda canais segmentados e conectores de isolamento sobre o bloco trocador de calor de meios separados para montar a camisa de resfriamento. Cada seção possui alimentação e retorno próprios para manutenção segmentada de equipamentos Worldweave."]
+			icon: "hk3gtl:segmented_repair_coolant_jacket"
+			id: "4B5093F6E877F42E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Incorpore o isolamento de manutenção na seção de resfriamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B52359BF7319629"
+				item: "hk3gtl:segmented_repair_coolant_jacket"
+				type: "item"
+			}]
+			title: "Camisa de Resfriamento de Manutenção Segmentada"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Conecte dois supercomputadores anteriores ao backplane multiaxial e ao núcleo de monitoramento de quatro domínios, com refrigeração segmentada. Os mainframes continuam calculando enquanto cada domínio de execução reporta status separadamente."]
+			icon: "hk3gtl:iwv_processor_mainframe"
+			id: "4B5BFA5F02EE43B5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o mainframe de reconstrução ao estado dos quatro domínios"
+			tasks: [{
+				consume_items: false
+				id: "4B5D275B89773F18"
+				item: "hk3gtl:iwv_processor_mainframe"
+				type: "item"
+			}]
+			title: "Mainframe de Processador de Reconstrução Imaginária"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B585ADA0A40EFE7"
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Use dois conjuntos do estágio anterior como unidades de cálculo, conectando memória compartilhada, monitoramento de quatro domínios e refrigeração. Os domínios trocam estado pelo backplane multiaxial."]
+			icon: "hk3gtl:causal_reconstruction_computer"
+			id: "4B54209CEAB87ACB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expanda a computação de reconstrução causal em um sistema compartilhado"
+			tasks: [{
+				consume_items: false
+				id: "4B5108D0D486299E"
+				item: "hk3gtl:causal_reconstruction_computer"
+				type: "item"
+			}]
+			title: "Supercomputador de Reconstrução Causal"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5D9240452A2528"
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Combine o processador anterior, a interconexão multiaxial deste nível e o resfriamento segmentado para finalizar o conjunto de processador. Os atuadores de tecelagem dimensional usam estes circuitos de controle."]
+			icon: "hk3gtl:world_weaving_assembly"
+			id: "4B589A4490F6D4F2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte a computação de tecitura do mundo em um conjunto completo"
+			tasks: [{
+				consume_items: false
+				id: "4B5053ABB2260F09"
+				item: "hk3gtl:world_weaving_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Tecitura do Mundo"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5AA85D77721DC8"
+				"4B5093F6E877F42E"
+				"4B51F1C40ADC27D6"
+			]
+			description: ["Conecte a unidade de computação completa do nível anterior à CPU, RAM compartilhada e monitoramento de quatro domínios deste nível. O Processador de Cálculo de Ordem Final abastece os equipamentos de construção de mundo seguintes."]
+			icon: "hk3gtl:terminal_computation_processor"
+			id: "4B57E56EA35B69F4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Consolide o estado computacional dos quatro domínios de execução"
+			tasks: [{
+				consume_items: false
+				id: "4B594D78255F52AA"
+				item: "hk3gtl:terminal_computation_processor"
+				type: "item"
+			}]
+			title: "Processador de Cálculo da Sequência Final"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56F24FD29A2397"
+				"4B56CBBB9B1BB35A"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Componentes principais: Motor Elétrico IRV × 2, Mainframe de Processador de Reconstrução Imaginária × 2.", "Materiais complementares: Camisa de Resfriamento de Manutenção Segmentada × 4, Fio Fino Composto de Compósito Multiaxial Worldweave × 512, Barra de Compósito Multiaxial Worldweave × 32, Anel de Compósito Multiaxial Worldweave × 32.", "Uso: Montagem Integrada de Pistão Elétrico IWV, Montagem Integrada de Bomba Elétrica IWV."]
+			icon: "hk3gtl:electric_motor_iwv"
+			id: "4B55F78A22E09C20"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentação IRV · IWV:C09"
+			tasks: [{
+				consume_items: false
+				id: "4B5F1B8CDC2BC233"
+				item: "hk3gtl:electric_motor_iwv"
+				type: "item"
+			}]
+			title: "Motor Elétrico IWV"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B561F9B4DFFF5FE"
+				"4B55F78A22E09C20"
+			]
+			description: ["Componentes principais: Mainframe de Processador de Reconstrução Imaginária × 2, Motor Elétrico IWV × 1.", "Materiais auxiliares: Jaqueta de Resfriamento de Manutenção Segmentada × 4, Haste de Compósito Multiaxial de Tecelagem Dimensional × 32, Placa de Compósito Multiaxial de Tecelagem Dimensional × 32, Anel de Compósito Multiaxial de Tecelagem Dimensional × 32.", "Uso: Montagem Integrada de Braço Robótico IWV, Montagem Integrada de Pistão Elétrico WFV."]
+			icon: "hk3gtl:electric_piston_iwv"
+			id: "4B5FC703B88F932F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C10"
+			tasks: [{
+				consume_items: false
+				id: "4B5070234B9DD2DE"
+				item: "hk3gtl:electric_piston_iwv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico IWV"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5C0479AE802EA5"
+				"4B55F78A22E09C20"
+			]
+			description: ["Componentes principais: Bomba Elétrica IRV × 2, Mainframe Processador de Reconstrução Imaginária × 2, Motor Elétrico IWV × 1.", "Materiais complementares: Núcleo de Monitoramento de Consenso Quad-Domínio × 2, Chapa de Compósito Multiaxial Tecelão-de-Fronteiras × 32, Anel de Compósito Multiaxial Tecelão-de-Fronteiras × 64, Folha de Compósito Multiaxial Tecelão-de-Fronteiras × 256.", "Uso: Montagem Integrada da Bomba Elétrica WFV, fabricação do Nó de Transferência de Carga de Megaestrutura."]
+			icon: "hk3gtl:electric_pump_iwv"
+			id: "4B53368AA813BE19"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C11"
+			tasks: [{
+				consume_items: false
+				id: "4B5A3D9AC4ED9545"
+				item: "hk3gtl:electric_pump_iwv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica IWV"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B562188ED56D095"
+				"4B55F78A22E09C20"
+			]
+			description: ["Componentes principais: Módulo de Esteira IRV × 2, Mainframe do Processador de Reconstrução Imaginária × 2, Motor Elétrico IWV × 2.", "Materiais auxiliares: Backplane Multiaxial Tecemundo × 4, Núcleo de Monitoramento de Consenso de Quatro Domínios × 2, Placa de Compósito Multiaxial Tecemundo × 32, Folha de Compósito Multiaxial Tecemundo × 256.", "Uso: Montagem Integrada do Módulo Transportador WFV."]
+			icon: "hk3gtl:conveyor_module_iwv"
+			id: "4B585480E9BCC91D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C12"
+			tasks: [{
+				consume_items: false
+				id: "4B560604A0FA4A39"
+				item: "hk3gtl:conveyor_module_iwv"
+				type: "item"
+			}]
+			title: "Módulo de Esteira IWV"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EEF4595E0877B"
+				"4B5FC703B88F932F"
+			]
+			description: ["Componentes principais: Braço Robótico IRV × 2, Mainframe de Processador de Reconstrução Imaginária × 2, Motor Elétrico IWV × 2.", "Materiais auxiliares: Núcleo de Monitoramento de Consenso de Quatro Domínios × 4, Backplane Multiaxial de Tecelagem de Mundo × 8, Armação de Compósito Multiaxial de Tecelagem de Mundo × 8, Barra de Compósito Multiaxial de Tecelagem de Mundo × 32.", "Uso: Montagem Integrada de Braço Robótico WFV, montagem final do Controlador da Plataforma de Testes de Sustentação de Mundo."]
+			icon: "hk3gtl:robot_arm_iwv"
+			id: "4B5944B034A510E0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Alimentada por IRV · IWV:C13"
+			tasks: [{
+				consume_items: false
+				id: "4B5CF6C0ACEE9C37"
+				item: "hk3gtl:robot_arm_iwv"
+				type: "item"
+			}]
+			title: "Braço Robótico IWV"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5B4ED784F8069B"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Componentes principais: Sensor IRV × 2, Mainframe de Processador de Reconstrução Imaginária × 2.", "Materiais auxiliares: Jaqueta de Resfriamento de Manutenção Segmentada × 4, Placa de Compósito Multiaxial de Tecelagem Dimensional × 32, Anel de Compósito Multiaxial de Tecelagem Dimensional × 32, Folha de Compósito Multiaxial de Tecelagem Dimensional × 256.", "Uso: Montagem integrada do Gerador de Campo IWV e do Sensor WFV."]
+			icon: "hk3gtl:sensor_iwv"
+			id: "4B51FCD36701F330"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C14"
+			tasks: [{
+				consume_items: false
+				id: "4B5BEEC97ECA2455"
+				item: "hk3gtl:sensor_iwv"
+				type: "item"
+			}]
+			title: "Sensor IWV"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5F8F94848446F8"
+				"4B5BFA5F02EE43B5"
+			]
+			description: ["Componentes principais: Emissor IRV × 2, Mainframe Processador de Reconstrução Imaginária × 2.", "Materiais complementares: Núcleo de Monitoramento de Consenso Quad-Domínio × 4, Jaqueta de Resfriamento de Manutenção Segmentada × 4, Barra de Compósito Multiaxial Tecelão-de-Fronteiras × 32, Fio Fino Composto Multiaxial Tecelão-de-Fronteiras × 256.", "Uso: Montagem Integrada de Gerador de Campo IWV, Montagem Integrada de Emissor WFV."]
+			icon: "hk3gtl:emitter_iwv"
+			id: "4B5147A08FF8EE4D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C15"
+			tasks: [{
+				consume_items: false
+				id: "4B59BA7F63B3A85F"
+				item: "hk3gtl:emitter_iwv"
+				type: "item"
+			}]
+			title: "Emissor IWV"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B536F4EABD4A6C1"
+				"4B51FCD36701F330"
+				"4B5147A08FF8EE4D"
+			]
+			description: ["Componentes principais: Gerador de Campo IRV × 2, Mainframe do Processador de Reconstrução Imaginária × 2, Emissor IWV × 4, Sensor IWV × 2.", "Materiais auxiliares: Jaqueta de Refrigeração Segmentada para Manutenção × 8, Conjunto de Estrutura de Compósito Multiaxial Tecemundo × 16, Fio Fino Composto de Compósito Multiaxial Tecemundo × 1024, Folha de Compósito Multiaxial Tecemundo × 512.", "Uso: Montagem Integrada do Gerador de Campo WFV, fabricação do Nó de Transferência de Carga de Megaestrutura."]
+			icon: "hk3gtl:field_generator_iwv"
+			id: "4B58094B09D418D5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Montadora · Energia IRV · IWV:C16"
+			tasks: [{
+				consume_items: false
+				id: "4B5389A00F94294E"
+				item: "hk3gtl:field_generator_iwv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força IWV"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B5C28B4D0219CF4"
+			]
+			description: ["Fabrique feixes de costura no eixo Z com materiais anteriores para unir as quatro camadas funcionais em espessura. Os feixes são consumidos na etapa de cocura."]
+			icon: "hk3gtl:stitched_multiaxial_z_binder"
+			id: "4B57CCE972637222"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro teça os feixes de conexão na direção da espessura"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5C54BD3666C44F"
+				item: "hk3gtl:stitched_multiaxial_z_binder"
+				type: "item"
+			}]
+			title: "Feixe Z de Costura Multiaxial"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Formule a resina de infusão de cocura usando fluido portador novo e dispersantes. O primeiro lote de material Tecelão de Mundos retira sua resina daqui antes de preparar as quatro camadas de reforço separadamente."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B512AFF5875857B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare resina fresca para a laminação multiaxial"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B5325F19E5677D8"
+				tags: ["hk3gtl_quest_iwv_n02"]
+				title: "Conclua um lote: Resina de Infusão de Cocura Multiaxial"
+				type: "custom"
+			}]
+			title: "Resina de Infusão de Cocura Multiaxial"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Use um corpo IRV para suportar a camada cerâmica e concluir a superfície isolante e resistente à corrosão. Mantenha-a como camada independente até unir-se às camadas condutora, estrutural e de reparo na co-cura."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+			id: "4B5BFCA81D26404E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fabrique separadamente a camada de reforço cerâmico"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B569B1240FC24BC"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+				type: "item"
+			}]
+			title: "Camada de Reforço Cerâmico"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5E95308F894527"
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Disponha os condutores sobre outro corpo independente mantendo isolamento entre as junções. A camada condutora fornece ligação elétrica contínua e depois é combinada com as outras três camadas."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_2"
+			id: "4B540CA081FC544D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro disponha os condutores contínuos em camadas"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B56BD71C915656C"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_2"
+				type: "item"
+			}]
+			title: "Camada de Reforço Condutor"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Use corpos independentes para produzir a camada estrutural, fazendo fios no plano e feixes costurados compartilharem a carga. As hastes de ancoragem existentes preservam o suporte contínuo entre nós."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_3"
+			id: "4B567BDAB7A4B467"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Entrelace os fios no plano com os feixes na direção Z"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5437354AFEF847"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_3"
+				type: "item"
+			}]
+			title: "Camada de Reforço Estrutural"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Prepare a camada de reparo com a quarta fração do material principal, enxame de nanobots controlados e camada fina de ligação. A camada já inclui canais de reposição, mas reparos futuros ainda exigem materiais reais."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_4"
+			id: "4B511F679FAD37B4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe canais reservados para reposição posterior"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AE8FA9B665C85"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_4"
+				type: "item"
+			}]
+			title: "Camada de Reforço de Reparo"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5BFCA81D26404E"
+				"4B540CA081FC544D"
+				"4B567BDAB7A4B467"
+				"4B511F679FAD37B4"
+			]
+			description: ["Disponha juntas camadas cerâmicas, condutoras, estruturais e de reparo, transpassando a espessura com feixes em eixo Z antes de impregnar e cocurar. Os quatro ramos formam o corpo Tecemundo completo."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_5"
+			id: "4B5E808E92ED10E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "As quatro camadas funcionais se unem nesta etapa"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F7AF16C8BDE5C"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_5"
+				type: "item"
+			}]
+			title: "Tarugo Cocurado Multiaxial de Quatro Camadas"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5E808E92ED10E1"]
+			description: ["Dimensione o tarugo cocurado e proteja as faces finais e os feixes expostos no eixo Z. O Tarugo Padrão preserva as quatro camadas funcionais para posterior usinagem nas seis formas."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_billet"
+			id: "4B5E237BE9D5295C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele as pontas dos feixes de fibras após o aparo"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FB6C6BD9E2DAD"
+				item: "hk3gtl:worldweave_multiaxial_composite_billet"
+				type: "item"
+			}]
+			title: "Tarugo Padrão de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5E237BE9D5295C"]
+			description: ["Una o bloco bruto Worldweave à placa anterior e adicione a camada de ligação multiaxial. As camadas planares e os feixes no eixo Z travam todas as camadas juntas; o produto abastece carcaças IWV e placas traseiras."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_plate"
+			id: "4B5E9D884F080FAF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mantenha as costuras na direção da espessura integradas à placa"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B585E6AD0F6975B"
+				item: "hk3gtl:worldweave_multiaxial_composite_plate"
+				type: "item"
+			}]
+			title: "Placa de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C227BCE87D1A0"
+				"4B5E237BE9D5295C"
+			]
+			description: ["Entrelace feixes estruturais e condutores ao longo do núcleo da barra anterior, inserindo isolamento nos cruzamentos. A barra compósita alimenta a fabricação de estruturas, anéis e fios finos desta tier."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_rod"
+			id: "4B5DA11954D384B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Trance multidirecionalmente ao redor do núcleo contínuo da haste"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5DA34B10A35BE5"
+				item: "hk3gtl:worldweave_multiaxial_composite_rod"
+				type: "item"
+			}]
+			title: "Haste de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B53A74264E8AA6F"
+				"4B5DA11954D384B6"
+			]
+			description: ["Ligue as vigas multiaxiais à armação anterior e costure os quatro tipos de estruturas funcionais nos nós. A armação completa fornece suporte para Casings, circuitos e dispositivos de controle de campo."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_frame"
+			id: "4B51F1C40ADC27D6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte os nós da estrutura usando feixes na direção Z"
+			tasks: [{
+				consume_items: false
+				id: "4B527B0F70FCEF66"
+				item: "hk3gtl:worldweave_multiaxial_composite_frame"
+				type: "item"
+			}]
+			title: "Conjunto de Estrutura de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5C12D4075281D2"
+				"4B5DA11954D384B6"
+			]
+			description: ["Combine as hastes de tecelagem dimensional com os anéis anteriores, isolando condutores cruzados e costurando o anel. Os anéis prontos oferecem ligação contínua para carcaças e atuadores."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_ring"
+			id: "4B58EE1A2B76080E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe os feixes circunferenciais e diagonais se cruzarem formando o anel"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5350D48852D728"
+				item: "hk3gtl:worldweave_multiaxial_composite_ring"
+				type: "item"
+			}]
+			title: "Anel de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B51AB271C65658D"
+				"4B5E9D884F080FAF"
+			]
+			description: ["Conecte camadas finas com microfeixes em eixo Z mantendo a flexibilidade da folha anterior. A folha Tecemundo segue abastecendo encapsulamentos eletrônicos e backplanes multiaxiais."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_foil"
+			id: "4B5D72A8038355BA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Refine as conexões de costura em uma folha fina"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FAE9BE50B8BB0"
+				item: "hk3gtl:worldweave_multiaxial_composite_foil"
+				type: "item"
+			}]
+			title: "Folha de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5858E0D29AF645"
+				"4B5DA11954D384B6"
+			]
+			description: ["Mantenha o núcleo contínuo, revista-o com microfeixes condutores e portantes e aplique isolação local nos cruzamentos. O fio fino alimenta a fiação dos eletrônicos e atuadores IWV."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+			id: "4B583341EE7E3E10"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Envolva o núcleo do fio com microfeixes multiaxiais"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5300E5071CE5AC"
+				item: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B5047CFCF54095D"
+				"4B5E9D884F080FAF"
+				"4B51F1C40ADC27D6"
+				"4B58EE1A2B76080E"
+			]
+			description: ["Instale chapas, estruturas, anéis e interfaces dedicadas Tecelão-de-Fronteiras sobre um Bloco Mecânico IRV intacto. Assim que os equipamentos anteriores produzirem as quatro camadas de reforço, você poderá concluir as primeiras carcaças IWV."]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B50F2B1C6384AFB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Monte as quatro camadas de material de tecelagem na carcaça"
+			tasks: [{
+				consume_items: false
+				id: "4B594CD6B6688030"
+				item: "hk3gtl:voltage_machine_casing_iwv"
+				type: "item"
+			}]
+			title: "Carcaça de Máquina IWV"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B50F2B1C6384AFB"]
+			description: ["Recupere o núcleo IRV e parte das estruturas intactas de tecelagem de mundo de Casings IWV desativados. O restante vira material triado; portas, camadas finas e vedações danificadas são consumidas na desmontagem."]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B5F389F4A583D51"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Desmonte em camadas para recuperar as peças intactas da carcaça"
+			tasks: [{
+				consume_items: false
+				id: "4B5EEEF734399F60"
+				item: "hk3gtl:voltage_machine_casing_irv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n16"]
+				type: "item"
+			}]
+			title: "Desmontagem em Camadas da Carcaça IWV"
+			x: 0.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Use solvente para lavar depósitos aderidos e depois centrifugue para separar o corpo recuperado e os rejeitos irrecuperáveis. O corpo recuperado representa três quartos e segue para a etapa de reconstrução em quatro camadas."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_recovered_fraction"
+			id: "4B599A9B720C1F77"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separe os resíduos de tecelagem conforme as frações reconstruíveis"
+			tasks: [{
+				consume_items: false
+				id: "4B5C3F1FDFA52A63"
+				item: "hk3gtl:worldweave_multiaxial_composite_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n17"]
+				type: "item"
+			}]
+			title: "Componentes Recuperados de Compósito Multiaxial de Tecelagem do Mundo"
+			x: 4.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5E95308F894527"
+				"4B57CCE972637222"
+				"4B512AFF5875857B"
+			]
+			description: ["Divida o material recuperado igualmente entre as linhas de cerâmica, condutor, estrutura e reparo, completando cada uma com igual porção de material novo e todos os auxiliares. Reconstruídas as camadas, retorne à etapa original de cocura."]
+			icon: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+			id: "4B5E289AA63CCF1B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reponha separadamente cada uma das quatro camadas funcionais"
+			tasks: [{
+				consume_items: false
+				id: "4B51613E0AAA7AE8"
+				item: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n18"]
+				type: "item"
+			}]
+			title: "Refabricação de Material Reciclado IWV"
+			x: 8.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5C62FF4A7DBDB8"]
+			description: ["Solidifique os componentes Tecemundo irrecuperáveis com concreto para formar resíduo inerte. Essa fração encerra sua reciclagem neste nível e nos materiais principais seguintes."]
+			icon: "gtceu:ash_dust"
+			id: "4B5D344F2EE1A485"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele e contenha os rejeitos esgotados de tecelagem"
+			tasks: [{
+				consume_items: false
+				id: "4B5559A7EF8CE1F4"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_n19"]
+				type: "item"
+			}]
+			title: "Solidificação de Rejeitos IWV"
+			x: 12.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+			]
+			description: ["Monte a Pilha de Chaves Retificadoras Segmentadas para que cada segmento tenha conexões independentes de retificação e desligamento. A pilha completa segue para instalações de retificação e despacho de energia."]
+			icon: "hk3gtl:rectifier_switching_stack"
+			id: "4B56FADB5DACAA9F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deixe um canal de corte independente para fluxo de energia reverso"
+			tasks: [{
+				consume_items: false
+				id: "4B5CB4DE99C27086"
+				item: "hk3gtl:rectifier_switching_stack"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_f01"]
+				type: "item"
+			}]
+			title: "Pilha de Chaves Retificadoras Segmentadas"
+			x: 30.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+			]
+			description: ["Instale os módulos de retificação segmentada no controlador da Central de Retificação de Energia Imaginária. Em seguida, conecte os canais de fluxo de energia e calor residual antes de executar os modos de retificação desbloqueados."]
+			icon: "hk3gtl:i38_imaginary_energy_rectification_hub"
+			id: "4B5E623A97B45459"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte retificação, bloqueio reverso e exaustão de calor residual"
+			tasks: [{
+				consume_items: false
+				id: "4B56F32BDD7728AC"
+				item: "hk3gtl:i38_imaginary_energy_rectification_hub"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_k38"]
+				type: "item"
+			}]
+			title: "Centro de Retificação de Energia Imaginária"
+			x: 34.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5E3DA7F13B68CF"]
+			description: ["Construa o hub conforme o diagrama, mantendo a estrutura formada e os chunks carregados. Clique com o botão direito no controlador para abrir a interface GregTech."]
+			icon: "hk3gtl:i41_civilization_energy_dispatch_hub"
+			id: "4B5CDCC7C5310141"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O consumo real de EU dos multiblocos da mesma equipe é reduzido automaticamente pela metade"
+			tasks: [{
+				consume_items: false
+				id: "4B5D7A68C08A5FA0"
+				item: "hk3gtl:i41_civilization_energy_dispatch_hub"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_k41"]
+				type: "item"
+			}]
+			title: "Centro de Despacho de Energia da Civilização"
+			x: 38.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+				"4B5814457AA6BFBC"
+			]
+			description: ["Aprimore o detector completo do estágio anterior adicionando isolamento, amostragem e módulos diferenciais para medição de estado energético. Após fabricar o detector, construa a Torre de Coleta Nível 4 correspondente."]
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B537F2A387BAC7A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preserve os componentes de amostragem e diferenciação dos três primeiros níveis"
+			tasks: [{
+				consume_items: false
+				id: "4B5E4E5DC2F61A97"
+				item: "hk3gtl:energy_honkai_detector"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_d01"]
+				type: "item"
+			}]
+			title: "Detector de Energia Honkai de Estado Energético Grau 4"
+			x: 42.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5ED1C5745F2E12"
+				"4B5C0479AE802EA5"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+			]
+			description: ["Monte o detector de Nível 4 com os componentes de controle da torre para criar o novo controlador. As torres de coleta existentes permanecem ativas, com linhas separadas de coleta e saída para cada fase."]
+			icon: "hk3gtl:i01_4_honkai_collection_tower"
+			id: "4B53803FCB6ED34E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Construa uma torre dedicada para a coleta em estado energético"
+			tasks: [{
+				consume_items: false
+				id: "4B5CD248A39066AA"
+				item: "hk3gtl:i01_4_honkai_collection_tower"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_iwv_d02"]
+				type: "item"
+			}]
+			title: "Torre de Coleta de Energia Honkai Tier 4"
+			x: 46.0d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: ["Processe Energia Honkai Gasosa no equipamento retificador, mantendo o gabarito da pilha de chaves retificadoras. Colete cartuchos gastos, gás de exaustão quente de Aço da Alma e refrigerante quente separadamente para preservar o registro real do fluxo de energia."]
+			icon: "hk3gtl:depleted_gas_filter"
+			id: "4B59E838F2B595FA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Instale elementos filtrantes e saídas de resfriamento para meios gasosos"
+			tasks: [{
+				consume_items: false
+				id: "4B5178F9EDE2DCB7"
+				item: "hk3gtl:depleted_gas_filter"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_energy_rectification_gas"]
+				type: "item"
+			}]
+			title: "Retificação de Energia Honkai Gasosa"
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: ["Carregue o núcleo Honkai comprimido e o cartucho filtrante de separação em regime de retificação, fornecendo refrigerante industrial. Colete separadamente o resíduo de combustível desativado, o resíduo de separação e o refrigerante quente, mantendo os logs reais da execução."]
+			icon: "hk3gtl:inactive_fuel_residue"
+			id: "4B555AA9979ADAFC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Processe o núcleo sólido e separe o resíduo"
+			tasks: [{
+				consume_items: false
+				id: "4B59E3456F20CC7B"
+				item: "hk3gtl:inactive_fuel_residue"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_existing_energy_rectification_core"]
+				type: "item"
+			}]
+			title: "Retificação de Núcleo Comprimido"
+			x: 4.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["4B555AA9979ADAFC"]
+			description: ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Primeiro injete Energia Honkai na rede; depois faça o mesmo multibloco HK3 vinculado à sua conta consumir EU e Energia Honkai no mesmo tick.", "Após pesquisar, construa a Central de Despacho de Energia da Civilização. Enquanto estiver formada e carregada, o consumo efetivo de EU dos multiblocos da equipe cai pela metade, e a produção válida dos multiblocos HK3 é registrada automaticamente na pesquisa.", "Custo de pesquisa: 4680 pontos de pesquisa, ou Circuito IRV × 8 e Placa de Neutrônio × 112 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.120 ticks, 8.444.249.301.319.680 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5E3DA7F13B68CF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-CED · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado 4 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B5D02BE6DEF6E9C"
+				tags: ["hk3gtl_quest_rn_ced"]
+				title: "Concluir o Despacho Energético da Civilização"
+				type: "custom"
+			}]
+			title: "Despacho Energético da Civilização"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5B07B90B75E8EC"]
+			description: ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Durante o período de redução de consumo do Hub de Despacho Energético da Civilização, faça dois multiblocos HK3 diferentes da mesma equipe concluírem cada um um ciclo de consumo e saída. Os registros de ambas as máquinas são salvos automaticamente para a pesquisa de coordenação de carga.", "Custo da pesquisa: 5380 Pontos de Pesquisa, ou Circuito IWV × 8 e Placa de Neutrônio × 120 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 3.360 ticks, 33.776.997.205.278.720 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5A778130252AF5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ELC · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado 5 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B5544C1C8919E9B"
+				tags: ["hk3gtl_quest_rn_elc"]
+				title: "Concluir a Coordenação de Carga Energética"
+				type: "custom"
+			}]
+			title: "Coordenação de Carga Energética"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5F5CC41DB9BC86"]
+			description: ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Meça a resposta de campo comparando os registros de coleta líquida, sólida e gasosa com os vínculos imaginários. O teste não gera energia Honkai energética nem HW; a pesquisa libera a Torre de Coleta Nível 4 e o detector energético.", "Custo de pesquisa: 4680 pontos de pesquisa, ou Circuito IRV × 8 e Placa de Neutrônio × 112 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.120 ticks, 8.444.249.301.319.680 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B57F2B27363DE28"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-ESC · Centro de Montagem de Chaves Divinas Imitadas · Circuito Programado 1 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:energy_honkai_detector"
+				id: "4B5E715948D9EC09"
+				tags: ["hk3gtl_quest_rn_esc"]
+				title: "Concluir a Coleta de Energia Honkai em Estado Energético"
+				type: "custom"
+			}]
+			title: "Coleta de Energia Honkai em Estado Energético"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B57F2B27363DE28"]
+			description: ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Consome materiais de teste para concluir o isolamento e medir fluxo de energia e perdas. O teste não adiciona saldo à conta; a produção real de HKE requer o Hub Retificador de Energia Imaginária liberado pela pesquisa.", "Custo de pesquisa: 4680 pontos de pesquisa, ou Circuito IRV × 8 e Placa de Neutrônio × 112 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.120 ticks, 8.444.249.301.319.680 EU/t (soma das entradas de energia válidas)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B56104221CAD9C4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-HER · Centro de Montagem de Chaves Divinas Réplica · Circuito Programado 2 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B58EFE839586552"
+				tags: ["hk3gtl_quest_rn_her"]
+				title: "Concluir a Retificação de Energia Imaginária"
+				type: "custom"
+			}]
+			title: "Retificação de Energia Imaginária"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5CDCC7C5310141"]
+			description: ["Inspeção: Conjunto de Ancoragem de Aço-Alma × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Guarde os registros da âncora imaginária, da âncora reforçada e da injeção de Energia Honkai. Durante a redução do Hub de Despacho Energético da Civilização, um multibloco HK3 da mesma equipe consumindo energia e gerando saída registra automaticamente. Após a pesquisa, você poderá rodar o protótipo na Plataforma de Testes de Sustentação Mundial e obter os registros.", "Custo da pesquisa: 5380 Pontos de Pesquisa, ou Circuito IWV × 8 e Placa de Neutrônio × 120 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 3.360 ticks, 33.776.997.205.278.720 EU/t (soma das escotilhas de energia válidas)."]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5B07B90B75E8EC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-WME · Centro de Montagem de Chaves Divinas Imitadas · Circuito Programado 4 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:world_maintenance_specimen"
+				id: "4B5C445C5C1DA4CB"
+				tags: ["hk3gtl_quest_rn_wme"]
+				title: "Concluir o Experimento de Sustentação do Mundo"
+				type: "custom"
+			}]
+			title: "Experimento de Sustentação do Mundo"
+			x: 42.0d
+			y: 26.0d
+		}
+	]
+	subtitle: ["Tier26-IWV"]
+	title: "Tensão de Tecelagem do Mundo IWV"
+}

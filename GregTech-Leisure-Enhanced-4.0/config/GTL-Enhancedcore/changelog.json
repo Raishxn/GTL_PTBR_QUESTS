@@ -1,0 +1,184 @@
+{
+  "enabled": true,
+  "version": "4.0",
+  "title": "GregTech Leisure-Enhanced 4.0",
+  "sections": [
+    {
+      "heading": "1. Campus e Mapa",
+      "lines": [
+        "Removidos os demais modelos de dimensão privada, mantendo apenas o Campus Floresta e Lago Natural.",
+        "Refeita a interface de personalização da dimensão privada: lado do lote configurável de 1 a 11 chunks, com ajustes de estradas, faixas, paleta de cores, marcador central e altura do terreno.",
+        "Lotes personalizados suportam pré-visualização sincronizada de 1 ou 4 lotes, com salvamento de rascunhos e compartilhamento de esquemas.",
+        "Ajustada a lógica de reconstrução de chunks no cliente para reduzir rastros visuais após atualizações de bloco.",
+        "A primeira diagramação das placas do campus foi movida para segundo plano; textos já exibidos não recalculam largura.",
+        "Ao salvar o minimapa FTB, a conversão de imagem agora ocorre em segundo plano, reduzindo travadas ao se mover.",
+        "Reduzida a criação repetida de dados de cor ao desenhar o mapa FTB, mantendo a mesma imagem do minimapa.",
+        "Otimizada a limpeza do cache de renderização de chunks e o rastreamento de descarregamento em longas distâncias de visão.",
+        "Agrupados redesenhos repetidos de atualizações de luz em longa distância, reduzindo travadas longas ao andar ou teleportar.",
+        "Reduzidas verificações repetidas de luz do céu e contagens de blocos não-ar ao carregar chunks."
+      ]
+    },
+    {
+      "heading": "2. Atualizações de Dependências",
+      "lines": [
+        "Stargate Journey atualizado para 0.6.55.",
+        "Atualizados GTLCore, GTLAdditions e o pacote de compatibilidade de escotilhas avançadas.",
+        "Corrigida a falha ao carregar o plugin de compatibilidade KubeJS do Avaritia.",
+        "Removido o Redirector que conflitava com o ModernFix."
+      ]
+    },
+    {
+      "heading": "3. Novo Conteúdo",
+      "lines": [
+        "Adicionados os itens Radiância Fluida e Asas de Luz Fluida, com suporte a até 20× de velocidade de voo.",
+        "Adicionado o Armazenamento de Fabricação Ultralimite, com capacidade acima do MAX e divisão automática de processos.",
+        "Adicionada a Escotilha de Matriz de Nêutrons, fornecendo paralelismo extra para a Fábrica de Controle de Nêutrons, com suporte a melhoria.",
+        "Adicionado o Construtor de Estruturas Multibloco: reconhece a posição do controlador, retira materiais de uma rede ME ou baú vinculado e monta a estrutura automaticamente.",
+        "O Construtor de Estruturas Multibloco suporta vínculo com rede ME sem fio e seleção direta de 12 formações no Catálogo de Formações.",
+        "O Complexo Químico Alienígena agora suporta paralelismo entre diferentes tipos de receita.",
+        "O Tanque Criativo pode ser conectado à rede com a Ferramenta de Vínculo ME Sem Fio; o terminal mostra diretamente todos os fluidos disponíveis com quantidade ∞, fornecendo sob demanda sem ocupar discos de armazenamento."
+      ]
+    },
+    {
+      "heading": "4. Ajustes de Mecânicas e Experiência",
+      "lines": [
+        "O Olho da Harmonia foi ajustado para 2 threads entre receitas, processando até 2 receitas de simulação cósmica por lote, mantendo o limite de paralelismo por receita.",
+        "No modo concorrente, a mesma máquina pausa pedidos independentes da Conexão Estelar e paralelismo entre tipos de receita.",
+        "A ferramenta de corte do Barramento de Padrões agora usa colagem inteligente por padrão.",
+        "Ao chegar a uma máquina usando o Teletransportador Central, um feixe localizador aparece por 8 segundos na posição do controlador.",
+        "O Coletor de Fragmentos de Mundo uniu rotas de coleta com a mesma entrada, permitindo obter vários fragmentos sem trocar o circuito.",
+        "O Coletor de Fragmentos de Mundo agora recicla slots e tanques vazios no final, mantendo a expansão sob demanda.",
+        "Removidas as restrições do Baú Criativo.",
+        "Mantidas as receitas dos foguetes de Tier 1 a 7 para fabricação e quests, sem função de voo.",
+        "O Elevador Espacial mantém os módulos de processamento e expansão, sem oferecer voo ou teletransporte planetário.",
+        "Unificada a contabilização do consumo de energia após débito da rede elétrica; as regras de fornecimento não mudaram.",
+        "O Manipulador de Matéria não transfere mais Escotilhas de Saída Estendidas ME cujo total excede o limite da ferramenta, evitando truncamento de quantidades.",
+        "Itens ou fluidos temporariamente bloqueados na rede ME agora tentam novamente em rodízio, evitando travar outros retornos.",
+        "Os Reatores de Fusão MK1-MK5 foram unificados em uma única máquina com mecanismo de melhoria estrutural.",
+        "Os Reatores de Fusão Compactados MK1-MK5 foram unificados em uma única máquina com mecanismo de melhoria estrutural."
+      ]
+    },
+    {
+      "heading": "5. Remoções e Ajustes de Receitas",
+      "lines": [
+        "Removidas as antigas rotas de fabricação de escotilhas de energia, sem fio, dínamo, fonte laser e alvo laser por tier.",
+        "Escotilhas de energia da rede, dínamo, fonte laser e alvo laser agora podem ser criadas em um único passo com materiais básicos.",
+        "Removido o Ad Astra: Rocketed, mantendo o Ad Astra como dependência principal.",
+        "Unificadas receitas duplicadas de circuitos, lentes e moldes, mantendo as rotas da versão Enhanced.",
+        "O Cluster Industrial do Hub de Rotas Subespaciais e as Fábricas Satélites MK-1 a MK-4 exigem energia MAX e 1 Host Criativo na Linha de Montagem."
+      ]
+    },
+    {
+      "heading": "6. Quests e Interface",
+      "lines": [
+        "Atualizado o ícone do núcleo Enhanced na lista de mods do Forge.",
+        "A quest da Estação Espacial Caça-Luz foi substituída pela quest do Cluster Industrial do Hub de Rotas Subespaciais.",
+        "Refeita a linha de quests: Comece Aqui.",
+        "Refeita a linha de quests: ULV.",
+        "Refeita a linha de quests: LV.",
+        "Refeita a linha de quests: MV.",
+        "Refeita a linha de quests: HV.",
+        "Refeita a linha de quests: EV.",
+        "Refeita a linha de quests: IV.",
+        "Refeita a linha de quests: LuV.",
+        "Refeita a linha de quests: ZPM.",
+        "Refeita a linha de quests: UV.",
+        "Refeita a linha de quests: UHV.",
+        "Refeita a linha de quests: UEV.",
+        "Refeita a linha de quests: UIV.",
+        "Refeita a linha de quests: UXV.",
+        "Refeita a linha de quests: OpV.",
+        "Refeita a linha de quests: MAX.",
+        "Refeita a linha de quests: Como Gerar Energia.",
+        "Refeita a linha de quests: Progresso.",
+        "Refeita a linha de quests: Pequeno Mercado.",
+        "Refeita a linha de quests: Tabela Periódica.",
+        "Adicionada a linha de quests de Tensão Ultralimite.",
+        "Atualizadas as texturas do Gerenciador de Barramentos, Teletransportador Central Portátil, Construtor de Estruturas Multibloco e Carregadores Sem Fio LV/MV.",
+        "Adicionadas novas trocas de células infinitas no Pequeno Mercado.",
+        "Removida a função do gtlcore que destacava quests incompletas."
+      ]
+    },
+    {
+      "heading": "7. Correções de Bugs",
+      "lines": [
+        "Corrigido o problema em que grupos inteiros de efeitos de operação desapareciam ao se aproximar, afastar ou olhar para cima em máquinas grandes.",
+        "Corrigido o problema em que muitas receitas e saídas paginadas não apareciam ao consultar receitas/usos no JEI.",
+        "Corrigidos problemas de compatibilidade que podiam travar o jogo ao buscar receitas ou concluir processamento em multiblocos.",
+        "Corrigido o problema em que parâmetros fora dos limites na dimensão privada sobrescreviam pré-visualizações válidas.",
+        "Corrigido o travamento do JEI causado pela releitura repetida da estrutura ao ver dicas de Conexão Estelar.",
+        "Corrigido o problema em que o modo sem bordas não abria em alguns PCs.",
+        "Corrigida a perda de insumos/produtos em máquinas multirreceita quando o espaço de saída era insuficiente; agora o espaço é checado antes de iniciar e itens pendentes são retidos para nova tentativa.",
+        "Corrigido o risco de células infinitas ME apagarem registros com estoque muito grande; inserções simuladas não criam registros e caches antigos são liberados ao sair do mundo.",
+        "Corrigida a possível perda de produtos acumulados em grandes quantidades na Escotilha de Saída Estendida ME; eles agora são retidos e inseridos em lotes.",
+        "Corrigido o travamento da pré-visualização de grandes multiblocos em estado de carregamento e blocos residuais em sobreposições de módulos.",
+        "Corrigido o bug raro em que um multibloco recém-formado não voltava a se formar após quebrar e recolocar o revestimento.",
+        "Corrigido o erro que impedia servidores dedicados de iniciar quando a ferramenta de corte de padrões lia dicas do cliente.",
+        "Corrigido o acionamento indevido do agendamento de computação no servidor ao descarregar máquinas no cliente.",
+        "Corrigido o bloqueio incorreto de pedidos isolados sem necessidade de pesquisa pela escotilha de dados na nuvem na Linha de Montagem Supracrônica sem módulos de expansão.",
+        "Corrigido o conflito de escotilhas avançadas que impedia o Jade de exibir informações das máquinas GT.",
+        "Corrigida a contagem anormal de matriz estelar na Estação Espacial Estrela-Vórtice e a falha no bônus de paralelismo da Conexão Estelar.",
+        "Corrigido o cálculo de saídas probabilísticas na simulação cósmica de duas threads do Olho da Harmonia, checando saída antes e devolvendo energia inicial em falha.",
+        "Corrigido o envio duplicado de pedidos pela Conexão Estelar para a mesma máquina no modo concorrente.",
+        "Corrigidos bugs no Vinculador de Monitor de Máquina, na extração de placas de borracha e em algumas receitas espaciais."
+      ]
+    },
+    {
+      "heading": "8. Otimizações de Desempenho e Memória",
+      "lines": [
+        "Reduzidos cálculos repetidos na geração de chunks do campus e na contagem de estoque da Máquina de Dados Ópticos na Nuvem.",
+        "Reduzida a criação repetida de matrizes e dados temporários na renderização de máquinas, liberando modelos e colisões ao descarregar chunks.",
+        "Reduzidas verificações repetidas de pedidos isolados e corrigidas referências antigas após interrupção.",
+        "Plantas de multiblocos reutilizam linhas estruturais idênticas na construção, reduzindo o uso de memória sem alterar orientação ou condições.",
+        "Reduzida a capacidade inicial dos caches de correspondência de itens e fluidos nos slots de padrão sem mudar as regras.",
+        "Compactada a tabela de conversão de blockstates do WorldEdit para reduzir memória residente mantendo todas as funções.",
+        "Pré-visualizações de multiblocos carregam sob demanda em vários quadros, cancelando carregamentos pendentes ao trocar página ou fechar.",
+        "Reutilização de plantas grandes e validação escalonada por quadro, reduzindo travadas ao abrir ou revisitar.",
+        "Atualizações de bloco em grandes construções são feitas em lotes para reduzir travadas.",
+        "Máquinas não formadas acompanham mudanças por chunk, reduzindo varreduras ociosas e acelerando a reformação.",
+        "Receitas fixas da versão Enhanced e eventos de jogador foram migrados para o núcleo Enhanced, limpando scripts e recursos duplicados."
+      ]
+    },
+    {
+      "heading": "9. Redefinições de Estruturas",
+      "lines": [
+        "Redefinida a estrutura do Centro Integrado Infinito de Processamento de Minérios Orbital.",
+        "Redefinida a estrutura do Núcleo de Colapso da Fúria Dracônica.",
+        "Redefinida a estrutura do Agregador da Criação.",
+        "Redefinida a estrutura da Estação Espacial Estrela-Vórtice.",
+        "Redefinida a estrutura da Âncora Meteorológica de Solidificação Temporal.",
+        "Redefinida a estrutura do Núcleo Reprodutor Confinado por Campo Dracônico.",
+        "Redefinida a estrutura do Extrator de Núcleo Estelar.",
+        "Redefinida a estrutura do Reator de Fusão de Confinamento Estelar.",
+        "Redefinida a estrutura do Terminal de Reconstrução Causal.",
+        "Redefinida a estrutura do Compressor de Singularidade Infinita.",
+        "Redefinida a estrutura da Fábrica Conjunta Universal.",
+        "Redefinida a estrutura da Forja do Falso Deus.",
+        "Redefinida a estrutura do Olho da Harmonia.",
+        "Redefinida a estrutura do Mapa Estelar Arcano.",
+        "Redefinida a estrutura do Portal da Criação.",
+        "Redefinida a estrutura da Fornalha Grande.",
+        "Redefinida a estrutura da Caldeira a Vapor Transdimensional.",
+        "Redefinida a estrutura da Fundição de Ligas.",
+        "Redefinida a estrutura do Reator de Fissão.",
+        "Redefinida a estrutura do Forno de Pirólise Grande.",
+        "Redefinida a estrutura da Linha de Montagem.",
+        "Redefinida a estrutura do Coletor Grande de Fragmentos de Mundo.",
+        "Redefinida a estrutura do Coletor de Gás Grande.",
+        "Redefinida a estrutura do Dessulfurizador.",
+        "Redefinida a estrutura da Piscicultura.",
+        "Redefinida a estrutura do Craqueador Grande.",
+        "Redefinida a estrutura do Ativador de Nêutrons.",
+        "Redefinida a estrutura da Planta Química.",
+        "Redefinida a estrutura do Hub de Refino de Lantanídeos.",
+        "Redefinida a estrutura da Planta Química de Madeira.",
+        "Redefinida a estrutura dos Reatores de Fusão MK1-MK5.",
+        "Redefinida a estrutura dos Reatores de Fusão Compactados MK1-MK5.",
+        "Redefinida a estrutura da Mega Fundição de Ligas.",
+        "Redefinida a estrutura do Forno de Soleira Rotativa.",
+        "Redefinida a estrutura do Acelerador de Decaimento.",
+        "Redefinida a estrutura da Fábrica de Controle de Nêutrons."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1739 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_04"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_hdv"
+	id: "4B5984DF92C5F6CF"
+	order_index: 19
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["After the compact reactor generates power, save the hot coolant for heat-exchange reflux research. Standard HDV casings require Soulsteel that has been hot-pressed, annealed, stress-relieved, and precision-sized.", "If you are short on Casings when building the Soulium Precision Machining Center, you can use the initial HDV build recipe from the HRV chapter first."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B5BB686117E9636"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Small Reactor and Ultra-Dense Soulsteel"
+			tasks: [{
+				consume_items: false
+				id: "4B552BF555D4D496"
+				item: "hk3gtl:voltage_machine_casing_hrv"
+				type: "item"
+			}]
+			title: "From HRV to HDV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B583A42E98955E9"
+				"4B5AA557CF2AB776"
+			]
+			description: ["Select the proper crystal orientation from the quartz layer and attach silver electrodes. The resonant-orientation foil handles tuning, the backing supports the active layer, and then the acousto-optic window is machined."]
+			icon: "hk3gtl:piezoelectric_resonator_blank"
+			id: "4B503EFA5225F3C4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Quartz working layer and partition electrode"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5816E536DBBF91"
+				item: "hk3gtl:piezoelectric_resonator_blank"
+				type: "item"
+			}]
+			title: "Piezoelectric Resonant Composite Substrate"
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B503EFA5225F3C4"]
+			description: ["Pair two resonant substrates and trim the acousto-optic windows and electrode edges. Both the measurement bridge and phase-recovery component read changes from this array."]
+			icon: "hk3gtl:acousto_optic_tuning_array"
+			id: "4B5052A9566B64E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bring the two substrates together"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5C2DB0094A0441"
+				item: "hk3gtl:acousto_optic_tuning_array"
+				type: "item"
+			}]
+			title: "Acousto-Optic Resonant Tuning Array"
+			x: 42.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B5AC50CDB402ACF"
+				"4B549F63C308765B"
+				"4B55EC67D39B287C"
+			]
+			description: ["Mount both interconnect branches onto the same backing substrate. Equal-length links handle chip-to-chip communication while the existing through-via array keeps handling vertical connections."]
+			icon: "hk3gtl:symmetric_multichip_interconnect_bridge"
+			id: "4B58A7332BF4C5A6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Give both sides of the chip the same length of path"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B540A449A098A82"
+				item: "hk3gtl:symmetric_multichip_interconnect_bridge"
+				type: "item"
+			}]
+			title: "Symmetric Multi-Chip Interconnect Bridge"
+			x: 34.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+				"4B5C0DA6D127F76C"
+				"4B561776CF8C5AAC"
+			]
+			description: ["Assemble the complete sensor, tuning array, and compensated clock into the measurement bridge. Each paired board carries two complete readout units that can be installed independently after separation."]
+			icon: "hk3gtl:differential_resonance_bridge"
+			id: "4B5A28EDC18413DB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Working readings are retained along with the reference readings"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B517C1FB9A59328"
+				item: "hk3gtl:differential_resonance_bridge"
+				type: "item"
+			}]
+			title: "Differential Resonant Measurement Bridge"
+			x: 46.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B57416F9F323919"
+				"4B5AA557CF2AB776"
+				"4B5C0DA6D127F76C"
+				"4B598D3600DC6623"
+			]
+			description: ["Use corrugated seals and oriented membranes to separate the drive side from the process fluid. Build the valve assembly first; downstream pumps, pistons, and pressurized equipment rely on it to dampen pulsations."]
+			icon: "hk3gtl:pulsation_buffer_valve_group"
+			id: "4B56D75318E2AB67"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave buffer volume for fluid circuits"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5A6A098FE0EDE8"
+				item: "hk3gtl:pulsation_buffer_valve_group"
+				type: "item"
+			}]
+			title: "Pulsation Buffer Valve Bank"
+			x: 38.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B52CFD71DFDD8B7"
+			]
+			description: ["The radial bearing supports the shaft, while the thrust magnetic core and load ring bear the axial load. Fit each assembly with an independent differential readout to continuously monitor bearing clearance."]
+			icon: "hk3gtl:axial_magnetic_thrust_assembly"
+			id: "4B50A24289FCFFB5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "In addition to the radial support, it also receives the axial load"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B58ECE323CCA69C"
+				item: "hk3gtl:axial_magnetic_thrust_assembly"
+				type: "item"
+			}]
+			title: "Axial Maglev Thrust Assembly"
+			x: 54.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+				"4B58A7332BF4C5A6"
+			]
+			description: ["Use the compensated clock as a reference to compare phase deviation read from the acousto-optic array. Connect independent reference input and recovery output lines to synchronize multi-chip and multi-axis motion."]
+			icon: "hk3gtl:clock_phase_recovery_module"
+			id: "4B5DED5BB1729D01"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Realign scattered timings"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5CF9663D71D098"
+				item: "hk3gtl:clock_phase_recovery_module"
+				type: "item"
+			}]
+			title: "Clock Phase Recovery Component"
+			x: 50.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B5DED5BB1729D01"
+				"4B51CBC2FE337110"
+			]
+			description: ["Main parts: Soul Steel Lattice Processor Assembly × 2.", "Supporting materials: Honkai Lattice CPU × 8, Honkai Lattice RAM Chip × 256, Symmetric Multi-Chip Interconnect Bridge × 8, Clock Phase Recovery Assembly × 4, Differential Resonance Measurement Bridge × 4.", "Uses: HRV Electric Motor, HRV Electric Piston."]
+			icon: "hk3gtl:hrv_computer"
+			id: "4B56E812A97E1A2B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HCV Power · HDV:E08"
+			tasks: [{
+				consume_items: false
+				id: "4B517DBD20AB2313"
+				item: "hk3gtl:hrv_computer"
+				type: "item"
+			}]
+			title: "HRV Soul Steel Lattice Supercomputer"
+			x: 54.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5DED5BB1729D01"
+				"4B59FADA795D826B"
+				"4B523DAF3EE00C05"
+				"4B51CBC2FE337110"
+			]
+			description: ["Main parts: Rhythm-Coupled Processor × 2, HCV Field Generator × 4, HCV Emitter × 4, HCV Sensor × 4.", "Supporting materials: Honkai Lattice CPU × 8, Honkai Lattice RAM Chip × 256, Symmetric Multi-Chip Interconnect Bridge × 4, Clock Phase Recovery Assembly × 8, Acousto-Optic Resonant Tuning Array × 8.", "Uses: Four-Quadrant Servo Drive Module Final Assembly, HDV Rhythm-Coupled Supercomputer."]
+			icon: "hk3gtl:rhythmic_coupling_assembly"
+			id: "4B577686A332F134"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HCV Power · HDV:E09"
+			tasks: [{
+				consume_items: false
+				id: "4B54F99C6D4D927F"
+				item: "hk3gtl:rhythmic_coupling_assembly"
+				type: "item"
+			}]
+			title: "HRV Rhythm-Coupling Processor Assembly"
+			x: 50.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B5DED5BB1729D01"
+				"4B51CBC2FE337110"
+			]
+			description: ["Main parts: Soul Steel Lattice Processor Assembly × 2.", "Supporting materials: Honkai Lattice CPU × 8, Honkai Lattice RAM Wafer × 256, Differential Resonance Measurement Bridge × 8, Clock Phase Recovery Assembly × 4, Acousto-Optic Resonance Tuning Array × 16.", "Uses: HDV Honkai Resonance Processor Assembly."]
+			icon: "hk3gtl:honkai_resonance_processor"
+			id: "4B5E81E604C4DFC4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HCV Power · HDV:E10"
+			tasks: [{
+				consume_items: false
+				id: "4B5AF6C1A9A26170"
+				item: "hk3gtl:honkai_resonance_processor"
+				type: "item"
+			}]
+			title: "HRV Honkai Energy Resonance Processor"
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B50A24289FCFFB5"
+				"4B56E812A97E1A2B"
+				"4B5A7F42C3464580"
+			]
+			description: ["Key components: HCV Electric Motor × 2, Soulsteel Lattice Supercomputer × 2.", "Supporting materials: Axial Maglev Thrust Assembly × 8, Honkai Lattice Dielectric Isolation Film × 32, Differential Resonance Measurement Bridge × 2, Clock Phase Recovery Assembly × 4.", "Used for: HRV Electric Piston, HRV Electric Pump."]
+			icon: "hk3gtl:electric_motor_hrv"
+			id: "4B529A3F20959D18"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E11"
+			tasks: [{
+				consume_items: false
+				id: "4B5A4C13EAB58F5D"
+				item: "hk3gtl:electric_motor_hrv"
+				type: "item"
+			}]
+			title: "HRV Electric Motor"
+			x: 42.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B529A3F20959D18"
+				"4B5455B5587935BF"
+			]
+			description: ["Main components: Soulsteel Lattice Supercomputer × 2, HRV Electric Motor × 1.", "Supporting materials: Composite Ceramic Bellows Seal × 8, Axial Maglev Thrust Assembly × 4, Pulsation Damping Valve Bank × 4, Differential Resonant Measurement Bridge × 2.", "Uses: HRV Robot Arm, HDV Electric Piston."]
+			icon: "hk3gtl:electric_piston_hrv"
+			id: "4B5C3D8FE272F427"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E12"
+			tasks: [{
+				consume_items: false
+				id: "4B5E87D11A92DB09"
+				item: "hk3gtl:electric_piston_hrv"
+				type: "item"
+			}]
+			title: "HRV Electric Piston"
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B529A3F20959D18"
+				"4B5B91EB2C5FA7BE"
+			]
+			description: ["Main components: HCV Electric Pump × 2, Soulium Lattice Supercomputer × 2, HRV Electric Motor × 1.", "Supporting materials: Soulsteel Microchannel Distribution Manifold × 8, Microchannel Circuit Cold Plate × 8, Pulsation Damping Valve Bank × 8, Differential Resonance Measurement Bridge × 4.", "Used for: Electro-Hydraulic Servo Valve Core Assembly, HDV Electric Pump."]
+			icon: "hk3gtl:electric_pump_hrv"
+			id: "4B54CE973A2C82F9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E13"
+			tasks: [{
+				consume_items: false
+				id: "4B51302FF013D64D"
+				item: "hk3gtl:electric_pump_hrv"
+				type: "item"
+			}]
+			title: "HRV Electric Pump"
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B529A3F20959D18"
+				"4B5E62915BAC761F"
+			]
+			description: ["Main components: HCV Conveyor Module × 2, Soulium Lattice Supercomputer × 2, HRV Electric Motor × 2.", "Supporting materials: Ceramic-Isolated Magnetic Bearing × 8, Ceramic Composite Bellows Seal × 4, Axial Maglev Thrust Assembly × 4, Clock Phase Recovery Assembly × 4.", "Use: HDV Conveyor Module."]
+			icon: "hk3gtl:conveyor_module_hrv"
+			id: "4B5E82E7D09B0BC6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E14"
+			tasks: [{
+				consume_items: false
+				id: "4B5C1D779D6FD926"
+				item: "hk3gtl:conveyor_module_hrv"
+				type: "item"
+			}]
+			title: "HRV Conveyor Module"
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5C3D8FE272F427"
+				"4B57DD0F01E336D7"
+			]
+			description: ["Main components: HCV Robot Arm × 2, Soulium Lattice Supercomputer × 2, HRV Electric Motor × 2.", "Supporting materials: Containment Compensation Clock Module × 4, Symmetric Multi-Chip Interconnect Bridge × 4, Clock Phase Recovery Assembly × 4, Differential Resonant Measurement Bridge × 4.", "Uses: HDV Robot Arm."]
+			icon: "hk3gtl:robot_arm_hrv"
+			id: "4B53882AB0A61FC3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E15"
+			tasks: [{
+				consume_items: false
+				id: "4B5145B7B165141C"
+				item: "hk3gtl:robot_arm_hrv"
+				type: "item"
+			}]
+			title: "HRV Robotic Arm"
+			x: 42.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B56E812A97E1A2B"]
+			description: ["Main components: HCV Sensor × 2, Soulium Lattice Supercomputer × 2.", "Supporting materials: Microchannel Circuit Cold Plate × 8, Constraint-Compensated Clock Module × 4, Acousto-Optic Resonance Tuning Array × 8, Differential Resonance Measurement Bridge × 4.", "Used for: HRV Field Generator, Hermetic Differential Optical Bus Packaging."]
+			icon: "hk3gtl:sensor_hrv"
+			id: "4B59A30068C58620"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E16"
+			tasks: [{
+				consume_items: false
+				id: "4B5FA4B6F80DD2C6"
+				item: "hk3gtl:sensor_hrv"
+				type: "item"
+			}]
+			title: "HRV Sensor"
+			x: 38.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B56E812A97E1A2B"
+				"4B5B4A431672AFA6"
+			]
+			description: ["Main components: HCV Emitter × 2, Soulium Lattice Supercomputer × 2.", "Supporting materials: Microchannel Circuit Cold Plate × 8, Constraint-Compensated Clock Module × 4, Acousto-Optic Resonant Tuning Array × 8, Symmetric Multi-Chip Interconnect Bridge × 4.", "Used for: HRV Field Generator, Hermetic Differential Optical Bus Packaging."]
+			icon: "hk3gtl:emitter_hrv"
+			id: "4B5151BB1D92DDC7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Hyperspace Assembly Line · HRV Power · HDV:E17"
+			tasks: [{
+				consume_items: false
+				id: "4B53DB33732057EB"
+				item: "hk3gtl:emitter_hrv"
+				type: "item"
+			}]
+			title: "HRV Emitter"
+			x: 34.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B59A30068C58620"
+				"4B5151BB1D92DDC7"
+				"4B523DAF3EE00C05"
+			]
+			description: ["Main components: HCV Field Generator × 2, Soulsteel Lattice Supercomputer × 2, HRV Emitter × 4, HRV Sensor × 2.", "Supporting materials: Constraint-Compensated Clock Module × 8, Differential Resonance Measurement Bridge × 4, Clock Phase Recovery Assembly × 8, Acousto-Optic Resonance Tuning Array × 8.", "Used for: HDV Field Generator."]
+			icon: "hk3gtl:field_generator_hrv"
+			id: "4B58ACB0B3D42869"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · HRV Power · HDV:E18"
+			tasks: [{
+				consume_items: false
+				id: "4B52117D0A468B97"
+				item: "hk3gtl:field_generator_hrv"
+				type: "item"
+			}]
+			title: "HRV Field Generator"
+			x: 38.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B583A42E98955E9"
+				"4B500587A0E150CD"
+			]
+			description: ["Fit the shielding layer, insulation layer, and fastening structure into the heat-resistant rod shell. Initial shells are made from fresh material; later you can feed in recycled shell material."]
+			icon: "hk3gtl:honkai_fuel_rod_casing"
+			id: "4B539668270062C3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First craft a rod casing that can be filled independently"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5ED15791B5658A"
+				item: "hk3gtl:honkai_fuel_rod_casing"
+				type: "item"
+			}]
+			title: "Heat-Resistant Fuel Rod Casing"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B583A42E98955E9"
+			]
+			description: ["Form the corrosion-resistant sealing layer, insulating layer, and retaining ring into a standalone packaging assembly. During filling, the rod cladding and end caps are fed in separately."]
+			icon: "hk3gtl:fuel_encapsulation_part"
+			id: "4B54D07BC79BC82A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal the contact surface between the fuel and the outside world"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B560CC72A490B87"
+				item: "hk3gtl:fuel_encapsulation_part"
+				type: "item"
+			}]
+			title: "Fuel End-Cap Seal Assembly"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B539668270062C3"
+				"4B54D07BC79BC82A"
+			]
+			description: ["Load liquid Honkai fuel into a new rod cladding and seal it with the encapsulation assembly. This batch is first used for spot inspection; once returned, it can still go straight to power generation."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5553E4033D414B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Start by using the existing filling machine"
+			tasks: [{
+				consume_items: false
+				id: "4B51CB1EB9D338C0"
+				item: "hk3gtl:honkai_fuel_rod"
+				type: "item"
+			}]
+			title: "First batch of standard Honkai fuel rods"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"4B54B1712D2ED530"
+				"4B5972DD84BD42B0"
+				"4B5553E4033D414B"
+			]
+			description: ["Sample-inspect filled standard fuel rods; once the seal is verified, the exact amount is returned and can go straight into power generation. After researching, you can batch-encapsulate in the packaging array and use six lower-tier material fuel recipes.", "Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (the advanced institute adjusts based on material pressure).", "Formal research: 120 ticks, 2,013,265,920 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B527E9BB472CF89"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-FRP · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 23 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B50C0EBF2AFD393"
+				tags: ["hk3gtl_quest_rn_frp"]
+				title: "Complete Low-Tier Fuel Rod Packaging"
+				type: "custom"
+			}]
+			title: "Low-Tier Fuel Rod Packaging"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B5A28EDC18413DB"
+				"4B523DAF3EE00C05"
+			]
+			description: ["Wire the Differential Resonance Measurement Bridge into the stabilizer with full shielding and actuators. It first undergoes cold-state interlock testing, then goes into the small reactor controller."]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B59C3A9C4AB2D35"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bringing differential pressure, sensing and execution together"
+			tasks: [{
+				consume_items: false
+				id: "4B5C402A19B82F09"
+				item: "hk3gtl:reactor_stabilizer"
+				type: "item"
+			}]
+			title: "Reactor Stabilizer"
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B59C3A9C4AB2D35"]
+			description: ["Check the cold interlock using the cladding, fuel rod, and stabilizer; all three samples are returned. Completing the research unlocks the Small Reactor, and the first power generation log is also needed for thermal engineering research.", "Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (the advanced institute adjusts based on material pressure).", "Formal research: 120 ticks, 2,013,265,920 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B50645A14FB0B24"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SRE · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 24 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:reactor_stabilizer"
+				id: "4B560ECC7D8DB607"
+				tags: ["hk3gtl_quest_rn_sre"]
+				title: "Complete Small Reactor Engineering"
+				type: "custom"
+			}]
+			title: "Small Reactor Engineering"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B50645A14FB0B24"
+				"4B537C1393006CC9"
+				"4B5B91EB2C5FA7BE"
+			]
+			description: ["After completing \"Small Reactor Engineering\", craft the controller using HRV Machine Casings, HCV Electric Pumps, HCV Sensors, and other parts. Hook up fuel, the cooling loop, and the stabilizer, then generate one batch to obtain a load record."]
+			icon: "hk3gtl:i19_small_honkai_reactor"
+			id: "4B5D6542097BD565"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The controller uses an HRV casing and HCV components"
+			tasks: [{
+				consume_items: false
+				id: "4B5B3B34399DF627"
+				item: "hk3gtl:i19_small_honkai_reactor"
+				type: "item"
+			}]
+			title: "Small Honkai Energy Reactor"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B56D75318E2AB67"
+				"4B57DD0F01E336D7"
+				"4B537C1393006CC9"
+				"4B5B91EB2C5FA7BE"
+				"4B561776CF8C5AAC"
+			]
+			description: ["Build the Encapsulation Array controller and hook up its sampling, transfer, and buffer valve manifolds. Your existing canner handles the initial fuel batch; the array takes over bulk encapsulation afterward."]
+			icon: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+			id: "4B5C00B54E7BE600"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare special equipment for continuous rod feeding"
+			tasks: [{
+				consume_items: false
+				id: "4B5CD35D50E20E78"
+				item: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+				type: "item"
+			}]
+			title: "Fuel Rod Packaging Array"
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B55EB47DE47E9B6"
+				"4B5C00B54E7BE600"
+			]
+			description: ["Encapsulate a batch of standard fuel rods simultaneously in the encapsulation array. Collect the hot coolant discharged by the process; the encapsulation line and reactor manage their cooling consumption independently."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B51ED153368538B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Eight rods in parallel, with separate return flow for manufacturing coolant"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5D3EA54A969761"
+				item: "hk3gtl:honkai_fuel_rod"
+				type: "item"
+			}]
+			title: "Standard Fuel Rod Batch Packaging"
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Combine four standard fuel rods. The bundle retains the corresponding total fuel amount and counts as a full unit for power generation and cooling load."]
+			icon: "hk3gtl:honkai_fuel_rod_4x"
+			id: "4B5AB6C0C56CB9EE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble four single rods into a set"
+			tasks: [{
+				consume_items: false
+				id: "4B515006D1CE7F84"
+				item: "hk3gtl:honkai_fuel_rod_4x"
+				type: "item"
+			}]
+			title: "Quad Standard Fuel Rod"
+			x: 20.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Bundle eight standard fuel rods together. Check the reactor's heat-exchange capacity before deciding how many bundles to load."]
+			icon: "hk3gtl:honkai_fuel_rod_8x"
+			id: "4B536CB7B605B1C6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Expand single-bundle loading capacity"
+			tasks: [{
+				consume_items: false
+				id: "4B50525227B7E355"
+				item: "hk3gtl:honkai_fuel_rod_8x"
+				type: "item"
+			}]
+			title: "Octuple Standard Fuel Rod"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B527E9BB472CF89"]
+			description: ["Bundle sixteen standard fuel rods together. Larger bundles demand corresponding cooling capacity, while the line continues feeding from the same single rod."]
+			icon: "hk3gtl:honkai_fuel_rod_16x"
+			id: "4B57430DC207E5B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Consolidate a single load into one bundle"
+			tasks: [{
+				consume_items: false
+				id: "4B5200B2DE4BEBE7"
+				item: "hk3gtl:honkai_fuel_rod_16x"
+				type: "item"
+			}]
+			title: "16x Standard Fuel Rod"
+			x: 24.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["4B5AB6C0C56CB9EE"]
+			description: ["Split a quad standard fuel rod back into four single rods for redistribution and loading into downstream equipment."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5DE0FCC1251CE1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Restore independently loadable single rod"
+			tasks: [{
+				consume_items: false
+				id: "4B51D12626AF5D26"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p13"]
+				type: "item"
+			}]
+			title: "Disassemble Quad Standard Fuel Rod"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B536CB7B605B1C6"]
+			description: ["Break apart an 8-rod bundle of standard fuel rods to retrieve the original single rods. Adjust here whenever you need distributed rod feeding."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5FEE30138C7AD8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Adjust how existing rod sets are loaded"
+			tasks: [{
+				consume_items: false
+				id: "4B5C814E29210D8A"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p14"]
+				type: "item"
+			}]
+			title: "Disassemble Octuple Standard Fuel Rod"
+			x: 4.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B57430DC207E5B6"]
+			description: ["Unpack a 16-rod bundle of standard fuel rods to distribute existing fuel to lower-capacity reactors."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5CD2F4B16A729F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Re-split rods for different reactors"
+			tasks: [{
+				consume_items: false
+				id: "4B506DFD8A3EC875"
+				item: "hk3gtl:honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p15"]
+				type: "item"
+			}]
+			title: "Disassemble 16x Standard Fuel Rod"
+			x: 8.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B50BFC4F68E1880"]
+			description: ["After running one power batch in the Small Reactor, send the hot coolant and encapsulation components for inspection. Both load logs and samples must be complete. Research unlocks thermal cycling and heat exchange in the Regeneration Tower as well as pressure-bearing primary material processing. Original medium regeneration recipes remain available.", "Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (advanced institutes adjust based on material pressure).", "Formal research: 180 ticks, 8,053,063,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B569369C14396CA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-HLC · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 12 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:conducting_composite"
+				id: "4B509E5D0C54E4CC"
+				tags: ["hk3gtl_quest_rn_hlc"]
+				title: "Complete Coolant Heat Exchange and Return Flow"
+				type: "custom"
+			}]
+			title: "Coolant Heat Exchange Return"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B50BFC4F68E1880"]
+			description: ["Wait for the reactor to discharge spent fuel, then submit a spent fuel rod for inspection. The sample is returned intact. Research unlocks shielded dismantling in the Regeneration Tower to recover partial materials and process residues; spent-rod energy cannot be fully recovered.", "Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (advanced institutes adjust based on material pressure).", "Formal research: 180 ticks, 8,053,063,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B5FCABEEB611F12"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-SFR · Honkai Sample Spectral Analysis Array · Programmed Circuit #25 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:recovered_fuel_casing_material"
+				id: "4B52E786250589FA"
+				tags: ["hk3gtl_quest_rn_sfr"]
+				title: "Complete Deactivated Fuel Reprocessing"
+				type: "custom"
+			}]
+			title: "Deactivated Fuel Reprocessing"
+			x: 30.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Separate a spent fuel rod from the quad assembly while preserving its depleted state, then send it down the same reprocessing line."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B5A707C25895C91"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Send used rod bundles to reprocessing"
+			tasks: [{
+				consume_items: false
+				id: "4B57A968F885BAE8"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p22"]
+				type: "item"
+			}]
+			title: "Disassemble Quad Spent Fuel Rod"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Disassemble the 8x spent fuel rod bundle into single rods for centralized inspection and reprocessing."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B54CE53B5BC8A43"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sort depleted single rods for the recycling line"
+			tasks: [{
+				consume_items: false
+				id: "4B509195EECF42AA"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p23"]
+				type: "item"
+			}]
+			title: "Disassemble Octuple Spent Fuel Rod"
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["Disassemble the 16-bundle spent fuel rod and feed it into the reprocessing line in matching batches."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B59BFF742C95222"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Split the large rod bundle for reprocessing"
+			tasks: [{
+				consume_items: false
+				id: "4B553ADA533F9BEA"
+				item: "hk3gtl:depleted_honkai_fuel_rod"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p24"]
+				type: "item"
+			}]
+			title: "Disassemble 16x Spent Fuel Rod"
+			x: 8.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Treat spent fuel rods with analytical reagent to extract remanufacturable cladding material. Collect inert residue and waste fluid separately, and send recovered cladding on to remanufacturing."]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B517C8BFA0855D3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate shell materials, residues and treatment waste liquid"
+			tasks: [{
+				consume_items: false
+				id: "4B550E7A43DAF2D0"
+				item: "hk3gtl:recovered_fuel_casing_material"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p25"]
+				type: "item"
+			}]
+			title: "Limited Reprocessing of Standard Spent Fuel"
+			x: 12.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Remanufacture rod casings using recycled casing scrap, carbon dust, and analysis reagents. Every two spent single rods yield at most one recovered casing, so the encapsulation line still needs a steady supply of new casings."]
+			icon: "hk3gtl:honkai_fuel_rod_casing"
+			id: "4B5EEB005FD1EB50"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "After replenishing materials, remake fillable rod casings"
+			tasks: [{
+				consume_items: false
+				id: "4B5936E6EAF849EE"
+				item: "hk3gtl:honkai_fuel_rod_casing"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p26"]
+				type: "item"
+			}]
+			title: "Recovered Rod Casing Remanufacturing"
+			x: 16.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B5FCABEEB611F12"]
+			description: ["Mix the treated waste liquid with solidifying materials to separate inert residue from non-recoverable waste liquid. Collect both products separately to complete the tail-end treatment of this recovery line."]
+			icon: "hk3gtl:inactive_fuel_residue"
+			id: "4B5D69D7321224EA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave a clear waste flow path for reprocessing"
+			tasks: [{
+				consume_items: false
+				id: "4B512CDF50A7D9DE"
+				item: "hk3gtl:inactive_fuel_residue"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_p27"]
+				type: "item"
+			}]
+			title: "Spent Fuel Waste Liquid Solidification"
+			x: 20.0d
+			y: 52.0d
+		}
+		{
+			dependencies: [
+				"4B5F1D9A9FA58EF9"
+				"4B532B7ED17AFC40"
+				"4B5AA557CF2AB776"
+			]
+			description: ["Bond Soulsteel, the oriented thin layer, and diffusion-barrier metal into a composite sheet. Hot pressing, annealing, and pressure plates all consume it, so prepare a steady supply line first."]
+			icon: "hk3gtl:soulium_diffusion_bonding_interlayer"
+			id: "4B59C9B0A2F56B98"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let different materials combine at the interface"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5AE0C2953542FA"
+				item: "hk3gtl:soulium_diffusion_bonding_interlayer"
+				type: "item"
+			}]
+			title: "Soul Steel Diffusion-Bonding Thin Layer"
+			x: 30.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B55EC67D39B287C"]
+			description: ["Craft an airtight cladding from fresh material to isolate the hot-press charge from the outside environment. A single hot-press cycle crushes the cladding before it can be sent for repair."]
+			icon: "hk3gtl:hip_sealing_capsule"
+			id: "4B5E1A92B2095FEA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Seal the charge for the first batch of hot pressing"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5BAA17C2672EA4"
+				item: "hk3gtl:hip_sealing_capsule"
+				type: "item"
+			}]
+			title: "Airtight Hot-Press Capsule"
+			x: 34.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B50A24289FCFFB5"
+				"4B56E812A97E1A2B"
+			]
+			description: ["Install the differential pressure readout, damping valve, and thrust assembly to build the pressure calibration jig. Both hot pressing and recycled-material re-compaction use it without consuming it."]
+			icon: "hk3gtl:hip_pressure_reference_fixture"
+			id: "4B5CCDAA2EF20651"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Use the previous-stage equipment first to obtain the pressure reference"
+			tasks: [{
+				consume_items: false
+				id: "4B50D5954BBE3CC9"
+				item: "hk3gtl:hip_pressure_reference_fixture"
+				type: "item"
+			}]
+			title: "Isostatic Pressure Calibration Tooling"
+			x: 38.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B560A45C8B1AB68"
+				"4B50E15FA6696E03"
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Formulate the stress-conditioning fluid from fresh materials. It provides interfacial lubrication and slow cooling during stress relief, while bulk heat is handled by a separate industrial coolant loop."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5959B17D970531"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare interface medium for slow cooling and unloading"
+			tasks: [{
+				icon: "hk3gtl:voltage_machine_casing_hdv"
+				id: "4B5215FC36B3B773"
+				tags: ["hk3gtl_quest_hdv_m04"]
+				title: "Complete one batch: Honkai Stress Conditioning Fluid"
+				type: "custom"
+			}]
+			title: "Honkai Stress-Conditioning Fluid"
+			x: 42.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B59C9B0A2F56B98"
+				"4B5E1A92B2095FEA"
+				"4B5CCDAA2EF20651"
+			]
+			description: ["Seal the previous-tier standard blank, Soulsteel, and bonding layer inside a canister and run multi-stage hot pressing. Collect the preform and crushed canister; the core material continues to annealing while the canister routes to refurbishment."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+			id: "4B5C9C6132848E52"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Compact the charge; the capsule crushes along with the batch."
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59E23B6894862D"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+				type: "item"
+			}]
+			title: "Hot Isostatic Pressed Preform"
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5C9C6132848E52"]
+			description: ["Send the dense preform into the Soulium Reconstruction Annealing Furnace to homogenize grain boundaries and residual interfaces. After annealing, perform controlled unloading to relieve compaction stress."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_2"
+			id: "4B5762F9CFF4308A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Rebuild the Annealing Furnace insulation with Soul Steel"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B544B7F1D2C1886"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_2"
+				type: "item"
+			}]
+			title: "Homogenized Annealed Billet"
+			x: 50.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B55EB47DE47E9B6"
+				"4B5959B17D970531"
+				"4B5762F9CFF4308A"
+			]
+			description: ["Unload slowly while supplying industrial coolant and stress-conditioning liquid separately. Route hot coolant and spent conditioning liquid out through distinct lines, then send the pressurized billet for surface finishing."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_3"
+			id: "4B586CBF683147A0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gradually release compaction stress and thermal stress"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B54CC989DB45BF9"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_3"
+				type: "item"
+			}]
+			title: "Stress-Relieved Pressure Blank"
+			x: 54.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B586CBF683147A0"]
+			description: ["Apply surface bonding and protective layers to the stress-relieved pressure-bearing billets, then machine them to specified dimensions. Standard billets can be batched into plates, rods, and other structural parts."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_billet"
+			id: "4B59CDBAD5570CEB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Cut to size in the Soul Steel Precision Machining Center"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5110CCAC0EE4FC"
+				item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Standard Billet"
+			x: 54.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B59CDBAD5570CEB"]
+			description: ["Cross-roll the Standard Billet and add a backing and diffusion-bonding layer. The resulting plates handle shell wall pressure and surface stability."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_plate"
+			id: "4B5D1F7A868BD402"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preparing the pressure-bearing layer for the shell wall"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B52AB748A9F5659"
+				item: "hk3gtl:ultradense_loadbearing_soulium_plate"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Plate"
+			x: 50.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B59CDBAD5570CEB"]
+			description: ["Stage-form load-bearing rods, joining the core, outer sheath, and end liners. Subsequent frames, rings, and fine wire draw their stock from here."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_rod"
+			id: "4B585D568969A0FC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve end transitions for slender load-bearing parts"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5FB7A3FE5221DB"
+				item: "hk3gtl:ultradense_loadbearing_soulium_rod"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Rod"
+			x: 46.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Connect the load-bearing rods with diffusion joints and thrust assemblies to transfer loads into the complete frame. The frame continues to be used for Casings and downstream machines."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_frame"
+			id: "4B50C8565E0A1B4E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect the load-bearing rods into a complete structure"
+			tasks: [{
+				consume_items: false
+				id: "4B5020B74BC12E66"
+				item: "hk3gtl:ultradense_loadbearing_soulium_frame"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Frame"
+			x: 42.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Machine the load-bearing rod into an interface ring and add the transition layer, fibers, and sealing lip. The metal cladding bears the pressure while the interface preserves fluid isolation."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_ring"
+			id: "4B5E991A148AC249"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Catching Pressure and Thermal Cycles at Interfaces"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5BEE22E673454E"
+				item: "hk3gtl:ultradense_loadbearing_soulium_ring"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Ring"
+			x: 38.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5D1F7A868BD402"]
+			description: ["Roll-thin the plates with interleaved layers and add a flexible protective film. The thin foil preserves the pressure-bearing core for later packaging while isolating bending stress."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_foil"
+			id: "4B5A12474D1E5596"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Thin the pressure-bearing layer for encapsulation"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B512FC496D7E9A8"
+				item: "hk3gtl:ultradense_loadbearing_soulium_foil"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Foil"
+			x: 34.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B585D568969A0FC"]
+			description: ["Retain the existing metal conductor and form an outer jacket with ultra-dense pressure-bearing material, giving the fine wire both electrical conductivity and tensile strength."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+			id: "4B5783CCFC1B8D2D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "In addition to the conductor, a load-bearing sheath is added"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B56509ADE56840B"
+				item: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+				type: "item"
+			}]
+			title: "Ultra-Dense Pressure-Bearing Soul Steel Composite Fine Wire"
+			x: 30.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"4B5D1F7A868BD402"
+				"4B50C8565E0A1B4E"
+				"4B5E991A148AC249"
+			]
+			description: ["Research \"Soul Steel Precision Machining\" and \"Coolant Heat-Exchange Recirculation\" first. Follow the sequence: hot pressing, annealing, stress relief, and sizing to produce the Ultra-Dense Pressure-Bearing Soul Steel Standard Billet.", "In an Assembler, insert an HRV Machine Casing, 32 Ultra-Dense Pressure-Bearing Soulium Plates, 4 Frame Assemblies, and 32 rings; check JEI for the remaining materials."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5FD3C3095F875E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Standard recipes use HRV power"
+			tasks: [{
+				consume_items: false
+				id: "4B5070BE943FB477"
+				item: "hk3gtl:voltage_machine_casing_hdv"
+				type: "item"
+			}]
+			title: "Standard HDV Machine Casing Production Line"
+			x: 30.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B5FD3C3095F875E"]
+			description: ["Disassemble an existing HDV casing to recover the HRV core along with directly reusable plates, frames, and rings. Continue sorting the scrap for separation and collect spent solvent separately."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B573B18A38E0020"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Retain the previous-stage core and recycle the outer layers separately"
+			tasks: [{
+				consume_items: false
+				id: "4B5D81F1740B19F2"
+				item: "hk3gtl:voltage_machine_casing_hrv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m16"]
+				type: "item"
+			}]
+			title: "HDV Casing Overhaul and Disassembly"
+			x: 24.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Wash and separate the sorted scrap to obtain a fixed ratio of recoverable components. Re-compact the usable fraction with makeup material and send the tailings for inerting."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_recovered_fraction"
+			id: "4B588ED5E0AFC8A6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Separate usable components from tailings"
+			tasks: [{
+				consume_items: false
+				id: "4B56D0DB2484B777"
+				item: "hk3gtl:ultradense_loadbearing_soulium_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m17"]
+				type: "item"
+			}]
+			title: "HDV Sorted Waste Separation"
+			x: 24.0d
+			y: 56.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B59C9B0A2F56B98"
+				"4B5E1A92B2095FEA"
+				"4B5CCDAA2EF20651"
+			]
+			description: ["Mix the recovered fraction with fresh upstream base material, then re-can and hot-press. The product returns to preform status to repeat the same annealing, stress relief, and finishing steps."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+			id: "4B5990878384C676"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reconnect the hot-pressed preform to the main line"
+			tasks: [{
+				consume_items: false
+				id: "4B5519ECFC545B9B"
+				item: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m18"]
+				type: "item"
+			}]
+			title: "HDV Recovered-Component Recompaction"
+			x: 20.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B55EC67D39B287C"]
+			description: ["Use genuinely crushed jackets to repair reusable sleeves, restoring damaged metal and sealing layers. Repair consumes some jackets, so the primary line keeps supplying new ones."]
+			icon: "hk3gtl:hip_sealing_capsule"
+			id: "4B5A25FFD65C962C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Restore the seal and metal layer"
+			tasks: [{
+				consume_items: false
+				id: "4B5D809DC71EB96C"
+				item: "hk3gtl:hip_sealing_capsule"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m19"]
+				type: "item"
+			}]
+			title: "Crushed Hot-Press Capsule Repair"
+			x: 16.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Filter and separate the spent conditioning fluid, then replenish active ingredients. Return restored conditioner to the stress-relief step and drain waste solvent separately."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B58F8772CDFCA7C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Treat the spent conditioning fluid that has drained out"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B58742F0F140DF9"
+				tags: ["hk3gtl_quest_hdv_m20"]
+				title: "Complete one batch: Stress-Conditioning Fluid Regeneration"
+				type: "custom"
+			}]
+			title: "Stress-Conditioning Fluid Regeneration"
+			x: 12.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Separate rejected batches in storage into sorted scrap and non-recoverable tailings. Continue producing qualified standard billets through the step-by-step process."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+			id: "4B59F84B3E747B9D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "For sorting existing rejected inventory"
+			tasks: [{
+				consume_items: false
+				id: "4B5E148D34DA04EA"
+				item: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m21"]
+				type: "item"
+			}]
+			title: "Process Old HDV Rejected Batches"
+			x: 12.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4B5FD3C3095F875E"]
+			description: ["Once you have HDV Machine Blocks and power, combine annealing, stress relief, and finishing into a single step. Original materials and fluid drains are retained while cutting processing time for future standard blanks."]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_billet"
+			id: "4B50663507455303"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "After the first batch of casings, shorten the processing time"
+			tasks: [{
+				consume_items: false
+				id: "4B5D3DC4020637AE"
+				item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m22"]
+				type: "item"
+			}]
+			title: "HDV Integrated Annealing and Finishing"
+			x: 30.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B569369C14396CA"]
+			description: ["Process non-recyclable tailings into inert ash, completing the recovery workflow for this fraction of pressure-bearing material."]
+			icon: "gtceu:ash_dust"
+			id: "4B547AFDF39AB15F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Let non-recyclable parts exit the main material line"
+			tasks: [{
+				consume_items: false
+				id: "4B5A86D387E5A0EC"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hdv_m23"]
+				type: "item"
+			}]
+			title: "HDV Tailings Inerting"
+			x: 8.0d
+			y: 56.0d
+		}
+		{
+			dependencies: ["4B50645A14FB0B24"]
+			description: ["When preparing resonant-activated Honkai fuel, place the tooling in the tooling slot of the Honkai Fuel Blending Plant. It is retained after each batch and can be used continuously."]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B54C944F42D95D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Durable tooling for the Honkai Fuel Formulation Plant"
+			tasks: [{
+				consume_items: false
+				id: "4B51034D1AB446C9"
+				item: "hk3gtl:resonant_fuel_activation_fixture"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_energy_t01"]
+				type: "item"
+			}]
+			title: "Resonant Fuel Activation Tooling Assembly"
+			x: 30.0d
+			y: 64.0d
+		}
+		{
+			dependencies: [
+				"4B54C944F42D95D6"
+				"4B50E15FA6696E03"
+			]
+			description: ["The Honkai Fuel Blending Plant produces 16,000 mB of Resonance-Activated Honkai Fuel per batch. Route the refining residue to a separate outlet.", "Prepare 1 mB of makeup fluid per fuel rod. When using bundled rods, calculate based on the actual rod count in the bundle."]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B5C18F6D27F90AE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "High-energy operating regime of the Small Honkai Reactor"
+			tasks: [{
+				icon: "hk3gtl:resonant_fuel_activation_fixture"
+				id: "4B53B0E35E66A568"
+				tags: ["hk3gtl_quest_energy_f01"]
+				title: "Complete one batch: Fresh Preparation of Resonance-Activated Honkai Fuel"
+				type: "custom"
+			}]
+			title: "Fresh Preparation of Resonance-Activated Honkai Fuel"
+			x: 34.0d
+			y: 64.0d
+		}
+		{
+			dependencies: [
+				"4B5D6542097BD565"
+				"4B5AB6C0C56CB9EE"
+				"4B536CB7B605B1C6"
+				"4B57430DC207E5B6"
+			]
+			description: ["Standard Honkai fuel rods can be used as single, quad, 8-rod, or 16-rod bundles. Connect an independent cooling loop and leave output capacity for power and spent rods.", "The base operating mode takes longer, accumulating power output and HW over the runtime. Once the batch is depleted, spent rods of the same specification are ejected."]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B5187F9CD1460D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Baseline mode · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:depleted_honkai_fuel_rod"
+				id: "4B532AE3347724CD"
+				tags: ["hk3gtl_quest_energy_small_basic"]
+				title: "Complete one batch: Small Reactor Basic Energy Release"
+				type: "custom"
+			}]
+			title: "Small Reactor Basic Energy Release"
+			x: 0.0d
+			y: 66.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+				"4B5AB6C0C56CB9EE"
+				"4B536CB7B605B1C6"
+				"4B57430DC207E5B6"
+			]
+			description: ["Set Programmed Circuit 2 (not consumed) in the Small Honkai Energy Reactor. Load 1 set of Honkai Fuel Rods per batch and complete a batch with any specification.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B50BFC4F68E1880"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Standard rods are low-cost and ideal for initial power generation"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B55EC74249D2660"
+				tags: ["hk3gtl_quest_energy_i19_01"]
+				title: "Complete one batch: Small Honkai Reactor · Honkai Fuel Rod"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Honkai Fuel Rod"
+			x: 30.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set the Small Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 1 bundle of Enriched Honkai Fuel Rods per batch; complete one batch using any specification.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:dense_honkai_fuel_rod"
+			id: "4B545F26B5C09A8A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Enriched rods have a long cycle and the highest thermal load"
+			tasks: [{
+				icon: "hk3gtl:dense_honkai_fuel_rod"
+				id: "4B56BAF29BE0DD1D"
+				tags: ["hk3gtl_quest_energy_i19_02"]
+				title: "Complete one batch: Small Honkai Reactor · Enriched Honkai Fuel Rod"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Concentrated Honkai Fuel Rod"
+			x: 34.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set Programmed Circuit 2 (not consumed) in the Small Honkai Energy Reactor. Load 1 set of Adsorptive Carbon-Core Honkai Fuel Cartridges per batch and complete a batch with any specification.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_carbon_fuel"
+			id: "4B5591CFD32CFFCA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Porous carbon carriers have lower thermal load"
+			tasks: [{
+				icon: "hk3gtl:honkai_carbon_fuel"
+				id: "4B5A4B700CC5E175"
+				tags: ["hk3gtl_quest_energy_i19_03"]
+				title: "Complete one batch: Compact Honkai Reactor · Adsorptive Carbon-Core Honkai Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Adsorbed Carbon-Core Honkai Fuel Cartridge"
+			x: 38.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 set of molecular-sieve directional energy rods per batch; pick any bundle size to finish one batch.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_zeolite_fuel"
+			id: "4B584CC63BEE32D2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Molecular sieves run at lower power with steady energy release"
+			tasks: [{
+				icon: "hk3gtl:honkai_zeolite_fuel"
+				id: "4B5AC35D349233F4"
+				tags: ["hk3gtl_quest_energy_i19_04"]
+				title: "Complete one batch: Small Honkai Reactor · Molecular-Sieve Oriented Energy Rod"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Molecular-Sieve Directional Energy-Carrier Rod"
+			x: 42.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 batch of silica-gel solidified Honkai fuel pellets per run; any variant counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_silica_gel_fuel"
+			id: "4B5894E17B3132E5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Uniform gel dispersion, suited for long-cycle operation"
+			tasks: [{
+				icon: "hk3gtl:honkai_silica_gel_fuel"
+				id: "4B5961CE937D93C4"
+				tags: ["hk3gtl_quest_energy_i19_05"]
+				title: "Complete one batch: Small Honkai Energy Reactor · Silica-Gel Solidified Honkai Fuel Pellets"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Silica-Gel Solidified Honkai Fuel Particles"
+			x: 46.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Compact Honkai Reactor. Each batch loads 1 set of porous silicon carbide ceramic fuel rods; any variant counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_silicon_carbide_fuel"
+			id: "4B556F27E11A55CE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Heat-resistant ceramic balances power output and heat dissipation"
+			tasks: [{
+				icon: "hk3gtl:honkai_silicon_carbide_fuel"
+				id: "4B5D40EE35D99BF0"
+				tags: ["hk3gtl_quest_energy_i19_06"]
+				title: "Complete 1 batch: Small Honkai Energy Reactor · Silicon Carbide Porous Ceramic Fuel Rod"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Silicon Carbide Porous Ceramic Fuel Rod"
+			x: 50.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 set of boron-carbide gradient granular fuel cartridges per batch; pick any bundle size to finish one batch.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_boron_carbide_fuel"
+			id: "4B5774A9AAA75DF0"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Gradient particles confine energy locally, yielding higher HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_boron_carbide_fuel"
+				id: "4B5E65AA95EB926A"
+				tags: ["hk3gtl_quest_energy_i19_07"]
+				title: "Complete one batch: Small Honkai Energy Reactor · Boron Carbide Gradient Pellet Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Boron Carbide Gradient Particle Fuel Cartridge"
+			x: 54.0d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B5D6542097BD565"
+			]
+			description: ["Set Programmed Circuit 2 (not consumed) in the Small Honkai Reactor. Load 1 set of Zirconia Gradient Ceramic Fuel Beads per batch; any specification counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_zirconia_fuel"
+			id: "4B5DAE4D8FDA8DF5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ceramic beads withstand high temperatures and require stronger cooling"
+			tasks: [{
+				icon: "hk3gtl:honkai_zirconia_fuel"
+				id: "4B5C37F663D79C14"
+				tags: ["hk3gtl_quest_energy_i19_08"]
+				title: "Complete 1 batch: Small Honkai Energy Reactor · Zirconia Gradient Ceramic Fuel Bead"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Zirconia Gradient Ceramic Fuel Beads"
+			x: 54.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set the Small Honkai Energy Reactor to Programmed Circuit 2 (not consumed). Load 1 bundle of Diamond-Copper Matrix Honkai Fuel Cores per batch; complete one batch using any specification.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_diamond_copper_fuel"
+			id: "4B5E897EEE8833C4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "High-conductivity skeletons reduce coolant consumption"
+			tasks: [{
+				icon: "hk3gtl:honkai_diamond_copper_fuel"
+				id: "4B5D09F361C1E619"
+				tags: ["hk3gtl_quest_energy_i19_09"]
+				title: "Complete one batch: Compact Honkai Reactor · Diamond-Copper Skeleton Honkai Fuel Core"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Diamond-Copper Skeleton Honkai Fuel Core"
+			x: 50.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 batch of graphene-intercalated Honkai fuel wafers per run; any variant counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_graphene_fuel"
+			id: "4B5295A3E70BEF3E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The interlayer heat-conducting mesh balances power generation and HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_graphene_fuel"
+				id: "4B5825273D8A6D75"
+				tags: ["hk3gtl_quest_energy_i19_10"]
+				title: "Complete one batch: Small Honkai Reactor · Graphene-Intercalated Honkai Fuel Sheet"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Graphene-Interlayer Honkai Fuel Sheet"
+			x: 46.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set Programmed Circuit 2 (not consumed) in the Small Honkai Energy Reactor. Load 1 set of Titanium Carbide Cermet Fuel Blocks per batch and complete a batch with any specification.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_titanium_carbide_fuel"
+			id: "4B547BEEA4B5A496"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Highest power output and shortest cycle, with the highest fuel and cooling consumption"
+			tasks: [{
+				icon: "hk3gtl:honkai_titanium_carbide_fuel"
+				id: "4B5D713217477E21"
+				tags: ["hk3gtl_quest_energy_i19_11"]
+				title: "Complete one batch: Small Honkai Reactor · Titanium Carbide Cermet Fuel Block"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Titanium Carbide Cermet Fuel Block"
+			x: 42.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 set of alumina-insulated microsphere fuel beds per batch; pick any bundle size to finish one batch.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_alumina_fuel"
+			id: "4B5246374B53EDF2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ceramic microbeads deliver high output over a longer runtime cycle"
+			tasks: [{
+				icon: "hk3gtl:honkai_alumina_fuel"
+				id: "4B5D6946395D7D86"
+				tags: ["hk3gtl_quest_energy_i19_12"]
+				title: "Complete one batch: Compact Honkai Reactor · Alumina Insulating Microbead Fuel Bed"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Alumina-Insulated Microbead Fuel Bed"
+			x: 38.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set Programmed Circuit 2 (not consumed) in the Small Honkai Reactor. Load 1 set of Tungsten Microchannel Honkai Fuel Cartridges per batch; any specification counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_tungsten_fuel"
+			id: "4B53E9CB87F9BFB9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Tungsten skeletons are suited for high-power generation and also supply more HW"
+			tasks: [{
+				icon: "hk3gtl:honkai_tungsten_fuel"
+				id: "4B53D52141571DF2"
+				tags: ["hk3gtl_quest_energy_i19_13"]
+				title: "Complete one batch: Small Honkai Reactor · Tungsten Microchannel Honkai Fuel Cassette"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · Tungsten Microchannel Honkai Fuel Cartridge"
+			x: 34.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set Programmed Circuit #2 (not consumed) in the Compact Honkai Reactor. Each batch loads 1 set of PTFE cold-end membrane fuel cartridges; any variant counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+			id: "4B5CE54F74539BA1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The low-heat membrane carrier favors HW output with lower cooling demand"
+			tasks: [{
+				icon: "hk3gtl:honkai_ptfe_membrane_fuel"
+				id: "4B54571483A65723"
+				tags: ["hk3gtl_quest_energy_i19_14"]
+				title: "Complete one batch: Small Honkai Energy Reactor · PTFE Cold-End Membrane Fuel Cartridge"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · PTFE Cold-End Membrane Fuel Cartridge"
+			x: 30.0d
+			y: 78.0d
+		}
+		{
+			dependencies: ["4B5BC3C3E40F76B6"]
+			description: ["Set the Small Honkai Reactor to Programmed Circuit #2 (not consumed). Load 1 batch of PBI cold-end microcapsule fuel pellets per run; any variant counts.", "Resonance-Activated Honkai Fuel consumption: single rod 1 mB, 4-bundle 4 mB, 8-bundle 8 mB, 16-bundle 16 mB.", "Single parallel only; standard overclocking is not supported. The independent cooling loop runs based on accumulated heat, and spent rods exit through a separate output."]
+			icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+			id: "4B5CF412D58F44F2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Microcapsules have the longest operating cycle and high HW output"
+			tasks: [{
+				icon: "hk3gtl:honkai_pbi_microcapsule_fuel"
+				id: "4B5648F0FBF08ACC"
+				tags: ["hk3gtl_quest_energy_i19_15"]
+				title: "Complete 1 batch: Small Honkai Energy Reactor · PBI Cold-End Microcapsule Fuel Particle"
+				type: "custom"
+			}]
+			title: "Small Honkai Energy Reactor · PBI Cold-End Microcapsule Fuel Particles"
+			x: 30.0d
+			y: 82.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B5CF2EB987405D1"
+			]
+			description: ["Calibrate with the Tier-0 detector, reference sample, analytical sample, paper, and platinum foil, retrieving the detector and calibration report. Crafting the Tier-1 liquid detector consumes this report.", "High-efficiency HBV collection liquefies and extracts directly inside the tower. Every 1,000,000 mB of air yields 2,400 mB of Liquid Honkai Energy. The detector, 4 reference samples, and Programmed Circuit 4 are not consumed.", "Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (the advanced institute adjusts based on material pressure).", "Formal research: 120 ticks, 2,013,265,920 EU/t (total across valid energy hatches)."]
+			icon: "hk3gtl:liquid_honkai_detector"
+			id: "4B5AFD2871AE846D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-DMT · Precision Detector Calibration Bench · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:liquid_honkai_detector"
+				id: "4B55C052C4234D90"
+				tags: ["hk3gtl_quest_rn_dmt"]
+				title: "Complete Detector Calibration"
+				type: "custom"
+			}]
+			title: "Detector Calibration"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B5FCABEEB611F12"
+			]
+			description: ["Your team must first complete spent stabilizing medium regeneration (HBV:C02) and hot industrial coolant reconditioning (HBV:C03) in the Separation Center, then finish limited reprocessing of standard spent fuel (HDV:P25) in the Stabilizing Medium Regeneration Tower.", "Inspect one batch of inputs, outputs, and losses for each of the three processes; each batch counts once. Research upgrades material recovery, heat exchange, and spent-rod reprocessing in the Regeneration Tower.", "Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (advanced institutes adjust based on material pressure).", "Formal research: 180 ticks, 8,053,063,680 EU/t (combined valid energy hatches)."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5DE41A832D8754"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "RN-OPR · Honkai Phenomena Research Institute"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B5A60A224A3F151"
+				tags: ["hk3gtl_quest_rn_opr"]
+				title: "Complete Dielectric Loss Optimization"
+				type: "custom"
+			}]
+			title: "Dielectric Loss Optimization"
+			x: 16.0d
+			y: 32.0d
+		}
+	]
+	subtitle: ["Tier18-HDV"]
+	title: "Dense Voltage HDV"
+}

@@ -1,0 +1,1253 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_03"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_hrv"
+	id: "4B5ACE4E99B04D5C"
+	order_index: 18
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Requer Blocos de Carcaça HCV e a pesquisa \"Revestimento Resistente a Honkai\". O teste do enxame controlado usa o Circuito Programado nº 14, que não é consumido.", "O Soulium só pode ser polimerizado após o revestimento do nanoenxame. O tarugo bruto vai para usinagem de precisão após o recozimento; o produto final é usado na rede ressonante e nos Casings HRV.", "O Injetor deve alimentar o jogador vinculado ao controlador. O revestimento requer 192,000 HW por lote, e a polimerização e o recozimento exigem 460,800 HW por lote cada."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B51EEA9FC0829EF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Polimerização, recozimento e usinagem de precisão de aço-alma"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B54BBF74370B91C"
+					item: "hk3gtl:voltage_machine_casing_hcv"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:coated_nano_swarm"
+					id: "4B553E01794C87A6"
+					tags: ["hk3gtl_quest_hrv_start"]
+					title: "Concluir Pesquisa de Revestimento Resistente a Honkai"
+					type: "custom"
+				}
+			]
+			title: "De HCV para HRV"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["Perfure furos passantes (vias) nas chapas compósitas cerâmicas HCV existentes. Envie as placas perfuradas para metalização; os condutores passantes serão conectados na etapa seguinte."]
+			icon: "hk3gtl:ceramic_drilled_interposer"
+			id: "4B5638D73E5A1265"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Abra o orifício primeiro e faça a camada condutora depois"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5961F6D5E2C36A"
+				item: "hk3gtl:ceramic_drilled_interposer"
+				type: "item"
+			}]
+			title: "Placa Cerâmica de Furos Passantes"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B5638D73E5A1265"]
+			description: ["Ative as paredes dos furos, deposite a camada condutora e depois conecte os fios internos e as interconexões de superfície. Novos circuitos, detectores e Carcaças HRV retiram materiais daqui."]
+			icon: "hk3gtl:ceramic_feedthrough_array"
+			id: "4B5DA21B24CF30E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Passe a linha pela camada de isolamento"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5176191F95E7A9"
+				item: "hk3gtl:ceramic_feedthrough_array"
+				type: "item"
+			}]
+			title: "Matriz de Interconexão Cerâmica Passante"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B5DA21B24CF30E1"]
+			description: ["Monte o distribuidor de microcanais, a placa compósita e os microtubos em uma placa fria. Esta linha fornece continuamente os componentes de dissipação de calor exigidos pelos processadores e controladores de campo."]
+			icon: "hk3gtl:microchannel_circuit_cold_plate"
+			id: "4B5E6A657C280B07"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o resfriamento aos circuitos de alta energia"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B536E106493761C"
+				item: "hk3gtl:microchannel_circuit_cold_plate"
+				type: "item"
+			}]
+			title: "Placa Fria de Circuito Microcanal"
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B5DA21B24CF30E1"]
+			description: ["O relógio nuclear fornece a referência, a CPU lê o feedback e a tabela de compensação, e o nó de sincronização coordena cada domínio de execução. Após montar o módulo, ele continua abastecendo processadores e peças de medição e controle."]
+			icon: "hk3gtl:constraint_compensated_clock_module"
+			id: "4B5ECB02D25F251F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Alinhe o ritmo de cada domínio de trabalho"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B506E2896E47D3E"
+				item: "hk3gtl:constraint_compensated_clock_module"
+				type: "item"
+			}]
+			title: "Módulo de Relógio de Compensação de Restrição"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["Use circuitos magnéticos e bobinas para sustentar o eixo e isolar a zona de trabalho de alto potencial. Motores, esteiras e braços robóticos consomem esse rolamento."]
+			icon: "hk3gtl:ceramic_magnetic_bearing"
+			id: "4B52CFD71DFDD8B7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Forneça bom suporte para as peças móveis"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B56AF3A63A6F874"
+				item: "hk3gtl:ceramic_magnetic_bearing"
+				type: "item"
+			}]
+			title: "Rolamento Magnético Isolado em Cerâmica"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["Anéis metálicos portantes e intercamadas poliméricas absorvem o deslocamento, enquanto a capa composta fornece isolamento e resistência ao desgaste. Pistões e bombas obtêm suas vedações aqui."]
+			icon: "hk3gtl:ceramic_bellows_seal"
+			id: "4B598D3600DC6623"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Sele juntos o circuito de fluido e a fronteira móvel"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5704290F9D88F1"
+				item: "hk3gtl:ceramic_bellows_seal"
+				type: "item"
+			}]
+			title: "Vedação Sanfonada Composta Cerâmica"
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5ECB02D25F251F"
+				"4B5E6A657C280B07"
+			]
+			description: ["Componentes principais: Processador de Rede de Aço-Alma × 4.", "Materiais auxiliares: CPU de Treliça Honkai × 8, Chip de RAM de Treliça Honkai × 256, Módulo de Clock com Compensação de Restrição × 4, Conjunto de Estrutura de Compósito de Gradiente de Restrição × 4, Pré-impregnado de Interface Laminada de Treliça × 32.", "Uso: Motor Elétrico HCV e Pistão Elétrico HCV."]
+			icon: "hk3gtl:hcv_assembly"
+			id: "4B56FA52585A498B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E07"
+			tasks: [{
+				consume_items: false
+				id: "4B5022BF903893CC"
+				item: "hk3gtl:hcv_assembly"
+				type: "item"
+			}]
+			title: "Conjunto de Processador de Rede de Soul Steel HCV"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5ECB02D25F251F"
+				"4B5E6A657C280B07"
+			]
+			description: ["Componentes principais: Processador de Rede de Aço-Alma × 4, Gerador de Campo HBV × 4, Emissor HBV × 4, Sensor HBV × 4.", "Materiais auxiliares: CPU de Rede Honkai × 8, Chip RAM de Rede Honkai × 256, Folha de Compósito de Gradiente de Contenção × 256, Conjunto de Estrutura de Compósito de Gradiente de Contenção × 4, Fio Fino Composto de Compósito de Gradiente de Contenção × 256.", "Uso: Conjunto de Processador de Acoplamento Rítmico HRV."]
+			icon: "hk3gtl:rhythmic_coupling_processor"
+			id: "4B59FADA795D826B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Transespaço-Tempo · Alimentada por HBV · HRV:E08"
+			tasks: [{
+				consume_items: false
+				id: "4B5C6EA681D62F5A"
+				item: "hk3gtl:rhythmic_coupling_processor"
+				type: "item"
+			}]
+			title: "Processador de Acoplamento Rítmico HCV"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B56FA52585A498B"
+				"4B52CFD71DFDD8B7"
+			]
+			description: ["Componentes principais: Motor Elétrico HBV × 2, Conjunto de Processador de Rede de Soulium × 2.", "Materiais auxiliares: Fio Fino Composto de Compósito de Gradiente de Restrição × 256, Anel de Compósito de Gradiente de Restrição × 32, Rolamento Magnético com Isolamento Cerâmico × 4, Filme de Isolamento Dielétrico de Rede Honkai × 32.", "Uso: Pistão Elétrico HCV e Bomba Elétrica HCV."]
+			icon: "hk3gtl:electric_motor_hcv"
+			id: "4B5A7F42C3464580"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E09"
+			tasks: [{
+				consume_items: false
+				id: "4B5E29CF7AD53EE1"
+				item: "hk3gtl:electric_motor_hcv"
+				type: "item"
+			}]
+			title: "Motor Elétrico HCV"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5A7F42C3464580"
+				"4B598D3600DC6623"
+			]
+			description: ["Componentes principais: Conjunto de Processador de Rede de Aço-Alma × 2, Motor Elétrico HCV × 1.", "Materiais complementares: Placa de Compósito de Gradiente de Restrição × 16, Anel de Compósito de Gradiente de Restrição × 32, Vedação Sanfonada Composta Cerâmica × 4, Rolamento Magnético com Isolamento Cerâmico × 2.", "Uso: Braço Robótico HCV, Pistão Elétrico HRV."]
+			icon: "hk3gtl:electric_piston_hcv"
+			id: "4B5455B5587935BF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E10"
+			tasks: [{
+				consume_items: false
+				id: "4B573DCB436B6A60"
+				item: "hk3gtl:electric_piston_hcv"
+				type: "item"
+			}]
+			title: "Pistão Elétrico HCV"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B5A7F42C3464580"
+				"4B598D3600DC6623"
+			]
+			description: ["Componentes principais: Bomba Elétrica HBV × 2, Conjunto Processador de Rede de Aço-Alma × 2, Motor Elétrico HCV × 1.", "Materiais complementares: Folha de Compósito de Gradiente de Contenção × 128, Vedação Sanfonada Compósita Cerâmica × 4, Coletor de Distribuição de Microcanais de Aço-Alma × 4, Placa Fria de Circuito com Microcanais × 2.", "Uso: Bomba Elétrica HRV, Controlador do Reator de Energia Honkai Pequeno."]
+			icon: "hk3gtl:electric_pump_hcv"
+			id: "4B5B91EB2C5FA7BE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E11"
+			tasks: [{
+				consume_items: false
+				id: "4B53B7AE64005EBB"
+				item: "hk3gtl:electric_pump_hcv"
+				type: "item"
+			}]
+			title: "Bomba Elétrica HCV"
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4B5A7F42C3464580"
+				"4B598D3600DC6623"
+			]
+			description: ["Componentes principais: Módulo Transportador HBV × 2, Conjunto de Processador de Rede de Soulium × 2, Motor Elétrico HCV × 2.", "Materiais auxiliares: Folha de Compósito de Gradiente de Restrição × 128, Malha de Interconexão Direcional de Treliça Honkai × 32, Rolamento Magnético Isolado em Cerâmica × 4, Vedação de Fole de Compósito Cerâmico × 2.", "Uso: Módulo de Esteira Transportadora HRV."]
+			icon: "hk3gtl:conveyor_module_hcv"
+			id: "4B5E62915BAC761F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Transespaço-Tempo · Alimentada por HBV · HRV:E12"
+			tasks: [{
+				consume_items: false
+				id: "4B5C12EFE98B707D"
+				item: "hk3gtl:conveyor_module_hcv"
+				type: "item"
+			}]
+			title: "Esteira Transportadora HCV"
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B5455B5587935BF"]
+			description: ["Componentes principais: Braço Robótico HBV × 2, Conjunto de Processador de Rede de Aço-Alma × 2, Motor Elétrico HCV × 2.", "Materiais auxiliares: Conjunto de Estrutura de Compósito de Gradiente de Contenção × 4, Placa de Circuito Impresso de Rede Honkai × 8, Mancal Magnético de Isolamento Cerâmico × 4, Módulo de Relógio de Compensação de Contenção × 2.", "Uso: Braço Robótico HRV e Controlador da Matriz de Encapsulamento de Varetas de Combustível."]
+			icon: "hk3gtl:robot_arm_hcv"
+			id: "4B57DD0F01E336D7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E13"
+			tasks: [{
+				consume_items: false
+				id: "4B52D1E5F9CA1460"
+				item: "hk3gtl:robot_arm_hcv"
+				type: "item"
+			}]
+			title: "Braço Robótico HCV"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B56FA52585A498B"]
+			description: ["Componentes principais: Sensor HBV × 2, Conjunto de Processador de Rede de Aço-Alma × 2.", "Materiais complementares: Wafer de RAM de Rede Honkai × 128, Matriz de Interconexão Passante Cerâmica × 8, Placa Fria de Circuito de Microcanais × 4, Módulo de Clock com Compensação de Restrição × 2.", "Uso: Gerador de Campo HCV, Encapsulamento de Calibração da Ponte Diferencial Ressonante."]
+			icon: "hk3gtl:sensor_hcv"
+			id: "4B561776CF8C5AAC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E14"
+			tasks: [{
+				consume_items: false
+				id: "4B5152F0AD3EEEAE"
+				item: "hk3gtl:sensor_hcv"
+				type: "item"
+			}]
+			title: "Sensor HCV"
+			x: 24.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B56FA52585A498B"]
+			description: ["Componentes principais: Emissor HBV × 2, Conjunto de Processador de Treliça de Aço da Alma × 2.", "Materiais complementares: Die Lógico de Rede Honkai × 16, Matriz de Interconexão Cerâmica Passante × 8, Placa Fria de Circuito com Microcanais × 4, Módulo de Clock com Compensação de Restrição × 2.", "Uso: Gerador de Campo de Força HCV, Conjunto Processador de Acoplamento Rítmico HRV."]
+			icon: "hk3gtl:emitter_hcv"
+			id: "4B5B4A431672AFA6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E15"
+			tasks: [{
+				consume_items: false
+				id: "4B558E94C872503D"
+				item: "hk3gtl:emitter_hcv"
+				type: "item"
+			}]
+			title: "Emissor HCV"
+			x: 28.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"4B5B4A431672AFA6"
+				"4B561776CF8C5AAC"
+			]
+			description: ["Componentes principais: Gerador de Campo HBV × 2, Conjunto de Processador de Rede de Aço-Alma × 2, Emissor HCV × 4, Sensor HCV × 2.", "Materiais auxiliares: CPU de Treliça Honkai × 4, Matriz de Interconexão Cerâmica Passante × 8, Placa Fria de Microcanais para Circuitos × 4, Módulo de Clock com Compensação de Restrição × 4.", "Uso: Conjunto Processador de Acoplamento Rítmico HRV, Gerador de Campo de Força HRV."]
+			icon: "hk3gtl:field_generator_hcv"
+			id: "4B523DAF3EE00C05"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Linha de Montagem Espaço-Temporal · Energia HBV · HRV:E16"
+			tasks: [{
+				consume_items: false
+				id: "4B5E05080AD54A36"
+				item: "hk3gtl:field_generator_hcv"
+				type: "item"
+			}]
+			title: "Gerador de Campo de Força HCV"
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["Envie o enxame nano controlado para inspeção, recupere a amostra e conclua o tópico no Instituto de Pesquisa. O primeiro lote de substratos adaptadores ainda pode usar a receita original."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B52023452A874DC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectroscópica · Circuito Programado nº 19 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:honkai_adapted_circuit_substrate"
+				id: "4B521DE153D126EE"
+				tags: ["hk3gtl_quest_rn_cbs"]
+				title: "Concluir Pesquisa de Nanocrescimento em Substrato Adaptado"
+				type: "custom"
+			}]
+			title: "Pesquisa de Nanocrescimento em Substrato Adaptado"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4B52023452A874DC"]
+			description: ["Deixe o enxame controlado e o processador HBV atuarem como ferramentas reutilizáveis no crescimento. Os insumos estruturais e funcionais são inseridos normalmente, e o equipamento opera a 32 HW/t por 1.200 ticks."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5DFFE8E43A3568"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 38.400 HW"
+			tasks: [{
+				consume_items: false
+				id: "4B58FD1FA7AC60B8"
+				item: "hk3gtl:honkai_adapted_circuit_substrate"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_substrate_growth"]
+				type: "item"
+			}]
+			title: "Substrato de Crescimento Direcional com Nanomolde"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4B5DA21B24CF30E1"]
+			description: ["Use o Circuito Programado nº 1 (não consumido) para o experimento de calibração. A atualização exige o detector original, interconexões passantes e peças de medição diferencial."]
+			icon: "hk3gtl:liquid_honkai_detector"
+			id: "4B57DC4F6BB9CE55"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conclua primeiro a calibração do detector RN-DMT"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B58CED555EA9F9A"
+					item: "hk3gtl:liquid_honkai_detector"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:liquid_honkai_detector"
+					id: "4B5B7C947B5E5CF8"
+					tags: ["hk3gtl_quest_hrv_detector"]
+					title: "Concluir Pesquisa de Calibração de Detector"
+					type: "custom"
+				}
+			]
+			title: "Detector de Energia Honkai Líquida Tier 1"
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["O controlador usa carcaças HCV, enquanto a estrutura da matriz também exige carcaças HDV. Monte primeiro carcaças HRV com o Circuito Programável 1, depois troque para o Circuito 2: cada 2 carcaças HRV mais materiais auxiliares geram 1 carcaça HDV.", "Depois que a matriz estiver formada, aplique o revestimento ao enxame nano controlado."]
+			icon: "hk3gtl:i13_honkai_resistant_coating_array"
+			id: "4B5F6190B5873F19"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro construa a Matriz de Revestimento Resistente a Honkai"
+			tasks: [{
+				consume_items: false
+				id: "4B51D586FE4D80F4"
+				item: "hk3gtl:i13_honkai_resistant_coating_array"
+				type: "item"
+			}]
+			title: "Matriz de Revestimento Resistente a Honkai"
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B51EEA9FC0829EF"]
+			description: ["Prepare o líquido de dispersão na Caldeira de Preparo de Precursores para os revestimentos resistentes e os precursores ressonantes seguintes. Comece o primeiro lote diretamente com materiais novos."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5DCCEEED3B64AC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte a dispersão fresca primeiro"
+			tasks: [{
+				icon: "hk3gtl:nano_ceramic"
+				id: "4B57415AF5D1FC85"
+				tags: ["hk3gtl_quest_hrv_dispersion"]
+				title: "Conclua um lote: Dispersão Cerâmica de Barreira Nano"
+				type: "custom"
+			}]
+			title: "Dispersão Cerâmica de Nanobarreira"
+			x: 4.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B5DCCEEED3B64AC"]
+			description: ["Misture a dispersão cerâmica com os demais materiais formadores de filme para produzir o revestimento. Colete o revestimento usado separadamente para regeneração posterior."]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B5E921AB4D9FB4C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fornecimento independente de fio coberto"
+			tasks: [{
+				icon: "hk3gtl:coated_nano_swarm"
+				id: "4B53C191EA06BF30"
+				tags: ["hk3gtl_quest_hrv_coating"]
+				title: "Conclua um lote: Revestimento Resistente a Honkai Fresco"
+				type: "custom"
+			}]
+			title: "Revestimento Fresco Resistente a Honkai"
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5F6190B5873F19"
+				"4B5E921AB4D9FB4C"
+			]
+			description: ["Envie oito lotes de enxame controlado para a matriz de revestimento para produzir oito lotes de enxame revestido. A máquina opera a 64 HW/t por 3.000 ticks; depois retire uma unidade para testar a adequação à polimerização."]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B5BD8E2DAD676FC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 192.000 HW"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5E9B5E3CAB2D65"
+				item: "hk3gtl:coated_nano_swarm"
+				type: "item"
+			}]
+			title: "Nanoenxame de Revestimento Anti-Erosão"
+			x: 8.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5BD8E2DAD676FC"]
+			description: ["Teste se o enxame nano revestido pode ser usado na polimerização e conclua o projeto no Instituto de Pesquisa. A amostra testada é devolvida; para a fundição sob pressão real, prepare os materiais por lote."]
+			icon: "hk3gtl:soulium_proto_mass"
+			id: "4B5D35B3254D971A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectral · Circuito Programado 20 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:soulium_proto_mass"
+				id: "4B5889300E76E375"
+				tags: ["hk3gtl_quest_rn_spc"]
+				title: "Concluir Pesquisa de Fundição sob Pressão de Polimerização de Soul Steel"
+				type: "custom"
+			}]
+			title: "Pesquisa de Fundição sob Pressão de Polimerização de Soul Steel"
+			x: 12.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5D35B3254D971A"]
+			description: ["O controlador usa Casing HCV. A estrutura também precisa de Casing CIV; na primeira construção, defina o Circuito Programado 3 em uma Montadora MAX e fabrique 1 bloco com 2 Casings HDV e materiais auxiliares.", "As máquinas, moldes e partículas de contorno de grão podem ser preparados separadamente; assim que tudo estiver pronto, inicie o primeiro lote de polimerização."]
+			icon: "hk3gtl:soulium_polymerization_die_caster"
+			id: "4B50B01F95E6AD33"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Construa a Máquina de Fundição sob Pressão de Soul Steel para o primeiro lote de tarugos brutos"
+			tasks: [{
+				consume_items: false
+				id: "4B589C3C51E0D973"
+				item: "hk3gtl:soulium_polymerization_die_caster"
+				type: "item"
+			}]
+			title: "Máquina de Fundição sob Pressão de Polimerização de Soul Steel"
+			x: 16.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5D35B3254D971A"]
+			description: ["Produza partículas de contorno de grão na Caldeira de Preparo para a polimerização do Aço da Alma e o crescimento ressonante. As partículas presentes no resíduo podem ser recuperadas depois."]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B56BB6F4C8B7001"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Preparação de componentes de contorno de grão a partir de matérias-primas frescas"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B56C42F51D02883"
+				item: "hk3gtl:soulium_grain_boundary_inoculant"
+				type: "item"
+			}]
+			title: "Partículas Moduladoras de Contorno de Grão de Soul Steel"
+			x: 16.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B5D35B3254D971A"]
+			description: ["Fabrique o molde com materiais HCV e MAX disponíveis. Após a fundição sob pressão, o molde é preservado e pode ser reutilizado no próximo lote."]
+			icon: "hk3gtl:soulium_casting_mold"
+			id: "4B5D6CA32492934D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare o ferramental antes da primeira fundição"
+			tasks: [{
+				consume_items: false
+				id: "4B58118EA3C4DAFA"
+				item: "hk3gtl:soulium_casting_mold"
+				type: "item"
+			}]
+			title: "Molde de Polimerização de Soul Steel"
+			x: 16.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B50B01F95E6AD33"
+				"4B56BB6F4C8B7001"
+				"4B5D6CA32492934D"
+			]
+			description: ["Alimente o enxame revestido, as partículas de contorno de grão e as demais matérias-primas da matriz na Máquina de Fundição sob Pressão; o molde é mantido como ferramenta. Após 4,800 ticks a 96 HW/t, você obtém o primeiro lote de tarugo bruto de Aço-Alma."]
+			icon: "hk3gtl:soulium_proto_mass"
+			id: "4B514F6965902A9B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 460.800 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5DC8770536C79A"
+				item: "hk3gtl:soulium_proto_mass"
+				type: "item"
+			}]
+			title: "Fundição sob Pressão Controlada de Soul Steel"
+			x: 20.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B514F6965902A9B"]
+			description: ["Faça inspeção não destrutiva em um tarugo bruto de Aço-Alma para determinar as condições de recozimento. O tarugo bruto é devolvido integralmente; após a pesquisa, você poderá construir o Forno de Recozimento de Reestruturação de Aço-Alma."]
+			icon: "hk3gtl:stabilized_soulium_proto_mass"
+			id: "4B5BC58B8D006F63"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectral · Circuito Programado 20 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:stabilized_soulium_proto_mass"
+				id: "4B541C230419FAD8"
+				tags: ["hk3gtl_quest_rn_sra"]
+				title: "Concluir Pesquisa de Recozimento de Reconstrução de Soul Steel"
+				type: "custom"
+			}]
+			title: "Pesquisa de Recozimento de Reconstrução de Soul Steel"
+			x: 24.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5BC58B8D006F63"]
+			description: ["Fabrique o controlador do forno de recozimento com os materiais existentes e conecte meio estabilizador, refrigerante e gás. Conclua este tratamento térmico antes de pesquisar tolerâncias de usinagem."]
+			icon: "hk3gtl:soulium_reconstruction_annealing_furnace"
+			id: "4B5D30E1AA5674F6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Conecte o Forno de Recozimento de Reconstrução de Soul Steel à saída dos tarugos brutos"
+			tasks: [{
+				consume_items: false
+				id: "4B5B285FD26E52EA"
+				item: "hk3gtl:soulium_reconstruction_annealing_furnace"
+				type: "item"
+			}]
+			title: "Forno de Recozimento de Reconstrução de Soul Steel"
+			x: 28.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5D30E1AA5674F6"]
+			description: ["Recoze 32 tarugos brutos em igual quantidade de tarugos estabilizados. A máquina opera a 96 HW/t por 4.800 ticks, descartando o meio gasto e o refrigerante quente separadamente."]
+			icon: "hk3gtl:stabilized_soulium_proto_mass"
+			id: "4B54CA117091E5C1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 460.800 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B55402732E49C27"
+				item: "hk3gtl:stabilized_soulium_proto_mass"
+				type: "item"
+			}]
+			title: "Reconstrução e Recozimento de Tensão de Soul Steel"
+			x: 32.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B54CA117091E5C1"]
+			description: ["Envie o bloco bruto estabilizado para inspeção a fim de medir as tolerâncias de usinagem. O experimento devolve o bloco bruto; após concluir a pesquisa, você poderá construir o Centro de Usinagem de Precisão de Soulium."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B560A45C8B1AB68"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Matriz Espectral · Circuito Programado 20 (não consumido)"
+			tasks: [{
+				icon: "hk3gtl:soulium_data_substrate"
+				id: "4B58E80CB999F893"
+				tags: ["hk3gtl_quest_rn_spm"]
+				title: "Concluir Pesquisa de Usinagem de Precisão de Soul Steel"
+				type: "custom"
+			}]
+			title: "Pesquisa de Usinagem de Precisão de Soul Steel"
+			x: 36.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B560A45C8B1AB68"
+				"4B5B003300000001"
+			]
+			description: ["Fabrique o controlador do Centro de Usinagem e conecte a alimentação da etapa anterior. O primeiro centro de usinagem é construído com materiais HCV e MAX já disponíveis."]
+			icon: "hk3gtl:soulium_precision_processing_center"
+			id: "4B500587A0E150CD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O Centro de Usinagem de Precisão de Soul Steel é construído com materiais já existentes"
+			tasks: [{
+				consume_items: false
+				id: "4B5B4F75A20CA6A8"
+				item: "hk3gtl:soulium_precision_processing_center"
+				type: "item"
+			}]
+			title: "Centro de Usinagem de Precisão de Soul Steel"
+			x: 40.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B500587A0E150CD"]
+			description: ["Realize o corte no comprimento e o aparamento externo do tarugo estabilizado para obter trinta e dois lingotes de Aço-Alma. Guarde separadamente as aparas de usinagem; chapas e fios finos são processados a partir dos lingotes oficiais."]
+			icon: "hk3gtl:soulium_ingot"
+			id: "4B5748036139BD2F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro lote de lingotes oficiais de Soul Steel"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B51733C6F3A9981"
+				item: "hk3gtl:soulium_ingot"
+				type: "item"
+			}]
+			title: "Lingote de Precisão de Comprimento Fixo de Soul Steel"
+			x: 44.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5748036139BD2F"]
+			description: ["Combine lingotes de aço-alma com camadas faciais e chapas de reforço para formar placas. As camadas finas de amortecimento, ferramentas de cristal-semente e substratos de dados seguintes partem daqui."]
+			icon: "hk3gtl:soulium_plate"
+			id: "4B51CE2915C66F8C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O substrato, a camada superficial e o pré-impregnado são processados juntos"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B51A8DB0E8F76DD"
+				item: "hk3gtl:soulium_plate"
+				type: "item"
+			}]
+			title: "Placa Funcional de Pressão de Soul Steel"
+			x: 44.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["4B5748036139BD2F"]
+			description: ["Processe lingotes de Aço-Alma em fios finos e adicione camadas condutoras e isolantes. Substratos de dados e montagens posteriores usam esse fio acabado."]
+			icon: "hk3gtl:fine_soulium_wire"
+			id: "4B5A3460FEB6E1C7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Núcleo condutor e camada isolante estão disponíveis ao mesmo tempo"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5E84778EAF981A"
+				item: "hk3gtl:fine_soulium_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto Isolado de Soul Steel"
+			x: 48.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"4B56FA52585A498B"
+				"4B51CE2915C66F8C"
+				"4B5A3460FEB6E1C7"
+			]
+			description: ["Monte placas formais de Soulium, fios finos e circuitos HCV em um substrato de dados. O equipamento consome 32 HW/t por 3.200 ticks; verifique antes o saldo de HW do mesmo titular vinculado."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5CBD6067065B87"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 102.400 HW"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5642713A6CBDE3"
+				item: "hk3gtl:soulium_data_substrate"
+				type: "item"
+			}]
+			title: "Substrato de Dados de Soul Steel"
+			x: 48.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B560A45C8B1AB68"]
+			description: ["Prepare a solução de crescimento na Caldeira de Preparo para manter um fornecimento estável ao crescimento direcional. Colete a solução gasta em um único ponto; a regeneração é ligada em seguida."]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B5C3F0875E3F9DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O crescimento da rede começa com novos materiais"
+			tasks: [{
+				icon: "hk3gtl:soulium_grain_boundary_inoculant"
+				id: "4B5CD7570C3C6756"
+				tags: ["hk3gtl_quest_hrv_growth_liquid"]
+				title: "Conclua um lote: Líquido de Crescimento de Rede Ressonante Fresco"
+				type: "custom"
+			}]
+			title: "Solução fresca de crescimento de rede ressonante"
+			x: 48.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B51CE2915C66F8C"]
+			description: ["Processe placas oficiais de Soulium com as folhas de reforço, pré-impregnados e malha de ancoragem anteriores para formar camadas finas de amortecimento. Elas serão usadas na conformação, nas formas de engenharia e na montagem de Casings."]
+			icon: "hk3gtl:resonance_damping_interlayer"
+			id: "4B5F5CD57F09E906"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare materiais intercamada para zonas de crescimento e peças estruturais"
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "4B5BC1685B79D946"
+				item: "hk3gtl:resonance_damping_interlayer"
+				type: "item"
+			}]
+			title: "Camada Fina de Amortecimento Ressonante de Contorno de Grão"
+			x: 40.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B56FA52585A498B"
+				"4B51CE2915C66F8C"
+			]
+			description: ["Use primeiro Aço-Alma existente junto com materiais HCV e MAX para fabricar o núcleo da semente cristalina. O crescimento direcional lê a semente e a mantém após a conclusão total."]
+			icon: "hk3gtl:resonance_texture_seed"
+			id: "4B5C4F3D0D0BBA6B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ferramental reutilizável para crescimento direcional"
+			tasks: [{
+				consume_items: false
+				id: "4B57BB11EAD7A1C0"
+				item: "hk3gtl:resonance_texture_seed"
+				type: "item"
+			}]
+			title: "Núcleo Semente de Orientação Ressonante"
+			x: 40.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B560A45C8B1AB68"]
+			description: ["Realize a nanodispersão na matriz de revestimento, inserindo trinta e dois corpos HCV na mesma quantidade de precursor. A máquina opera a 96 HW/t por 4.400 ticks."]
+			icon: "hk3gtl:resonance_oriented_lattice_stage_1"
+			id: "4B59CB1801437563"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 422.400 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5BFFC2B32747AA"
+				item: "hk3gtl:resonance_oriented_lattice_stage_1"
+				type: "item"
+			}]
+			title: "Precursor Nanodisperso de Rede Ressonante"
+			x: 36.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"4B5F5CD57F09E906"
+				"4B5C3F0875E3F9DA"
+				"4B59CB1801437563"
+				"4B5C4F3D0D0BBA6B"
+			]
+			description: ["Envie o precursor ao Forno de Recozimento e use o núcleo de semente para restringir a direção de crescimento. Em 5,200 ticks a 128 HW/t, gera o tarugo de crescimento direcional; desvie o líquido de crescimento gasto para uma saída separada."]
+			icon: "hk3gtl:resonance_oriented_lattice_stage_2"
+			id: "4B53A71BFCA14E34"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 665.600 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B547DABCBFAE621"
+				item: "hk3gtl:resonance_oriented_lattice_stage_2"
+				type: "item"
+			}]
+			title: "Crescimento Direcional Induzido por Semente"
+			x: 32.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B53A71BFCA14E34"]
+			description: ["Controle a orientação e o estresse de contorno de grão no Centro de Usinagem para transformar tarugos de crescimento em tarugos de treliça moldados. Opera a 128 HW/t por 5.200 ticks."]
+			icon: "hk3gtl:resonance_oriented_lattice_stage_3"
+			id: "4B524E28126D3E07"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 665.600 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B565053C51CD1D9"
+				item: "hk3gtl:resonance_oriented_lattice_stage_3"
+				type: "item"
+			}]
+			title: "Orientação Ressonante e Conformação de Precisão"
+			x: 28.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B524E28126D3E07"]
+			description: ["Retorne o tarugo conformado à Matriz de Revestimento para concluir a moldagem superficial, obtendo trinta e dois tarugos padrão aprovados. Após rodar a 64 HW/t por 3.600 ticks, chapas, barras e outras formas se ramificam daqui."]
+			icon: "hk3gtl:resonance_oriented_lattice_billet"
+			id: "4B556A1CCAFC2BA0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Um lote requer 230.400 HW"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5F7A3323B7FD4D"
+				item: "hk3gtl:resonance_oriented_lattice_billet"
+				type: "item"
+			}]
+			title: "Conformação Superficial de Rede Orientada"
+			x: 24.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B556A1CCAFC2BA0"]
+			description: ["Processe o bloco bruto padrão e o suporte HCV em placas de pressão, reservando produção separada para carcaças e folhas funcionais."]
+			icon: "hk3gtl:resonance_oriented_lattice_plate"
+			id: "4B55EC67D39B287C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O chassi requer dezesseis blocos"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B542E31462B5C69"
+				item: "hk3gtl:resonance_oriented_lattice_plate"
+				type: "item"
+			}]
+			title: "Placa de Suporte de Pressão de Rede Orientada"
+			x: 20.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B556A1CCAFC2BA0"]
+			description: ["Insira um núcleo estrutural e camada isolante na matriz de rede cristalina para produzir barras. Armações, anéis e fios finos compostos continuam usando esse material."]
+			icon: "hk3gtl:resonance_oriented_lattice_rod"
+			id: "4B5BD74AFAB9A072"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A estrutura e o anel de vedação continuam a se ramificar a partir daqui"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5CB3AB43B74A9C"
+				item: "hk3gtl:resonance_oriented_lattice_rod"
+				type: "item"
+			}]
+			title: "Haste de Carga de Rede Orientada"
+			x: 20.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5BD74AFAB9A072"]
+			description: ["Monte oito hastes junto à estrutura HCV completa e à estrutura do Infinito para obter uma estrutura antivibração. Conectores e camadas de amortecimento são fornecidos à parte conforme a receita."]
+			icon: "hk3gtl:resonance_oriented_lattice_frame"
+			id: "4B51CBC2FE337110"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O chassi requer duas peças"
+			tasks: [{
+				consume_items: false
+				id: "4B503F02CBA4973F"
+				item: "hk3gtl:resonance_oriented_lattice_frame"
+				type: "item"
+			}]
+			title: "Componentes de Estrutura de Isolamento Ressonante"
+			x: 16.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5BD74AFAB9A072"]
+			description: ["Usine hastes em anéis de vedação e aplique a camada de face de vedação. Com as placas, estruturas e anéis da carcaça prontos, você pode iniciar a montagem final."]
+			icon: "hk3gtl:resonance_oriented_lattice_ring"
+			id: "4B5C0DA6D127F76C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "O chassi requer dezesseis peças"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5076867BAA270B"
+				item: "hk3gtl:resonance_oriented_lattice_ring"
+				type: "item"
+			}]
+			title: "Anel de Vedação de Isolamento Ressonante"
+			x: 16.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B55EC67D39B287C"]
+			description: ["Lamine a placa de pressão até ficar fina e aplique a camada funcional de superfície. Ela e os fios finos seguirão abastecendo a fabricação de eletrônicos e equipamentos."]
+			icon: "hk3gtl:resonance_oriented_lattice_foil"
+			id: "4B5AA557CF2AB776"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A chapa continua sendo afinada"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5894410743D750"
+				item: "hk3gtl:resonance_oriented_lattice_foil"
+				type: "item"
+			}]
+			title: "Folha Composta Funcional Orientada"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5BD74AFAB9A072"]
+			description: ["Trefila fios finos compósitos a partir de hastes enquanto alimenta integralmente o fio HCV do nível anterior. Mantenha o estoque conforme a demanda das próximas máquinas."]
+			icon: "hk3gtl:resonance_oriented_lattice_fine_wire"
+			id: "4B549F63C308765B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve fiação para domínios de trabalho subsequentes"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5B56CDF63F8C28"
+				item: "hk3gtl:resonance_oriented_lattice_fine_wire"
+				type: "item"
+			}]
+			title: "Fio Fino Composto Ressonante"
+			x: 20.0d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"4B51CBC2FE337110"
+				"4B55EC67D39B287C"
+				"4B5C0DA6D127F76C"
+			]
+			description: ["Após concluir \"Programação de Nano Auto-Organização\" e \"Usinagem de Precisão de Soulium\", recomenda-se mudar para a receita HCV na produção em massa. Cada bloco usa 1 Casing HCV, 16 placas de carga de rede orientada, 2 armações antivibração ressonantes e 16 anéis de vedação de isolamento ressonante, além de blindagem, interconexão, fixação e encapsulamento.", "A receita de circuito nº 1 de nível MAX serve para a construção inicial e consome mais peças soltas e fluidos. Lembre-se de reescrever os padrões AE ao trocar de receita."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B537C1393006CC9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Produção em massa usa energia HCV; primeira construção usa energia MAX"
+			tasks: [{
+				consume_items: false
+				id: "4B5C1EDE568BCDDD"
+				item: "hk3gtl:voltage_machine_casing_hrv"
+				type: "item"
+			}]
+			title: "Revestimento de Máquina de Tensão Ressonante HRV"
+			x: 12.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5748036139BD2F"]
+			description: ["Misture aparas reais de usinagem com enxame de revestimento, solução precursora e outros componentes necessários para reciclar em blocos brutos crus de Soulium. Os blocos reciclados seguem para recozimento e corte na medida."]
+			icon: "hk3gtl:soulium_proto_mass"
+			id: "4B56D20ECA8DE73E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Ative esta linha quando as lascas de usinagem retornarem"
+			tasks: [{
+				consume_items: false
+				id: "4B53CB9128DC48BF"
+				item: "hk3gtl:soulium_proto_mass"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_swarf_recovery"]
+				type: "item"
+			}]
+			title: "Repolimerização de Lascas de Usinagem de Soul Steel com Reposição"
+			x: 52.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B5BD8E2DAD676FC"]
+			description: ["Envie o revestimento usado à Torre de Regeneração e reponha filtros, solventes e materiais formadores de filme. A regeneração usa energia HBV; revestimento novo continua suprindo o consumo."]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B56B1DB58EA5FDA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "8.000 mB de revestimento residual rendem 4.000 mB de produto acabado"
+			tasks: [{
+				icon: "hk3gtl:coated_nano_swarm"
+				id: "4B563AC44674A6D6"
+				tags: ["hk3gtl_quest_hrv_coating_recovery"]
+				title: "Conclua um lote: Regeneração com Perdas do Revestimento Resistente a Honkai"
+				type: "custom"
+			}]
+			title: "Regeneração com Perdas de Revestimento Resistente a Honkai"
+			x: 4.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B514F6965902A9B"]
+			description: ["Use a caldeira de preparação para lixiviar os resíduos de polimerização, reponha titânio e ouro-fonte afinado e separe partículas úteis de contorno de grão. Os componentes nano desativados e o efluente são descartados separadamente."]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B57D28E5420D095"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere partículas do resíduo real de polimerização"
+			tasks: [{
+				consume_items: false
+				id: "4B52B1499313CDC0"
+				item: "hk3gtl:soulium_grain_boundary_inoculant"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_inoculant_recovery"]
+				type: "item"
+			}]
+			title: "Triagem de Núcleos Cristalinos de Resíduo de Polimerização"
+			x: 40.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["Após obter Carcaças HRV e conectar energia HRV, você pode unir o recozimento e o dimensionamento no Centro de Usinagem. Todas as entradas de itens e fluidos das duas etapas originais são mantidas, com um custo adicional de 230.400 HW por lote."]
+			icon: "hk3gtl:soulium_ingot"
+			id: "4B5D7551240A5C4F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Quatrocentos e vinte segundos reduzidos para cento e vinte segundos"
+			tasks: [{
+				consume_items: false
+				id: "4B52C4BF4995E953"
+				item: "hk3gtl:soulium_ingot"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_anneal_continuous"]
+				type: "item"
+			}]
+			title: "Recozimento e Corte Fixo Integrados de Soul Steel HRV"
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["Desmonte uma carcaça HRV para recuperar uma carcaça HCV, parte dos componentes de rede cristalina e sucata classificada. Materiais de blindagem, fixação, isolamento e encapsulamento são consumidos na manutenção."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B56E0A8546920BC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recupere o chassi do estágio anterior e alguns componentes"
+			tasks: [{
+				consume_items: false
+				id: "4B5D4EEF0A4AD291"
+				item: "hk3gtl:voltage_machine_casing_hcv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_casing_service"]
+				type: "item"
+			}]
+			title: "Manutenção e Desmontagem de Chassi HRV"
+			x: 8.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["4B556A1CCAFC2BA0"]
+			description: ["Envie os resíduos triados para o centro de separação centrífuga para obter os componentes recuperados e o rejeito final. Os componentes recuperados são usados para reformular precursores, enquanto o rejeito é inertizado separadamente."]
+			icon: "hk3gtl:resonance_oriented_lattice_recovered_fraction"
+			id: "4B56811CD786020F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fase reciclável separada do rejeito final"
+			tasks: [{
+				consume_items: false
+				id: "4B5C902644A7FD17"
+				item: "hk3gtl:resonance_oriented_lattice_recovered_fraction"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_scrap_separation"]
+				type: "item"
+			}]
+			title: "Separação com Perdas de Resíduos Classificados HRV"
+			x: 28.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B56811CD786020F"]
+			description: ["Recombine os componentes recuperados com matriz HCV nova, enxame de controle e materiais de interface necessários para refazer o precursor. O produto segue por crescimento direcional, moldagem e conformação superficial."]
+			icon: "hk3gtl:resonance_oriented_lattice_stage_1"
+			id: "4B583698911880B5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Após completar a função de dispersão, retorne ao processo de crescimento"
+			tasks: [{
+				consume_items: false
+				id: "4B56B78A1062E670"
+				item: "hk3gtl:resonance_oriented_lattice_stage_1"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_precursor_recovery"]
+				type: "item"
+			}]
+			title: "Precursor Recomposto de Componentes Recuperados HRV"
+			x: 32.0d
+			y: 58.0d
+		}
+		{
+			dependencies: ["4B53A71BFCA14E34"]
+			description: ["Processe o líquido de crescimento usado no Centro de Separação Centrífuga, reponha partículas de contorno de grão, solvente e consumíveis de purificação, recuperando parte do líquido de crescimento ativo."]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B5B7C1BB8921667"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "32.000 mB de líquido residual rendem 24.000 mB de solução de crescimento"
+			tasks: [{
+				icon: "hk3gtl:soulium_grain_boundary_inoculant"
+				id: "4B537C13A7B9A85C"
+				tags: ["hk3gtl_quest_hrv_growth_liquid_recovery"]
+				title: "Conclua um lote: Regeneração por Fracionamento do Líquido de Crescimento Ressonante"
+				type: "custom"
+			}]
+			title: "Regeneração por Fracionamento de Solução de Crescimento Ressonante"
+			x: 40.0d
+			y: 58.0d
+		}
+		{
+			dependencies: ["4B560A45C8B1AB68"]
+			description: ["Lotes rejeitados no estoque podem ser desmontados em sucata classificada e rejeitos. Produza os primeiros tarugos padrão aprovados pelo processo passo a passo anterior."]
+			icon: "hk3gtl:resonance_oriented_lattice_classified_scrap"
+			id: "4B5F63D8A588FAD1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Rotas de processamento reservadas para inventário antigo"
+			tasks: [{
+				consume_items: false
+				id: "4B5CB83B314795D0"
+				item: "hk3gtl:resonance_oriented_lattice_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_legacy_reject"]
+				type: "item"
+			}]
+			title: "Desmontagem de Materiais Rejeitados Históricos HRV"
+			x: 24.0d
+			y: 58.0d
+		}
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["Após obter carcaças e energia HRV, combine crescimento, moldagem e conformação de superfície no centro de usinagem. Todos os insumos sólidos e fluidos são mantidos; opera a 192 HW/t por 3.600 ticks, totalizando 691.200 HW."]
+			icon: "hk3gtl:resonance_oriented_lattice_billet"
+			id: "4B521EF6780A5406"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Setecentos segundos reduzidos para cento e oitenta segundos"
+			tasks: [{
+				consume_items: false
+				id: "4B533DAEC482E681"
+				item: "hk3gtl:resonance_oriented_lattice_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_growth_continuous"]
+				type: "item"
+			}]
+			title: "Crescimento e Conformação Integrados de Rede HRV"
+			x: 4.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B56811CD786020F"]
+			description: ["Envie o rejeito não recuperável ao Centro de Separação Centrífuga para inertização, descarregando cinzas e o resíduo correspondente. Deixe também espaço na fábrica para essa saída final."]
+			icon: "gtceu:ash_dust"
+			id: "4B5AF7E3350B9CCD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Concluir o processamento dos últimos rejeitos"
+			tasks: [{
+				consume_items: false
+				id: "4B5B586091281923"
+				item: "gtceu:ash_dust"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hrv_tail"]
+				type: "item"
+			}]
+			title: "Inertização de Rejeitos Finais HRV"
+			x: 24.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["4B537C1393006CC9"]
+			description: ["A carcaça HRV é usada tanto no reator compacto quanto na montagem da carcaça HDV. Mantenha ativas as linhas de aço-alma e de rede orientada, coletando efluentes e rejeitos sólidos separadamente."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B51372F71E2A4E1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Aço-Alma e redes orientadas ainda precisam continuar em produção"
+			tasks: [{
+				id: "4B538A2E499D9EA7"
+				tags: ["hk3gtl_quest_hrv_foundation"]
+				title: "Leia a dica de materiais da carcaça"
+				type: "checkmark"
+			}]
+			title: "Primeiro Lote de Chassis de Tensão Ressonante"
+			x: 8.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5BE03D48DB244E"]
+			description: ["Após concluir \"Estabilização de Energia Honkai Líquida\", use uma Montadora MAX com Circuito Programável 1 para combinar 2 carcaças HBV e materiais auxiliares em 1 carcaça HRV.", "Troque para o Circuito Programado nº 2 e use 2 carcaças HRV com materiais complementares para fabricar 1 carcaça HDV. Ambas as etapas exigem componentes de Aço-Alma impregnado abissal; veja a lista completa no JEI.", "Após desbloquear as receitas padrão do capítulo HDV, mude para as receitas alimentadas por HRV para produção em massa."]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5B003300000001"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primeiro lote de Casings para o Centro de Usinagem de Precisão de Soulium"
+			tasks: [{
+				consume_items: false
+				id: "4B5B003300000002"
+				item: "hk3gtl:voltage_machine_casing_hdv"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Receita Inicial do Chassi HDV"
+			x: 40.0d
+			y: 16.0d
+		}
+	]
+	subtitle: ["Tier17-HRV"]
+	title: "Tensão Ressonante HRV"
+}

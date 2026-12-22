@@ -1,0 +1,731 @@
+{
+  filename: "gtlel",
+  id: "6E2C44E100000001",
+  title: "gtlel",
+  subtitle: [
+    "The top row contains starter supplies. Check an item to automatically claim its crate.",
+    "Below is the changelog, compared against Enhanced {pack} without GTL-EL installed."
+  ],
+  icon: "minecraft:book",
+  order_index: 999,
+  default_quest_shape: "rsquare",
+  quests: [
+    {
+      id: "6E2C44E100000301",
+      title: "Universal Joint Factory — Full Structure",
+      description: [
+        "Supply contents: Universal Joint Factory controller, full set of structure blocks, 24 Super Pattern Buffers, 1 Wireless Energy Network Input Terminal, and 1 Adaptive Maintenance Hatch.",
+        "Difference from base: In the base pack, structural material rewards unlock along the tech questline. Here, you can claim the full crate—including the controller—right at the start."
+      ],
+      icon: "gtl_enhancedcore:universal_joint_factory",
+      modern: {
+        description: [
+          "Supply contents: Universal Joint Factory controller, full set of structure blocks, 24 Super Pattern Buffers, 1 Wireless Power Grid Input Terminal, and 1 Adaptive Maintenance Hatch. Please leave a 49×31×49 space.",
+          "On the front 11×13 panel, replace 25 Multi-Functional Casings with the pattern buffers and energy terminal. The included Adaptive Maintenance Hatch is optional (max 1).",
+          "Difference from base: The base quest requires crafting the controller first. Here, you can claim the controller and full set of materials right at the start."
+        ]
+      },
+      x: 0, y: 0,
+      tasks: [{ id: "6E2C44E100000401", type: "checkmark", title: "Claim Supplies" }],
+      rewards: [{
+        id: "6E2C44E100000501", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Universal Joint Factory - Full Structure"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 56b, Slot: 0, id: "gtceu:mv_machine_casing", realCount: 824},
+                      {Count: -14b, Slot: 1, id: "gtlcore:multi_functional_casing", realCount: 18162},
+                      {Count: 4b, Slot: 2, id: "gtceu:white_lamp", realCount: 4, tag: {bloom: 0b, inverted: 1b, lit: 1b}},
+                      {Count: 14b, Slot: 3, id: "gtceu:cupronickel_coil_block", realCount: 14},
+                      {Count: -100b, Slot: 4, id: "ae2:quartz_glass", realCount: 924},
+                      {Count: -12b, Slot: 5, id: "gtceu:solid_machine_casing", realCount: 244},
+                      {Count: 32b, Slot: 6, id: "gtceu:steel_pipe_casing", realCount: 32},
+                      {Count: -96b, Slot: 7, id: "gtceu:steel_gearbox", realCount: 416},
+                      {Count: 1b, Slot: 8, id: "gtl_enhancedcore:universal_joint_factory", realCount: 1},
+                      {Count: 1b, Slot: 9, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 24b, Slot: 10, id: "gtladditions:me_super_pattern_buffer", realCount: 24}
+                    ],
+                    modern: {
+                      Items: [
+                        {Count: -64b, Slot: 0, id: "gtceu:polished_red_granite", realCount: 4288},
+                        {Count: -64b, Slot: 1, id: "gtceu:polished_marble", realCount: 3776},
+                        {Count: -15b, Slot: 2, id: "gtceu:solid_machine_casing", realCount: 753},
+                        {Count: -106b, Slot: 3, id: "gtlcore:multi_functional_casing", realCount: 150},
+                        {Count: 1b, Slot: 8, id: "gtl_enhancedcore:universal_joint_factory", realCount: 1},
+                        {Count: 1b, Slot: 9, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                        {Count: 24b, Slot: 10, id: "gtladditions:me_super_pattern_buffer", realCount: 24}
+                      ]
+                    },
+                    extraItems: [{Count: 1b, Slot: 11, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1}],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Universal Joint Factory — Full Structure"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000302",
+      title: "Integrated Ore Processor — Full Structure",
+      description: [
+        "Supply contents: 1 full-structure crate for the Integrated Ore Processor, including the controller, structure blocks, parallel hatch, and supporting hatches.",
+        "Difference from base: You can claim the complete kit right at the start, skipping the time spent gathering structural blocks and hatches piece by piece."
+      ],
+      icon: "gtceu:integrated_ore_processor",
+      x: 3, y: 0,
+      tasks: [{ id: "6E2C44E100000402", type: "checkmark", title: "Claim Supplies" }],
+      rewards: [{
+        id: "6E2C44E100000502", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Integrated Ore Processor"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 1b, Slot: 0, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 1b, Slot: 1, id: "gtceu:integrated_ore_processor", realCount: 1},
+                      {Count: 16b, Slot: 2, id: "gtceu:blue_steel_frame", realCount: 16},
+                      {Count: 34b, Slot: 3, id: "gtceu:tungstensteel_pipe_casing", realCount: 34},
+                      {Count: 16b, Slot: 4, id: "gtceu:tungstensteel_gearbox", realCount: 16},
+                      {Count: 48b, Slot: 5, id: "gtceu:laminated_glass", realCount: 48},
+                      {Count: -128b, Slot: 6, id: "gtceu:sturdy_machine_casing", realCount: 128},
+                      {Count: -128b, Slot: 7, id: "gtceu:clean_machine_casing", realCount: 128},
+                      {Count: 1b, Slot: 8, id: "gtladditions:super_parallel_hatch", realCount: 1},
+                      {Count: 1b, Slot: 9, id: "gtladditions:spectral_analysis_hatch", realCount: 1, tag: {blue: 253, color: -13400326, green: 132, "gtlcore:renderDisabled": 0b, red: 54}},
+                      {Count: 1b, Slot: 10, id: "gtceu:me_dual_hatch_stock_part_machine", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "gtceu:me_extended_export_buffer", realCount: 1},
+                      {Count: 2b, Slot: 12, id: "gtceu:tag_filter_me_stock_bus_part_machine", realCount: 2},
+                      {Count: 1b, Slot: 13, id: "gtceu:zpm_muffler_hatch", realCount: 1},
+                      {Count: 1b, Slot: 14, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1}
+                    ],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Integrated Ore Processor — Full Structure"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000303",
+      title: "Starter Tools",
+      description: [
+        "Supply contents: 1 starter toolbox containing terminals, AE pattern hardware, and Quantum Bridge components. Crossover items like the Multiblock Placement Tool are included based on installed mods.",
+        "Difference from base: You can claim all of these tools at once from the start. The Ultimate Terminal has AE Mode disabled by default—bind it to your own AE network before enabling it."
+      ],
+      icon: "meplacementtool:multiblock_placement_tool",
+      modern: {
+        icon: "gtl_enhancedcore:multiblock_builder",
+        description: [
+          "Supply contents: The starter toolbox contains a Multiblock Builder, terminals, AE pattern hardware, and Quantum Bridge components. Crossover items are included based on installed mods.",
+          "Difference from base: You can start building factories with the Multiblock Builder right away. The Ultimate Terminal has AE Mode disabled by default—bind it to your own AE network before enabling it."
+        ]
+      },
+      x: 6, y: 0,
+      tasks: [{ id: "6E2C44E100000403", type: "checkmark", title: "Claim Supplies" }],
+      rewards: [{
+        id: "6E2C44E100000503", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Starter Tools"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 1b, Slot: 0, id: "meplacementtool:multiblock_placement_tool", realCount: 1, tag: {internalCurrentPower: 3200000.0d}},
+                      {Count: 1b, Slot: 1, id: "ae2_ftbquest_detector:me_quests_detector", realCount: 1},
+                      {Count: 64b, Slot: 3, id: "expatternprovider:ex_pattern_provider", realCount: 64},
+                      {Count: 1b, Slot: 4, id: "expatternprovider:infinity_cell", realCount: 1, tag: {record: {"#c": "ae2:i", id: "minecraft:cobblestone"}}},
+                      {Count: 1b, Slot: 6, id: "expatternprovider:infinity_cell", realCount: 1, tag: {record: {"#c": "ae2:i", id: "ae2:blank_pattern"}}},
+                      {Count: 1b, Slot: 7, id: "ae2:pattern_access_terminal", realCount: 1},
+                      {Count: 8b, Slot: 8, id: "ae2:quantum_ring", realCount: 8},
+                      {Count: 1b, Slot: 9, id: "ae2:quantum_link", realCount: 1},
+                      {Count: 1b, Slot: 13, id: "ae2wtlib:wireless_pattern_encoding_terminal", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 1b, Slot: 14, id: "gtmthings:wireless_energy_monitor", realCount: 1},
+                      {Count: 1b, Slot: 15, id: "ae2wtlib:magnet_card", realCount: 1},
+                      {Count: 1b, Slot: 16, id: "wmp:hov", realCount: 1},
+                      {Count: 0b, Slot: 17, id: "ae2:purple_smart_cable", realCount: 256},
+                      {Count: 1b, Slot: 18, id: "gtlcore:ultimate_terminal", realCount: 1, tag: {
+                        AEMode: 0b,
+                        DismantleMode: 0b, NoHatchMode: 1b, RepeatCount: 0, ReplaceMode: 1b, Tier: 6,
+                        TierSelections: {coil: "kubejs:eternity_coil_block", sc: "gtlcore:ultimate_stellar_containment_casing", sepm: "gtlcore:power_module_7"}, blocks: "sepm"
+                      }},
+                      {Count: 64b, Slot: 19, id: "wmp:zijizhezhongxigua", realCount: 64},
+                      {Count: 1b, Slot: 20, id: "wmp:watermelon_generator", realCount: 1},
+                      {Count: 1b, Slot: 21, id: "ae2wtlib:quantum_bridge_card", realCount: 1},
+                      {Count: 2b, Slot: 22, id: "ae2:quantum_entangled_singularity", realCount: 2, tag: {freq: 179700910960700L}},
+                      {Count: 1b, Slot: 23, id: "gtl_enhancedcore:claim_replacement_terminal", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "ae2:wireless_crafting_terminal", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 64b, Slot: 2, id: "expatternprovider:ex_interface", realCount: 64},
+                      {Count: 1b, Slot: 5, id: "expatternprovider:infinity_cell", realCount: 1},
+                      {Count: 1b, Slot: 10, id: "sov:spear_of_void", realCount: 1, tag: {Enchantments: [{id: "minecraft:silk_touch", lvl: 1s}], "GT.Behaviours": {}, sov_tool_mode: "universal"}},
+                      {Count: 1b, Slot: 12, id: "expatternprovider:wireless_ex_pat", realCount: 1, tag: {internalCurrentPower: 1600000.0d}},
+                      {Count: 1b, Slot: 24, id: "ae2:wireless_access_point", realCount: 1}
+                    ],
+                    modern: {
+                      extraItems: [{Count: 1b, Slot: 25, id: "gtl_enhancedcore:multiblock_builder", realCount: 1}]
+                    },
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Starter Tools"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000304",
+      title: "Large Furnace — Full Structure",
+      subtitle: "0.2.2 · Enhanced {pack}",
+      description: [
+        "Supply contents: Large Furnace controller and all structural materials for the hatchless blueprint. Lava is supplied as Lava Buckets matching the required source blocks.",
+        "Also includes 1 each of: Super Parallel Control Hatch, Adaptive Maintenance Hatch, Wireless Power Grid Input Terminal, Extended ME Output Buffer, ME Stocking Input Buffer, and Super Pattern Buffer.",
+        "Difference from base: Check the quest at the start to claim the full crate. When installing hatches, replace the casings at their corresponding positions."
+      ],
+      icon: "gtl_enhancedcore:large_furnace",
+      x: 9, y: 0,
+      tasks: [{ id: "6E2C44E100000404", type: "checkmark", title: "Claim Supplies" }],
+      rewards: [{
+        id: "6E2C44E100000504", type: "item", auto: "enabled", team_reward: false,
+        item: {
+          id: "sophisticatedstorage:chest", Count: 1b,
+          tag: {
+            BlockEntityTag: {
+              ForgeCaps: {}, displayName: '{"text":"Large Furnace — Full Structure"}', id: "sophisticatedstorage:chest", packed: 0b,
+              storageWrapper: {
+                contents: {
+                  inventory: {
+                    Items: [
+                      {Count: 2b, Slot: 1, id: "gtceu:solid_machine_casing", realCount: 258},
+                      {Count: -110b, Slot: 2, id: "gtceu:steel_block", realCount: 146},
+                      {Count: 102b, Slot: 3, id: "gtceu:firebricks", realCount: 102},
+                      {Count: 56b, Slot: 4, id: "minecraft:lava_bucket", realCount: 56}
+                    ],
+                    modern: {
+                      Items: [
+                        {Count: -5b, Slot: 1, id: "gtceu:solid_machine_casing", realCount: 251},
+                        {Count: -115b, Slot: 2, id: "gtceu:steel_block", realCount: 141},
+                        {Count: 100b, Slot: 3, id: "gtceu:firebricks", realCount: 100},
+                        {Count: 42b, Slot: 4, id: "minecraft:lava_bucket", realCount: 42}
+                      ]
+                    },
+                    extraItems: [
+                      {Count: 1b, Slot: 0, id: "gtl_enhancedcore:large_furnace", realCount: 1},
+                      {Count: 64b, Slot: 5, id: "gtceu:coke_oven_bricks", realCount: 64},
+                      {Count: 89b, Slot: 6, id: "minecraft:iron_bars", realCount: 89},
+                      {Count: 1b, Slot: 9, id: "gtladditions:super_parallel_hatch", realCount: 1},
+                      {Count: 1b, Slot: 10, id: "gtl_enhancedcore:adaptive_maintenance_hatch", realCount: 1},
+                      {Count: 1b, Slot: 11, id: "gtladditions:wireless_energy_network_input_terminal", realCount: 1},
+                      {Count: 1b, Slot: 12, id: "gtceu:me_extended_export_buffer", realCount: 1},
+                      {Count: 1b, Slot: 13, id: "gtceu:me_dual_hatch_stock_part_machine", realCount: 1},
+                      {Count: 1b, Slot: 14, id: "gtladditions:me_super_pattern_buffer", realCount: 1}
+                    ],
+                    Size: 27
+                  },
+                  partitioner: {baseIndexes: [I;0], inventoryPartNames: ["default"]},
+                  upgradeInventory: {Items: [{Count: 1b, Slot: 0, id: "sophisticatedstorage:stack_upgrade_omega_tier"}], Size: 1}
+                },
+                numberOfInventorySlots: 27, numberOfUpgradeSlots: 1,
+                renderInfo: {upgradeItems: [{Count: 1b, id: "sophisticatedstorage:stack_upgrade_omega_tier"}]},
+                settings: {global: {}}, sortBy: "name"
+              },
+              woodType: "oak"
+            },
+            RepairCost: 0,
+            display: {Lore: ['"(+NBT)"'], Name: '{"text":"Large Furnace — Full Structure"}'},
+            woodType: "oak"
+          }
+        }
+      }]
+    },
+    {
+      id: "6E2C44E100000101",
+      title: "Circuit 5: Extreme Overclock",
+      subtitle: "0.1.0 · Eye of Harmony & Arcanic Astrograph",
+      description: [
+        "Update: With enhanceOriginalMachines enabled, set the input bus circuit to 5 to run each Cosmic Simulation batch in a fixed 20 ticks (1 second), unaffected by GTL Core's recipe duration multiplier.",
+        "Difference from base: The base pack caps at Circuit 4's triple overclock. For the same recipe and parallel count, Circuit 5 yields 2× the item and fluid outputs of Circuit 4."
+      ],
+      tasks: [{ id: "6E2C44E100000201", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 4,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E100000102",
+      title: "Machine Item Tooltips",
+      subtitle: "0.1.0–0.1.1 · Eye of Harmony & Arcanic Astrograph",
+      description: [
+        "Update: Added Circuit 5 documentation to the tooltips of the Eye of Harmony and Arcanic Astrograph. 0.1.1 completed the resource pack metadata so the tooltip text displays properly.",
+        "Difference from base: Base tooltips lack Circuit 5 details; hovering now shows the fixed duration, waived fluid inputs, and output multiplier."
+      ],
+      tasks: [{ id: "6E2C44E100000202", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 4,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000103",
+      title: "Chain Command Block: Restrictions Removed",
+      subtitle: "0.1.2 · Creative Aggregator",
+      description: [
+        "Update: Removed the dimension requirement and computation cost from the Chain Command Block recipe. Ingredients, EU/t, and duration remain unchanged.",
+        "Difference from base: The base pack requires running inside the Creative dimension with continuous computation supplied. You can now run this recipe in any dimension with no computation needed."
+      ],
+      tasks: [{ id: "6E2C44E100000203", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 4,
+      icon: "minecraft:chain_command_block"
+    },
+    {
+      id: "6E2C44E100000104",
+      title: "Repeating Command Block: Restrictions Removed",
+      subtitle: "0.1.2 · Creative Aggregator",
+      description: [
+        "Update: Removed the dimension requirement and computation cost from the Repeating Command Block recipe. Ingredients, EU/t, and duration remain unchanged.",
+        "Difference from base: The base pack requires supplying computation in the Creative dimension. Both requirements are now removed; the Circuit 1 in-place conversion recipe remains unchanged."
+      ],
+      tasks: [{ id: "6E2C44E100000204", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 7,
+      icon: "minecraft:repeating_command_block"
+    },
+    {
+      id: "6E2C44E100000105",
+      title: "Circuit 5: Waives Three Fluid Inputs",
+      subtitle: "0.1.3 · Eye of Harmony & Arcanic Astrograph",
+      description: [
+        "Update: Circuit 5 waives Hydrogen, Helium, and Cosmic Element inputs. Wireless EU deduction and all other inputs follow Circuit 4.",
+        "Difference from base: Base Circuit 4 still requires replenishing Hydrogen, Helium, and Cosmic Element for recipes that use it. With Circuit 5, these three fluids no longer bottleneck continuous operation."
+      ],
+      tasks: [{ id: "6E2C44E100000205", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 7,
+      icon: "minecraft:glass_bottle"
+    },
+    {
+      id: "6E2C44E100000106",
+      title: "Raw Star Mixture Plasma: Dedicated Recipe",
+      subtitle: "0.1.4 · Eye of Harmony & Arcanic Astrograph",
+      description: [
+        "Update: Added a dedicated recipe with no byproducts. Each craft turns 1 Naquadria Bomb and 1,024,000 mB Cosmic Element into 31,457,280 mB. Creative Dimension Data may stay inside the controller without changing the dedicated output.",
+        "Difference from base: The base multi-output Cosmic Simulation yields 1,310,720 mB per craft; the dedicated recipe's base output is 24× higher. With Circuit 5, each craft uses only 1 bomb and outputs 62,914,560 mB in a fixed 20 ticks (before parallel)."
+      ],
+      tasks: [{ id: "6E2C44E100000206", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 7,
+      icon: "kubejs:naquadria_charge"
+    },
+    {
+      id: "6E2C44E100000107",
+      title: "Time Shard: Guaranteed Output",
+      subtitle: "0.1.5–0.1.6 · Quantum Manipulator",
+      description: [
+        "Update: Set to Circuit 2 to consume 400 mB Cosmic Element per craft for a guaranteed 1 Time Shard. Requires 1 16x Spacetime Wire, 1 White Dwarf Matter Nanoswarm, and 1 Black Dwarf Matter Nanoswarm—all three are non-consumed catalysts.",
+        "Difference from base: The original recipe uses 100 mB Cosmic Element per craft with a 25% base chance. The new recipe matches the expected Cosmic Element cost per shard with zero RNG. Remove Circuit 2 to use the original chance-based recipe."
+      ],
+      tasks: [{ id: "6E2C44E100000207", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 10,
+      icon: "kubejs:timepiece"
+    },
+    {
+      id: "6E2C44E100000108",
+      title: "Cosmic Simulation: Fluid Output Slot Display",
+      subtitle: "0.1.7 · Recipe UI",
+      description: [
+        "Update: The Cosmic Simulation recipe UI now reserves at least 24 fluid output slots.",
+        "Difference from base: The base pack allocates display slots from the recipe type's registered cap, so recipes with many fluid outputs could be truncated. This only affects the recipe UI; actual machine outputs and storage remain unchanged."
+      ],
+      tasks: [{ id: "6E2C44E100000208", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 10,
+      icon: "minecraft:bucket"
+    },
+    {
+      id: "6E2C44E100000109",
+      title: "Quantum Anomaly: Guaranteed Output",
+      subtitle: "0.1.8–0.1.9 · Quantum Manipulator",
+      description: [
+        "Update: Set to Circuit 1 to consume 10 Entangled Singularities, 1,440 mB Duranium, and 1,000 mB Excited Exotic Hyperdimensional Catalyst per craft for a guaranteed 1 Quantum Anomaly. Requires 1 Draconium Nanoswarm (not consumed).",
+        "Difference from base: The original recipe has a 10% base chance (10 runs on average per anomaly). The new recipe bundles 10 runs' worth of consumables for a guaranteed output in one craft. Remove Circuit 1 to use the original chance-based recipe."
+      ],
+      tasks: [{ id: "6E2C44E100000209", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 10,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E10000010A",
+      title: "Miracle Crystal: Infinity Cell",
+      subtitle: "0.1.9–0.1.11 · Infinity Singularity Compressor",
+      description: [
+        "Update: Consumes 2,147,483,647 Miracle Crystals in the Infinity Singularity Compressor to produce 1 matching Infinity Cell. 0.1.11 adjusted the original 10 billion requirement down to the 32-bit int cap.",
+        "Difference from base: The base Infinity Singularity Compressor has no Infinity Cell recipe for Miracle Crystal; you can now use your crystals to craft it."
+      ],
+      tasks: [{ id: "6E2C44E10000020A", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 13,
+      icon: "gtlcore:miracle_crystal"
+    },
+    {
+      id: "6E2C44E10000010B",
+      title: "Stargate Crystal Slurry: Infinity Cell",
+      subtitle: "0.1.9–0.1.11 · Infinity Singularity Compressor",
+      description: [
+        "Update: Consumes 2,147,483,647 mB of Stargate Crystal Slurry (2,147,483 buckets + 647 mB) in the Infinity Singularity Compressor to produce 1 matching Infinity Cell. 0.1.11 adjusted the original 1.024 billion buckets down to the int limit in mB.",
+        "Difference from base: The base Infinity Singularity Compressor has no Infinity Cell recipe for Stargate Crystal Slurry; you can now feed the slurry directly to craft it."
+      ],
+      tasks: [{ id: "6E2C44E10000020B", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 13,
+      icon: "minecraft:amethyst_shard"
+    },
+    {
+      id: "6E2C44E10000010C",
+      title: "UU-Matter: Infinity Cell",
+      subtitle: "0.1.15 · Infinity Singularity Compressor",
+      description: [
+        "Update: Feed 2,147,483,647 mB of UU-Matter into the Infinity Singularity Compressor to craft 1 UU-Matter Infinity Cell.",
+        "Difference from base: The base compressor has no Infinity Cell recipe for UU-Matter. Amount, EU/t, and duration match the Stargate Crystal Slurry recipe."
+      ],
+      tasks: [{ id: "6E2C44E10000020C", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 16,
+      icon: "gtceu:uu_matter_bucket"
+    },
+    {
+      id: "6E2C44E10000010D",
+      title: "UU-Amplifier: Infinity Cell",
+      subtitle: "0.1.15 · Infinity Singularity Compressor",
+      description: [
+        "Update: Feed 2,147,483,647 mB of UU-Amplifier into the Infinity Singularity Compressor to craft 1 UU-Amplifier Infinity Cell.",
+        "Difference from base: The base compressor has no Infinity Cell recipe for UU-Amplifier. Amount, EU/t, and duration match the Stargate Crystal Slurry recipe."
+      ],
+      tasks: [{ id: "6E2C44E10000020D", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 16,
+      icon: "gtceu:uu_amplifier_bucket"
+    },
+    {
+      id: "6E2C44E10000010E",
+      title: "Cosmic Simulation: Recipe Lookup",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Circuit 5 looks up recipes using available items and patterns, reusing the filtered input list to cut down the overhead of repeatedly copying large output lists.",
+        "Difference from base: The base pack checks actual fluid contents during lookup. Now Circuit 5 finds the matching recipe even without Hydrogen, Helium, or Cosmic Element present."
+      ],
+      tasks: [{ id: "6E2C44E10000020E", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 19,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E10000010F",
+      title: "Time Shard: Circuit 2",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Insert Circuit 2 to select the guaranteed output. If less than 400 mB Cosmic Element is available, the machine waits for refill instead of falling back to the chance-based recipe.",
+        "Difference from base: The base pack only offers the chance-based recipe costing 100 mB Cosmic Element per craft. Remove Circuit 2 to switch back."
+      ],
+      tasks: [{ id: "6E2C44E10000020F", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 19,
+      icon: "kubejs:timepiece"
+    },
+    {
+      id: "6E2C44E100000110",
+      title: "Quest Chapter: Updates & Backups",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Whenever the chapter or supplies change, a backup is created before updating. Chapters modified by server admins keep their custom text to be merged manually.",
+        "Difference from base: The base pack does not include the gtlel chapter. This chapter reuses existing quest and reward IDs so progress is preserved across updates."
+      ],
+      tasks: [{ id: "6E2C44E100000210", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 19,
+      icon: "minecraft:writable_book"
+    },
+    {
+      id: "6E2C44E100000111",
+      title: "Infinity Cells: Material List",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Miracle Crystal, Stargate Crystal Slurry, UU-Matter, and UU-Amplifier are registered via the Enhanced pack's material list. If a server admin already configured any of these materials, their custom quantity is respected.",
+        "Difference from base: The default base material list omits these four entries. Now both the compressor recipes and ExtendedAE's cell list share this registration."
+      ],
+      tasks: [{ id: "6E2C44E100000211", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 22,
+      icon: "expatternprovider:infinity_cell"
+    },
+    {
+      id: "6E2C44E100000112",
+      title: "Extreme Overclock: Switching Circuits",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Circuit 5 is checked every time a new Cosmic Simulation batch looks up a recipe. Switching back to a normal circuit takes effect on the next batch while the current batch keeps its settings.",
+        "Difference from base: The base pack refreshes circuit state every 20 ticks. After toggling Extreme Overclock, the next batch picks it up immediately without waiting for the periodic tick."
+      ],
+      tasks: [{ id: "6E2C44E100000212", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 22,
+      icon: "gtceu:programmed_circuit"
+    },
+    {
+      id: "6E2C44E100000113",
+      title: "Extreme Overclock: Machine Panel",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: The machine panel displays Extreme Overclock's fixed duration, doubled output, and three waived fluids. When enhanceOriginalMachines is disabled, tooltips no longer recommend Circuit 5.",
+        "Difference from base: The base panel only shows standard startup costs and buffers. You can now confirm directly in the panel whether the current batch uses Circuit 5."
+      ],
+      tasks: [{ id: "6E2C44E100000213", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 22,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000114",
+      title: "Dedicated Plasma: Keeps Creative Dimension Data",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: The dedicated recipe is no longer overridden by Creative Dimension Data in the controller. Normal circuits yield 31,457,280 mB per craft; Circuit 5 yields 62,914,560 mB.",
+        "Difference from base: Creative Dimension Data normally replaces Cosmic Simulation outputs with 15,728,640 mB of plasma. Other Cosmic Simulation recipes keep that behavior."
+      ],
+      tasks: [{ id: "6E2C44E100000214", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 25,
+      icon: "kubejs:naquadria_charge"
+    },
+    {
+      id: "6E2C44E100000115",
+      title: "Ultimate Terminal: Self-Bind AE",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Newly claimed Ultimate Terminals have no preset coordinates and start with AE Mode disabled. Bind your own network before enabling it; build tier and coil settings remain unchanged.",
+        "Difference from base: The base pack does not include this starter toolbox. You can now configure the terminal directly for your own base location."
+      ],
+      tasks: [{ id: "6E2C44E100000215", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 25,
+      icon: "gtlcore:ultimate_terminal"
+    },
+    {
+      id: "6E2C44E100000116",
+      title: "Quantum Manipulator: Recipe Selection",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Circuit 1 guarantees Quantum Anomaly, Circuit 2 guarantees Time Shard, and Circuit 3 (added in 0.1.17) consumes 1 Cosmic Singularity to guarantee 10 Cosmic Ingots.",
+        "Difference from base: Circuits only affect their corresponding chance-based recipes. Remove the circuit to use the original recipe; all other recipes retain their original conditions."
+      ],
+      tasks: [{ id: "6E2C44E100000216", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 25,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E100000117",
+      title: "Starter Tools: Optional Crossovers",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: The supply crate only grants items registered in the current modpack. If a quest icon's item is missing, it falls back to a chest icon.",
+        "Difference from base: The base pack lacks this starter supply. Even if an optional crossover mod is missing, the remaining tools can still be claimed normally."
+      ],
+      tasks: [{ id: "6E2C44E100000217", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 28,
+      icon: "minecraft:chest"
+    },
+    {
+      id: "6E2C44E100000118",
+      title: "Extreme Overclock: Startup Power",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Circuit 5 deducts wireless EU using Circuit 4's formula. It will not start if unbound or lacking sufficient energy.",
+        "Difference from base: Base startup also checks and consumes Hydrogen and Helium. Circuit 5 skips both, while Circuits 1–4 keep the original flow."
+      ],
+      tasks: [{ id: "6E2C44E100000218", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 28,
+      icon: "minecraft:redstone"
+    },
+    {
+      id: "6E2C44E100000119",
+      title: "Build Environment: Java Version",
+      subtitle: "0.1.16 · GTL-EL",
+      description: [
+        "Update: Windows builds prefer JAVA_HOME and fall back to Java on PATH if unset. Use JDK 21 when compiling from source.",
+        "Difference from base: This only affects building GTL-EL. Enhanced pack launch arguments, saves, and recipe values remain unchanged."
+      ],
+      tasks: [{ id: "6E2C44E100000219", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 28,
+      icon: "minecraft:book"
+    },
+    {
+      id: "6E2C44E10000011A",
+      title: "Bulk Cosmic Ingot Crafting",
+      subtitle: "0.1.17 · GTL-EL",
+      description: [
+        "With Circuit 3, the Quantum Manipulator runs in 200 ticks (10 seconds) base, consuming 1 Cosmic Singularity to guarantee 10 Cosmic Ingots. Neither the circuit nor the 1 Cosmic Neutronium Nanoswarm is consumed.",
+        "Each batch also requires 10 Hypercubes, 10 Infinity Ingots, 5,760 mB each of White Dwarf Matter and Black Dwarf Matter, and 5,000 mB of Primordial Matter Fluid.",
+        "In the base pack, each Cosmic Ingot has a 10% chance to consume 1 Cosmic Singularity. This recipe deducts the exact average for 10 crafts upfront; remove Circuit 3 to use the original recipe."
+      ],
+      tasks: [{ id: "6E2C44E10000021A", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 31,
+      icon: "gtceu:cosmic_ingot"
+    },
+    {
+      id: "6E2C44E10000011B",
+      title: "Starter Supplies: Factory Blueprints",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Update: The Universal Joint Factory keeps the 3.9.5 blueprint, still containing White Lamps, Cupronickel Coils, and Quartz Glass. The standard Integrated Ore Processor keeps its original structure crate.",
+        "Difference from base: Both factories' controllers and materials can be claimed right at the start. The Universal Joint Factory also includes 24 Super Pattern Buffers and 1 Wireless Energy Network Input Terminal."
+      ],
+      modern: {
+        description: [
+          "Update: The Universal Joint Factory follows the 4.0 blueprint with 4,288 Polished Red Granite, 3,776 Polished Marble, 753 Solid Machine Casings, and 150 Multi-Functional Casings. The standard Integrated Ore Processor keeps its original structure crate.",
+          "Difference from base: You can claim the controller and all materials right at the start. After installing the included 24 Super Pattern Buffers and 1 Wireless Power Grid Input Terminal, 25 Multi-Functional Casings will remain spare."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021B", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 31,
+      icon: "gtl_enhancedcore:universal_joint_factory"
+    },
+    {
+      id: "6E2C44E10000011C",
+      title: "Starter Tools: Multiblock Building",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Update: 3.9.5 keeps the original toolbox, with both Entangled Singularities tuned to the same frequency. Missing crossover mods simply skip their respective items.",
+        "Difference from base: You can claim the Ultimate Terminal right at the start. With the corresponding crossover mod enabled, the crate also includes a charged Multiblock Placement Tool."
+      ],
+      modern: {
+        icon: "gtl_enhancedcore:multiblock_builder",
+        description: [
+          "Update: The 4.0 toolbox adds a Multiblock Builder. Place the controller first, then scan and preview with the builder. Once the main body is built, install hatches and buses manually.",
+          "Difference from base: You can claim the builder and a pair of matched-frequency Entangled Singularities right at the start. Missing crossover mods simply skip their respective items."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021C", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 31,
+      icon: "meplacementtool:multiblock_placement_tool"
+    },
+    {
+      id: "6E2C44E10000011D",
+      title: "Quantum Manipulator: Recipe Durations",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Update: Circuit 1's Quantum Anomaly stays at 10 ticks. Circuit 2's Time Shard and Circuit 3's Cosmic Ingot both have a base duration of 200 ticks.",
+        "Difference from base: The original recipe has a 10% chance per run to yield a Quantum Anomaly. Circuit 1 combines 10 runs' worth of materials to guarantee 1."
+      ],
+      modern: {
+        description: [
+          "Update: Circuit 1's Quantum Anomaly now takes 10× the original recipe duration (scaled by the pack's duration multiplier; 800 ticks / 40 seconds by default). Circuit 2's Time Shard and Circuit 3's Cosmic Ingot stay at 200 ticks base.",
+          "Difference from base: The original recipe has a 10% chance per run to yield a Quantum Anomaly. Circuit 1 combines both materials and duration of 10 runs to guarantee 1."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021D", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 34,
+      icon: "kubejs:quantum_anomaly"
+    },
+    {
+      id: "6E2C44E10000011E",
+      title: "Eye of Harmony: Startup Power",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Update: 3.9.5 keeps the original startup logic. With Circuit 5, the Eye of Harmony deducts wireless EU using Circuit 4's formula.",
+        "Difference from base: Hydrogen and Helium are waived on startup, and Cosmic Element is waived in recipes. Each batch takes 20 ticks and doubles both item and fluid outputs at the same parallel count."
+      ],
+      modern: {
+        title: "Eye of Harmony: Dual-Thread Execution",
+        description: [
+          "Update: Circuit 5 uses 4.0's dual-thread system. Each batch runs up to two different Cosmic Simulation recipes, deducting wireless EU and inputs for each before merging and outputting all results together.",
+          "Difference from base: Both recipes waive Hydrogen, Helium, and Cosmic Element, completing together in 20 ticks. Each recipe yields 2× the item and fluid outputs of Circuit 4 at the same parallel count."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021E", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 34,
+      icon: "gtceu:eye_of_harmony"
+    },
+    {
+      id: "6E2C44E10000011F",
+      title: "Arcanic Astrograph: Cosmic Simulation",
+      subtitle: "0.2.0 · Enhanced {pack}",
+      description: [
+        "Update: In 3.9.5, the Arcanic Astrograph shares startup rules with the Eye of Harmony. Set the input bus to Circuit 5 to enable Extreme Overclock.",
+        "Difference from base: Each Cosmic Simulation batch takes a fixed 20 ticks with Hydrogen, Helium, and Cosmic Element waived. You still must bind a wireless energy network with sufficient startup power."
+      ],
+      modern: {
+        title: "Arcanic Astrograph: Independent Execution",
+        description: [
+          "Update: In 4.0, the Arcanic Astrograph resolves Cosmic Simulation independently. Each batch picks one recipe and calculates startup power from actual parallel count and Arcanic Armillary readiness. With Circuit 5, if output space is full on completion, it waits for room before outputting.",
+          "Difference from base: Circuit 5 deducts wireless EU as usual while waiving Hydrogen, Helium, and Cosmic Element. Each batch takes 20 ticks and yields 2× the item and fluid outputs of Circuit 4 at the same parallel count."
+        ]
+      },
+      tasks: [{ id: "6E2C44E10000021F", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 34,
+      icon: "gtladditions:arcanic_astrograph"
+    },
+    {
+      id: "6E2C44E100000120",
+      title: "Virtual Marker Restoration",
+      subtitle: "0.2.1 Added · 0.2.2 Fixed · 0.2.3 Sync Adjusted · Enhanced {pack}",
+      description: [
+        "Update: Breaking a preset-park multiblock controller restores its Virtual Marker if the spot remains empty. Supports empty-hand breaking in Creative mode and HK3GTL expansion slots.",
+        "0.2.3: Confirms controller removal first, then syncs the marker block and machine data on the next tick to prevent markers from erroneously displaying as unassigned with a 1×1×1 size.",
+        "Placing a controller saves the original marker; 4.0 also records its facing. For slots already emptied in older saves, place a controller back at the original coordinates and break it again.",
+        "Difference from base: In the base pack, markers vanish when a controller is placed and never return when broken. You can now relocate using the marker, or simply break it to leave the spot empty."
+      ],
+      tasks: [{ id: "6E2C44E100000220", type: "checkmark", title: "Mark as Read" }],
+      x: 0, y: 37,
+      icon: "gtl_enhancedcore:virtual_marker"
+    }
+  ],
+  modernQuests: [
+    {
+      id: "6E2C44E100000121",
+      title: "Fragment World Collector: Circuit Mode Selection",
+      subtitle: "0.2.4 · Enhanced 4.0 Temporary Fix",
+      description: [
+        "Circuit 1 mines ores; Circuit 2 harvests fluids with a drill. Circuits are not consumed. Set the circuit on both standard and Large Fragment World Collectors.",
+        "Difference from base: After merging recipes in the base pack, fluid harvesting could accidentally match mining recipes. Now Circuit 2 pauses when missing a drill instead of falling back to mining.",
+        "Recipes of the same type still merge. Mining can still yield its original fluid byproducts."
+      ],
+      tasks: [{ id: "6E2C44E100000221", type: "checkmark", title: "Mark as Read" }],
+      x: 3, y: 37,
+      icon: "gtceu:large_fragment_world_collection_machine"
+    },
+    {
+      id: "6E2C44E100000122",
+      title: "Fusion Reactor: Preserves Upgrade Progress",
+      subtitle: "0.2.4 · Enhanced 4.0 Temporary Fix",
+      description: [
+        "Standard and Compact Fusion Reactors separately save unlocked and active upgrade tiers. After reloading a save, the structure and energy hatches must still meet the corresponding tier requirements.",
+        "Difference from base: Re-forming the multiblock in the base pack could lose paid upgrades. Unlocked tiers no longer require paying materials a second time.",
+        "Upgrade progress already lost before installing this patch cannot be recovered automatically."
+      ],
+      tasks: [{ id: "6E2C44E100000222", type: "checkmark", title: "Mark as Read" }],
+      x: 6, y: 37,
+      icon: "gtl_enhancedcore:fusion_reactor_series"
+    }
+  ]
+}

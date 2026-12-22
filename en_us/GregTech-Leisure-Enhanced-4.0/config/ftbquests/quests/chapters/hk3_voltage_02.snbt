@@ -1,0 +1,1984 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_02"
+	group: "68CBF1606D696C68"
+	icon: "hk3gtl:voltage_machine_casing_hcv"
+	id: "4B537D3B302B7DCC"
+	order_index: 17
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Requires HBV Machine Casings and the \"Liquid Honkai Energy Stabilization\" research. The Stabilization Tower uses Programmed Circuit #1, which is not consumed.", "First inspect the adaptive substrate in the Spectral Array to complete the circuit adaptation research. Lattice circuits assemble HBV parts, while the Injector supplies HW to nanodevices.", "The institute and production machines each have their own power requirements. Before starting them, check the voltage and the HW balance of the player bound to the controller."]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B554BD2F769695B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Lattice circuits and nanotechnology"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5641AD1425B927"
+					item: "hk3gtl:voltage_machine_casing_hbv"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:honkai_energy_crystal"
+					id: "4B5D21921711FF57"
+					tags: ["hk3gtl_quest_hcv_start"]
+					title: "Complete Liquid Honkai Energy Stabilization Research"
+					type: "custom"
+				}
+			]
+			title: "From HBV to HCV"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Continue processing the Soulsteel plates and rods from the previous stage into fine wires, foils, and sealing rings. Both the electronics workshop and fluid-line assembly need them."]
+			icon: "hk3gtl:abyss_impregnated_soulium_fine_wire"
+			id: "4B56D9767054FD7F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fine Wires, Thin Foils and Sealing Rings"
+			tasks: [
+				{
+					consume_items: false
+					count: 128L
+					id: "4B5A572E5CB36F83"
+					item: "hk3gtl:abyss_impregnated_soulium_fine_wire"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B58CE19C90E1A4B"
+					item: "hk3gtl:abyss_impregnated_soulium_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50CE11DBC93410"
+					item: "hk3gtl:abyss_impregnated_soulium_ring"
+					type: "item"
+				}
+			]
+			title: "Soul Steel Electronic Form"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Formulate the growth medium from crystals, doping materials, and stabilizing liquid. Start the first batch with fresh materials; recycling spent medium can be connected afterward."]
+			icon: "hk3gtl:circuit_growth_medium_bucket"
+			id: "4B5A3EEACCA48D02"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Maintain a stable supply for electronics manufacturing"
+			tasks: [{
+				icon: "hk3gtl:circuit_growth_medium_bucket"
+				id: "4B5F36292738B7BE"
+				tags: ["hk3gtl_quest_hcv_growth_medium"]
+				title: "Complete one batch: Fresh Circuit Growth Medium"
+				type: "custom"
+			}]
+			title: "Fresh Circuit Growth Medium"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["First produce fresh etching solution. Both the adaptation layer and the lattice printed circuit need it; collect the waste liquid centrally."]
+			icon: "hk3gtl:honkai_circuit_etchant_bucket"
+			id: "4B527BA26FBBE1A4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave a separate outlet for used liquid"
+			tasks: [{
+				icon: "hk3gtl:honkai_circuit_etchant_bucket"
+				id: "4B5F1FBA88CE1A92"
+				tags: ["hk3gtl_quest_hcv_etchant"]
+				title: "Complete one batch: Fresh Honkai Circuit Etchant"
+				type: "custom"
+			}]
+			title: "Fresh Honkai Circuit Etchant"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Assemble the analysis sample, Soulsteel plate, existing MAX circuit materials, and stabilizing fluid into an adapter substrate. Keep one aside for compatibility testing in the Spectroscopic Array."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5BC659AE5A72B5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First connect the existing circuit to the new material"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B56E69E1C39AF15"
+				item: "hk3gtl:honkai_adapted_circuit_substrate"
+				type: "item"
+			}]
+			title: "Honkai Energy-Adapted Circuit Substrate"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Craft standard samples for comparison in the Spectral Array and subsequent research. Check the tool indicator in each recipe's details to see whether the sample is consumed."]
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B5040611BF12E64"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave a benchmark for subsequent testing"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B581148A691ED9D"
+				item: "hk3gtl:honkai_reference_sample"
+				type: "item"
+			}]
+			title: "Honkai Energy Standard Sample"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"4B5BC659AE5A72B5"
+				"4B5040611BF12E64"
+			]
+			description: ["Submit an adapter substrate for inspection; it is returned intact after the compatibility test. Complete the research topic at the Research Institute to unlock lattice electronics, injectors, and the starter factory."]
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5042942BCE6960"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spectral Array · Programmed Circuit #13 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:honkai_adapted_circuit_substrate"
+				id: "4B50BBA395373660"
+				tags: ["hk3gtl_quest_rn_bce"]
+				title: "Complete Starter Circuit Adaptation"
+				type: "custom"
+			}]
+			title: "Starter Circuit Adaptation"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Package the optical components into a reusable mask. Both logic exposure and RAM imprinting read it, and the mask is retained in both processes."]
+			icon: "hk3gtl:circuit_lithography_mask"
+			id: "4B5EFEF2E69D12F9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Precision tooling that stays in the equipment"
+			tasks: [{
+				consume_items: false
+				id: "4B55FD6126C54A70"
+				item: "hk3gtl:circuit_lithography_mask"
+				type: "item"
+			}]
+			title: "Circuit Lithography Mask"
+			x: 24.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5BC659AE5A72B5"
+				"4B527BA26FBBE1A4"
+			]
+			description: ["Send the adaptation substrate into a Chemical Bath to obtain the etched layer, and collect the equal amount of spent etching solution."]
+			icon: "hk3gtl:etched_circuit_layer"
+			id: "4B598A27F82005CB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Next processing of the substrate"
+			tasks: [{
+				consume_items: false
+				id: "4B557E887571ECAF"
+				item: "hk3gtl:etched_circuit_layer"
+				type: "item"
+			}]
+			title: "Honkai-Adapted Etch Layer"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Prepare the primer liquid first. Sidewall liners, laminated prepreg sheets, and the subsequent ceramic reinforcements all draw from this fresh supply."]
+			icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+			id: "4B5F1D9A9FA58EF9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Primer for both encapsulation and lamination"
+			tasks: [{
+				icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+				id: "4B5F5393AE728630"
+				tags: ["hk3gtl_quest_hcv_primer"]
+				title: "Complete one batch: Fresh Honkai-Resistant Interface Primer"
+				type: "custom"
+			}]
+			title: "Honkai-Resistant Interface Primer"
+			x: 16.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B5F1D9A9FA58EF9"
+			]
+			description: ["Sidewall liners are for circuit packaging, and prepregs are for lattice substrate lamination. Coat them separately and store the captured waste carrier fluid apart."]
+			icon: "hk3gtl:encapsulation_sidewall_insulation_liner"
+			id: "4B5071F40A698799"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Two sets of uses, prepare materials separately"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5B602ACA002283"
+					item: "hk3gtl:encapsulation_sidewall_insulation_liner"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5AFFD7D466A601"
+					item: "hk3gtl:lattice_lamination_prepreg"
+					type: "item"
+				}
+			]
+			title: "Encapsulation Liners and Laminated Prepregs"
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5A3EEACCA48D02"
+				"4B5071F40A698799"
+			]
+			description: ["Use Soulium frames, insulating liners, and soldering materials to manufacture the packaging assembly. Both CPU production and substrate lamination continue to consume it."]
+			icon: "hk3gtl:circuit_encapsulation_part"
+			id: "4B51BA7AC8395B2D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Insert the liner into the package"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5E13B76E52C7A2"
+				item: "hk3gtl:circuit_encapsulation_part"
+				type: "item"
+			}]
+			title: "Circuit Packaging Components"
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B56D9767054FD7F"
+			]
+			description: ["Press thin Soulium foil with insulating material to produce dielectric film. Interconnects, wafers, and SMD components all require it."]
+			icon: "hk3gtl:honkai_lattice_dielectric_film"
+			id: "4B538E0ED0E2B585"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare interlayer insulation first"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B595A02D660C0A6"
+				item: "hk3gtl:honkai_lattice_dielectric_film"
+				type: "item"
+			}]
+			title: "Honkai Lattice Dielectric Isolation Film"
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B56D9767054FD7F"
+			]
+			description: ["Fabricate the electroforming master mold to define interconnect patterns during plating. It stays in the process as a tool and is reused in subsequent batches."]
+			icon: "hk3gtl:honkai_lattice_electroforming_mandrel"
+			id: "4B5CCB59FBAD78EA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A piece of reusable tooling"
+			tasks: [{
+				consume_items: false
+				id: "4B5590D309B48DB7"
+				item: "hk3gtl:honkai_lattice_electroforming_mandrel"
+				type: "item"
+			}]
+			title: "Lattice Interconnect Electroforming Master Mold"
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B538E0ED0E2B585"
+				"4B5A3EEACCA48D02"
+				"4B5CCB59FBAD78EA"
+			]
+			description: ["Perform directional plating on the master mold to obtain the interconnect deposition blank. Discharge spent growth medium, hot coolant, and cleaning wastewater separately."]
+			icon: "hk3gtl:honkai_lattice_deposited_interconnect"
+			id: "4B557F25660E295A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Deposit first, then hot-press"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B573BC5397EC7B9"
+				item: "hk3gtl:honkai_lattice_deposited_interconnect"
+				type: "item"
+			}]
+			title: "Lattice Interconnect Directional Plating"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B557F25660E295A"]
+			description: ["Hot-press the deposited billet together with the dielectric film and fine-wire scaffold to form the interconnect mesh. Subsequent substrates and functional parts all pull from here."]
+			icon: "hk3gtl:honkai_lattice_interconnect_mesh"
+			id: "4B5AC50CDB402ACF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect deposition lines into a network"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5906514471E107"
+				item: "hk3gtl:honkai_lattice_interconnect_mesh"
+				type: "item"
+			}]
+			title: "Honkai Lattice Directional Interconnect Network"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B598A27F82005CB"
+				"4B5AC50CDB402ACF"
+			]
+			description: ["Laminate the interconnect mesh, etched layer, prepreg, and encapsulation materials into a lattice substrate; the original MAX circuit board is also incorporated whole into this new substrate."]
+			icon: "hk3gtl:honkai_lattice_circuit_substrate"
+			id: "4B524FCF976F85D2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare all layers before lamination"
+			tasks: [{
+				consume_items: false
+				id: "4B5375B08A3E5A62"
+				item: "hk3gtl:honkai_lattice_circuit_substrate"
+				type: "item"
+			}]
+			title: "Honkai Lattice Circuit Substrate"
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B524FCF976F85D2"]
+			description: ["Develop the lattice substrate. The finished board goes into CPUs, processors, and functional elements; route spent etching fluid to recovery or a holding tank."]
+			icon: "hk3gtl:honkai_lattice_printed_circuit_board"
+			id: "4B528827A6872511"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Substrate developed"
+			tasks: [{
+				consume_items: false
+				id: "4B5DECBF0A6EB6FB"
+				item: "hk3gtl:honkai_lattice_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Honkai Lattice Printed Circuit"
+			x: 36.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4B538E0ED0E2B585"
+				"4B5A3EEACCA48D02"
+			]
+			description: ["Manufacture the composite epitaxial wafer. Existing MAX RAM wafers provide addressing and calibration reference here; logic and memory are processed separately afterward."]
+			icon: "hk3gtl:honkai_lattice_epitaxial_wafer"
+			id: "4B54F26A38ED3857"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Logic and storage are diverted from here"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5D3F207A41351E"
+				item: "hk3gtl:honkai_lattice_epitaxial_wafer"
+				type: "item"
+			}]
+			title: "Honkai Lattice Epitaxial Wafer"
+			x: 28.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EFEF2E69D12F9"
+				"4B54F26A38ED3857"
+			]
+			description: ["Expose the logic wafer using the mask, then dice it into bare dies. This quest tracks both the wafer and the die, so keep one of each when planning production."]
+			icon: "hk3gtl:honkai_lattice_logic_wafer"
+			id: "4B567BC85BF18577"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave a sample for each of the two processes"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C4F9492F0E674"
+					item: "hk3gtl:honkai_lattice_logic_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B59EA762F01838B"
+					item: "hk3gtl:honkai_lattice_logic_die"
+					type: "item"
+				}
+			]
+			title: "Logic Exposure and Die Dicing"
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B5EFEF2E69D12F9"
+				"4B54F26A38ED3857"
+			]
+			description: ["Add a MAX RAM working layer to the epitaxial wafer, imprint it, and then dice it into RAM chips. The quest tracks the outputs of both steps."]
+			icon: "hk3gtl:honkai_lattice_ram_wafer"
+			id: "4B5EBF42101A9DA3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Storage working layer is added here"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53BBF87C747E21"
+					item: "hk3gtl:honkai_lattice_ram_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5250E8DD58520F"
+					item: "hk3gtl:honkai_lattice_ram_chip"
+					type: "item"
+				}
+			]
+			title: "RAM Imprinting and Wafer Dicing"
+			x: 36.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4B51BA7AC8395B2D"
+				"4B5AC50CDB402ACF"
+			]
+			description: ["Manufacture all five SMD components separately, then send them to functional array assembly. Each component's purpose and inputs remain in its corresponding recipe."]
+			icon: "hk3gtl:honkai_lattice_smd_capacitor"
+			id: "4B5236864A63B3EF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Capacitors, diodes, resistors, transistors and inductors"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5D92F2D8ACF5AE"
+					item: "hk3gtl:honkai_lattice_smd_capacitor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B591E183EDD299A"
+					item: "hk3gtl:honkai_lattice_smd_diode"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5630706F7442D4"
+					item: "hk3gtl:honkai_lattice_smd_resistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5A59D54470F6D5"
+					item: "hk3gtl:honkai_lattice_smd_transistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50727E29F8B778"
+					item: "hk3gtl:honkai_lattice_smd_inductor"
+					type: "item"
+				}
+			]
+			title: "Five Crystal Lattice SMD Devices"
+			x: 40.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"4B528827A6872511"
+				"4B5236864A63B3EF"
+			]
+			description: ["Assemble surface-mount components and interconnect materials into a complete functional array. Reserve output separately for CPU packaging and processors."]
+			icon: "hk3gtl:honkai_lattice_smd_array"
+			id: "4B58881040887ECE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Five devices come together here"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5E066D71DBC891"
+				item: "hk3gtl:honkai_lattice_smd_array"
+				type: "item"
+			}]
+			title: "Lattice SMD Function Array"
+			x: 40.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4B567BC85BF18577"
+				"4B5EBF42101A9DA3"
+				"4B58881040887ECE"
+			]
+			description: ["Package the logic die, RAM, printed wiring, and functional array together. The first batch of CPUs will be used for processors, detection, and field-control components."]
+			icon: "hk3gtl:honkai_lattice_cpu"
+			id: "4B59C85646A9AEBA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Encapsulating the first batch of computing cores"
+			tasks: [{
+				consume_items: false
+				id: "4B55F65D52B8048B"
+				item: "hk3gtl:honkai_lattice_cpu"
+				type: "item"
+			}]
+			title: "Honkai Lattice CPU"
+			x: 40.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B59C85646A9AEBA"]
+			description: ["Main components: Honkai Lattice Printed Circuit Board × 2, Honkai Lattice CPU × 4.", "Supporting materials: Honkai Lattice RAM Chip × 64, Honkai Lattice SMD Functional Array × 4, Circuit Packaging Assembly × 16, Abyss-Impregnated Soulsteel Foil × 128.", "Uses: HCV Soulsteel Lattice Processor Assembly, HCV Rhythm-Coupled Processor."]
+			icon: "hk3gtl:hbv_processor"
+			id: "4B509E6CD485D385"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Hyperspace Assembly Line · MAX Power · HCV:E28"
+			tasks: [{
+				consume_items: false
+				id: "4B55BA05F9175C13"
+				item: "hk3gtl:hbv_processor"
+				type: "item"
+			}]
+			title: "HBV Soul Steel Lattice Processor"
+			x: 44.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Main parts: MAX Electric Motor × 2, Soul Steel Lattice Processor × 2.", "Supporting materials: Abyssal-Impregnated Soulium Composite Fine Wire × 128, Abyssal-Impregnated Soulium Ring × 16, Abyssal-Impregnated Soulium Foil × 32, Honkai Lattice Dielectric Isolation Film × 16.", "Used for: HCV Electric Motor, HBV Electric Piston."]
+			icon: "hk3gtl:electric_motor_hbv"
+			id: "4B573A95D544C130"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E29"
+			tasks: [{
+				consume_items: false
+				id: "4B5E5AB589E6C664"
+				item: "hk3gtl:electric_motor_hbv"
+				type: "item"
+			}]
+			title: "HBV Electric Motor"
+			x: 48.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Main components: MAX Electric Motor × 2, MAX Electric Piston × 2, HBV Electric Motor × 1, Soulsteel Lattice Processor × 2.", "Supporting materials: Abyss-Impregnated Soul Steel Rod × 16, Abyss-Impregnated Soul Steel Ring × 16, Honkai Lattice Dielectric Isolation Film × 16, Honkai Lattice Directional Interconnect Mesh × 16.", "Used for: HCV Electric Piston, HBV Robot Arm."]
+			icon: "hk3gtl:electric_piston_hbv"
+			id: "4B575FC13126BDAC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E30"
+			tasks: [{
+				consume_items: false
+				id: "4B5DA22832809328"
+				item: "hk3gtl:electric_piston_hbv"
+				type: "item"
+			}]
+			title: "HBV Electric Piston"
+			x: 52.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Key components: MAX Electric Motor × 2, MAX Electric Pump × 2, HBV Electric Motor × 1, Soulsteel Lattice Processor × 2.", "Supporting materials: Abyss-Impregnated Soulium Ring × 32, Abyss-Impregnated Soulium Foil × 64, Honkai Lattice Dielectric Isolation Film × 16, Honkai Lattice Directional Interconnect Mesh × 16.", "Used for: HCV Electric Pump, Tier 1 Liquid Honkai Energy Detector upgrade."]
+			icon: "hk3gtl:electric_pump_hbv"
+			id: "4B5EA6C72230F5C0"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E31"
+			tasks: [{
+				consume_items: false
+				id: "4B5065E6FED8707F"
+				item: "hk3gtl:electric_pump_hbv"
+				type: "item"
+			}]
+			title: "HBV Electric Pump"
+			x: 52.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B573A95D544C130"]
+			description: ["Main components: MAX Electric Motor × 4, MAX Conveyor Module × 2, HBV Electric Motor × 2, Soulsteel Lattice Processor × 2.", "Supporting materials: Abyss-Impregnated Soulsteel Foil × 64, Abyss-Impregnated Soulsteel Ring × 16, Honkai Lattice Dielectric Isolation Film × 16, Honkai Lattice Directional Interconnect Mesh × 16.", "Used for: HCV Conveyor Module."]
+			icon: "hk3gtl:conveyor_module_hbv"
+			id: "4B5251F90D05E9D9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E32"
+			tasks: [{
+				consume_items: false
+				id: "4B5EECD4C2DCCFAA"
+				item: "hk3gtl:conveyor_module_hbv"
+				type: "item"
+			}]
+			title: "HBV Conveyor Belt"
+			x: 52.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B575FC13126BDAC"]
+			description: ["Key components: MAX Electric Motor × 8, MAX Electric Piston × 2, MAX Robot Arm × 2, HBV Electric Motor × 2, Soulsteel Lattice Processor × 2.", "Supporting materials: HBV Electric Piston × 1, Abyss-Impregnated Soul Steel Rod × 16, Honkai Lattice Printed Circuit Substrate × 2, Honkai Lattice Directional Interconnect Mesh × 16.", "Used for: HCV Robot Arm."]
+			icon: "hk3gtl:robot_arm_hbv"
+			id: "4B572F33396E5162"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E33"
+			tasks: [{
+				consume_items: false
+				id: "4B551C59531A906B"
+				item: "hk3gtl:robot_arm_hbv"
+				type: "item"
+			}]
+			title: "HBV Robotic Arm"
+			x: 56.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Main components: MAX Electric Motor × 2, MAX Sensor × 2, Soulium Lattice Processor × 2.", "Supporting materials: Abyss-Impregnated Soulsteel Plate × 16, Abyss-Impregnated Soulsteel Ring × 16, Honkai Lattice CPU × 2, Honkai Lattice RAM Chip × 32.", "Usage: HCV Harmonic-Coupled Processor, HCV Sensor."]
+			icon: "hk3gtl:sensor_hbv"
+			id: "4B5FC1D9D41AB082"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E34"
+			tasks: [{
+				consume_items: false
+				id: "4B5A7EBBB886D80A"
+				item: "hk3gtl:sensor_hbv"
+				type: "item"
+			}]
+			title: "HBV Sensor"
+			x: 52.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["Key components: MAX Electric Motor × 2, MAX Emitter × 2, Soulsteel Lattice Processor × 2.", "Supporting materials: Abyss-Impregnated Soulium Rod × 16, Abyss-Impregnated Soulium Foil × 64, Honkai Lattice CPU × 2, Honkai Lattice Logic Die × 16.", "Usage: HCV Harmonic-Coupled Processor, HCV Emitter."]
+			icon: "hk3gtl:emitter_hbv"
+			id: "4B599F8F4E3CFEBF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spacetime Assembly Line · MAX Power · HCV:E35"
+			tasks: [{
+				consume_items: false
+				id: "4B5EEAAB023CCB00"
+				item: "hk3gtl:emitter_hbv"
+				type: "item"
+			}]
+			title: "HBV Emitter"
+			x: 56.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B509E6CD485D385"]
+			description: ["The Spacetime Assembly Line crafts HBV Field Generators using MAX power. In addition to 2 MAX Field Generators, each batch requires 4 MAX Emitters and 2 Soulsteel Lattice Processors—see HCV:E36 for the full recipe."]
+			icon: "hk3gtl:field_generator_hbv"
+			id: "4B54033589D40821"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Force field assembly also requires a MAX Emitter"
+			tasks: [{
+				consume_items: false
+				id: "4B508092DDEE1232"
+				item: "hk3gtl:field_generator_hbv"
+				type: "item"
+			}]
+			title: "HBV Field Generator"
+			x: 60.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Build the Injector and bind it to an operator. Upon successful completion, HW is credited to the bound player's account; nanodevices verify the same owner binding."]
+			icon: "hk3gtl:honkai_network_injector"
+			id: "4B5EB6B145EC9D9F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Set up supply for the wireless HW account"
+			tasks: [{
+				consume_items: false
+				id: "4B57478D23DFB77B"
+				item: "hk3gtl:honkai_network_injector"
+				type: "item"
+			}]
+			title: "Honkai Energy Network Injector"
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5EB6B145EC9D9F"]
+			description: ["Send the stabilizing liquid into the Network Injector. The initial nanoprocesses can receive 6 consecutive batches totaling 384,000 HW. Be sure to bind the injector and consuming machines to the same player."]
+			icon: "hk3gtl:hot_honkai_coolant_bucket"
+			id: "4B5B96450FAE8C9D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "MAX power, injects 64,000 HW per batch"
+			tasks: [{
+				icon: "hk3gtl:hot_honkai_coolant_bucket"
+				id: "4B568C4704A81FDC"
+				tags: ["hk3gtl_quest_hcv_bootstrap_hw"]
+				title: "Complete one batch: Independent First HW Injection of Stabilizing Fluid"
+				type: "custom"
+			}]
+			title: "First HW Injection of Stabilizing Solution"
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Craft the Regeneration Tower controller and route the spent media into it. After finishing basic regeneration experiments, verify the process at the Research Institute."]
+			icon: "hk3gtl:stabilization_medium_regeneration_tower"
+			id: "4B5FB26B051075D8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Collect the used medium from the previous section"
+			tasks: [{
+				consume_items: false
+				id: "4B5D294F63D71626"
+				item: "hk3gtl:stabilization_medium_regeneration_tower"
+				type: "item"
+			}]
+			title: "Stable Medium Regeneration Tower"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5FB26B051075D8"]
+			description: ["Complete one basic recovery batch in the Regeneration Tower, then finish the topic at the Research Institute. Regeneration only restores part of the volume used, so keep the fresh medium production line running."]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5A130DF185C499"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Stabilizing Medium Regeneration Tower · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:separation_filter"
+				id: "4B529FC372589B36"
+				tags: ["hk3gtl_quest_rn_smr"]
+				title: "Complete Stable Medium Regeneration"
+				type: "custom"
+			}]
+			title: "Stable Medium Regeneration"
+			x: 4.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Craft the Fuel Matrix and supply it to the Blending Plant along with stabilizing liquid, crystals, and standard samples."]
+			icon: "hk3gtl:fuel_matrix"
+			id: "4B524E58042A5458"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare carrier for liquid fuel"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5183DB5085A5AA"
+				item: "hk3gtl:fuel_matrix"
+				type: "item"
+			}]
+			title: "Porous Fuel Matrix"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["Craft the blending plant controller, connect all inputs including stabilizing liquid and matrix, and leave separate outputs for fuel, byproducts, and residual liquor."]
+			icon: "hk3gtl:honkai_fuel_blending_plant"
+			id: "4B59259088218EEE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect the first batch of liquid fuel"
+			tasks: [{
+				consume_items: false
+				id: "4B5200E4C4872555"
+				item: "hk3gtl:honkai_fuel_blending_plant"
+				type: "item"
+			}]
+			title: "Honkai Fuel Blending Plant"
+			x: 4.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B524E58042A5458"
+				"4B59259088218EEE"
+			]
+			description: ["After your team produces the first batch of liquid fuel, complete \"Honkai Fuel Formulation\" at the institute. At this stage, liquid fuel can be injected directly as HW; fuel rods require separate encapsulation."]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5DDDF726D08AE2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fuel Blending Plant · Programmed Circuit #1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:honkai_fuel_rod"
+				id: "4B58F21B0A280468"
+				tags: ["hk3gtl_quest_rn_hfb"]
+				title: "Complete Honkai Fuel Blending"
+				type: "custom"
+			}]
+			title: "Honkai Fuel Blending"
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B5EB6B145EC9D9F"
+			]
+			description: ["Deliver the blended liquid fuel to the injector. HW is credited to the account bound to the controller for continuous nanite production."]
+			icon: "hk3gtl:hot_honkai_coolant_bucket"
+			id: "4B52FA95AA4321A1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Injects 240,000 HW per batch"
+			tasks: [{
+				icon: "hk3gtl:hot_honkai_coolant_bucket"
+				id: "4B50D86E3EDEA291"
+				tags: ["hk3gtl_quest_hcv_continuous_hw"]
+				title: "Complete one batch: Continuous HW Injection for Liquid Fuel"
+				type: "custom"
+			}]
+			title: "Continuous Liquid Fuel HW Injection"
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["First craft the Microstructure Template with existing materials. It is read during precursor nucleation and then used for microstructure inspection."]
+			icon: "hk3gtl:soulium_microstructure_template"
+			id: "4B532B7ED17AFC40"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Tooling for reaction positioning"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B576822CCE647A3"
+				item: "hk3gtl:soulium_microstructure_template"
+				type: "item"
+			}]
+			title: "Soul Steel Microstructure Template"
+			x: 12.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B554BD2F769695B"]
+			description: ["Produce fresh process solvent to supply nucleation, dispersion, and downstream nanoprocessing. Collect spent solvent separately."]
+			icon: "hk3gtl:soulium_process_solvent_bucket"
+			id: "4B5E7D421070F130"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First connect an independent new material line"
+			tasks: [{
+				icon: "hk3gtl:soulium_process_solvent_bucket"
+				id: "4B5FE4AE081E28A0"
+				tags: ["hk3gtl_quest_hcv_solvent"]
+				title: "Complete one batch: Fresh Soulium Process Solvent"
+				type: "custom"
+			}]
+			title: "Fresh Soul Steel Process Solvent"
+			x: 16.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Run a non-destructive test on an HBV-tier Honkai seed crystal. Only after completing the research can you batch-produce Soulium precursor liquid."]
+			icon: "hk3gtl:soulium_microstructure_template"
+			id: "4B508E8A7D8E0D07"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Spectral Array · Programmed Circuit #14 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_microstructure_template"
+				id: "4B564D8531EC52D1"
+				tags: ["hk3gtl_quest_rn_ssp"]
+				title: "Complete Soul Steel Precursor Research"
+				type: "custom"
+			}]
+			title: "Soul Steel Precursor Research"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B508E8A7D8E0D07"]
+			description: ["The Mixer Vessel controller uses HBV Casings, while building the outer shell also requires HRV Casings.", "After completing \"Liquid Honkai Energy Stabilization\", set Programmed Circuit #1 in the Assembler. Each HRV casing requires 2 HBV casings, plus Abyss-Impregnated Soulsteel plates, frames, rods, rings, foils, and fine wires. Check JEI for exact amounts.", "This vessel also prepares nucleation particles, pre-dispersed slurry, and porous microspheres."]
+			icon: "hk3gtl:soulium_precursor_mixing_kettle"
+			id: "4B520A29F81D8F75"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Make equipment available for both nucleation and dispersion"
+			tasks: [{
+				consume_items: false
+				id: "4B526E19F24C102C"
+				item: "hk3gtl:soulium_precursor_mixing_kettle"
+				type: "item"
+			}]
+			title: "Soul Steel Precursor Mixing Vessel"
+			x: 16.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Prepare the nucleation particles separately in the mixing kettle. They are consumed each batch after entering the precursor solution, while the microstructure template is retained as a positioning tool."]
+			icon: "hk3gtl:soulium_nucleation_granule"
+			id: "4B5C049EB14E8529"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The cores consumed in each batch"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B50B429260ED126"
+				item: "hk3gtl:soulium_nucleation_granule"
+				type: "item"
+			}]
+			title: "Soul Steel Nucleating Particles"
+			x: 20.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"4B520A29F81D8F75"
+				"4B5E7D421070F130"
+			]
+			description: ["Use process solvent for wetting and shear dispersion, then send the slurry back to the precursor nucleation step."]
+			icon: "hk3gtl:nanocarbon_predispersion_slurry_bucket"
+			id: "4B53F9D98D99C3DA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First disperse the carbon material"
+			tasks: [{
+				icon: "hk3gtl:nanocarbon_predispersion_slurry_bucket"
+				id: "4B5BD1C973EDE7DF"
+				tags: ["hk3gtl_quest_hcv_slurry"]
+				title: "Complete one batch: Nanocarbon Pre-Dispersion Slurry Preparation"
+				type: "custom"
+			}]
+			title: "Nanocarbon pre-dispersed slurry"
+			x: 20.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B520A29F81D8F75"]
+			description: ["Manufacture porous carrier microspheres. The microspheres, nucleation particles, and templates handle loading, nucleation, and positioning respectively—prepare each according to the recipe."]
+			icon: "hk3gtl:soulium_porous_carrier"
+			id: "4B56696487A9393E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave a skeleton for the material to grow"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B5EF4CA1F90F3D2"
+				item: "hk3gtl:soulium_porous_carrier"
+				type: "item"
+			}]
+			title: "Soul Steel Porous Carrier Microspheres"
+			x: 20.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B508E8A7D8E0D07"]
+			description: ["Craft the distribution manifold to supply the Nanorobot Assembly Array. It allows each group of fluid lines to be metered independently."]
+			icon: "hk3gtl:soulium_microchannel_manifold"
+			id: "4B57416F9F323919"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Feeding assembly array groups"
+			tasks: [{
+				consume_items: false
+				id: "4B5B66D52F4E20C1"
+				item: "hk3gtl:soulium_microchannel_manifold"
+				type: "item"
+			}]
+			title: "Soul Steel Microchannel Distribution Manifold"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B56696487A9393E"
+				"4B5C049EB14E8529"
+				"4B53F9D98D99C3DA"
+				"4B532B7ED17AFC40"
+			]
+			description: ["Complete one batch of nucleation reaction in the preparation vessel. After your team obtains the precursor production record, head to the spectral array to inspect the microstructure template."]
+			icon: "hk3gtl:soulium_precursor_fluid_bucket"
+			id: "4B58FB857BA8E864"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Soul Steel Precursor Preparation Vessel · Programmed Circuit 1 (not consumed)"
+			tasks: [{
+				icon: "hk3gtl:soulium_precursor_fluid_bucket"
+				id: "4B5643EFD2343DF9"
+				tags: ["hk3gtl_quest_hcv_precursor"]
+				title: "Complete one batch: Controlled Nucleation of Soulium Precursor"
+				type: "custom"
+			}]
+			title: "Soul Steel Precursor Solution"
+			x: 24.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B58FB857BA8E864"]
+			description: ["Set the Spectroscopic Array to Programmed Circuit #14 (not consumed) to perform non-destructive testing on the Soulsteel microstructure template. Completing the research unlocks the Nano-Primitive Synthesizer."]
+			icon: "hk3gtl:nano_building_unit"
+			id: "4B5236D09B7CBB39"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Produce the precursor liquid before inspecting the template"
+			tasks: [{
+				icon: "hk3gtl:nano_building_unit"
+				id: "4B595E38111D2063"
+				tags: ["hk3gtl_quest_rn_nbs"]
+				title: "Complete Nano-Unit Synthesis Research"
+				type: "custom"
+			}]
+			title: "Nano-Unit Synthesis Research"
+			x: 28.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5236D09B7CBB39"]
+			description: ["Craft the Synthesizer controller and hook up the precursor liquid and process solvent. Deposition scaffolds, isolation films, and passivation liquid are all supplied from here."]
+			icon: "hk3gtl:nano_basic_unit_synthesizer"
+			id: "4B5E2D8CAABE16C8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Start manufacturing nanoscale precursors"
+			tasks: [{
+				consume_items: false
+				id: "4B537E3280AB1D25"
+				item: "hk3gtl:nano_basic_unit_synthesizer"
+				type: "item"
+			}]
+			title: "Nano-Unit Synthesizer"
+			x: 32.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Further process the microstructure template into a deposition scaffold. The scaffold is consumed in primitive synthesis, incorporating the entire template precursor into the product."]
+			icon: "hk3gtl:soulium_nano_deposition_scaffold"
+			id: "4B5E8FA7554067BB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare a scaffold before synthesizing units"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5ABCCB279EAE6B"
+				item: "hk3gtl:soulium_nano_deposition_scaffold"
+				type: "item"
+			}]
+			title: "Soul Steel Nano-Deposition Scaffold"
+			x: 32.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"4B5B96450FAE8C9D"
+				"4B5E8FA7554067BB"
+			]
+			description: ["Complete the first batch of base-unit production; the machine pays 16 HW/t continuously for 3,200 ticks. Have the injector prepare enough HW for the same bound player before starting this recipe."]
+			icon: "hk3gtl:nano_building_unit"
+			id: "4B54DBF3C3DE761D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Each batch requires an additional 51,200 HW"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B55363E0A8B9E23"
+				item: "hk3gtl:nano_building_unit"
+				type: "item"
+			}]
+			title: "Honkai-Adapted Nano Building Unit"
+			x: 36.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B54DBF3C3DE761D"]
+			description: ["Use genuine primitives to produce the drive blank. Both the robot body and joints will each consume a primitive source during later assembly."]
+			icon: "hk3gtl:soulium_nano_actuator_blank"
+			id: "4B5A8D9F7E55D62B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare drive parts for robot joints"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B588D68493B26A8"
+				item: "hk3gtl:soulium_nano_actuator_blank"
+				type: "item"
+			}]
+			title: "Soul Steel Nano Drive Blank"
+			x: 40.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Manufacture the joint isolation membrane to supply both drive segment and robotic chassis assembly. Outer encapsulation materials are still fed separately per the main recipe."]
+			icon: "hk3gtl:nano_joint_isolation_membrane"
+			id: "4B57CD3F28126769"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The joint interior and body interface are insulated separately."
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "4B5E9E0C5F1B3A6D"
+				item: "hk3gtl:nano_joint_isolation_membrane"
+				type: "item"
+			}]
+			title: "Nano Joint Isolation Film"
+			x: 32.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Produce fresh passivation liquid in the Synthesizer for surface treatment of joints and robots. Collect spent passivation liquid centrally; lossy regeneration can be wired up later."]
+			icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+			id: "4B587FE7B81DCDBB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The first batch starts with precursor and fresh solvent"
+			tasks: [{
+				icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+				id: "4B5B8CB24DFE9148"
+				tags: ["hk3gtl_quest_hcv_passivation"]
+				title: "Complete one batch: Fresh Nano-Surface Passivation Fluid"
+				type: "custom"
+			}]
+			title: "Fresh Nano-Surface Passivation Solution"
+			x: 36.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["4B54DBF3C3DE761D"]
+			description: ["Inspect one Nano Primitive in the Spectral Array using Programmed Circuit 14. The circuit is kept and the primitive is returned intact. Completing the research unlocks the Nanobot Assembly Array."]
+			icon: "hk3gtl:unprogrammed_nanobot"
+			id: "4B51F36779451456"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Start-stop test of nano-primitives"
+			tasks: [{
+				icon: "hk3gtl:unprogrammed_nanobot"
+				id: "4B5DF414ECA936B1"
+				tags: ["hk3gtl_quest_rn_nra"]
+				title: "Complete Nanorobot Assembly Research"
+				type: "custom"
+			}]
+			title: "Nanorobot Assembly Research"
+			x: 40.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B51F36779451456"
+				"4B57416F9F323919"
+			]
+			description: ["Install the distribution manifold into the controller's fluid delivery system to finish the array. Build the drive segment first, then assemble it with the main primitives into the robot."]
+			icon: "hk3gtl:nanobot_assembly_array"
+			id: "4B5FB1B87CBA745B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Connect fluid lines to the body and joints"
+			tasks: [{
+				consume_items: false
+				id: "4B5672E6D0C7C164"
+				item: "hk3gtl:nanobot_assembly_array"
+				type: "item"
+			}]
+			title: "Nanorobot Assembly Array"
+			x: 44.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"4B5A8D9F7E55D62B"
+				"4B56D9767054FD7F"
+				"4B57CD3F28126769"
+				"4B5FB1B87CBA745B"
+				"4B587FE7B81DCDBB"
+			]
+			description: ["Finish the drive segment using the drive billet, isolation membrane, and passivation liquid. Later chassis assembly will consume another batch of primitives and drive-signal parts."]
+			icon: "hk3gtl:soulium_nano_actuator_joint"
+			id: "4B511BED43A80249"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Install the drive module into the joint"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B5237FF2AE4EE2A"
+				item: "hk3gtl:soulium_nano_actuator_joint"
+				type: "item"
+			}]
+			title: "Soul Steel Nano Drive Joint"
+			x: 44.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B511BED43A80249"]
+			description: ["Assemble the first batch of unprogrammed robots and record your team's actual assembly log. Startup, execution, and stop tests will be carried out separately afterward."]
+			icon: "hk3gtl:unprogrammed_nanobot"
+			id: "4B5567DFAB854845"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Complete hardware assembly first"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4B5A707D5E5AFDF4"
+				item: "hk3gtl:unprogrammed_nanobot"
+				type: "item"
+			}]
+			title: "Unprogrammed Nanobots"
+			x: 48.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5567DFAB854845"]
+			description: ["Set Programmed Circuit 14 (not consumed) in the spectral array to check the startup, execution, and stop responses of unprogrammed robots. After researching, you can build the programming chamber and produce controlled swarms."]
+			icon: "hk3gtl:controlled_nano_swarm"
+			id: "4B5DE0289470D651"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Command testing for unprogrammed robots"
+			tasks: [{
+				icon: "hk3gtl:controlled_nano_swarm"
+				id: "4B5303F2405038C3"
+				tags: ["hk3gtl_quest_rn_nsp"]
+				title: "Complete Nano Self-Organizing Programming Research"
+				type: "custom"
+			}]
+			title: "Nano Self-Organizing Programming Research"
+			x: 52.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B5DE0289470D651"]
+			description: ["Craft the Programming Bay controller. Swarm control rules are written into the core separately before combining it with unprogrammed robots to form a controlled swarm."]
+			icon: "hk3gtl:nano_self_organizing_programming_chamber"
+			id: "4B536B7DFF644D36"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "First write down the execution boundaries"
+			tasks: [{
+				consume_items: false
+				id: "4B56C810C671C893"
+				item: "hk3gtl:nano_self_organizing_programming_chamber"
+				type: "item"
+			}]
+			title: "Nano Self-Organizing Programming Chamber"
+			x: 56.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B51F36779451456"]
+			description: ["Manufacture rule carriers. Each swarm control core consumes two carriers, so prepare them in advance for rule writing."]
+			icon: "hk3gtl:reconstruction_rule_carrier"
+			id: "4B52036468877E9F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Save Restricted Execution Rules"
+			tasks: [{
+				consume_items: false
+				id: "4B57079FA09CC060"
+				item: "hk3gtl:reconstruction_rule_carrier"
+				type: "item"
+			}]
+			title: "Reconstruction Rule Carrier"
+			x: 48.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B5FB1B87CBA745B"
+				"4B509E6CD485D385"
+			]
+			description: ["Craft the Timing Synchronization Node in the Assembly Array and send it to the Programming Bay to write its rules. Processors and clocks required by the swarm controller must still be supplied per the main recipe."]
+			icon: "hk3gtl:nano_swarm_timing_node"
+			id: "4B5E639C71578826"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Partitioned Execution and Stop Readback"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B59DD2CC6F295D5"
+				item: "hk3gtl:nano_swarm_timing_node"
+				type: "item"
+			}]
+			title: "Nanoswarm Timing Synchronization Node"
+			x: 52.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"4B536B7DFF644D36"
+				"4B52036468877E9F"
+				"4B5E639C71578826"
+			]
+			description: ["Write the core using four synchronization nodes and two rule carriers, running the machine at 16 HW/t for 1,800 ticks. Afterward, send it to controlled-swarm assembly."]
+			icon: "hk3gtl:bounded_nano_control_core"
+			id: "4B546643501329CC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Writing one core requires 28,800 HW"
+			tasks: [{
+				consume_items: false
+				id: "4B57FEC96DC66643"
+				item: "hk3gtl:bounded_nano_control_core"
+				type: "item"
+			}]
+			title: "Restricted Swarm-Control Rule Core"
+			x: 56.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B546643501329CC"]
+			description: ["Have the unprogrammed robot and swarm control core complete this batch, paying an additional 32 HW/t for 3,600 ticks. The first swarm's entire new HW chain totals 348,800 HW; six batches of stabilizing fluid injection provide 384,000 HW up front."]
+			icon: "hk3gtl:controlled_nano_swarm"
+			id: "4B5EBD0A1560BCD6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "This machine uses 115,200 HW per batch"
+			tasks: [{
+				consume_items: false
+				id: "4B5104F723EFE2D9"
+				item: "hk3gtl:controlled_nano_swarm"
+				type: "item"
+			}]
+			title: "Controlled Self-Organizing Nanoswarm"
+			x: 60.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4B5EBD0A1560BCD6"]
+			description: ["In the spectral array, use Programmed Circuit 14 (not consumed) to inspect the controlled self-organizing nanoswarm. After researching, this controlled swarm can also serve as a tool for laying ceramic composite interfaces."]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B555AB7503AC71A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The controlled swarm can be reused after the resistant interface test"
+			tasks: [{
+				icon: "hk3gtl:coated_nano_swarm"
+				id: "4B58FDD070DB9004"
+				tags: ["hk3gtl_quest_rn_hrc"]
+				title: "Complete Honkai-Resistant Cladding Research"
+				type: "custom"
+			}]
+			title: "Honkai-Resistant Cladding Research"
+			x: 60.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Stage and pre-mix the six powders according to the recipe, then send them to the Supercritical Synthesizer. Perform ceramic sintering before resin compounding."]
+			icon: "hk3gtl:constraint_ceramic_powder_blend"
+			id: "4B564120901446E2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Mix the powder first, then react and synthesize"
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "4B564ABFEE9E68CD"
+				item: "hk3gtl:constraint_ceramic_powder_blend"
+				type: "item"
+			}]
+			title: "Multiphase ceramic premix powder"
+			x: 60.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B564120901446E2"]
+			description: ["React the pre-mixed powder, raw particles, and remaining inputs to synthesize this tier's nanoceramic."]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B523989720A35A7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Completed in the original pack's Supercritical Synthesizer"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "4B553BE51BD696FB"
+				item: "hk3gtl:nano_ceramic"
+				type: "item"
+			}]
+			title: "Honkai Functional Nanoceramic"
+			x: 56.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B523989720A35A7"]
+			description: ["Perform wetting and shear dispersion in the Precursor Mixing Vessel to obtain the casting suspension. Subsequent impregnation will capture its volatile carrier fluid."]
+			icon: "hk3gtl:constraint_ceramic_suspension_bucket"
+			id: "4B54CE87B24796F7"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Disperse ceramic powder into carrier liquid"
+			tasks: [{
+				icon: "hk3gtl:constraint_ceramic_suspension_bucket"
+				id: "4B52CCA0DB3BCB62"
+				tags: ["hk3gtl_quest_hcv_suspension"]
+				title: "Complete one batch: Ceramic Tape-Casting Slurry"
+				type: "custom"
+			}]
+			title: "Ceramic Tape-Casting Suspension"
+			x: 52.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Anchor zirconia and silicon carbide onto the carbon fiber plate surface using primer, then hand it over for Soulsteel matrix tape impregnation."]
+			icon: "hk3gtl:ceramic_interface_reinforced_fiber_sheet"
+			id: "4B534868CCA8F70A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Finish the reinforced cladding tape first"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "4B532B07280530A1"
+				item: "hk3gtl:ceramic_interface_reinforced_fiber_sheet"
+				type: "item"
+			}]
+			title: "Ceramic interface reinforced fiber sheet"
+			x: 56.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5E2D8CAABE16C8"]
+			description: ["Produce pore-sealing liquid in the Nanosynthesizer for laying down the corrosion-resistant interface layer. Keep the plates, PBI, and positioning nanite swarm prepared separately per the main recipe."]
+			icon: "hk3gtl:zirconium_carbide_nano_sealing_liquid_bucket"
+			id: "4B534EFD6935EDAE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Fill the seams between the panels"
+			tasks: [{
+				icon: "hk3gtl:zirconium_carbide_nano_sealing_liquid_bucket"
+				id: "4B509679D0824BAA"
+				tags: ["hk3gtl_quest_hcv_sealing_liquid"]
+				title: "Complete one batch: Zirconium Carbide Nano-Sealing Fluid"
+				type: "custom"
+			}]
+			title: "Zirconium carbide nano sealing fluid"
+			x: 50.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B534868CCA8F70A"
+				"4B54CE87B24796F7"
+			]
+			description: ["Feed the standard Soulium blank and reinforcement tape into the suspension to complete the first composite layer. Route the spent ceramic carrier liquid to a separate output."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_1"
+			id: "4B536F99680175C9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Start impregnation from a ready-made Soul Steel billet"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5FDFC009EA185F"
+				item: "hk3gtl:constraint_gradient_composite_stage_1"
+				type: "item"
+			}]
+			title: "Soul Steel Matrix Ceramic Tape"
+			x: 48.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"4B536F99680175C9"
+				"4B534EFD6935EDAE"
+			]
+			description: ["Layer the protective plates and functional foils in order, then low-temperature consolidate them with PBI and pore sealant. The controlled nano swarm is retained as a tool."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_2"
+			id: "4B518B670B74B672"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Controlled nanoswarms handle positioning"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B5D573CD0C22DF2"
+				item: "hk3gtl:constraint_gradient_composite_stage_2"
+				type: "item"
+			}]
+			title: "Corrosion-Resistant Interface Layer Blank"
+			x: 44.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Form the crack-resistant foil and perforated skeleton into an anchoring mesh, then send it to gradient lamination."]
+			icon: "hk3gtl:carbon_nanotube_anchoring_mesh"
+			id: "4B536AD0311B2E36"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare the skeleton for inter-layer connections"
+			tasks: [{
+				consume_items: false
+				count: 128L
+				id: "4B5C25079990CC0A"
+				item: "hk3gtl:carbon_nanotube_anchoring_mesh"
+				type: "item"
+			}]
+			title: "Carbon nanotube anchoring mesh"
+			x: 44.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B536AD0311B2E36"
+				"4B518B670B74B672"
+			]
+			description: ["Laminate the interface layer blank, Soulium foil, insulating foil, and anchoring mesh, then perform low-temperature surface sealing."]
+			icon: "hk3gtl:constraint_gradient_composite_stage_3"
+			id: "4B59BADC4D297415"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Laminate pressure-bearing and insulating layers together"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B59AFEA071A0BFB"
+				item: "hk3gtl:constraint_gradient_composite_stage_3"
+				type: "item"
+			}]
+			title: "Gradient Stress Layer Blank"
+			x: 40.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B59BADC4D297415"]
+			description: ["Complete low-temperature infiltration and surface sealing to obtain qualified standard billets. Plates, rods, rings, and subsequent frames branch out from here."]
+			icon: "hk3gtl:constraint_gradient_composite_billet"
+			id: "4B5564743590D90C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Low temperature solidification, retaining the internal resin layer"
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "4B58200B6F8BF391"
+				item: "hk3gtl:constraint_gradient_composite_billet"
+				type: "item"
+			}]
+			title: "Constrained Gradient Composite Standard Billet"
+			x: 36.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["Machine composite plates from standard blanks and pressure-bearing facings. Each HCV casing needs sixteen; plan extra output for other uses."]
+			icon: "hk3gtl:constraint_gradient_composite_plate"
+			id: "4B583A42E98955E9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave it to the chassis assembly first"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5A72C46D534697"
+				item: "hk3gtl:constraint_gradient_composite_plate"
+				type: "item"
+			}]
+			title: "Corrosion-Resistant Pressure-Bearing Composite Plate"
+			x: 32.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["Form a ceramic composite cladding over the metallic load-bearing parts. Frames and sealing rings continue to branch off from rod processing."]
+			icon: "hk3gtl:constraint_gradient_composite_rod"
+			id: "4B5E93BCCA4B1697"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Continuous metal core carries the load"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B5AB18D2DC142CD"
+				item: "hk3gtl:constraint_gradient_composite_rod"
+				type: "item"
+			}]
+			title: "Ceramic-Coated Load-Bearing Rod"
+			x: 32.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5E93BCCA4B1697"]
+			description: ["Assemble coated rods with the existing frame and connectors into a corrosion-resistant spatial frame; each HCV casing requires two."]
+			icon: "hk3gtl:constraint_gradient_composite_frame"
+			id: "4B5476B570DC3DC6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Assemble the frame first"
+			tasks: [{
+				consume_items: false
+				id: "4B52AB70295FB8D3"
+				item: "hk3gtl:constraint_gradient_composite_frame"
+				type: "item"
+			}]
+			title: "Corrosion-Resistant Space Frame Components"
+			x: 28.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5E93BCCA4B1697"]
+			description: ["Manufacture composite sealing rings for HCV Casing assembly. The ceramic phase stays in the cladding layer, while the continuous metal core handles bending loads."]
+			icon: "hk3gtl:constraint_gradient_composite_ring"
+			id: "4B51A997EC760B5C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Metal core ring coated with a functional layer"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4B598887D52AA7A1"
+				item: "hk3gtl:constraint_gradient_composite_ring"
+				type: "item"
+			}]
+			title: "Low-Stress Sealing Composite Ring"
+			x: 28.0d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"4B583A42E98955E9"
+				"4B5E93BCCA4B1697"
+			]
+			description: ["Produce the flexible composite thin layer and coated fine wire separately. They feed later steps; this stage's first casing follows the plate, frame, and sealing ring route."]
+			icon: "hk3gtl:constraint_gradient_composite_foil"
+			id: "4B533F8487401E97"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Leave materials for subsequent electronics and assembly"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5E5CE44B01E41C"
+					item: "hk3gtl:constraint_gradient_composite_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5F0DA77B9951FD"
+					item: "hk3gtl:constraint_gradient_composite_fine_wire"
+					type: "item"
+				}
+			]
+			title: "HCV Composite Thin Layer and Fine Wire"
+			x: 24.0d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"4B5476B570DC3DC6"
+				"4B583A42E98955E9"
+				"4B51A997EC760B5C"
+			]
+			description: ["In the assembly plant, fit corrosion-resistant pressure composite plates, corrosion-resistant space frames, and low-stress sealing rings onto an HBV casing. Initial HCV casings can use the step-by-step recipe."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B517B796028B0E3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Initial craft uses HBV power"
+			tasks: [{
+				consume_items: false
+				id: "4B50B0700C21DDF3"
+				item: "hk3gtl:voltage_machine_casing_hcv"
+				type: "item"
+			}]
+			title: "HCV Constraint Voltage Machine Casing"
+			x: 24.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Process spent etchant, spent growth medium, and spent Soulsteel solvent separately in the Regeneration Tower. Finish one batch of each medium and top up the deficit with fresh fluid. Route process wastewater to a separate output."]
+			icon: "hk3gtl:honkai_circuit_etchant_bucket"
+			id: "4B53701A7D232201"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recovers 600 mB per 1,000 mB of spent medium"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_circuit_etchant_bucket"
+					id: "4B57BAD1C5F22537"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_1"
+					]
+					title: "Complete one batch: Lossy Regeneration of Spent Honkai Etchant"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:circuit_growth_medium_bucket"
+					id: "4B5331661EC551E5"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_2"
+					]
+					title: "Complete one batch: Lossy Regeneration of Waste Circuit Growth Medium"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:soulium_process_solvent_bucket"
+					id: "4B5E1A706AF41A6A"
+					tags: [
+						"hk3gtl_quest_hcv_media_recovery"
+						"hk3gtl_quest_hcv_media_recovery_task_3"
+					]
+					title: "Complete 1 batch: Lossy Regeneration of Spent Soul Steel Process Solvent"
+					type: "custom"
+				}
+			]
+			title: "Lossy Regeneration of Three Process Media"
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B5042942BCE6960"]
+			description: ["At the separation center, separately complete nano-reaction tail-fluid separation and fuel-refining residue purification.", "Deactivated nano-units can recover gold dust, and nano-assembly offcuts can recover solder dust. Keep 1 of each dust in your inventory."]
+			icon: "hk3gtl:honkai_separation_medium_bucket"
+			id: "4B58B599C65FBE9A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Two process records; also check gold dust and solder dust"
+			tasks: [
+				{
+					icon: "hk3gtl:nano_reaction_tail_liquid_bucket"
+					id: "4B56FE42193BB865"
+					tags: [
+						"hk3gtl_quest_hcv_nano_recovery"
+						"hk3gtl_quest_hcv_nano_recovery_task_1"
+					]
+					title: "Complete 1 batch: Nano Reaction Tailings Separation"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5E3E4E7B767798"
+					item: "gtceu:gold_dust"
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B55E9359A1B1804"
+					item: "gtceu:soldering_alloy_dust"
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:fuel_refining_residual_bucket"
+					id: "4B58E4F6F3198858"
+					tags: [
+						"hk3gtl_quest_hcv_nano_recovery"
+						"hk3gtl_quest_hcv_nano_recovery_task_4"
+					]
+					title: "Complete one batch: Fuel Refining Residue Purification"
+					type: "custom"
+				}
+			]
+			title: "Nano Tailings and Refining Residue Treatment"
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"4B508E8A7D8E0D07"
+				"4B5E7D421070F130"
+			]
+			description: ["Classify the polymerization residue left from precursor production to recover a small amount of nucleating particles and replenish the original nucleation supply."]
+			icon: "hk3gtl:soulium_nucleation_granule"
+			id: "4B51D85C822B1086"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover a small number of crystal nuclei from real residue"
+			tasks: [{
+				consume_items: false
+				id: "4B52C0A9AC58DDB7"
+				item: "hk3gtl:soulium_nucleation_granule"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_nucleation_recovery"]
+				type: "item"
+			}]
+			title: "Polymerization Residue Crystal Nucleus Recovery"
+			x: 0.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B51F36779451456"]
+			description: ["Replenish active components and solvent in the Regeneration Tower. Each batch is still short 2,000 mB, supplied by the Nano-Primitive Synthesizer."]
+			icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+			id: "4B50BDDBFC2DC169"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recovers 6,000 mB of passivation fluid per 8,000 mB of waste fluid"
+			tasks: [{
+				icon: "hk3gtl:nano_surface_passivation_liquid_bucket"
+				id: "4B508F9C7E4F86CE"
+				tags: ["hk3gtl_quest_hcv_passivation_recovery"]
+				title: "Complete one batch: Lossy Regeneration of Nano Surface Passivation Liquid"
+				type: "custom"
+			}]
+			title: "Lossy Passivation Fluid Regeneration"
+			x: 4.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5A130DF185C499"]
+			description: ["Return the captured carrier fluid to the Regeneration Tower and replenish silicon, hafnium filler, PVB, and stabilizing fluid. Film-forming material bonded onto the finished product must be re-added."]
+			icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+			id: "4B56C24CD5AFC07B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover the carrier liquid and replenish film-forming materials"
+			tasks: [{
+				icon: "hk3gtl:honkai_interface_priming_liquid_bucket"
+				id: "4B5527043D0FD2C5"
+				tags: ["hk3gtl_quest_hcv_primer_recovery"]
+				title: "Complete one batch: Spent Interface Carrier Purification and Primer Re-formulation"
+				type: "custom"
+			}]
+			title: "Interface Carrier Purification and Primer Reformulation"
+			x: 8.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5564743590D90C"]
+			description: ["First separate the sorted scrap into recoverable fractions and final tailings, then use fourteen fresh blanks and additives to reconstitute sixteen standard blanks. The initial batch of standard blanks comes from the independent main line."]
+			icon: "hk3gtl:constraint_gradient_composite_recovered_fraction"
+			id: "4B5F1FF3D6A563DE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recycled components are combined with fresh blanks for continued use."
+			tasks: [
+				{
+					consume_items: false
+					id: "4B549E11798DAD1C"
+					item: "hk3gtl:constraint_gradient_composite_recovered_fraction"
+					only_from_crafting: false
+					tags: [
+						"hk3gtl_quest_hcv_composite_recovery"
+						"hk3gtl_quest_hcv_composite_recovery_task_1"
+					]
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B564C6A7C1A2E84"
+					item: "hk3gtl:constraint_gradient_composite_billet"
+					only_from_crafting: false
+					type: "item"
+				}
+			]
+			title: "Composite Waste Sorting and Replenishment Regeneration"
+			x: 8.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Fractionate the spent ceramic carrier fluid to recover Ethanol and Acetone; the remaining carrier leaves with the adsorption residue as tailings."]
+			icon: "gtceu:ethanol_bucket"
+			id: "4B5FFEE440C35A2B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Recover 75% of carrier fluid volume"
+			tasks: [{
+				icon: "gtceu:ethanol_bucket"
+				id: "4B5CAE4CCE95B430"
+				tags: ["hk3gtl_quest_hcv_vehicle_recovery"]
+				title: "Complete one batch: Ceramic Carrier Liquid Fractional Recovery"
+				type: "custom"
+			}]
+			title: "Ceramic Carrier Fluid Fractionation Recovery"
+			x: 12.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["During maintenance, disassemble an HCV casing to recover the HBV casing and part of the composite subcomponents. Treatment fluids, fasteners, and potting materials are still consumed."]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B5CE1843D3943FE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The old casing and some components are returned separately"
+			tasks: [{
+				consume_items: false
+				id: "4B5E40CB83CD0988"
+				item: "hk3gtl:voltage_machine_casing_hbv"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_casing_service"]
+				type: "item"
+			}]
+			title: "HCV Casing Overhaul and Disassembly"
+			x: 12.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B555AB7503AC71A"]
+			description: ["Rejected batches in storage can be sorted and processed here. Produce your first qualified standard billets using the preceding step-by-step process."]
+			icon: "hk3gtl:constraint_gradient_composite_classified_scrap"
+			id: "4B51E1D0ABAA56F7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "What to do with old inventory"
+			tasks: [{
+				consume_items: false
+				id: "4B5B7D11371B22DC"
+				item: "hk3gtl:constraint_gradient_composite_classified_scrap"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_legacy_reject"]
+				type: "item"
+			}]
+			title: "Historical Rejected Batch Disassembly"
+			x: 16.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B5C16BE079A2488"]
+			description: ["Later, once you complete Soulsteel precision machining research and build the Soulsteel Precision Machining Center, you can merge lamination and sealing. All inputs from both original steps remain, and base time drops from 310s to 75s."]
+			icon: "hk3gtl:constraint_gradient_composite_billet"
+			id: "4B52B7A57DA236D3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "The speed-up route after the completion of the precision machining center"
+			tasks: [{
+				consume_items: false
+				id: "4B579E1281D8D544"
+				item: "hk3gtl:constraint_gradient_composite_billet"
+				only_from_crafting: false
+				tags: ["hk3gtl_quest_hcv_continuous"]
+				type: "item"
+			}]
+			title: "HCV Integrated Lamination and Surface Sealing"
+			x: 20.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["The first HCV casings use step-by-step recipes. Upon reaching HRV tier, use Programmed Circuit #20 (not consumed) to inspect the stabilized blank, complete Soulsteel precision machining research, and then build the machining center."]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5C16BE079A2488"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Continuous processing requires RN-SPM and the Soul Steel Precision Machining Center"
+			tasks: [{
+				icon: "hk3gtl:soulium_data_substrate"
+				id: "4B51579F5CB7198B"
+				tags: ["hk3gtl_quest_hcv_precision_prerequisite"]
+				title: "Complete Soul Steel Precision Machining Research"
+				type: "custom"
+			}]
+			title: "Subsequent precision machining conditions"
+			x: 20.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: ["Next, you'll use the Controlled Self-Organizing Nanite Swarm to make Erosion-Resistant Coating Nanite Swarms. Save a batch of nanites and enough HW for the coating array—don't let the injector stop."]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B579412BD231A64"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Prepare feedstock for the cladding array"
+			tasks: [{
+				id: "4B5E9FDF147CFCF0"
+				tags: ["hk3gtl_quest_hcv_foundation"]
+				title: "Read Coating Array Prep Notes"
+				type: "checkmark"
+			}]
+			title: "First Batch of Constraint Voltage Casings"
+			x: 20.0d
+			y: 40.0d
+		}
+	]
+	subtitle: ["Tier16-HCV"]
+	title: "Constraint Voltage HCV"
+}
