@@ -1,0 +1,143 @@
+{
+  "version": "GregTech-Leisure-Enhanced-4.0.1",
+  "status": "candidate",
+  "base_tag": "gtl-enhanced-4.0",
+  "minecraft": "1.20.1",
+  "forge": "47.4.16",
+  "changed_mods": {
+    "configuration-forge-1.20.1-2.2.1.jar": "689b9f7a06928ac6a8da2b6976acf8ad3a52487eb55869101daa3dd8ee6fada8"
+  },
+  "variants": [
+    {
+      "source": "publicado-pt_br.mrpack",
+      "source_sha256": "709c6207d1f42cdeee100ed59eae960ef3fec56d591e9ed56edc2fac6da1dcc6",
+      "file": "GregTech-Leisure-Enhanced-4.0.1-pt_br.mrpack",
+      "sha256": "6fdf44e573377fcea3a1459874897fd9937344134dff305edb51ff060024e2c9",
+      "bytes": 535295846,
+      "untouched_entries": 471,
+      "replaced_jar": "overrides/mods/configuration-forge-1.20.1-2.2.1.jar",
+      "metadata_updated": [
+        "modrinth.index.json",
+        "overrides/gtl-release.json"
+      ],
+      "game_launch_tested": false,
+      "archive_integrity": "passed"
+    },
+    {
+      "source": "publicado-en_us.mrpack",
+      "source_sha256": "c3b7ed00d773977627d3a7dbf0811aae1b2b32f3be0cb949ff082ed52b66d56b",
+      "file": "GregTech-Leisure-Enhanced-4.0.1-en_us.mrpack",
+      "sha256": "e5d423b1b26653d40e1cf8c0f090c5186020800b9547df3673d1f738c11ba991",
+      "bytes": 535271051,
+      "untouched_entries": 471,
+      "replaced_jar": "overrides/mods/configuration-forge-1.20.1-2.2.1.jar",
+      "metadata_updated": [
+        "modrinth.index.json",
+        "overrides/gtl-release.json"
+      ],
+      "game_launch_tested": false,
+      "archive_integrity": "passed"
+    },
+    {
+      "source": "publicado-zh_cn.mrpack",
+      "source_sha256": "14e1069252b779835408b6141b0cc86ef3995d7e766d3809e1d233ce40979eea",
+      "file": "GregTech-Leisure-Enhanced-4.0.1-zh_cn.mrpack",
+      "sha256": "9a24e23c3b589b7a2c6004bf9048e65b5a2a89f028129a0919ef50b7d3244bee",
+      "bytes": 535185930,
+      "untouched_entries": 471,
+      "replaced_jar": "overrides/mods/configuration-forge-1.20.1-2.2.1.jar",
+      "metadata_updated": [
+        "modrinth.index.json",
+        "overrides/gtl-release.json"
+      ],
+      "game_launch_tested": false,
+      "archive_integrity": "passed"
+    },
+    {
+      "source": "publicado-server-pt_br.zip",
+      "source_sha256": "1b9565259586735d459221ab1cc5f4fe5aed6e68f88fb1d2480698c9dcc9dbeb",
+      "file": "GregTech-Leisure-Enhanced-4.0.1-Server-pt_br.zip",
+      "sha256": "7c41a9fa9e12b7914fb18e16acb6d9ce380a16c562012def5188262858f83708",
+      "bytes": 564882760,
+      "untouched_entries": 510,
+      "replaced_jar": "mods/configuration-forge-1.20.1-2.2.1.jar",
+      "metadata_updated": [
+        "gtl-release.json"
+      ],
+      "game_launch_tested": true,
+      "archive_integrity": "passed"
+    },
+    {
+      "source": "publicado-server-en_us.zip",
+      "source_sha256": "ee961084e2d68ce72cf504d6552d89f3e20015b62d354e67d1f591399b8da4fb",
+      "file": "GregTech-Leisure-Enhanced-4.0.1-Server-en_us.zip",
+      "sha256": "9ef9144c22f715b2f319b3fe9526eaabae7bbe2bbf52d8068b65f10af3d26ef3",
+      "bytes": 564858048,
+      "untouched_entries": 510,
+      "replaced_jar": "mods/configuration-forge-1.20.1-2.2.1.jar",
+      "metadata_updated": [
+        "gtl-release.json"
+      ],
+      "game_launch_tested": false,
+      "archive_integrity": "passed"
+    }
+  ],
+  "runtime": {
+    "java": "21.0.13.1",
+    "heap_max": "6 GiB",
+    "forge": "47.4.16",
+    "network": "loopback only, no players",
+    "tests": [
+      {
+        "test": "published 4.0",
+        "done": false,
+        "exit": 143,
+        "world_level_dat": false,
+        "callback_NCDFE": true,
+        "all_dimensions_saved": false,
+        "hk3_content_audit_pass": false,
+        "fatal_lines": 4,
+        "note": "mod CONSTRUCT failed before world; timeout stopped remaining process"
+      },
+      {
+        "test": "skyblock new",
+        "done": true,
+        "exit": 0,
+        "world_level_dat": true,
+        "callback_NCDFE": false,
+        "all_dimensions_saved": true,
+        "hk3_content_audit_pass": true,
+        "fatal_lines": 0,
+        "note": "successful dedicated-server start and graceful stop"
+      },
+      {
+        "test": "skyblock reopened",
+        "done": true,
+        "exit": 0,
+        "world_level_dat": true,
+        "callback_NCDFE": false,
+        "all_dimensions_saved": true,
+        "hk3_content_audit_pass": true,
+        "fatal_lines": 0,
+        "note": "successful dedicated-server start and graceful stop"
+      },
+      {
+        "test": "normal new",
+        "done": true,
+        "exit": 0,
+        "world_level_dat": true,
+        "callback_NCDFE": false,
+        "all_dimensions_saved": true,
+        "hk3_content_audit_pass": true,
+        "fatal_lines": 0,
+        "note": "successful dedicated-server start and graceful stop"
+      }
+    ],
+    "client_gui_tested": false,
+    "remaining_warnings": [
+      "8 DISTXFORM Rhino reflection warnings/errors (nonfatal)",
+      "2 GTCEu recipe input errors (wood_distillation, advanced_neutron_activator)",
+      "Yggdrasil key fetch unavailable in isolated network"
+    ]
+  }
+}
