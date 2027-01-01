@@ -9,7 +9,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 5.15d
-			hover: ["quest.gtl_enhancedcore.section.24472a24b4f47b93"]
+			hover: ["Basic Ore Processing Plant"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4C2AD408BAB73087"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4c2ad408bab73087"]
+			hover: ["MV Parts"]
 			image: "item:gtceu:mv_electric_motor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#27C18D37D5E19043"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.27c18d37d5e19043"]
+			hover: ["Stainless Steel"]
 			image: "item:gtceu:stainless_steel_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.24472a24b4f47b93"]
+			hover: ["Ore Processing"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#79AE49C5DE7900FF"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.79ae49c5de7900ff"]
+			hover: ["Kanthal Coil"]
 			image: "item:gtceu:kanthal_coil_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#56EA21AD61D2ACB1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.56ea21ad61d2acb1"]
+			hover: ["Connect to Power Grid"]
 			image: "item:gtmadvancedhatch:mv_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#4AEBF1743DC2C92C"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4aebf1743dc2c92c"]
+			hover: ["Slicing & Packaging"]
 			image: "item:gtceu:basic_integrated_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#242AFA510EC14878"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.242afa510ec14878"]
+			hover: ["Final Control"]
 			image: "item:kubejs:ultimate_control_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -194,13 +194,13 @@
 			}]
 			shape: "rsquare"
 			size: 1.49d
-			subtitle: "Encoding patterns is tedious, isn’t it?"
+			subtitle: "Writing patterns by hand is boring, isn't it?"
 			tasks: [{
 				id: "0A5103D6EA070927"
-				title: "Medium voltage MV"
+				title: "Medium Voltage (MV)"
 				type: "checkmark"
 			}]
-			title: "Medium voltage MV"
+			title: "Medium Voltage · MV"
 			x: -11.4322d
 			y: -1.8389d
 		}
@@ -240,7 +240,7 @@
 					type: "item"
 				}
 			]
-			title: "Classic five-piece set"
+			title: "Five familiar parts"
 			x: -9.2677d
 			y: -1.8389d
 		}
@@ -311,13 +311,13 @@
 					type: "item"
 				}
 			]
-			title: "Chromium powder and manganese powder"
+			title: "Chromium and manganese"
 			x: -2.7927d
 			y: -6.359d
 		}
 		{
 			dependencies: ["2E16C3AA57F55FC6"]
-			description: ["&fReserve &b49×31×49&f space for the factory.", "Fixed &b64 parallels&f.", "&fDoes not accept Parallel Control Hatches; Super Pattern Assemblies can share threads.", "Incompatible recipes &6will not appear or work.", "&fThe original quest text mentions a maximum of 30 assemblies. In 4.2, the machine tooltip specifies up to 33."]
+			description: ["§fLeave a §b49×31×49§f space for the factory, with hatches on the 11×13 front face.", "§fStandard hatches run one recipe at a time at a fixed §b64 parallel operations§f\nand accept no Parallel Control Hatches. A Super Pattern Buffer adds threading with shared capacity.", "§fIf a pattern is not listed, check the recipe type first;\n§fthe factory accepts up to 30 buffers.", "§fCheck power and server load before pushing parallel settings higher."]
 			id: "06B0D98F33A4AEB1"
 			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
@@ -418,7 +418,7 @@
 							RepairCost: 0
 							display: {
 								Lore: ["\"(+NBT)\""]
-								Name: "{\"text\":\"通用联合工厂\"}"
+								Name: "{\"text\":\"Universal United Factory\"}"
 							}
 							woodType: "oak"
 						}
@@ -428,7 +428,7 @@
 			]
 			shape: "rsquare"
 			size: 1.49d
-			subtitle: "The factory must grow!"
+			subtitle: "Factory! It must expand!"
 			tasks: [{
 				id: "4F19271529F6C575"
 				item: "gtl_enhancedcore:universal_joint_factory"
@@ -564,7 +564,7 @@
 				item: "gtceu:kanthal_coil_block"
 				type: "item"
 			}]
-			title: "Kantar alloy coil"
+			title: "Kanthal coils"
 			x: 1.3883d
 			y: -1.8389d
 		}
@@ -674,7 +674,7 @@
 				item: "gtceu:gold_credit"
 				type: "item"
 			}]
-			subtitle: "a bit slow"
+			subtitle: "This takes a while"
 			tasks: [{
 				id: "6FB8A19B895A786C"
 				item: "gtceu:silicon_boule"
@@ -971,7 +971,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.36d
-			subtitle: "&fYou need extraordinary&5 i&dm&4a&cg&ei&an&ba&3t&9i&1o&5n&f to use it"
+			subtitle: "&fYou need &5abs&dolu&4tely &cwild&e, &aun&bbridled &3ima&9gina&1tion&f to use this"
 			tasks: [{
 				id: "04521EB6735C042B"
 				item: "gtceu:hv_machine_hull"
@@ -1004,7 +1004,7 @@
 		}
 		{
 			dependencies: ["56EA21AD61D2ACB1"]
-			description: ["&fAn &bMV Grid Energy Hatch&f provides 1/2 the power of an &bMV 4A Grid Energy Hatch&f."]
+			description: ["§fTwo §bMV Grid Energy Hatches§f supply the same total power\nas one §b4 A MV Grid Energy Hatch§f.", "§fFewer hatches save space, but the machine's voltage limit still applies."]
 			id: "58723DA3E76316E6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1099,7 +1099,7 @@
 		}
 		{
 			dependencies: ["242AFA510EC14878"]
-			description: ["&fAt MV voltage, 64 parallels and 1 thread.", "&fHigher voltage increases parallels and threads."]
+			description: ["§fMV starts at 64 parallel operations on one thread;\n§fboth capacity and threads rise with each tier.", "§fIf throughput falls short, check feed supply, output space and grid reserves;\n§fsee JEI for recipe requirements."]
 			id: "24472A24B4F47B93"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -1173,7 +1173,7 @@
 		}
 		{
 			dependencies: ["4C2AD408BAB73087"]
-			description: ["Special ore processing center added by GTLE", "After binding to the ME network, automatically pulls raw ores from it", "&bStores pending ores separately, visible only at the controller", "Cost-effective, versatile processing with multiple tiers"]
+			description: ["A special ore processing center added by GTLE", "When bound to AE, it automatically pulls raw/natural ores present in the AE network", "&bStores ores awaiting processing separately, visible only in the controller", "Great value, strong overall processing capability, with multiple tiers"]
 			id: "5B73706278385C4D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1182,7 +1182,7 @@
 				table_id: 6225023274141477362L
 				type: "random"
 			}]
-			subtitle: "Very Enhanced, isn’t it?"
+			subtitle: " That's so Enhance, isn't it?"
 			tasks: [{
 				id: "3856D1609DF285A2"
 				item: "gtl_enhancedcore:me_ore_processing_center"
@@ -1192,6 +1192,6 @@
 			y: 0.3571d
 		}
 	]
-	subtitle: ["Tier 2 · MV"]
-	title: "Medium voltage MV"
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.mv\",\"fallback\":\"Tier 2 · MV\"}"]
+	title: "Medium Voltage · MV"
 }

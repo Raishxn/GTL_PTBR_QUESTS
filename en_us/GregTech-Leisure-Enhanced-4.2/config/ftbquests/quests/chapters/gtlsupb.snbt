@@ -81,7 +81,7 @@
 			]
 			shape: "hexagon"
 			size: 1.8d
-			subtitle: "&l&dAuthor"
+			subtitle: "&l&dAuthor: Xiaochuan"
 			tasks: [{
 				id: "1E7EB987FD2D42B9"
 				title: "GTL-Supb"
@@ -438,7 +438,7 @@
 		}
 		{
 			dependencies: ["562EB83A48E59D59"]
-			description: ["&b&lFragment World Collector", "&7&oGather scattered fragments among the cracks of a shattered world.", "", "&e▸ Collection", "&f  Runs with infinite parallels, collecting fragments from the cracks of the shattered world.", "&e▸ Output", "&f  Output chance scales with input quantity; supports inverse-chance recipes.", "&e▸ Rewards", "&f  Complete the quest to claim three ME hatch rewards."]
+			description: ["&l&6[Infinite-parallel Fragment World Collector]", "&l&6[Collects shattered-world fragments from rifts in broken realms]", "&l&6[Output chance scales with input count; supports inverse-probability recipes]", "&l&6[Complete this quest to claim three ME hatch rewards]"]
 			id: "1701C3A35343E5A7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -469,7 +469,7 @@
 		}
 		{
 			dependencies: ["562EB83A48E59D59"]
-			description: ["&b&lPrimitive Stone Furnace", "&7&oSmelt everything in the simplest way.", "", "&e▸ Smelting", "&f  Executes smelting recipes with infinite parallels. See the JEI smelting category.", "&e▸ Rewards", "&f  Complete the quest to claim three ME hatch rewards."]
+			description: ["&l&6[Infinite-parallel Primitive Stone Furnace]", "&l&6[A primitive furnace stacked from rough stone blocks]", "&l&6[Smelts ores in infinite parallel the simplest way possible]", "&l&6[Complete this quest to claim three ME hatch rewards]"]
 			id: "37EDCA0D8470FEEB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -514,17 +514,17 @@
 			size: 1.35d
 			tasks: [{
 				id: "60B9D861521C83F4"
-				title: "Can"
+				title: "Repeatable"
 				type: "checkmark"
 			}]
-			title: "Can"
+			title: "Repeatable"
 			x: -2.7d
 			y: 0.0d
 		}
 		{
 			can_repeat: true
 			dependencies: ["290E970D1EB26270"]
-			description: ["&b&lSuper Terminal", "&7&oOne terminal controls the framework of an entire factory.", "", "&e▸ Build/dismantle", "&f  Build or dismantle an entire multiblock in one click; the operation settles immediately.", "&e▸ Structure detection", "&f  Automatically locates and highlights incorrect positions.", "&e▸ ME integration", "&f  After binding the network, automatically supplies missing blocks and crafts missing materials.", "&e▸ Placement options", "&f  No hatches, replacement, mirroring, repeat count and dismantling mode.", "&e▸ Output recovery", "&f  Dismantled outputs can be stored in the Super Terminal cell or sent directly to ME."]
+			description: ["&l&6[Inherits the capabilities of the original Ultimate Terminal]", "&l&6[Handheld multiblock engineering terminal: auto-builds and dismantles multiblock structures]", "&l&6[Detects structure errors and handles placement and forming modules]", "&l&6[Can bind to an ME network to auto-craft missing structure materials]", "&l&6[Supports No Hatch Mode, Replace Mode, Mirror Mode, and Repeat Count]", "&l&6[AE orders missing blocks to fill in automatically; dismantled blocks can be stored in a Super Terminal Component]"]
 			icon: "gtlsupb:super_terminal"
 			id: "4763810CF1CEFD7E"
 			optional: true
@@ -537,17 +537,17 @@
 			size: 1.3d
 			tasks: [{
 				id: "6990AEAB5DB771B5"
-				title: "hyperterminal"
+				title: "Super Terminal"
 				type: "checkmark"
 			}]
-			title: "hyperterminal"
+			title: "Super Terminal"
 			x: -2.7d
 			y: 1.5d
 		}
 		{
 			can_repeat: true
 			dependencies: ["290E970D1EB26270"]
-			description: ["&b&lNebula Unified Function Hub", "&7&oDrives, FTB quests and overlimit computing in one hub.", "", "&e▸ ME drive", "&f  Slots accept only AE storage cells and can automatically pull them from the network.", "&e▸ Overlimit Crafting CPU", "&f  64 parallels, 64 coprocessors, available storage up to Long.MAX_VALUE.", "&e▸ FTB quests", "&f  Toggle quest detection, automatic submission and rewards into the corresponding ME network."]
+			description: ["&l&6[Ultra-large ME Drive whose drive slots only accept storage cells]", "&l&6[Toggle FTB Quests detection, auto-submission, and reward delivery to the network]", "&l&6[Allows FTB Quests to send rewards directly into the corresponding ME network]", "&l&6[Supports auto-pulling storage cells from the ME network into the drive]"]
 			icon: "gtlsupb:nebula_unified_function_hub"
 			id: "40F6C605775D9A4F"
 			optional: true
@@ -583,16 +583,16 @@
 			size: 1.35d
 			tasks: [{
 				id: "672D636020FA3157"
-				title: "Functional"
+				title: "Feature Overview"
 				type: "checkmark"
 			}]
-			title: "Functional"
+			title: "Feature Overview"
 			x: -4.3d
 			y: 0.0d
 		}
 		{
 			dependencies: ["02FC6637E7BC5C63"]
-			description: ["&l&aFTB", "&l&6[Quest rewards can be sent directly to the bound ME network]", "&l&6[Hold ALT on a repeatable quest to open the continuous submission screen]"]
+			description: ["&l&aFTB Quests Additions", "&l&6[Quest rewards can be sent directly to the bound ME network]", "&l&6[Hold ALT on a repeatable quest to open the continuous submission screen]"]
 			icon: "ftbquests:book"
 			id: "5FD85F96FD14245C"
 			quest_enhance_disable_scroll_paging: false
@@ -605,16 +605,16 @@
 			size: 1.05d
 			tasks: [{
 				id: "7AF1E95F43B61C84"
-				title: "FTB"
+				title: "FTB Quests"
 				type: "checkmark"
 			}]
-			title: "FTB"
+			title: "FTB Quests"
 			x: -4.3d
 			y: 1.5d
 		}
 		{
 			dependencies: ["02FC6637E7BC5C63"]
-			description: ["&l&aFTB", "&l&6[Supports box-selecting to batch claim and force-load chunks]", "&l&cThe toggle button is in the top-right corner of the chunk-loading screen"]
+			description: ["&l&aFTB Map Additions", "&l&6[Supports box-selecting to batch claim and force-load chunks]", "&l&cThe toggle button is in the top-right corner of the chunk-loading screen"]
 			icon: "minecraft:filled_map"
 			id: "789A1A1C73C29AFF"
 			quest_enhance_disable_scroll_paging: false
@@ -627,16 +627,16 @@
 			size: 1.05d
 			tasks: [{
 				id: "681AF37355E93B21"
-				title: "FTB"
+				title: "FTB Map"
 				type: "checkmark"
 			}]
-			title: "FTB"
+			title: "FTB Map"
 			x: -4.3d
 			y: 3.0d
 		}
 		{
 			dependencies: ["02FC6637E7BC5C63"]
-			description: ["&l&aAE", "&l&6[In the terminal, press G on a craftable item to jump to its pattern location]"]
+			description: ["&l&aAE Additions", "&l&6[In the terminal, press G on a craftable item to jump to its pattern location]"]
 			icon: "ae2:controller"
 			id: "08DD8DEC5967AADD"
 			quest_enhance_disable_scroll_paging: false
@@ -658,7 +658,7 @@
 		}
 		{
 			dependencies: ["6E7C84FD5F19FE4B"]
-			description: ["&b&lQuantum Weaver", "&7&oUse ME patterns as blueprints for microscopic wonders.", "", "&e▸ Operation", "&f  Executes molecular assembly and quantum weaving recipes with infinite parallels.", "&e▸ Input supply", "&f  Reads ME network patterns directly for automatic assembly.", "&e▸ Rewards", "&f  Complete the quest to receive a Super Terminal cell containing structure materials."]
+			description: ["&l&6[Infinite-parallel Molecular Manipulator]", "&l&6[Automatically assembles using patterns in the ME network]", "&l&6[Executes Molecular Assembly and Quantum Weaving recipes]", "&l&6[Complete this quest to claim a Super Terminal Component loaded with structure materials]"]
 			icon: "gtlsupb:quantum_weaver"
 			id: "5C144091BA436018"
 			quest_enhance_disable_scroll_paging: false
@@ -778,16 +778,16 @@
 			size: 1.2d
 			tasks: [{
 				id: "1010A633E37AD49D"
-				title: "Quantum"
+				title: "Quantum Weaver"
 				type: "checkmark"
 			}]
-			title: "Quantum"
+			title: "Quantum Weaver"
 			x: -5.9d
 			y: 3.0d
 		}
 		{
 			dependencies: ["6E7C84FD5F19FE4B"]
-			description: ["&b&lVoid Energy Absorber", "&7&oDraws energy from the void and broadcasts it to the grid.", "", "&e▸ Power generation", "&f  The Nebula low-voltage Void Energy Absorber draws energy from the void and broadcasts it to the wireless grid.", "&e▸ Power supply", "&f  Can wirelessly power wireless energy hatches, laser hatches and small machines, and transfer power bidirectionally with the grid.", "&cWireless power requires force-loaded chunks via the FTB map."]
+			description: ["&l&6[Nebula LV Void Energy Absorber: draws energy from the void and broadcasts it to the wireless grid]", "&l&6[Can wirelessly power wireless energy hatches, laser hatches, and small machines]", "&l&6[Can also push power directly into or draw power from the wireless grid]", "&l&cWireless power requires FTB Map chunk force-loading"]
 			icon: "gtlsupb:lv_void_energy_absorber"
 			id: "3606A7116C8BAB8F"
 			quest_enhance_disable_scroll_paging: false
@@ -807,16 +807,16 @@
 			size: 1.2d
 			tasks: [{
 				id: "2D1F35B6915F20F0"
-				title: "Void"
+				title: "Void Energy Absorber"
 				type: "checkmark"
 			}]
-			title: "Void"
+			title: "Void Energy Absorber"
 			x: -5.9d
 			y: 1.5d
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lSteam Modular Universal Factory (steam generator)", "&7&oWater and steam, converted one to one.", "", "&e▸ Steam production", "&f  Continuously takes water and converts it to steam energy at 1:1.", "&e▸ Usage", "&f  Supplies steam energy for the Steam Universal Module and Steam Ore Integrated Hub."]
+			description: ["&l&6[Source of steam energy; requires a continuous water input]", "&l&6[Converts water to steam energy at a 1:1 ratio]", "&l&6[Supplies steam energy to run the Steam Universal Factory and Steam Ore Integrated Hub]"]
 			id: "10DDF548E95ED412"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -843,7 +843,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lSteam Universal Module", "&7&oMultiple recipes, zero EU consumption, driven by steam.", "", "&e▸ Operation", "&f  Executes multiple steam recipes without EU consumption; supports machine mode and engine configuration.", "&e▸ Steam supply", "&f  Requires steam energy produced by the steam generator to operate."]
+			description: ["&l&6[Runs multiple steam recipe types with zero EU consumption]", "&l&6[Requires the Steam Modular Universal Factory to generate steam energy to run]", "&l&6[Supports machine mode selection and engine configuration]"]
 			id: "4E8DA569E0792743"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -863,7 +863,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lSteam Ore Integrated Hub", "&7&oOre processing hub with the same structure as the Steam Universal Module.", "", "&e▸ Operation", "&f  Same structure as the Steam Universal Module; consumes bound wireless steam energy during operation.", "&e▸ Recipes", "&f  Supports steam ore processing recipes and requires steam from the steam generator."]
+			description: ["&l&6[A multiblock integrated hub sharing the structure of the Steam Universal Factory]", "&l&6[Consumes bound wireless steam energy while running]", "&l&6[Supports steam ore processing recipes]", "&l&6[Requires the Steam Modular Universal Factory to generate steam energy to run]"]
 			id: "4E56C471DEFABFBF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -883,7 +883,7 @@
 		}
 		{
 			dependencies: ["0682A2504A146765"]
-			description: ["&b&lNebula ME Stock Steam Hatch", "&7&oContinuously draws steam from ME storage.", "", "&e▸ Steam supply", "&f  Draws steam from ME stock for steam machines; supports quantities beyond Long.", "&e▸ Pressurization", "&f  Allows steam machines to overclock up to EV.", "&e▸ Networking", "&f  Automatically binds to a nearby player's ME network on placement; supports wireless AE."]
+			description: ["&l&6[Pulls steam from ME network stock to supply steam machines]", "&l&6[Can overclock steam machines up to HV tier]", "&l&6[Automatically binds to the nearby player's ME network when placed]"]
 			id: "21D5DF25B4521709"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -903,7 +903,7 @@
 		}
 		{
 			dependencies: ["0682A2504A146765"]
-			description: ["&b&lLingZhu", "&7&oTwin furnace core resonating with MoWan.", "", "&e▸ Synergy", "&f  When MoWan is online too, parallels and threads increase to 4×.", "&e▸ Growth", "&f  Higher coil temperature increases available parallels."]
+			description: ["&l&6[Bidirectionally linked with MoWan]", "&l&6[2× parallel when both are active simultaneously]", "&l&6[Coil temperature increases parallel count]"]
 			id: "779ABC974977C5F6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -923,7 +923,7 @@
 		}
 		{
 			dependencies: ["0682A2504A146765"]
-			description: ["&b&lMoWan", "&7&oTwin furnace core resonating with LingZhu.", "", "&e▸ Synergy", "&f  When LingZhu is online too, parallels and threads increase to 4×.", "&e▸ Growth", "&f  Higher coil temperature increases available parallels."]
+			description: ["&l&6[Bidirectionally linked with LingZhu]", "&l&6[2× parallel when both are active simultaneously]", "&l&6[Coil temperature increases parallel count]"]
 			id: "50D33885284BEC8C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -943,7 +943,7 @@
 		}
 		{
 			dependencies: ["384EA0166EC4B811"]
-			description: ["&b&lUniversal Factory", "&7&oOne machine covering 34 single-block recipe categories.", "", "&e▸ Recipes", "&f  Covers 34 single-block machine recipe types.", "&e▸ Parallelism", "&f  Supports cross-recipe parallels."]
+			description: ["&l&6[A universal factory covering 34 singleblock machine recipe types]", "&l&6[Supports cross-recipe parallel]"]
 			id: "0D4E8D34A0D6B396"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -963,7 +963,7 @@
 		}
 		{
 			dependencies: ["3F7778EA19E87D65"]
-			description: ["&b&lAlchemy Furnace", "&7&oAt high temperatures, matter is reforged.", "", "&e▸ Recipes", "&f  Executes high-temperature smelting recipes.", "&e▸ Parallelism", "&f  Parallel count grows exponentially with coil temperature."]
+			description: ["&l&6[Runs high-temperature smelting recipes]", "&l&6[Parallel scales exponentially with coil temperature]"]
 			id: "19B4799E6E102E77"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -983,7 +983,7 @@
 		}
 		{
 			dependencies: ["4E523E8E26C5622F"]
-			description: ["&b&lHolographic Storage Array · Overlimit Data Receiver Hatch", "&7&oInsert circuit 1 to provide data to the bound player.", "", "&e▸ Holographic Storage Array", "&f  Runs with circuit 1 and provides data to the bound player.", "&e▸ Overlimit Data Receiver Hatch", "&f  While the array runs, its machine can use data recipes. Automatically binds the nearest player on placement; data is separated by player and team."]
+			description: ["&l&6[Holographic Storage Array: insert Circuit 1 to run and supply data for the bound player]", "&l&6[Overlimit Data Receive Hatch: while the array runs, its host machine can run data recipes]", "&l&6[Receive hatches auto-bind to the nearest player on placement; data is isolated per player and team]"]
 			id: "091DB2F7BDBDE846"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1010,7 +1010,7 @@
 		}
 		{
 			dependencies: ["4E523E8E26C5622F"]
-			description: ["&b&lFloating Point Engine · Overlimit Computation Receiver Hatch", "&7&oInsert circuit 1 to provide CWU computation to the bound player.", "", "&e▸ Floating Point Engine", "&f  Runs with circuit 1 and provides CWU to the bound player.", "&e▸ Overlimit Computation Receiver Hatch", "&f  While running, the engine provides CWU to its machine. Automatically binds the nearest player; computation is separated by player and team."]
+			description: ["&l&6[Floating Point Engine: insert Circuit 1 to run and supply CWU compute for the bound player]", "&l&6[Overlimit Compute Receive Hatch: while the engine runs, provides CWU compute to its host machine]", "&l&6[Receive hatches auto-bind to the nearest player on placement; compute is isolated per player and team]"]
 			id: "48EDBC39565C61FB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1037,7 +1037,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lOmniversal Eye", "&7&oCross countless worlds and gaze into the holographic sea of stars of cosmic simulation.", "", "&e▸ Endgame megastructure", "&f  Default output multiplier is 100×, adjustable in config."]
+			description: ["&l&6[An eye that observes across all worlds]", "&l&6[Gazes upon the holographic star sea of cosmos simulation]", "&l&6[One of the endgame megastructures]"]
 			id: "5642C06757BDCEF6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1057,7 +1057,7 @@
 		}
 		{
 			dependencies: ["7F7FA38B88D949F9"]
-			description: ["&b&lAbyssal Chemical Eroder", "&7&oA chemical megastructure that etches matter within abyssal rifts.", "", "&e▸ Recipes", "&f  Executes extreme chemical recipes, including distortion, accelerated decay, mass fabrication and neutron activation.", "&e▸ Output", "&f  Default output multiplier is 100×, adjustable in config."]
+			description: ["&l&6[A chemical megastructure that etches matter inside an abyssal rift]", "&l&6[Runs extreme chemical recipes including distortion, decay acceleration, mass fabrication, and neutron activation]", "&l&6[One of the endgame megastructures]"]
 			id: "57B1674684967C26"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1077,7 +1077,7 @@
 		}
 		{
 			dependencies: ["7F7FA38B88D949F9"]
-			description: ["&b&lRank Derivation Assembly Matrix", "&7&oA colossal assembly matrix that reorganizes assembly sequences by rank derivation.", "", "&e▸ Recipes", "&f  Integrates assembly, circuit assembly, precision assembly and multiple assembly-line recipes.", "&e▸ Output", "&f  Default output multiplier is 100×, adjustable in config."]
+			description: ["&l&6[An ultra-large assembly matrix that reorders assembly sequences via rank derivation]", "&l&6[Unifies assembler, circuit assembler, precision assembler, and multiple assembly line recipes]", "&l&6[One of the endgame megastructures]"]
 			id: "58D9FC8D68A3BAA9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1097,7 +1097,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lCelestial Forge Ship · Four-module host", "&7&oOutput multipliers of four submodules stack.", "", "&e▸ Host", "&f  Modular zero-energy host with stacking output multipliers from four submodules.", "&e▸ Star Forge", "&f  Executes Electric Blast Furnace recipes.", "&e▸ Celestial Engineering", "&f  Executes Alloy Smelter recipes.", "&e▸ Universal World", "&f  Executes Alloy Blast Smelter recipes.", "&e▸ Singularity", "&f  When connected to the Celestial Forge Ship, locks the output multiplier, default 100×."]
+			description: ["&l&6[Modular zero-energy host; output multipliers from its four submodules stack together]", "&l&6[Star Forge: runs Electric Blast Furnace recipes]", "&l&6[Celestial: runs Alloy Smelter recipes]", "&l&6[World: runs Alloy Blast Furnace recipes]", "&l&6[Singularity: locks the Forging Heaven Ship's output multiplier once connected]"]
 			id: "0720F3683C682D7A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1139,7 +1139,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lMicrocosm Foundry · Four-module host", "&7&oEach connected module multiplies output by 20×.", "", "&e▸ Host", "&f  Scales output with connected modules; each module multiplies output by 20×.", "&e▸ Creation", "&f  Executes creation recipes.", "&e▸ Genesis", "&f  Executes cosmic simulation and mining recipes.", "&e▸ Void", "&f  Executes ultimate matter and stellar smelting recipes.", "&e▸ Eternity", "&f  When connected to the space station, locks the output multiplier, default 100×."]
+			description: ["&l&6[Scales output by connected module count; each module multiplies output by 20×]", "&l&6[Creation: runs creation-type recipes]", "&l&6[Genesis: runs cosmos simulation and extraction recipes]", "&l&6[Void: runs ultimate matter and stellar smelting recipes]", "&l&6[Eternity: locks the Space Station's output multiplier once connected (default 100×)]"]
 			id: "17BD74B3A3F1D37A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1181,7 +1181,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lEleven-Dimensional Aggregation Tower", "&7&oEleven dimensions fold; everything aggregates and is reborn in the hypercube core.", "", "&e▸ Host role", "&f  Zero-energy multimode megastructure running supercritical synthesis and hyperdimensional mixing recipes.", "&e▸ Output", "&f  Fixed 100× output multiplier."]
+			description: ["&l&6[A star-string megastructure converging eleven-dimensional critical polymerization]", "&l&6[Fixed 100× output multiplier]"]
 			id: "54666CD81B4039D1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1201,7 +1201,7 @@
 		}
 		{
 			dependencies: ["538C882601DBE78C"]
-			description: ["&b&lNebula Pattern Assembly", "&7&oIntegrated AE2 Pattern Provider with isolated slots.", "", "&e▸ Supply", "&f  Inherits native Pattern Assembly capabilities and includes ME output without an extra output hatch.", "&e▸ Multiplier and cache", "&f  Directly adjusts pattern output multiplier; includes recipe caching, default one recipe cached per slot, configurable.", "&e▸ Pattern management", "&f  Pack patterns in one click, filter packing and pasting by machine mode, and identify and name machine modes automatically.", "&e▸ Virtual catalyst", "&f  Automatically wraps the catalyst virtually when ordering; the real item must exist in the network.", "&e▸ Virtual circuit", "&f  The circuit specified in the pattern works virtually without consumption and overrides the shared circuit setting."]
+			description: ["&l&6[Integrated AE2 Pattern Provider with all pattern slots completely isolated]", "&l&6[Inherits native Pattern Assembly capabilities with built-in ME output—no extra output hatch needed]", "&l&6[Directly modifies pattern output multipliers]", "&l&6[Built-in recipe cache; each slot caches one recipe by default and can be customized]", "&l&6[One-click pattern packing, with filtering by machine mode for packing and pasting back]", "&l&6[One-click machine mode detection and naming]", "&l&6[Hold ALT and click an ingredient in the AE Encoding Terminal to mark it as a catalyst]", "&l&6[Automatically wraps catalysts virtually on order—no manual prep needed, as long as the catalyst exists in the network]", "&l&6[Circuits set in a pattern act as non-consumed virtual circuits and override the shared circuit setting]"]
 			id: "6FDDE9BE17E457C2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1221,7 +1221,7 @@
 		}
 		{
 			dependencies: ["538C882601DBE78C"]
-			description: ["&b&lDimensional Energy Stabilization Hub", "&7&oStabilizes dimensional energy and grants machines overclock tiers.", "", "&e▸ Power generation", "&f  Stabilizes dimensional energy and provides overclock tiers; a recreational machine with enormous power generation.", "&e▸ Binding", "&f  Shares power across dimensions after binding to a player.", "&cImproper use can disrupt your power generation."]
+			description: ["&l&6[Stabilizes dimensional energy and provides an overclock tier]", "&l&6[Shares power across dimensions once bound to a player]", "&l&6[A novelty machine with absurdly massive power generation]", "&l&cImproper use can disrupt your power generation progression"]
 			id: "3DF087F33459FFAA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1241,7 +1241,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lCosmic Order Executor · Temporal Arrays", "&7&oReplay recipes in the echoes of time.", "", "&e▸ Cosmic Order Executor", "&f  Identifies machine modes and drives 16 temporal modules; 100 mode slots accept only GT machine items.", "&e▸ Temporal Derivation Array", "&f  Executes recipes of the host-detected machine mode without requiring conditions such as maintenance.", "&e▸ Temporal Resonance Amplification Array", "&f  Each formed array provides a 50× base multiplier; circuits 1–5 add a multiplier of 10× the circuit number.", "&e▸ Circuits and costs", "&f  Executor circuit 1 recipes consume liquid spacetime and multiply total output by ×10 while running.", "&cNote: the Executor and amplification array do not enable parallel, thread or overclock engines."]
+			description: ["&l&6[Universal Order Keeper: recognizes machine modes and drives 16 chrono modules]", "&l&6[Chrono Deduction Array: runs recipes for the machine modes recognized by the host]", "&l&6[Chrono Resonance Amplifier: runs boost recipes to increase host concurrency and output]", "&l&6[Infinite machines like the Chrono Deduction Array ignore recipe requirements such as maintenance]"]
 			id: "42546DB034ED0B37"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1274,7 +1274,7 @@
 		{
 			can_repeat: true
 			dependencies: ["290E970D1EB26270"]
-			description: ["&b&lPattern Debugger", "&7&oWrite recipes directly into patterns.", "", "&e▸ Filter", "&f  Filter by recipe type, circuit number and multiplier; supports input/output allowlists, blocklists and name keywords.", "&e▸ Generation", "&f  Generates deduplicated patterns with conflict analysis and multiplier-based pattern copying.", "&e▸ Writing", "&f  Writes directly into this mod's and other Pattern Assemblies."]
+			description: ["&l&6[Filters recipes by type, circuit number, and multiplier to generate patterns]", "&l&6[Supports whitelist and blacklist filtering for inputs and outputs]", "&l&6[Supports conflict analysis and duplicating patterns by multiplier]"]
 			icon: "gtlsupb:pattern_debugger"
 			id: "1D49498AEE90819A"
 			optional: true
@@ -1287,16 +1287,16 @@
 			size: 1.15d
 			tasks: [{
 				id: "1154116C591B18FA"
-				title: "Recipe"
+				title: "Pattern Debugger"
 				type: "checkmark"
 			}]
-			title: "Recipe"
+			title: "Pattern Debugger"
 			x: -2.7d
 			y: 4.5d
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lCosmic Matter Siphoner", "&7&oExtracts resources from the torrent of cosmic matter.", "", "&e▸ Recipes", "&f  Replace machine blocks in the structure to unlock recipes of the corresponding voltage tier.", "&e▸ Output", "&f  Casing tier increases the output multiplier.", "&e▸ Overclock", "&f  Siphoner overclock can be toggled in the GUI."]
+			description: ["&l&6[Extracts resources from the cosmic matter torrent]", "&l&6[Swap the machine casings in the structure to unlock recipes of the corresponding voltage tier]", "&l&6[Higher casing tier increases the output multiplier]", "&l&6[Siphon overclocking can be toggled in the GUI]"]
 			id: "4218865CA89CEFCF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1330,10 +1330,10 @@
 			size: 1.35d
 			tasks: [{
 				id: "6A8721B3DFAB3A26"
-				title: "Newbie"
+				title: "Starter Bonus"
 				type: "checkmark"
 			}]
-			title: "Newbie"
+			title: "Starter Bonus"
 			x: -5.9d
 			y: 0.0d
 		}
@@ -1353,16 +1353,16 @@
 			size: 1.35d
 			tasks: [{
 				id: "5C304C88EC068BEA"
-				title: "Non-mainline"
+				title: "Side Branch"
 				type: "checkmark"
 			}]
-			title: "Non-mainline"
+			title: "Side Branch"
 			x: -7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lNebula Wireless Power Grid Terminal Hatch", "&7&oBidirectional power interface without distance or dimension limits.", "", "&e▸ Power extraction", "&f  Draws power from the global wireless grid account to run the machine.", "&e▸ Power deposit", "&f  Deposits EU produced by the machine into the wireless grid account.", "&e▸ Binding", "&f  Hold a GTCEu data stick, right-click to bind and left-click to unbind."]
+			description: ["&l&6[A bidirectional part fusing the Wireless Grid Input Terminal and Output Terminal]", "&l&6[Can draw power from the global wireless grid account to run machines]", "&l&6[Can also store EU generated by machines back into the wireless grid account]", "&l&6[No range or dimension limit; right-click with a GTCEu Data Stick to bind, left-click to unbind]"]
 			id: "768F88ECFBC76F16"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1382,7 +1382,7 @@
 		}
 		{
 			dependencies: ["0E3BEE2B2FB8C020"]
-			description: ["&b&lNebula Parallel Control Hatch", "&7&oLeaves the native parallel cap far behind.", "", "&e▸ Parallel expansion", "&f  Long-safe cap of 2^40, extending machine parallel capacity.", "&e▸ Compatibility interface", "&f  The native int interface reports the Integer.MAX_VALUE cap."]
+			description: ["&l&6[A parallel control hatch that breaks the native parallel limit]", "&l&6[Provides Long.MAX-level parallel capability]", "&l&6[The native int interface only reports the capped maximum value]"]
 			id: "7FB8D92ABFF59799"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1402,7 +1402,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lNebula Maintenance Hatch", "&7&oMaintenance conditions never lapse.", "", "&e▸ Automatic maintenance", "&f  Automatically maintains all maintenance conditions without tools or consumables."]
+			description: ["&l&6[Automatically maintains all maintenance conditions]", "&l&6[Requires no tools or consumables]"]
 			id: "39A9D96D0EE87053"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1422,7 +1422,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lNebula ME Muffler Hatch", "&7&oNoise is swallowed and exhaust products enter the network.", "", "&e▸ Muffler hatch", "&f  Participates in the structure as a normal muffler hatch, with MUFFLER ability.", "&e▸ ME storage", "&f  Recovered items are prioritized for ME insertion, with huge quantities inserted in chunks; if the network is unavailable, they remain in the hatch.", "&cInstallation: must be on the structure's outside edge with an unobstructed front."]
+			description: ["&l&6[A hatch combining a muffler hatch with an ME network node]", "&l&6[Participates in multiblocks as a normal muffler hatch; ability is MUFFLER]", "&l&6[Byproducts are stored in the ME network first, or kept inside the hatch if the network is unavailable]", "&l&cMust be installed on the outer edge of the structure with the front unobstructed"]
 			id: "0E898556628DF6F0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1442,7 +1442,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lNebula Integrated Hatch", "&7&oOne hatch manages output, stock, tags and circuits.", "", "&e▸ Five functions simultaneously", "&f  Augmented ME output, ME stock input, item tag filtering, fluid tag filtering and circuit encoding.", "&e▸ Five sidebar pages", "&f  Output, ME stock, item tags, fluid tags and circuit encoding.", "&e▸ Main page configuration", "&f  Output frequency, tag refresh interval, stock and tag page counts, and ME output toggle.", "&e▸ Large-number buffer", "&f  The output buffer holds enormous quantities of items and fluids, inserted into ME in chunks."]
+			description: ["&l&6[A modular assembly combining multiple ME hatch capabilities]", "&l&6[The five mode-slot positions correspond in order to: Extended ME Output, ME Stock Input, Tag-Filtered Item Input, Tag-Filtered Fluid Input, and Circuit Encoding]", "&l&6[Supports configuring output frequency, output to ME, stock page count, tag refresh interval, and tag page count]", "&l&6[The output buffer holds massive quantities of items and fluids]"]
 			id: "6DB15EAA53EF337E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1462,7 +1462,7 @@
 		}
 		{
 			dependencies: ["6FDDE9BE17E457C2"]
-			description: ["&b&lNebula Mirror Pattern Assembly", "&7&oMirror a Pattern Assembly to the other end of the structure.", "", "&e▸ Binding", "&f  Hold the flash drive, right-click the Nebula Pattern Assembly to record coordinates, then right-click this hatch to bind it.", "&e▸ Mirroring", "&f  Accepts only Nebula Pattern Assembly coordinates; shares patterns and ME network after binding.", "&e▸ Installation", "&f  Install as a multiblock hatch for structure expansion."]
+			description: ["&b&lNebula Mirrored Pattern Assembly", "&7&oMirrors the pattern assembly to the other end of the structure.", "", "&e▸ Bind", "&f  Hold a flash memory and right-click the Nebula Pattern Assembly to record its coordinates, then right-click this hatch to bind.", "&e▸ Mirror", "&f  Only accepts Nebula Pattern Assembly coordinates; once bound, it shares patterns and the ME network.", "&e▸ Install", "&f  Install as a multiblock hatch, for structure expansion."]
 			icon: "gtlsupb:weihe_pattern_assembly_proxy"
 			id: "35A7DC5D9EBA407B"
 			quest_enhance_disable_scroll_paging: false
@@ -1479,13 +1479,13 @@
 				item: "gtlsupb:weihe_pattern_assembly_proxy"
 				type: "item"
 			}]
-			title: "Nebula Mirror Pattern Assembly"
+			title: "Nebula Mirrored Pattern Assembly"
 			x: -9.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["6FDDE9BE17E457C2"]
-			description: ["&b&lPattern Cut Tool", "&7&oCut, save and paste patterns in batches.", "", "&e▸ Cut", "&f  Right-click a Pattern Assembly to extract all patterns into the tool.", "&e▸ Paste", "&f  Right-click the destination Pattern Assembly to paste patterns; the tool is consumed afterwards.", "&e▸ Filter", "&f  Nebula Pattern Assemblies support filtered cutting and pasting."]
+			description: ["&b&lPattern Cutting Tool", "&7&oCut, save, paste back: migrate patterns in bulk.", "", "&e▸ Cut", "&f  Right-click a pattern assembly to take out all patterns and save them in the tool.", "&e▸ Paste back", "&f  Right-click the target pattern assembly to paste them back; the tool is then consumed.", "&e▸ Filter", "&f  On a Nebula Pattern Assembly, cut and paste according to filter conditions."]
 			icon: "gtlsupb:pattern_cut_tool"
 			id: "5CD2E064DE711300"
 			quest_enhance_disable_scroll_paging: false
@@ -1501,13 +1501,13 @@
 				item: "gtlsupb:pattern_cut_tool"
 				type: "item"
 			}]
-			title: "Pattern Cut Tool"
+			title: "Pattern Cutting Tool"
 			x: -9.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["4763810CF1CEFD7E"]
-			description: ["&b&lSuper Terminal Cell", "&7&oItems and fluids together in a cell that travels with the terminal.", "", "&e▸ Storage", "&f  Stores items and fluids simultaneously.", "&e▸ Recovery", "&f  Dismantled outputs from the Super Terminal go directly into this cell.", "&e▸ Extraction", "&f  Sneak-right-click to dismantle the cell and transfer contents into ME (requires carrying a wireless AE terminal)."]
+			description: ["&b&lSuper Terminal Component", "&7&oItems and fluids in one compartment, traveling with the terminal.", "", "&e▸ Store", "&f  Stores items and fluids at the same time.", "&e▸ Recover", "&f  When the Super Terminal is dismantled, outputs go straight into this component.", "&e▸ Take out", "&f  Sneak-right-click to dismantle the component and transfer its contents into the ME network (requires an AE wireless terminal)."]
 			icon: "gtlsupb:super_terminal_cell"
 			id: "70BFC25459684689"
 			quest_enhance_disable_scroll_paging: false
@@ -1523,13 +1523,13 @@
 				item: "gtlsupb:super_terminal_cell"
 				type: "item"
 			}]
-			title: "Super Terminal Cell"
+			title: "Super Terminal Component"
 			x: -1.2d
 			y: 1.5d
 		}
 		{
 			dependencies: ["290E970D1EB26270"]
-			description: ["&b&lStructure Exporter", "&7&oSelect a region and turn it into copyable code.", "", "&e▸ Selection", "&f  Right-click a block to set the first corner; Shift+right-click sets the second.", "&e▸ Export", "&f  Right-click air to export Java code; supports structure and recipe export modes.", "&f  Scans all blocks in the selected region and automatically generates multiblock structure code.", "&e▸ Limit", "&f  Selection cap of 1 million blocks; automatically warns when exceeded."]
+			description: ["&b&lStructure Exporter", "&7&oMark out a piece of the world and turn it into copyable code.", "", "&e▸ Selection", "&f  Right-click a block to set the first corner; Shift + right-click sets the second.", "&e▸ Export", "&f  Right-click air to export Java code, with structure export and recipe export modes.", "&f  Scans all blocks in the selection and automatically generates multiblock structure code.", "&e▸ Limit", "&f  Selections are capped at 1 million blocks; exceeding it prompts automatically."]
 			icon: "gtlsupb:structure_exporter"
 			id: "4555EC75B941E210"
 			quest_enhance_disable_scroll_paging: false
@@ -1551,7 +1551,7 @@
 		}
 		{
 			dependencies: ["40F6C605775D9A4F"]
-			description: ["&b&lNebula Entropy Singularity Infinite Disk", "&7&oWhere stars fade, all things fit within this singularity.", "", "&e▸ Storage", "&f  AE storage cell recording total quantity with BigInteger; one cell accommodates enormous item counts.", "&e▸ Display", "&f  Shows stored types, total amount and singularity ID. Can be inserted into an ME Drive or Nebula Unified Function Hub."]
+			description: ["&b&lNebula Entropy Singularity Infinite Disk", "&7&oWhere the stars go out, everything fits in this singularity.", "", "&e▸ Store", "&f  An AE storage component that records totals with BigInteger; a single component holds huge quantities of items.", "&e▸ Display", "&f  Shows stored types, total and singularity number; fits in an ME Drive or the Nebula Integrated Functional Core."]
 			icon: "gtlsupb:nebula_entropy_singularity_disk"
 			id: "373FA9BB27EA880E"
 			quest_enhance_disable_scroll_paging: false
@@ -1574,7 +1574,7 @@
 		}
 		{
 			dependencies: ["138CA5342CFACD03"]
-			description: ["&b&lNebula Tiered Boost Hatches", "&7&oOverclock, energy saving and generation bonuses by voltage tier.", "", "&e▸ Overclock hatch", "&f  Raises installed machine overclock voltage tier (×4 speed per tier); multiple hatches stack.", "&e▸ Energy-saving hatch", "&f  Reduces installed machine energy and steam consumption (×0.9 per hatch, multiplicative).", "&e▸ Generation boost hatch", "&f  Amplifies generator output (×2 per hatch, multiplicative; higher tiers have higher multipliers).", "&e▸ Tiers", "&f  Ranges from ULV to MAX by voltage tier; install into multiblocks supporting the corresponding ability."]
+			description: ["&b&lNebula Tiered Boost Hatch", "&7&oOverclock, energy saving and generation bonuses, tiered by voltage.", "", "&e▸ Overclock hatch", "&f  Raises the installed machine's overclock voltage tier (speed ×4 per tier); multiple can be stacked.", "&e▸ Energy-saving hatch", "&f  Lowers the installed machine's energy and steam consumption (×0.9 per hatch, multiplicative).", "&e▸ Generation bonus hatch", "&f  Amplifies the installed generator's output (×2 per hatch, multiplicative; higher tiers, higher multiplier).", "&e▸ Tiering", "&f  Tiered by voltage level, from ULV to MAX; install in multiblock structures supporting the corresponding capability."]
 			icon: "gtlsupb:lv_overclock_hatch"
 			id: "3F534129117C2EC9"
 			quest_enhance_disable_scroll_paging: false
@@ -1603,7 +1603,7 @@
 					type: "item"
 				}
 			]
-			title: "Nebula Tiered Boost Hatches"
+			title: "Nebula Tiered Boost Hatch"
 			x: 2.0d
 			y: 12.0d
 		}

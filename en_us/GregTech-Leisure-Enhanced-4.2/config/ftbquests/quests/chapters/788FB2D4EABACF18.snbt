@@ -20,7 +20,7 @@
 		{
 			click: "#338B78A9B370B1C1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.338b78a9b370b1c1"]
+			hover: ["New Arrival"]
 			image: "item:minecraft:oak_sapling"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2205BD26091810A7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.2205bd26091810a7"]
+			hover: ["Settling Down"]
 			image: "item:gtl_enhancedcore:plot_world_controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#4AB25C15F0B05AA0"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4ab25c15f0b05aa0"]
+			hover: ["Portable Terminal"]
 			image: "item:gtlcore:ultimate_terminal"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4a96f99e9b466799"]
+			hover: ["Sky Island Mining"]
 			image: "item:minecraft:iron_pickaxe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#3F38A56BBD3D0F9E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3f38a56bbd3d0f9e"]
+			hover: ["Quest Detection"]
 			image: "item:ae2:controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -242,7 +242,7 @@
 				id: "5CDE84DCD9F13ECC"
 				type: "checkmark"
 			}]
-			title: "Multi-week start"
+			title: "Back for more"
 			x: -8.0375d
 			y: 3.2363d
 		}
@@ -320,7 +320,7 @@
 				id: "55AACA948447C227"
 				type: "checkmark"
 			}]
-			title: "Start of the week"
+			title: "First run"
 			x: -8.0375d
 			y: -0.6038d
 		}
@@ -341,7 +341,7 @@
 			tasks: [{
 				elapsedTime: 60L
 				id: "254FC0D42FCC1A5A"
-				title: "Please read it carefully. This is very important."
+				title: "Please read carefully. This is very important."
 				type: "questsadditions:time"
 			}]
 			title: "About this pack"
@@ -357,7 +357,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "287CE358FA260F77"
-				title: "Enhanced version configuration related"
+				title: "Enhanced Edition Configuration"
 				type: "checkmark"
 			}]
 			title: "World settings"
@@ -370,7 +370,7 @@
 				"338B78A9B370B1C1"
 				"6C46E5641ADF7F11"
 			]
-			description: ["&fFor recipe questions, check JEI first.", "&fReport Enhanced bugs to QQ group &b5557082564&f (chat is welcome)."]
+			description: ["§fCheck the other recipe tabs in JEI if a recipe looks different.", "§fFor Enhanced pack questions, use group §b810854777§f."]
 			icon: "minecraft:grass_block"
 			id: "075D368E91231337"
 			quest_enhance_disable_scroll_paging: false
@@ -415,7 +415,7 @@
 			size: 1.16d
 			tasks: [{
 				id: "20A638BEB859B6BC"
-				title: "start"
+				title: "Start"
 				type: "checkmark"
 			}]
 			title: "Off we go"
@@ -424,7 +424,7 @@
 		}
 		{
 			dependencies: ["4A96F99E9B466799"]
-			description: [""]
+			description: ["§fKeep a few cobblestones after making the furnace; the mortar needs them too."]
 			icon: "minecraft:cobblestone"
 			id: "2DC6C5D7DDA578F7"
 			quest_enhance_disable_scroll_paging: false
@@ -497,7 +497,7 @@
 			size: 1.32d
 			tasks: [{
 				id: "4A74C9197766D99E"
-				title: "Where does the ore come from?"
+				title: "Where Does the Ore Come From?"
 				type: "checkmark"
 			}]
 			title: "Mining in the sky"
@@ -633,10 +633,10 @@
 			]
 			tasks: [{
 				id: "42300AE23C66B60A"
-				title: "Sapling gift pack"
+				title: "Sapling Gift Pack"
 				type: "checkmark"
 			}]
-			title: "Sapling gift pack"
+			title: "Sapling Kit"
 			x: -4.6675d
 			y: -0.6038d
 		}
@@ -650,13 +650,13 @@
 				id: "5AFF78E92D3A68C4"
 				type: "checkmark"
 			}]
-			title: "iron will"
+			title: "Iron will"
 			x: -4.6675d
 			y: 3.2363d
 		}
 		{
 			dependencies: ["2DC6C5D7DDA578F7"]
-			description: ["§fFurnaces smelt almost instantly. §6Compressed diamond blocks§f work as fuel.", "§fClick either tag below to copy it for a filter.", "{\"text\":\"Copy ore tag\",\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"forge:ores\"}}", "{\"text\":\"Copy raw ore tag\",\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"forge:raw_materials\"}}"]
+			description: ["§fFurnaces smelt almost instantly. §6Compressed diamond blocks§f work as fuel.", "§fClick either tag below to copy it for a filter.", "Copy ore tag", "Copy raw ore tag"]
 			id: "44729EFC60A3D662"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -772,7 +772,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"无限混凝土元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Infinite Concrete Cell Kit\",\"italic\":false}"
 						}
 						ic: 16L
 						internalCurrentPower: 20000.0d
@@ -1056,7 +1056,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"脆弱工具元件包\"}"
+							Name: "{\"text\":\"Fragile Tool Cell Kit\"}"
 						}
 						ic: 10L
 						internalCurrentPower: 20000.0d
@@ -1172,7 +1172,7 @@
 				id: "5C6D35E55DFD3CB0"
 				type: "checkmark"
 			}]
-			title: "Make tools"
+			title: "Crafting tools"
 			x: 5.4825d
 			y: 1.3162d
 		}
@@ -1199,7 +1199,7 @@
 					type: "item"
 				}
 			]
-			title: "Copper powder and tin powder"
+			title: "Copper and tin dust"
 			x: 7.5125d
 			y: 1.3162d
 		}
@@ -1253,7 +1253,7 @@
 			}]
 			tasks: [{
 				id: "45C33C0157520B13"
-				title: "terminal"
+				title: "Terminal"
 				type: "checkmark"
 			}]
 			title: "Ultimate Terminal"
@@ -1289,7 +1289,7 @@
 		}
 		{
 			dependencies: ["4B6F43302E963F5E"]
-			description: ["&fConnect the &bME Quest Relay&f to the ME network.", "&fWhen submitting detection quests,", "&fitems in the AE network count, including crafting steps.", "Rewards are automatically claimed into your inventory."]
+			description: ["§fConnect the §bME Quests Detector§f from the reward to your ME network.", "§fFor detection quests, the items and fluids can stay in ME storage."]
 			icon: "ae2:controller"
 			id: "3F38A56BBD3D0F9E"
 			quest_enhance_disable_scroll_paging: false
@@ -1321,7 +1321,7 @@
 			size: 1.58d
 			tasks: [{
 				id: "529B5BE92883F9CE"
-				title: "steam age"
+				title: "Steam Age"
 				type: "checkmark"
 			}]
 			title: "See you in the steam age"
@@ -1423,7 +1423,7 @@
 				id: "325132BE2D401942"
 				type: "checkmark"
 			}]
-			title: "Construction helper"
+			title: "Building gadgets"
 			x: 11.5725d
 			y: 3.2363d
 		}
@@ -1475,20 +1475,20 @@
 				id: "5E5BB832CE333878"
 				type: "checkmark"
 			}]
-			title: "private dimension"
+			title: "A world of your own"
 			x: -2.6375d
 			y: 1.3162d
 		}
 		{
 			dependencies: ["338B78A9B370B1C1"]
-			description: ["If you paid to download this pack, you were scammed. Contact the Enhanced development team as soon as possible. Although we cannot recover the money, we can help prevent further losses.", "QQ group: 5557082564"]
+			description: ["If you downloaded this modpack through a paid channel, you were scammed. Contact the Enhanced development team quickly; we may not be able to recover your money, but we can reduce your future losses", "QQ group: 5557082564"]
 			hide_until_deps_complete: true
 			id: "5BAF7B1A69ACAB75"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "A labor of love"
+			subtitle: "Made purely out of love"
 			tasks: [{
 				id: "58D5CB0D8C0DE764"
-				title: "This modpack does not charge for downloads"
+				title: "The modpack does not charge in any way"
 				type: "checkmark"
 			}]
 			x: -12.2475d
@@ -1496,7 +1496,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["&fThe default reach is 15.", "I think you'll like it.", "&7/attribute @p forge:block_reach base set 15"]
+			description: ["&fThe default reach distance is 15.", "I think you'll like it", "&7/attribute @p forge:block_reach base set 15"]
 			icon: "gtceu:silicone_rubber_ingot"
 			id: "6B3FB41C9459BD7D"
 			optional: true
@@ -1505,20 +1505,20 @@
 				command: "/attribute @p forge:block_reach base set 15"
 				elevate_perms: true
 				id: "60B53A8433F67FD0"
-				title: "Modify reach to 15"
+				title: "Set Reach Distance to 15"
 				type: "command"
 			}]
 			tasks: [{
 				id: "1D5FBDF0FC498F52"
 				type: "checkmark"
 			}]
-			title: "rubber man"
+			title: "Rubber Man"
 			x: 1.5d
 			y: 5.1562d
 		}
 		{
 			can_repeat: true
-			description: ["&fPipez is convenient for temporary connections to a few machines.", "&fUse it at the start; it is not recommended later because of lag."]
+			description: ["&fPipez is handy for temporarily connecting a few machines", "&fUse it early on; not recommended late game, it causes serious lag"]
 			hide_dependent_lines: true
 			icon: "pipez:universal_pipe"
 			id: "6AECF2B000D9369E"
@@ -1546,14 +1546,14 @@
 			]
 			tasks: [{
 				id: "7971C3519ABF5971"
-				title: "Give you some pipes"
+				title: "Some pipes for you"
 				type: "checkmark"
 			}]
-			title: "Give you some pipes"
+			title: "Some pipes for you"
 			x: 3.4525d
 			y: 5.1562d
 		}
 	]
 	subtitle: ["Tier 0 · Stone Age"]
-	title: "start from here"
+	title: "Getting started"
 }

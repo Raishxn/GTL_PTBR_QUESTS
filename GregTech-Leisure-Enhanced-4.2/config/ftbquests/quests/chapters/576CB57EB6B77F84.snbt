@@ -10,7 +10,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 4.26d
-			hover: ["quest.gtl_enhancedcore.section.25f672cf48091cec"]
+			hover: ["Reator de Superenergia Avançado"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -21,7 +21,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.25f672cf48091cec"]
+			hover: ["Reator de Superenergia"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			click: "#4B77B8E853F123C6"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4b77b8e853f123c6"]
+			hover: ["Sorteio x10"]
 			image: "item:gtceu:gold_credit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -43,7 +43,7 @@
 		{
 			click: "#400F0B799A92376E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.400f0b799a92376e"]
+			hover: ["Energia Sem Fio"]
 			image: "item:kubejs:create_ultimate_battery"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -54,7 +54,7 @@
 		{
 			click: "#7BBBF338330F4793"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7bbbf338330f4793"]
+			hover: ["Reator de Naquadah"]
 			image: "item:gtceu:large_naquadah_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -65,7 +65,7 @@
 		{
 			click: "#5CA04083FCFD26A8"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5ca04083fcfd26a8"]
+			hover: ["Estrela Artificial"]
 			image: "item:gtceu:annihilate_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -76,7 +76,7 @@
 		{
 			click: "#3DEBBDC0BC45921B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3debbdc0bc45921b"]
+			hover: ["Ressoador de Cristal do End"]
 			image: "item:gtl_enhancedcore:lv_crystal_resonator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -87,7 +87,7 @@
 		{
 			click: "#262E449DB06D600C"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.262e449db06d600c"]
+			hover: ["Reator Extremo"]
 			image: "item:gtl_enhancedcore:extreme_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -125,7 +125,7 @@
 	quests: [
 		{
 			dependencies: ["400F0B799A92376E"]
-			description: ["§fInstale em uma máquina da tensão correspondente para puxar energia da sua rede.", "§fPara abastecer a rede, veja os Ressonadores de Cristal do End na mesma coluna."]
+			description: ["§fInstale numa máquina da mesma tensão para puxar energia da rede.", "§fPara abastecer a rede, use os Ressoadores de Cristal do End da mesma coluna."]
 			icon: "gtmthings:lv_wireless_energy_receive_cover"
 			id: "7577061AE4366606"
 			quest_enhance_disable_scroll_paging: false
@@ -306,7 +306,7 @@
 		}
 		{
 			dependencies: ["4B33F47839538D7B"]
-			description: ["§fUsa menos combustível que o reator de naquadah grande. Até §b256 A MAX§f.", "§fPlasma estende cada queima. O paralelismo escala a potência."]
+			description: ["§fUsa menos combustível que o reator grande de naquadah. Até §b256 A MAX§f.", "§fPlasma prolonga cada queima. Mais paralelismo, mais potência."]
 			id: "548E8FA4B1004534"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -340,7 +340,7 @@
 		}
 		{
 			dependencies: ["19C7474792787EE9"]
-			description: ["&fMáximo de &b16,384 A MAX&f."]
+			description: ["§fAté §b16.384 A MAX§f."]
 			id: "25F672CF48091CEC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -429,7 +429,7 @@
 		}
 		{
 			dependencies: ["548E8FA4B1004534"]
-			description: ["§fEsta missão aceita Hipercombustível I ou II, ou marcação manual.\n§6O Reator Extremo§f precisa especificamente de Hipercombustível Misto Concentrado II."]
+			description: ["§fEsta quest aceita Hipercombustível I ou II, ou marcação manual.\n§6O Reator Extremo§f precisa especificamente do Hipercombustível Misto Concentrado II."]
 			icon: "gtceu:concentration_mixing_hyper_fuel_1_bucket"
 			id: "703B4E87BFB463A3"
 			min_required_tasks: 1
@@ -458,7 +458,7 @@
 		}
 		{
 			dependencies: ["5CA04083FCFD26A8"]
-			description: ["§fA barra de antimatéria infinita gera mais energia por barra."]
+			description: ["§fA barra infinita de antimatéria é a que gera mais energia por barra."]
 			icon: "kubejs:neutronium_antimatter_fuel_rod"
 			id: "0371ECA23AB14C7F"
 			min_required_tasks: 1
@@ -497,7 +497,7 @@
 		}
 		{
 			dependencies: ["31779C5096523FEF"]
-			description: ["§fAté §b67,108,864 A MAX§f. Substitua revestimentos de alta energia ao lado do controlador ou nos cantos da base."]
+			description: ["§fAté §b67.108.864 A MAX§f. Troque os revestimentos de alta energia ao lado do controlador ou nos cantos da base."]
 			id: "5CA04083FCFD26A8"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -512,7 +512,7 @@
 		}
 		{
 			dependencies: ["44F827B28C513D5B"]
-			description: ["§fAté §b1 A MAX§f. Fontes de laser da rede ficam disponíveis a partir daqui.", "§fEscotilhas de fonte de laser da rede podem exportar energia; o gerador faz overclock de acordo com a classificação da escotilha.\n§fOverclocks perfeitos encurtam o tempo de queima sem reduzir o EU total."]
+			description: ["§fAté §b1 A MAX§f. A partir daqui, dá para usar compartimentos fonte de laser da rede.", "§fCompartimentos fonte de laser da rede exportam energia; o gerador faz overclock conforme a classificação do compartimento.\n§fOverclock sem perdas encurta o tempo de queima sem reduzir o EU total."]
 			id: "7BBBF338330F4793"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -554,7 +554,7 @@
 		}
 		{
 			dependencies: ["129B3F81E43C237D"]
-			description: ["&fEnvie a energia da fonte criativa à rede sem fio através de um transformador.", "&fMáximo de &b50,331,648 A MAX&f.", "A produção real é bem menor que a do Heart of the Cosmos.", "Recomendado apenas como solução de transição."]
+			description: ["§fPasse a energia criativa pelo transformador até a rede. Até §b50.331.648 A MAX§f.", "§fPasse para o Coração do Cosmos assim que der."]
 			icon: "gtceu:active_transformer"
 			id: "3B18900343C2F4E3"
 			quest_enhance_disable_scroll_paging: false
@@ -636,12 +636,12 @@
 		}
 		{
 			dependencies: ["129B3F81E43C237D"]
-			description: ["Recebe bônus dos hatches-alvo estelares e do motor de divergência celestial"]
+			description: ["Recebe os bônus do Compartimento-Alvo Estelar e do Motor de Divergência Celestial."]
 			id: "7927F8C89C624FB2"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 1.29d
-			subtitle: "Geração de energia: clique para inserir texto"
+			subtitle: "Geração de energia: clique para inserir o texto"
 			tasks: [{
 				id: "02016CB9297A89B8"
 				item: "gtladditions:heart_of_the_cosmos"
@@ -655,7 +655,7 @@
 			id: "5CE941EACA1A8577"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
-			subtitle: "Ambos têm células infinitas"
+			subtitle: "Todos têm disco infinito"
 			tasks: [
 				{
 					id: "549AFC0058ACCAD7"
@@ -672,7 +672,7 @@
 			y: -2.1974d
 		}
 		{
-			description: ["§fA fileira superior mostra as rotas de combustível; a do meio tem receptores sem fio por nível.\nPara gerar energia para a rede, resgate primeiro um §bRessonador de Cristal§f na fileira inferior."]
+			description: ["§fA fileira de cima mostra as rotas de combustível; a do meio, os receptores sem fio por nível.\nPara gerar energia para a rede, resgate primeiro um §bRessoador de Cristal§f da fileira de baixo."]
 			icon: "kubejs:create_ultimate_battery"
 			id: "400F0B799A92376E"
 			quest_enhance_disable_scroll_paging: false
@@ -1108,7 +1108,7 @@
 		}
 		{
 			dependencies: ["7577061AE4366606"]
-			description: ["&fColoque o End Crystal &bdiretamente acima&f da máquina; não consome combustível nem o cristal.", "&fEspecificação LV: 16 A.", "&fCada máquina gera &b1,024 EU/t&f e deposita energia na rede a cada segundo."]
+			description: ["§fColoque um cristal do End §bdiretamente acima§f do ressoador. Não usa combustível nem consome o cristal.", "§fClassificação de 16 A. Com a geração dobrada, cada unidade LV produz §b1.024 EU/t§f. A rede fecha o balanço a cada 20 ticks."]
 			id: "3DEBBDC0BC45921B"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1122,7 +1122,7 @@
 		}
 		{
 			dependencies: ["05C8B854877A8A7D"]
-			description: ["§fDe MV a MAX a classificação é §b64 A§f. Coloque o cristal diretamente acima. A geração equivale à tensão do nível × 64 × 2."]
+			description: ["§fDe MV a MAX, a classificação é §b64 A§f. Coloque o cristal logo acima. A geração é a tensão do nível × 64 × 2."]
 			id: "4C0EE70DEB9875A3"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1136,7 +1136,7 @@
 		}
 		{
 			dependencies: ["6934C9C15FAAD00A"]
-			description: ["§bHV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bHV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "13B409BFDDFC244A"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1150,7 +1150,7 @@
 		}
 		{
 			dependencies: ["62D8D7B8C9730557"]
-			description: ["§bEV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bEV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "08C20F3C608C3117"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1164,7 +1164,7 @@
 		}
 		{
 			dependencies: ["5460CFE78B89DC30"]
-			description: ["§bIV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bIV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "269FF840DEE980FA"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1206,7 +1206,7 @@
 		}
 		{
 			dependencies: ["44F827B28C513D5B"]
-			description: ["§bUV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bUV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "085463BC3EE840F1"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1234,7 +1234,7 @@
 		}
 		{
 			dependencies: ["65DE5DA645CC596B"]
-			description: ["§bUEV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bUEV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "1DE4AACAA2169070"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1248,7 +1248,7 @@
 		}
 		{
 			dependencies: ["19C7474792787EE9"]
-			description: ["§bUIV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bUIV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "2B94FA974EAAA5E0"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1276,7 +1276,7 @@
 		}
 		{
 			dependencies: ["31779C5096523FEF"]
-			description: ["§bOpV · 64 A§f. Mantenha um cristal do end diretamente acima. O cristal não é consumido."]
+			description: ["§bOpV · 64 A§f. Mantenha um cristal do End diretamente acima. O cristal não é consumido."]
 			id: "118E94C604C77A50"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1324,7 +1324,7 @@
 		}
 		{
 			dependencies: ["45D10B2563E47799"]
-			description: ["&b1 mB&f de Concentrated Mixing Hyper Fuel II queima por &b200 ticks&f.", "&fGera &b5 × 10¹⁴ EU&f por tick e envia à rede a cada 20 ticks.", "&fInstale pelo menos 1 Fluid Input Hatch na frente.", "&fNão aceita hatches de saída ou energia,", "&fLaser Source, Laser Target ou Parallel Control Hatches.", "&bA missão do Advanced Hyper Reactor concede uma célula de combustível infinito."]
+			description: ["§b1 mB§f de Hipercombustível Misto Concentrado II queima por §b200 ticks§f.", "§fGera §b5 × 10¹⁴ EU/t§f e entrega à rede a cada 20 ticks.", "§fInstale pelo menos um compartimento de entrada de fluido na frente.", "§fCompartimentos de saída, energia, fonte de laser, alvo de laser e controle de paralelismo não são aceitos."]
 			id: "262E449DB06D600C"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -1353,7 +1353,7 @@
 		}
 		{
 			dependencies: ["2D2E3AD3A0BD9BA0"]
-			description: ["Se você não conseguiu os dois itens à esquerda em 50 sorteios"]
+			description: ["Se não tirar os dois da esquerda nem em 50 sorteios"]
 			disable_toast: true
 			hide_dependent_lines: true
 			hide_details_until_startable: true
@@ -1389,7 +1389,7 @@
 				type: "stat"
 				value: 1
 			}]
-			title: "Você ganhou! Sua sorte é rara e peculiar."
+			title: "Você venceu: sua sorte é peculiar e bizarra"
 			x: -6.47d
 			y: -5.0d
 		}
@@ -1415,7 +1415,7 @@
 					type: "item"
 				}
 			]
-			title: "Recompensa garantida"
+			title: "Garantido (pity)"
 			x: -8.05d
 			y: -5.0d
 		}

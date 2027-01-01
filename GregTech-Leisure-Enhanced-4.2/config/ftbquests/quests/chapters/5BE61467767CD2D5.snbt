@@ -9,7 +9,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 5.15d
-			hover: ["quest.gtl_enhancedcore.section.24472a24b4f47b93"]
+			hover: ["Planta Básica de Minérios"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4C2AD408BAB73087"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4c2ad408bab73087"]
+			hover: ["Peças MV"]
 			image: "item:gtceu:mv_electric_motor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#27C18D37D5E19043"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.27c18d37d5e19043"]
+			hover: ["Aço Inoxidável"]
 			image: "item:gtceu:stainless_steel_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.24472a24b4f47b93"]
+			hover: ["Processamento de Minérios"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#79AE49C5DE7900FF"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.79ae49c5de7900ff"]
+			hover: ["Bobina de Kanthal"]
 			image: "item:gtceu:kanthal_coil_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#56EA21AD61D2ACB1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.56ea21ad61d2acb1"]
+			hover: ["Conectar à Rede Elétrica"]
 			image: "item:gtmadvancedhatch:mv_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#4AEBF1743DC2C92C"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4aebf1743dc2c92c"]
+			hover: ["Fatiamento e Encapsulamento"]
 			image: "item:gtceu:basic_integrated_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#242AFA510EC14878"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.242afa510ec14878"]
+			hover: ["Controle Final"]
 			image: "item:kubejs:ultimate_control_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -183,7 +183,7 @@
 				"40C39645B1DE2488"
 				"388E5C1034C54D19"
 			]
-			description: ["§fResgate o §bGerador de Padrões§f e teste primeiro em receitas de dobra e fios.", "§fPeça ao ME para fabricar um de cada, confira o número do circuito e o rendimento, e depois grave os padrões em lote."]
+			description: ["§fResgate o §bGerador de Padrões§f e teste primeiro nas receitas de dobrar e de fios.", "§fPeça ao ME para fabricar um de cada, confira número do circuito e rendimento e depois grave os padrões em lote."]
 			icon: "kubejs:mv_universal_circuit"
 			id: "7296C57805F5DC96"
 			quest_enhance_disable_scroll_paging: false
@@ -194,7 +194,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.49d
-			subtitle: "Codificar padrões é bem monótono, não é?"
+			subtitle: "Escrever padrões na mão é chato, né"
 			tasks: [{
 				id: "0A5103D6EA070927"
 				title: "Média Tensão (MV)"
@@ -271,7 +271,7 @@
 			y: 7.8849d
 		}
 		{
-			description: ["§fDeixe uma peneira acumulando estoque. Com energia HV, use a fábrica integrada no modo gravadora a laser."]
+			description: ["§fDeixe uma peneira acumulando estoque. Com energia HV, use a Fábrica Conjunta no modo de gravadora a laser."]
 			hide_dependency_lines: true
 			id: "3B47FC6D8D2065F3"
 			quest_enhance_disable_scroll_paging: false
@@ -317,7 +317,7 @@
 		}
 		{
 			dependencies: ["2E16C3AA57F55FC6"]
-			description: ["&fReserve &b49×31×49&f de espaço para a fábrica.", "Paralelismo fixo de &b64&f.", "&fNão aceita Parallel Control Hatch; Super Pattern Assemblies compartilham múltiplas threads.", "Receitas incompatíveis &6não aparecem/não funcionam.", "&fO texto original menciona no máximo 30 conjuntos. Na 4.2, o tooltip da máquina informa até 33."]
+			description: ["§fReserve um espaço de §b49×31×49§f para a fábrica, com compartimentos na face frontal de 11×13.", "§fCompartimentos comuns rodam uma receita por vez, com §b64 operações paralelas§f fixas,\n§fe não aceitam Compartimentos de Controle de Paralelismo. Um Super Buffer de Padrões adiciona fios com capacidade compartilhada.", "§fSe um padrão não aparecer na lista, confira primeiro o tipo de receita;\n§fa fábrica aceita até 30 buffers.", "§fVerifique a energia e a carga do servidor antes de aumentar ainda mais o paralelismo."]
 			id: "06B0D98F33A4AEB1"
 			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
@@ -418,7 +418,7 @@
 							RepairCost: 0
 							display: {
 								Lore: ["\"(+NBT)\""]
-								Name: "{\"text\":\"通用联合工厂\"}"
+								Name: "{\"text\":\"Fábrica Unida Universal\"}"
 							}
 							woodType: "oak"
 						}
@@ -428,7 +428,7 @@
 			]
 			shape: "rsquare"
 			size: 1.49d
-			subtitle: "A fábrica precisa crescer!"
+			subtitle: "Fábrica! Tem que expandir!"
 			tasks: [{
 				id: "4F19271529F6C575"
 				item: "gtl_enhancedcore:universal_joint_factory"
@@ -510,7 +510,7 @@
 		}
 		{
 			dependencies: ["06B0D98F33A4AEB1"]
-			description: ["§fMisture pó de ferro, alumínio e cromo em um misturador\n§fpara fazer pó de Kanthal; veja o número do circuito no JEI."]
+			description: ["§fMisture os pós de ferro, alumínio e cromo num misturador\n§fpara fazer pó de Kanthal; veja o número do circuito no JEI."]
 			id: "58B03CD99B6C3A8B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -531,7 +531,7 @@
 				"58B03CD99B6C3A8B"
 				"56EA21AD61D2ACB1"
 			]
-			description: ["§fDuas §bEscotilhas de Energia MV§f comuns juntas\npodem elevar o suprimento do alto-forno para HV."]
+			description: ["§fDois §bCompartimentos de Energia MV§f comuns juntos\npodem elevar o suprimento do alto-forno para HV."]
 			id: "3E2F61B1A26AD378"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -549,7 +549,7 @@
 		}
 		{
 			dependencies: ["3E2F61B1A26AD378"]
-			description: ["§f§bBlocos de Bobina de Kanthal§f são as bobinas principais durante MV;\ntroque um conjunto inteiro junto e confira os materiais no JEI."]
+			description: ["§f§bBlocos de Bobina de Kanthal§f são as bobinas principais durante o MV;\ntroque o conjunto inteiro de uma vez e confira os materiais no JEI."]
 			id: "79AE49C5DE7900FF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -626,7 +626,7 @@
 		}
 		{
 			dependencies: ["66DC685BEC00E4A6"]
-			description: ["§fMantenha o espaço acima da âncora livre. O cajado atravessa paredes com recarga padrão de 2 ticks.", "§fClique com o botão direito com um graveto para destravar. Com a mão principal vazia e um bloco na secundária, clique para disfarçá-la."]
+			description: ["§fDeixe livre o espaço acima da âncora. O cajado atravessa paredes, com recarga padrão de 2 ticks.", "§fClique com o botão direito com um graveto para destravar. Para disfarçar a âncora, clique com a mão principal vazia e um bloco na secundária."]
 			hide_dependency_lines: true
 			id: "0BB44C475666B862"
 			quest_enhance_disable_scroll_paging: false
@@ -689,7 +689,7 @@
 				"37AFFAE651A5BE21"
 				"40C39645B1DE2488"
 			]
-			description: ["§fMelhore as escotilhas do alto-forno primeiro. Confira tanto a tensão quanto o calor."]
+			description: ["§fMelhore primeiro os compartimentos do alto-forno. Confira a tensão e o calor."]
 			id: "56EA21AD61D2ACB1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -704,7 +704,7 @@
 				item: "gtmadvancedhatch:mv_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "§bMV§r Escotilha de Energia da Rede"
+			title: "§bMV§r Compartimento de Energia da Rede"
 			x: -4.9387d
 			y: 0.3571d
 		}
@@ -787,7 +787,7 @@
 		}
 		{
 			dependencies: ["2E16C3AA57F55FC6"]
-			description: ["§fEsta bobina de tensão é para escotilhas de energia.\nUse §bBlocos de Bobina de Kanthal§f para aquecer o alto-forno."]
+			description: ["§fEsta bobina de tensão é para compartimentos de energia.\nUse §bBlocos de Bobina de Kanthal§f para aquecer o alto-forno."]
 			id: "59C94B44DB70D37C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -906,7 +906,7 @@
 		}
 		{
 			dependencies: ["66DC60EABAAE0619"]
-			description: ["§fEmpacote circuitos prontos em seu nível genérico antes de estocá-los no ME."]
+			description: ["§fEmpacote os circuitos prontos no nível genérico deles antes de guardar no ME."]
 			id: "242AFA510EC14878"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -937,7 +937,7 @@
 				"27C18D37D5E19043"
 				"56EA21AD61D2ACB1"
 			]
-			description: ["§fFundir isto exige uma tensão maior;\n§fverifique se o alto-forno tem energia suficiente e veja a receita no JEI."]
+			description: ["§fFundir isto exige tensão maior;\n§fconfira se o alto-forno tem energia suficiente e veja a receita no JEI."]
 			hide_dependency_lines: true
 			id: "17E9AB180BA36353"
 			quest_enhance_disable_scroll_paging: false
@@ -971,7 +971,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.36d
-			subtitle: "&fVocê vai precisar de muita&5 i&dm&4a&cg&ei&an&ba&3ç&9ã&1o&f para usar isto"
+			subtitle: "&fVocê precisa de uma &5ima&dgi&4na&cção &ee&ax&btremamente &3cri&9ati&1va&f para usar isto"
 			tasks: [{
 				id: "04521EB6735C042B"
 				item: "gtceu:hv_machine_hull"
@@ -985,7 +985,7 @@
 				"79AE49C5DE7900FF"
 				"56EA21AD61D2ACB1"
 			]
-			description: ["§fEspere por uma gravadora a laser HV. A gravação rende §b4×§f mais que o silício comum."]
+			description: ["§fEspere a gravadora a laser HV. Gravar rende §b4×§f mais que o silício comum."]
 			hide_dependency_lines: true
 			id: "506DFA831FEBD175"
 			quest_enhance_disable_scroll_paging: false
@@ -1004,7 +1004,7 @@
 		}
 		{
 			dependencies: ["56EA21AD61D2ACB1"]
-			description: ["&fUm &bMV Grid Energy Hatch&f fornece metade da potência de um &bMV 4A Grid Energy Hatch&f."]
+			description: ["§fDois §bCompartimentos de Energia da Rede MV§f fornecem a mesma potência total\nque um §bCompartimento de Energia da Rede MV de 4 A§f.", "§fMenos compartimentos economizam espaço, mas o limite de tensão da máquina continua valendo."]
 			id: "58723DA3E76316E6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1018,13 +1018,13 @@
 				item: "gtmadvancedhatch:mv_4a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia de Rede §bMV§r 4 A"
+			title: "4A §bMV§r Compartimento de Energia da Rede"
 			x: -2.7927d
 			y: 0.3571d
 		}
 		{
 			dependencies: ["56EA21AD61D2ACB1"]
-			description: ["§fUma §bEscotilha de Energia de Rede MV 16 A§f equivale a 1 A em EV de potência total,\nmas o limite de tensão da máquina ainda se aplica."]
+			description: ["§fUm §bCompartimento de Energia da Rede MV de 16 A§f equivale a 1 A em EV em potência total,\nmas o limite de tensão da máquina continua valendo."]
 			id: "7E2E022B7B7C46B1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1038,13 +1038,13 @@
 				item: "gtmadvancedhatch:mv_16a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia de Rede §bMV§r 16 A"
+			title: "16A §bMV§r Compartimento de Energia da Rede"
 			x: -0.7022d
 			y: 0.3571d
 		}
 		{
 			dependencies: ["4C2AD408BAB73087"]
-			description: ["§fColoque um §bCristal do End§f acima do §bRessonador de Cristal do End MV§f; o cristal não é consumido.", "§fEle realmente gera mais energia, mas também custa um nível a mais."]
+			description: ["§fColoque um §bCristal do End§f acima do §bRessoador de Cristal do End MV§f; o cristal não é consumido.", "§fGera mais energia mesmo, mas custa um nível a mais."]
 			icon: "gtl_enhancedcore:mv_crystal_resonator"
 			id: "1C411BA3E09A11F9"
 			quest_enhance_disable_scroll_paging: false
@@ -1066,13 +1066,13 @@
 				id: "589FB7C8F3F2425D"
 				type: "checkmark"
 			}]
-			title: "Ressonador de Cristal do End MV"
+			title: "Ressoador de Cristal do End MV"
 			x: -9.2677d
 			y: -4.218d
 		}
 		{
 			dependencies: ["4C2AD408BAB73087"]
-			description: ["§fO carregador cobre §b11×11 chunks§f ao redor de si e carrega\n§fmáquinas de bloco único MV e inferiores que estejam carregadas.", "§fEle próprio consome energia; verifique o monitor se a carga parecer estranha."]
+			description: ["§fO carregador cobre §b11×11 chunks§f ao redor dele e carrega\n§fas máquinas de bloco único MV e abaixo que estiverem carregadas.", "§fEle também consome energia; confira o monitor se a carga parecer estranha."]
 			id: "6F5C46C5C42F3324"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1086,7 +1086,7 @@
 		}
 		{
 			dependencies: ["4C2AD408BAB73087"]
-			description: ["§fFaça um cedo para as peças da fábrica integrada."]
+			description: ["§fFaça um logo cedo, para as peças da Fábrica Conjunta."]
 			id: "2E16C3AA57F55FC6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1099,7 +1099,7 @@
 		}
 		{
 			dependencies: ["242AFA510EC14878"]
-			description: ["&fEm tensão MV, 64 paralelos e 1 thread.", "&fSubir a tensão aumenta paralelos e threads."]
+			description: ["§fO MV começa com 64 operações paralelas num fio só;\n§ftanto a capacidade quanto os fios aumentam a cada nível.", "§fSe o rendimento ficar abaixo do esperado, confira a entrada, o espaço de saída e as reservas da rede;\n§fveja os requisitos da receita no JEI."]
 			id: "24472A24B4F47B93"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -1114,7 +1114,7 @@
 		}
 		{
 			dependencies: ["4AEBF1743DC2C92C"]
-			description: ["§fSe o forno de ligas estiver com fila, passe trabalho para o Multi-Forno."]
+			description: ["§fSe o fundidor de ligas estiver com fila, passe um pouco de trabalho para o Multi-Forno."]
 			id: "2CB6A6C52B00D97B"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -1142,7 +1142,7 @@
 		}
 		{
 			dependencies: ["2E16C3AA57F55FC6"]
-			description: ["§fProcessamento, montagem, separação e mistura têm cada um sua fábrica. Não precisa de máquinas de bloco único internas.", "§fExecute uma receita por fábrica. Deixe o modo em lote desligado até conferir o consumo de energia."]
+			description: ["§fProcessamento, montagem, separação e mistura: cada um tem sua fábrica. Não precisa de máquinas de bloco único dentro.", "§fRode uma receita por fábrica. Deixe o modo em lote desligado até conferir o consumo de energia."]
 			id: "73916A5E26864EE2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -1173,7 +1173,7 @@
 		}
 		{
 			dependencies: ["4C2AD408BAB73087"]
-			description: ["Centro especial de processamento de minérios adicionado pelo GTLE", "Após vincular à rede ME, extrai automaticamente os minérios brutos da rede", "&bArmazena separadamente os minérios aguardando processamento, visíveis apenas no controlador", "Boa relação custo-benefício, processamento versátil e vários níveis"]
+			description: ["Centro especial de processamento de minérios do GTLE.", "Vinculado ao AE, puxa automaticamente os minérios brutos e naturais que já estão na rede.", "&bGuarda os minérios a processar separados, visíveis só no controlador.", "Ótimo custo-benefício e boa capacidade geral de processamento, em vários níveis."]
 			id: "5B73706278385C4D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1182,7 +1182,7 @@
 				table_id: 6225023274141477362L
 				type: "random"
 			}]
-			subtitle: "Bem no estilo Enhanced, não é?"
+			subtitle: "Isso é muito Enhance, não é?"
 			tasks: [{
 				id: "3856D1609DF285A2"
 				item: "gtl_enhancedcore:me_ore_processing_center"

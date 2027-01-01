@@ -9,7 +9,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 3.6d
-			hover: ["Coletor de Mundo de Fragmentos"]
+			hover: ["Coletor do Mundo de Fragmentos"]
 			image: "item:gtceu:ulv_fragment_world_collection_machine"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#338B78A9B370B1C1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.338b78a9b370b1c1"]
+			hover: ["Recém-chegado"]
 			image: "item:minecraft:oak_sapling"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2205BD26091810A7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.2205bd26091810a7"]
+			hover: ["Lar Doce Lar"]
 			image: "item:gtl_enhancedcore:plot_world_controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#4AB25C15F0B05AA0"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4ab25c15f0b05aa0"]
+			hover: ["Terminal Portátil"]
 			image: "item:gtlcore:ultimate_terminal"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 0.825d
-			hover: ["Coleta de Mundo de Fragmentos"]
+			hover: ["Coleta de Fragmentos de Mundo"]
 			image: "item:gtceu:ulv_fragment_world_collection_machine"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4a96f99e9b466799"]
+			hover: ["Mineração na Ilha do Céu"]
 			image: "item:minecraft:iron_pickaxe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#3F38A56BBD3D0F9E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3f38a56bbd3d0f9e"]
+			hover: ["Detecção de Quests"]
 			image: "item:ae2:controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -112,7 +112,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["§fBoas-vindas ao §6GTL Enhanced§f. Marque esta caixa para começar.", "§fPrimeira vez aqui? Siga o caminho superior. Jogadores veteranos seguem o inferior.\n§fResgate seus suprimentos; os dois caminhos se encontram em §bVamos Nessa§f."]
+			description: ["§fBoas-vindas ao §6GTL Enhanced§f. Marque esta caixa para começar.", "§fPrimeira vez aqui? Siga o caminho de cima. Quem já jogou, siga o de baixo.\n§fResgate seus suprimentos; os dois caminhos se encontram em §bVamos Nessa§f."]
 			icon: "minecraft:player_head"
 			id: "338B78A9B370B1C1"
 			quest_enhance_disable_scroll_paging: false
@@ -150,7 +150,7 @@
 		}
 		{
 			dependencies: ["38D7837BE9480F5E"]
-			description: ["§fDê uma olhada nos seus suprimentos iniciais.", "§fSe um padrão antigo indicar falta de entradas, confira o JEI; algumas receitas mudaram."]
+			description: ["§fDê uma olhada nos seus suprimentos iniciais.", "§fSe um padrão antigo acusar falta de ingredientes, confira no JEI; algumas receitas mudaram."]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			icon: "gtceu:creative_chest"
@@ -270,7 +270,7 @@
 		}
 		{
 			dependencies: ["33111A35EDDAB7A0"]
-			description: ["§fClique na recompensa para resgatar seus suprimentos. Você pode deixar para depois se o inventário estiver cheio.", "§fLeia §bSobre o Pacote Enhanced§f e §bAntes de Começar§f,\n§fdepois abra §6Vamos Nessa§f pelo ícone do bloco de grama."]
+			description: ["§fClique na recompensa para resgatar os suprimentos. Dá para deixar para depois se o inventário estiver cheio.", "§fLeia §bSobre o Pacote Enhanced§f e §bAntes de Começar§f,\n§fdepois abra §6Vamos Nessa§f pelo ícone do bloco de grama."]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			icon: "ae2:chest"
@@ -326,7 +326,7 @@
 		}
 		{
 			dependencies: ["338B78A9B370B1C1"]
-			description: ["§fBaseado no GregTech Leisure. Os créditos do modpack original pertencem aos seus criadores.", "§fEsta edição não oficial altera máquinas, receitas e missões.", "§cPor favor, não publique capturas de tela e receitas no grupo oficial do modpack original."]
+			description: ["§fBaseado no GregTech Leisure. Os créditos do modpack original pertencem aos seus criadores.", "§fEsta edição não oficial altera máquinas, receitas e quests.", "§cNão poste prints nem receitas no grupo oficial do modpack original."]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
 			id: "65BFE4FC9735A317"
@@ -341,7 +341,7 @@
 			tasks: [{
 				elapsedTime: 60L
 				id: "254FC0D42FCC1A5A"
-				title: "Por favor, leia com atenção. Isto é muito importante."
+				title: "Leia com atenção, é muito importante"
 				type: "questsadditions:time"
 			}]
 			title: "Sobre este modpack"
@@ -350,7 +350,7 @@
 		}
 		{
 			dependencies: ["338B78A9B370B1C1"]
-			description: ["§fSkyblock e a Mineradora do Vazio Primitiva vêm ativados por padrão.", "§fMultiplicador de minérios §b3×§f. Multiplicador de duração de receita §b0.2§f.", "§cLembre-se de levar o arquivo gtladditions.yaml ao mover um mundo.", "§fO Super Buffer de Padrões pode ser redimensionado; §cremova os padrões extras antes de reduzi-lo."]
+			description: ["§fSkyblock e a Mineradora do Vazio Primitiva vêm ativados por padrão.", "§fMultiplicador de minérios §b3×§f. Multiplicador de tempo de receita §b0,2§f.", "§cNão esqueça o arquivo gtladditions.yaml ao mover o mundo.", "§fO Super Buffer de Padrões pode ser redimensionado; §cremova os padrões extras antes de reduzi-lo."]
 			hide_dependency_lines: true
 			icon: "gtceu:aluminium_gear"
 			id: "6C46E5641ADF7F11"
@@ -370,7 +370,7 @@
 				"338B78A9B370B1C1"
 				"6C46E5641ADF7F11"
 			]
-			description: ["&fPara dúvidas sobre receitas, consulte primeiro o JEI.", "&fReporte bugs do Enhanced no grupo QQ &b5557082564&f (conversas também são bem-vindas)."]
+			description: ["§fConfira as outras abas de receita no JEI se uma receita parecer diferente.", "§fDúvidas sobre o pack Enhanced? Use o grupo §b810854777§f."]
 			icon: "minecraft:grass_block"
 			id: "075D368E91231337"
 			quest_enhance_disable_scroll_paging: false
@@ -418,7 +418,7 @@
 				title: "Início"
 				type: "checkmark"
 			}]
-			title: "Vamos lá"
+			title: "Vamos Nessa"
 			x: -6.6975d
 			y: 1.3162d
 		}
@@ -451,7 +451,7 @@
 		}
 		{
 			dependencies: ["2205BD26091810A7"]
-			description: ["§fResgate o §bColetor de Mundo de Fragmentos§f e insira um fragmento do Overworld.\n§fO painel solar incluso também funciona no mundo superplano.", "§fTem energia mas está parada? Confira se a saída de fluido de uma execução cabe no slot de saída integrado."]
+			description: ["§fResgate o §bColetor do Mundo de Fragmentos§f e insira um fragmento de Overworld.\n§fO painel solar incluso também funciona no mundo superplano.", "§fTem energia, mas não trabalha? Veja se a saída de fluido de uma operação cabe no slot de saída interno."]
 			icon: "minecraft:diamond_ore"
 			id: "4A96F99E9B466799"
 			optional: true
@@ -642,7 +642,7 @@
 		}
 		{
 			dependencies: ["2205BD26091810A7"]
-			description: ["§fCure um coração e ganhe um lingote de aço.", "§7E de onde vem o ferro?"]
+			description: ["§fRecupere um coração de vida e ganhe um lingote de aço.", "§7E de onde vem o ferro?"]
 			icon: "gtceu:steel_ingot"
 			id: "517AFE9DCCC8D18B"
 			quest_enhance_disable_scroll_paging: false
@@ -656,7 +656,7 @@
 		}
 		{
 			dependencies: ["2DC6C5D7DDA578F7"]
-			description: ["§fAs fornalhas fundem quase instantaneamente. §6Blocos de diamante comprimidos§f funcionam como combustível.", "§fClique em qualquer tag abaixo para copiá-la para um filtro.", "{\"text\":\"Copiar tag de minério\",\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"forge:ores\"}}", "{\"text\":\"Copiar tag de minério bruto\",\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"forge:raw_materials\"}}"]
+			description: ["§fAs fornalhas fundem quase instantaneamente. §6Blocos de diamante comprimidos§f funcionam como combustível.", "§fClique em uma tag abaixo para copiá-la e usar num filtro.", "Copiar tag de minério", "Copiar tag de minério bruto"]
 			id: "44729EFC60A3D662"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -699,7 +699,7 @@
 		}
 		{
 			dependencies: ["2205BD26091810A7"]
-			description: ["§fClique com o botão direito em §bobsidiana§f com a mão vazia para viajar ao vazio,\n§fou em §bobsidiana chorona§f para o mundo superplano.", "§fSeu X e Z do Mundo Superior são multiplicados por §e10§f. Fique perto do ponto inicial para a viagem.", "§fAmbos os mundos têm tempo fixo e sem surgimento de mobs. Chuva no Mundo Superior ainda nubla o céu aqui."]
+			description: ["§fClique com o botão direito em §bobsidiana§f com a mão vazia para viajar ao vazio,\n§fou em §bobsidiana chorona§f para o mundo superplano.", "§fSuas coordenadas X e Z do Overworld são multiplicadas por §e10§f. Fique perto do spawn para viajar.", "§fOs dois mundos têm tempo fixo e sem spawn de mobs. A chuva no Overworld ainda deixa o céu nublado aqui."]
 			icon: "minecraft:obsidian"
 			id: "07AC1B02299EF734"
 			optional: true
@@ -772,7 +772,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"无限混凝土元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Kit de Células de Concreto Infinito\",\"italic\":false}"
 						}
 						ic: 16L
 						internalCurrentPower: 20000.0d
@@ -954,7 +954,7 @@
 		}
 		{
 			dependencies: ["62EC7CE2D95D7E45"]
-			description: ["§cExpandir substitui blocos dentro da área ocupada.§f Confira a pré-visualização primeiro.", "§fClique com o botão direito com um graveto ou chave inglesa para alternar entre chunks 1×1 e 3×3.", "§fAgache-se e clique com o botão direito para mudar a direção de preenchimento. Confira se os blocos acima serão mantidos,\n§fdepois clique com o botão direito com pedra para construir."]
+			description: ["§cAo expandir, os blocos dentro da área são substituídos.§f Confira a pré-visualização antes.", "§fClique com o botão direito com um graveto ou chave inglesa para alternar entre chunks 1×1 e 3×3.", "§fAgachado, clique com o botão direito para mudar a direção de preenchimento. Confira se os blocos acima serão mantidos,\n§fe depois clique com o botão direito segurando pedra para construir."]
 			icon: "industrial_platform:industrial_platform"
 			id: "3EED8F13FFEC140F"
 			quest_enhance_disable_scroll_paging: false
@@ -984,7 +984,7 @@
 		}
 		{
 			dependencies: ["2DC6C5D7DDA578F7"]
-			description: ["§fGuarde ferro para um martelo. Use uma dobradeira para placas em massa.\n§fOlhe para o mesmo §bbloco de ferro§f para ganhar 1 lingote de ferro forjado a cada 5 ticks."]
+			description: ["§fGuarde ferro para um martelo. Use a dobradeira para fazer placas em quantidade.\n§fFique olhando para o mesmo §bbloco de ferro§f para ganhar 1 lingote de ferro forjado a cada 5 ticks."]
 			id: "2C6F506ADD78F277"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1017,7 +1017,7 @@
 		}
 		{
 			dependencies: ["2C6F506ADD78F277"]
-			description: ["§fAo gravar um padrão, você pode usar ferramentas do\n§bPacote de Componentes de Ferramentas Frágeis§f como ingrediente.", "§fCada uma dura uma fabricação. Forneça o suficiente para todo o pedido."]
+			description: ["§fAo gravar um padrão, dá para usar ferramentas do\n§bPacote de Componentes de Ferramentas Frágeis§f como ingrediente de ferramenta.", "§fCada ferramenta dura uma única fabricação. Coloque o bastante para o pedido inteiro."]
 			icon: {
 				Count: 1
 				id: "gtceu:iron_hammer"
@@ -1056,7 +1056,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"脆弱工具元件包\"}"
+							Name: "{\"text\":\"Kit de Células de Ferramentas Frágeis\"}"
 						}
 						ic: 10L
 						internalCurrentPower: 20000.0d
@@ -1205,7 +1205,7 @@
 		}
 		{
 			dependencies: ["6A7BE998C2EC882D"]
-			description: ["§fClique com o botão direito no controlador com a mão vazia para pré-visualizar;\n§bagache-se e clique com o botão direito§f com o terminal para construir.", "§fEscolha §bSem Escotilhas§f para colocar as escotilhas você mesmo.\n§fAbra o terminal uma vez após entrar novamente em um mundo.", "§fMude §brepetições§f para ajustar a altura da torre. Clique em §bblocos de nível§f para trocar bobinas, módulos\n§fe revestimentos. Use o modo espelho para o layout oposto.", "§fPara puxar materiais do ME,\nagache-se e clique com o botão direito no §bPonto de Acesso Sem Fio ME§f com o terminal."]
+			description: ["§fClique com o botão direito no controlador, de mão vazia, para ver a pré-visualização;\n§bagachado, clique com o botão direito§f com o terminal para construir.", "§fEscolha §bSem Compartimentos§f para colocar os compartimentos você mesmo.\n§fAbra o terminal uma vez depois de entrar de novo no mundo.", "§fAjuste a §bquantidade de repetições§f para mudar a altura da torre. Clique nos §bblocos de nível§f para trocar bobinas, módulos\n§fe revestimentos. Use o modo espelho para o layout oposto.", "§fPara puxar materiais do ME,\nagachado, clique com o botão direito no §bPonto de Acesso Sem Fio ME§f com o terminal."]
 			icon: {
 				Count: 1
 				id: "gtlcore:ultimate_terminal"
@@ -1262,7 +1262,7 @@
 		}
 		{
 			dependencies: ["133BC85B5D3EF1CB"]
-			description: ["§fGuarde o primeiro bronze para uma caldeira.\n§fQuando a plataforma a vapor estiver rodando, a fundição de ligas faz bronze muito mais rápido."]
+			description: ["§fGuarde o primeiro bronze para uma caldeira.\n§fQuando a plataforma a vapor estiver rodando, o fundidor de ligas faz bronze bem mais rápido."]
 			id: "4B6F43302E963F5E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1289,7 +1289,7 @@
 		}
 		{
 			dependencies: ["4B6F43302E963F5E"]
-			description: ["&fConecte o &bRetransmissor de Missões ME&f à rede ME.", "&fAo entregar tarefas de detecção,", "&fbasta que os itens estejam na rede AE, inclusive em etapas de fabricação.", "As recompensas são coletadas automaticamente no inventário."]
+			description: ["§fConecte o §bDetector de Quests ME§f da recompensa à sua rede ME.", "§fPara quests de detecção, itens e fluidos podem ficar no armazenamento ME."]
 			icon: "ae2:controller"
 			id: "3F38A56BBD3D0F9E"
 			quest_enhance_disable_scroll_paging: false
@@ -1302,7 +1302,7 @@
 				id: "169E6283F7FFC3D3"
 				type: "checkmark"
 			}]
-			title: "Detector de Missões ME"
+			title: "Detector de Quests ME"
 			x: 9.5425d
 			y: 3.2363d
 		}
@@ -1324,7 +1324,7 @@
 				title: "Era do Vapor"
 				type: "checkmark"
 			}]
-			title: "Nos vemos na era do vapor"
+			title: "Nos vemos na Era do Vapor"
 			x: 11.5725d
 			y: 1.3162d
 		}
@@ -1355,7 +1355,7 @@
 		{
 			can_repeat: true
 			dependencies: ["4B6F43302E963F5E"]
-			description: ["§fAgache-se e clique com o botão direito em um §bPonto de Acesso Sem Fio ME§f com o dispositivo para vincular ao ME,\nou coloque-o na interface do ponto de acesso.", "§cGirar um recorte pode perder dados do bloco.", "§fEscotilhas copiadas de energia da rede, dínamo da rede, fonte de laser da rede e alvo de laser da rede\ndevem ser revinculadas à rede com um cartão de dados."]
+			description: ["§fAgachado, clique com o botão direito num §bPonto de Acesso Sem Fio ME§f com o dispositivo para vincular ao ME,\nou coloque o dispositivo na interface do ponto de acesso.", "§cGirar um recorte pode perder dados do bloco.", "§fCompartimentos copiados de energia da rede, dínamo da rede, fonte de laser da rede e alvo de laser da rede\nprecisam ser revinculados à rede com um cartão de dados."]
 			hide_dependency_lines: true
 			icon: "buildinggadgets2:gadget_building"
 			id: "4B7B7EA38B836F96"
@@ -1429,7 +1429,7 @@
 		}
 		{
 			dependencies: ["4A96F99E9B466799"]
-			description: ["§fAbra o mapa do FTB Chunks e use a seleção retangular no canto superior direito.\n§fCertifique-se de que tanto as máquinas quanto a fonte de energia estejam dentro."]
+			description: ["§fAbra o mapa do FTB Chunks e use a seleção retangular no canto superior direito.\n§fGaranta que máquinas e fonte de energia fiquem dentro da área."]
 			icon: "ftbquests:screen_1"
 			id: "4A12CB790A0E56F3"
 			quest_enhance_disable_scroll_paging: false
@@ -1437,13 +1437,13 @@
 				id: "1736A6844A23030B"
 				type: "checkmark"
 			}]
-			title: "Reivindicações e carregamento forçado"
+			title: "Reivindicação de chunks e carregamento forçado"
 			x: -0.6075d
 			y: -0.6038d
 		}
 		{
 			dependencies: ["096E10631D12B7D4"]
-			description: ["§fCada jogador recebe uma dimensão privada por mundo. No modo um jogador,\n§fescolha o campus Woodland ou um terreno personalizado; salve e reinicie para aplicar.", "§fEm servidores dedicados, cada jogador recebe um mundo baseado no modelo do administrador.", "§fVincule o teleportador portátil clicando com o botão direito no §bTeleportador Central§f no mesmo campus. Use o portátil no ar para abrir o mapa."]
+			description: ["§fCada jogador recebe uma dimensão privada por mundo. No modo um jogador,\n§fescolha o campus Woodland ou um terreno personalizado; salve e reinicie para aplicar.", "§fEm servidores dedicados, cada jogador recebe um mundo baseado no modelo do administrador.", "§fVincule o teleportador portátil clicando com o botão direito no §bTeleportador Central§f do mesmo campus. Use o portátil no ar para abrir o mapa."]
 			icon: "gtl_enhancedcore:plot_world_controller"
 			id: "2205BD26091810A7"
 			quest_enhance_disable_scroll_paging: false
@@ -1481,14 +1481,14 @@
 		}
 		{
 			dependencies: ["338B78A9B370B1C1"]
-			description: ["Se você pagou para baixar este modpack, foi enganado. Entre em contato com a equipe de desenvolvimento do Enhanced o quanto antes. Embora não possamos recuperar o dinheiro, podemos ajudar a evitar prejuízos futuros.", "Grupo QQ: 5557082564"]
+			description: ["Se baixou este modpack por um canal pago, você foi enganado. Fale logo com a equipe de desenvolvimento do Enhanced; talvez não dê para recuperar seu dinheiro, mas dá para reduzir suas perdas futuras.", "Grupo QQ: 5557082564"]
 			hide_until_deps_complete: true
 			id: "5BAF7B1A69ACAB75"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Feito por paixão"
+			subtitle: "Feito só por amor"
 			tasks: [{
 				id: "58D5CB0D8C0DE764"
-				title: "Este modpack não cobra pelo download"
+				title: "O modpack é totalmente gratuito"
 				type: "checkmark"
 			}]
 			x: -12.2475d
@@ -1505,7 +1505,7 @@
 				command: "/attribute @p forge:block_reach base set 15"
 				elevate_perms: true
 				id: "60B53A8433F67FD0"
-				title: "Ajustar o alcance para 15"
+				title: "Alterar o alcance para 15"
 				type: "command"
 			}]
 			tasks: [{
@@ -1518,7 +1518,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["&fPipez é conveniente para conectar temporariamente algumas máquinas.", "&fUse no começo; não é recomendado mais tarde devido ao lag."]
+			description: ["&fO Pipez é prático para conectar algumas máquinas temporariamente.", "&fUse no começo; no endgame não recomendamos, causa muito lag."]
 			hide_dependent_lines: true
 			icon: "pipez:universal_pipe"
 			id: "6AECF2B000D9369E"
@@ -1546,10 +1546,10 @@
 			]
 			tasks: [{
 				id: "7971C3519ABF5971"
-				title: "Aqui estão alguns tubos"
+				title: "Uns tubos pra você"
 				type: "checkmark"
 			}]
-			title: "Aqui estão alguns tubos"
+			title: "Uns tubos pra você"
 			x: 3.4525d
 			y: 5.1562d
 		}

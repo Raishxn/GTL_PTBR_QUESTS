@@ -9,7 +9,7 @@
 		{
 			click: "#53EB6E99F976AF31"
 			height: 4.13d
-			hover: ["quest.gtl_enhancedcore.guide.model.progress"]
+			hover: ["Linha de Montagem de Circuitos"]
 			image: "item:gtceu:circuit_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#33C6444D30015BF5"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5cd26decb937fc71"]
+			hover: ["Circuitos Básicos"]
 			image: "item:gtceu:nand_chip"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#68A3D32BFF9BF7F3"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3f0d5b17665df1ce"]
+			hover: ["Processadores"]
 			image: "item:gtceu:qbit_cpu_chip"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#43A7282802A06626"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.76c32adcd71de8b8"]
+			hover: ["Biologia e Óptica"]
 			image: "item:kubejs:bioware_processing_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#7843B0B9DF3F6FB3"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.44f9af619f87974f"]
+			hover: ["Supracausal"]
 			image: "item:kubejs:supracausal_processing_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#3F8F416C5B04949B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3f8f416c5b04949b"]
+			hover: ["Fusão Convencional"]
 			image: "item:gtl_enhancedcore:fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#038B4D0C09824CC9"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.038b4d0c09824cc9"]
+			hover: ["Circuitos Transdimensionais"]
 			image: "item:kubejs:suprachronal_ulv"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#4E8131F6758D31D0"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3303cc35c4f9bec9"]
+			hover: ["Fusão por Compressão"]
 			image: "item:gtl_enhancedcore:compressed_fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#2246066DF35D3BDB"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7be4c64ee74c8a69"]
+			hover: ["Nanoforja"]
 			image: "item:gtl_enhancedcore:nano_forge_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -631,7 +631,7 @@
 	quests: [
 		{
 			dependencies: ["01EE0F4156F0578B"]
-			description: ["§fVerifique os isótopos depois de coletar os elementos. Hélio, urânio e plutônio têm metas extras."]
+			description: ["§fConfira os isótopos depois de coletar os elementos; hélio, urânio e plutônio têm metas extras."]
 			icon: "gtceu:nan_certificate"
 			id: "58CCCFF70575B019"
 			quest_enhance_disable_scroll_paging: false
@@ -949,7 +949,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fVocê pode voar e ainda escolheu o caminho longo."]
+			description: ["§fPodia voar, mas escolheu o caminho mais longo."]
 			id: "10D1AC3BF2518822"
 			invisible: true
 			optional: true
@@ -988,7 +988,7 @@
 		}
 		{
 			dependencies: ["46F82A0A3D57C225"]
-			description: ["§6O prêmio de speedrun encerra quando o cronômetro acabar."]
+			description: ["§6A recompensa de speedrun acaba quando o cronômetro zerar."]
 			id: "7BE4C64EE74C8A69"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -1005,7 +1005,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fForme o reator de fusão, depois §bagache-se e clique com o botão direito no controlador§f\n§fcom a mão principal vazia.", "§fRegistre cada nível separadamente. Apenas desbloquear a melhoria não concede crédito."]
+			description: ["§fMonte o reator de fusão e depois §bagache e clique com o botão direito no controlador§f,\n§fcom a mão principal vazia.", "§fRegistre cada nível em separado. Só desbloquear a melhoria não conta."]
 			icon: "gtl_enhancedcore:fusion_reactor_series"
 			id: "3F8F416C5B04949B"
 			optional: true
@@ -1059,7 +1059,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fAgache-se e clique com o botão direito no controlador da §bfusão compacta§f formada com a mão vazia.", "§fEste registro é contado separadamente; níveis da fusão comum não contam."]
+			description: ["§fAgache e clique com o botão direito no controlador da §bfusão compacta§f já formada, com a mão vazia.", "§fEste registro conta em separado; os níveis da fusão comum não valem aqui."]
 			icon: "gtl_enhancedcore:compressed_fusion_reactor_series"
 			id: "4E8131F6758D31D0"
 			optional: true
@@ -1113,7 +1113,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fAgache e clique com o botão direito no controlador da Nanoforja formada com a mão principal vazia\n§fpara registrar seu nível atual.", "§fApós melhorar, deixe a estrutura se formar novamente antes de registrar o novo nível."]
+			description: ["§fAgache e clique com o botão direito no controlador da Nanoforja já formada, com a mão principal vazia,\n§fpara registrar o nível atual.", "§fDepois da melhoria, espere a estrutura se formar de novo antes de registrar o novo nível."]
 			icon: "gtl_enhancedcore:nano_forge_series"
 			id: "2246066DF35D3BDB"
 			optional: true

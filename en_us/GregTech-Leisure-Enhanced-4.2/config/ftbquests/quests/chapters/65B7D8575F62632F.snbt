@@ -20,7 +20,7 @@
 		{
 			click: "#4302F67F2B0B22D0"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4302f67f2b0b22d0"]
+			hover: ["Sensing & Control"]
 			image: "item:minecraft:ender_eye"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#5E9EA7E22BE663AF"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5e9ea7e22be663af"]
+			hover: ["Ultraclean Maintenance"]
 			image: "item:gtceu:cleaning_maintenance_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#29450DC426C4E2D6"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.29450dc426c4e2d6"]
+			hover: ["HV Chemistry"]
 			image: "item:gtceu:large_chemical_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#1C320B245EAC8D14"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.1c320b245eac8d14"]
+			hover: ["Microprocessor"]
 			image: "item:gtceu:micro_processor_computer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#0931ECBAAD9252C7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.0931ecbaad9252c7"]
+			hover: ["Titanium on the Moon"]
 			image: "item:kubejs:disabled_rocket_tier_1"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#6C41B053B31153E2"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.6c41b053b31153e2"]
+			hover: ["Maintenance Quiz"]
 			image: "item:minecraft:clock"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -160,7 +160,7 @@
 				title: "HV"
 				type: "checkmark"
 			}]
-			title: "High voltage HV"
+			title: "High Voltage · HV"
 			x: -11.7072d
 			y: -1.9055d
 		}
@@ -547,7 +547,7 @@
 			id: "0752A7F2C67CDF76"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
-			subtitle: "One step desulfurization"
+			subtitle: "One-step desulfurization"
 			tasks: [{
 				id: "44035FCFBB02978D"
 				item: "gtceu:desulfurizer"
@@ -655,7 +655,7 @@
 					type: "item"
 				}
 			]
-			title: "liquid air"
+			title: "Liquid air"
 			x: 2.3544d
 			y: -7.856d
 		}
@@ -693,7 +693,7 @@
 				item: "gtceu:nichrome_coil_block"
 				type: "item"
 			}]
-			title: "Nichrome coil"
+			title: "Nichrome coils"
 			x: 6.2976d
 			y: -1.9055d
 		}
@@ -709,7 +709,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.32d
-			subtitle: "&fYou need extraordinary&5 i&dm&4a&cg&ei&an&ba&3t&9i&1o&5n&f to use it"
+			subtitle: "&fYou need &5abs&dolu&4tely &cwild&e, &aun&bbridled &3ima&9gina&1tion&f to use this"
 			tasks: [{
 				id: "0B078D6B5E8ADED5"
 				item: "gtceu:ev_machine_hull"
@@ -809,7 +809,7 @@
 		}
 		{
 			dependencies: ["26FA6E064EF9FF5B"]
-			description: ["&fRegister your fingerprint in the terminal and set the frequency.", "&fThen pair the network configuration flash drive by &cleft-clicking&f the terminal.", "&fAfter pairing, insert 64 units of grid energy of the matching tier.", "&fThe linked &bAdaptive Power Grid Energy Hatches&f", "&fautomatically synchronize voltage and amperage.", "&fWhen replacing hatches or changing networks, simply pair again."]
+			description: ["§fSet a frequency and register your fingerprint in the terminal,\n§fthen left-click it with a network configuration flash drive to pair.", "§fOnce paired, place matching Grid Energy Hatches;\nbound §bAdaptive Grid Energy Hatches§f\nsync voltage and amperage automatically.", "§fIf you change hatches or networks, simply pair it again."]
 			icon: "gtmadvancedhatch:adaptive_net_energy_terminal"
 			id: "54B19A2CBD34CB97"
 			min_width: 250
@@ -853,7 +853,7 @@
 		}
 		{
 			dependencies: ["5E9EA7E22BE663AF"]
-			description: ["&fFour single-choice questions. Start begins the &63-minute&f timer.", "&fReading time counts too.", "&fEach question can be answered only once; a wrong answer or timeout forfeits the all-correct reward.", "&fPrepare before starting."]
+			description: ["§fFour single-choice questions. The §6three-minute§f timer starts on click and includes reading time.", "§fEach question allows one attempt. A wrong answer or timeout forfeits the perfect-score reward.", "§fStart only when you are ready."]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -869,7 +869,7 @@
 					tag: {
 						RepairCost: 0
 						display: {
-							Name: "{\"text\":\"准考证\"}"
+							Name: "{\"text\":\"Admission Ticket\"}"
 						}
 					}
 				}
@@ -907,7 +907,7 @@
 				title: "A"
 				type: "checkmark"
 			}]
-			title: "Question 1 A"
+			title: "Question 1 · A"
 			x: -5.0856d
 			y: 6.0375d
 		}
@@ -930,7 +930,7 @@
 				title: "B"
 				type: "checkmark"
 			}]
-			title: "Question 1 B"
+			title: "Question 1 · B"
 			x: -3.0768d
 			y: 6.0375d
 		}
@@ -965,7 +965,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "57D69B2AC51AEFF8"
-				title: "award"
+				title: "Reward"
 				type: "checkmark"
 			}]
 			title: "Four out of four"
@@ -991,7 +991,7 @@
 				title: "C"
 				type: "checkmark"
 			}]
-			title: "Question 1 C"
+			title: "Question 1 · C"
 			x: -5.0856d
 			y: 7.981d
 		}
@@ -1014,7 +1014,7 @@
 				title: "D"
 				type: "checkmark"
 			}]
-			title: "Question 1 D"
+			title: "Question 1 · D"
 			x: -3.0768d
 			y: 7.981d
 		}
@@ -1052,7 +1052,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "04D6BD5714F306E9"
-				title: "award"
+				title: "Reward"
 				type: "checkmark"
 			}]
 			title: "Almost"
@@ -1370,7 +1370,7 @@
 						tag: {
 							RepairCost: 0
 							display: {
-								Name: "{\"text\":\"准考证\"}"
+								Name: "{\"text\":\"Admission Ticket\"}"
 							}
 						}
 					}
@@ -1455,11 +1455,11 @@
 				id: "228C153CC7079886"
 				type: "questsadditions:time"
 			}]
-			title: "time left"
+			title: "Time left"
 			x: -8.949d
 			y: 4.674d
 		}
 	]
-	subtitle: ["Tier 3 · HV"]
-	title: "High voltage HV"
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.hv\",\"fallback\":\"Tier 3 · HV\"}"]
+	title: "High Voltage · HV"
 }

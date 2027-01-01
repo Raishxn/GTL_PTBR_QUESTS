@@ -9,7 +9,7 @@
 		{
 			click: "#7F8C2ECC7CE2BF20"
 			height: 5.0d
-			hover: ["quest.gtl_enhancedcore.guide.model.iv"]
+			hover: ["Linha de Montagem"]
 			image: "item:gtceu:assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#5C0FDE482C836394"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5c0fde482c836394"]
+			hover: ["Ferramentas de Construção"]
 			image: "item:gtl_enhancedcore:multiblock_builder"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#0F22A8CE63F369CA"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.0f22a8ce63f369ca"]
+			hover: ["Campo de Força e Calor"]
 			image: "item:gtceu:iv_field_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#31AC84CBD7C26566"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.31ac84cbd7c26566"]
+			hover: ["Chip Quântico"]
 			image: "item:gtceu:quantum_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#15580C25FF239402"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.15580c25ff239402"]
+			hover: ["Energia e Velocidade"]
 			image: "item:gtmadvancedhatch:iv_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#7F8C2ECC7CE2BF20"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7f8c2ecc7ce2bf20"]
+			hover: ["Linha de Montagem"]
 			image: "item:gtceu:assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#365298DB6520227A"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.365298db6520227a"]
+			hover: ["Calor de Fissão"]
 			image: "item:gtceu:fission_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -148,7 +148,7 @@
 				"42129A63D97DDF28"
 				"4C43D30FD9B89965"
 			]
-			description: ["§fConecte o suprimento de dados de pesquisa e os barramentos de entrada antes de ligar a linha de montagem.", "§fExecute um pedido de teste primeiro e só desmonte a linha antiga depois de confirmar a saída."]
+			description: ["§fConecte a fonte de dados de pesquisa e os barramentos de entrada antes de ligar a linha de montagem.", "§fFaça um pedido de teste primeiro e só desmonte a linha antiga depois de confirmar que está produzindo."]
 			icon: "kubejs:iv_universal_circuit"
 			id: "38480A52A13DA157"
 			quest_enhance_disable_scroll_paging: false
@@ -165,7 +165,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fPadronize o isolamento dos cabos com uma borracha avançada. Guarde os três tipos de borracha para suas receitas exclusivas."]
+			description: ["§fUse um único tipo de borracha avançada no isolamento dos cabos. Reserve os três tipos de borracha para as receitas exclusivas de cada um."]
 			id: "7794BE986C48C92D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -194,7 +194,7 @@
 				"38480A52A13DA157"
 				"29450DC426C4E2D6"
 			]
-			description: ["§fA demanda dispara mais para frente. Vale a pena manter uma pequena linha contínua."]
+			description: ["§fA demanda aumenta bastante mais adiante. Vale a pena manter uma linha pequena rodando continuamente."]
 			hide_dependent_lines: true
 			id: "7531D52AF313CEEB"
 			quest_enhance_disable_scroll_paging: false
@@ -210,7 +210,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fReúna §bBlocos de Bobina HSS-G§f primeiro e depois distribua os materiais para o restante."]
+			description: ["§fReúna §bBlocos de Bobina HSS-G§f primeiro e depois reparta os materiais entre as outras receitas."]
 			id: "62B67704211A105D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -223,7 +223,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fTanto as bobinas quanto a fundição de ligas precisam de lingotes; não dobre todos em placas."]
+			description: ["§fTanto as bobinas quanto o Alto-Forno de Ligas precisam de lingotes; não transforme todos em placas."]
 			id: "4058D1416D94BABB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -305,7 +305,7 @@
 		}
 		{
 			dependencies: ["1E7344C133C99565"]
-			description: ["§fAlimente o tanque de dissolução com seus fluidos na proporção exata da receita.", "§cUma proporção incorreta consome as entradas sem gerar nenhuma saída."]
+			description: ["§fAlimente o tanque de dissolução com os fluidos na proporção exata da receita.", "§cUma proporção errada consome os ingredientes sem produzir nada."]
 			id: "29D4D49428BF7FF4"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -341,7 +341,7 @@
 								bufferPos: -17592186257408L
 								dimension: "kubejs:flat"
 								keepByProduct: 0b
-								name: "合金冶炼炉"
+								name: "Fornalha de Fundição de Ligas"
 								patterns: [
 									{
 										cacheCount: 1b
@@ -22138,7 +22138,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.38d
-			subtitle: "Recomenda-se fazer a maioria das ligas no forno de fundição."
+			subtitle: "Recomendamos trocar a maioria das receitas de liga pelas da fundição"
 			tasks: [
 				{
 					id: "369FD15BD477C9E7"
@@ -22157,13 +22157,13 @@
 		}
 		{
 			dependencies: ["1F0956C3BD4745A1"]
-			description: ["§fExecute isso no §bReator de Fissão§f para obter pó de polônio.\nFeche o circuito de refrigerante antes de escolher uma rota de vapor."]
+			description: ["§fProcesse isto no §bReator de Fissão§f para obter pó de polônio.\nFeche o circuito do refrigerante antes de definir a rota do vapor."]
 			icon: "gtceu:fission_reactor"
 			id: "365298DB6520227A"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 1.38d
-			subtitle: "&bNo Enhanced não explode; jogue sem medo."
+			subtitle: "&bNa Enhanced não explode, jogue tranquilo"
 			tasks: [
 				{
 					id: "2599970FD2D9C38B"
@@ -22186,7 +22186,7 @@
 		}
 		{
 			dependencies: ["365298DB6520227A"]
-			description: ["§fEm §b825 K ou menos§f, o §bReator de Fissão§f produz NaK quente para vapor comum.", "§fAcima de §b825 K§f ele produz NaK supercrítico para a turbina de vapor supercrítico."]
+			description: ["§fEm §b825 K ou menos§f, o §bReator de Fissão§f produz NaK quente para gerar vapor comum.", "§fAcima de §b825 K§f ele produz NaK supercrítico para alimentar a turbina de vapor supercrítico."]
 			id: "24CE67689DD540B7"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -22245,7 +22245,7 @@
 				"27BA6EBA81622516"
 				"3ECA33037D940EAB"
 			]
-			description: ["§fSubstitua primeiro o processo mais ocupado com uma máquina-ferramenta, refinaria, arranjo de separação ou montador.", "§fUse escotilhas normais para produção constante. Instale um §bSuper Buffer de Moldes§f para pedidos isolados.", "§fMolde faltando? Confira o tipo de receita gravado ao codificá-lo."]
+			description: ["§fTroque primeiro o processo mais congestionado por uma máquina-ferramenta, refinaria, arranjo de separação ou montador.", "§fUse compartimentos normais para produção constante. Instale um §bSuper Buffer de Padrões ME§f para pedidos isolados.", "§fFaltou um padrão? Confira o tipo de receita registrado ao codificá-lo."]
 			icon: "gtl_enhancedcore:superconducting_fusion_assembler"
 			id: "1FACFECB6C5962E3"
 			quest_enhance_disable_scroll_paging: false
@@ -22257,7 +22257,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.38d
-			subtitle: "Essas quatro máquinas podem acompanhar você até UHV."
+			subtitle: "Estas quatro máquinas te acompanham até UHV"
 			tasks: [
 				{
 					id: "2F2DF1CD32321D2E"
@@ -22285,7 +22285,7 @@
 			y: 1.2185d
 		}
 		{
-			description: ["§fUse o misturador IV ou o Alto-Forno de Ligas."]
+			description: ["§fUse o Misturador IV ou o Alto-Forno de Ligas."]
 			hide_dependent_lines: true
 			id: "4BFA114E12BCB163"
 			quest_enhance_disable_scroll_paging: false
@@ -22301,7 +22301,7 @@
 		}
 		{
 			dependencies: ["27BA6EBA81622516"]
-			description: ["§fClique com o botão esquerdo com um cartão de dados para copiar configurações, direito para aplicar. Alicate de corte alterna os lados de conexão.", "§fDefina os intervalos de extração no canto inferior esquerdo. Espere o ME reconectar após carregar.", "§cNão atribua o mesmo item ou fluido a várias entradas de estoque em uma única máquina."]
+			description: ["§fClique com o botão esquerdo usando um Pen Drive de Dados para copiar as configurações e com o direito para aplicá-las. O cortador de fios alterna os lados de conexão.", "§fAjuste os intervalos de extração no canto inferior esquerdo. Espere o ME reconectar depois de carregar o mundo.", "§cNão atribua o mesmo item ou fluido a várias entradas de estoque da mesma máquina."]
 			id: "5608182772E855EC"
 			min_required_tasks: 1
 			optional: true
@@ -22340,13 +22340,13 @@
 					type: "item"
 				}
 			]
-			title: "Escotilhas de estoque ME"
+			title: "Compartimentos de Estoque ME"
 			x: -6.5699d
 			y: 3.1231d
 		}
 		{
 			dependencies: ["27BA6EBA81622516"]
-			description: ["§fCom gelo líquido fornecido, receitas de congelamento a vácuo podem rodar com paralelismo muito maior."]
+			description: ["§fFornecendo gelo líquido, as receitas de congelamento a vácuo rodam com paralelismo bem maior."]
 			id: "4C4081C79D227D1F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -22368,7 +22368,7 @@
 		}
 		{
 			dependencies: ["7DCA0B7C9F3C3ACF"]
-			description: ["§fAmbos têm receitas no misturador IV e no Forno de Ligas Elétrico."]
+			description: ["§fOs dois têm receita no Misturador IV e no Alto-Forno de Ligas."]
 			id: "2A81EA75E3DD41A3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -22392,7 +22392,7 @@
 				"2A81EA75E3DD41A3"
 				"7531D52AF313CEEB"
 			]
-			description: ["§fCircuitos nesta etapa ainda aceitam SMDs comuns;\nespere se estiverem em falta."]
+			description: ["§fNesta etapa, os circuitos ainda aceitam SMDs comuns;\nespere se estiverem faltando."]
 			id: "4604207A60F04214"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -22427,7 +22427,7 @@
 			y: -3.9933d
 		}
 		{
-			description: ["§fExtraia terras raras do pó de monazita e confira as receitas de oxidação no alto-forno."]
+			description: ["§fExtraia terras raras do pó de monazita e confira as receitas de oxidação no Alto-Forno Elétrico."]
 			hide_dependency_lines: false
 			hide_dependent_lines: true
 			id: "3ECA33037D940EAB"
@@ -22445,7 +22445,7 @@
 				"7DCA0B7C9F3C3ACF"
 				"3ECA33037D940EAB"
 			]
-			description: ["§fO supercondutor IV. Misture ou funda no forno de ligas elétrico."]
+			description: ["§fÉ o supercondutor do IV. Misture ou funda no Alto-Forno de Ligas."]
 			id: "02D426BE0947F123"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -22472,7 +22472,7 @@
 		}
 		{
 			dependencies: ["02D426BE0947F123"]
-			description: ["§fCarregue dados do Mundo Superior no Minerador de Minério do Vazio\n§fpara coletar minério de ósmio; veja a receita no JEI."]
+			description: ["§fCarregue os dados do Mundo Superior no Minerador de Minério do Vazio\n§fpara coletar minério de ósmio. Confira a receita no JEI."]
 			id: "00E7CB7CD9296B1A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -22510,19 +22510,19 @@
 					type: "item"
 				}
 			]
-			subtitle: "&mO mod de galáxias ficou sem limites."
+			subtitle: "&mO mod Galacticraft foi liberado de vez"
 			tasks: [{
 				id: "7F18BB34CB3491CD"
 				item: "kubejs:disabled_rocket_tier_5"
 				type: "item"
 			}]
-			title: "Foguete nível 5"
+			title: "Foguete Tier 5"
 			x: 4.7212d
 			y: -3.9933d
 		}
 		{
 			dependencies: ["0F22A8CE63F369CA"]
-			description: ["§fDê saídas separadas para produtos de madeira, carvão vegetal e subprodutos químicos."]
+			description: ["§fSepare as saídas de produtos de madeira, carvão vegetal e subprodutos químicos."]
 			id: "3068FF40AFC77779"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -22536,7 +22536,7 @@
 		}
 		{
 			dependencies: ["0F22A8CE63F369CA"]
-			description: ["§fAté 64 operações paralelas de alto-forno. Confira seu estoque de chama líquida."]
+			description: ["§fAté 64 operações de alto-forno em paralelo. Confira o estoque de chama líquida."]
 			id: "52070757274DC2B4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -22571,7 +22571,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fUm §bWafer de CPU Quântico§f gera vários §bChips de CPU Quântico§f;\nconfigure o padrão de corte pelo JEI."]
+			description: ["§fUm §bWafer de CPU Qubit§f rende vários §bChips de CPU Qubit§f;\ncodifique o padrão de corte pelo JEI."]
 			hide_dependency_lines: true
 			id: "68A3D32BFF9BF7F3"
 			quest_enhance_disable_scroll_paging: false
@@ -22653,7 +22653,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fGuarde este vidro para o maquinário de montagem."]
+			description: ["§fGuarde este vidro para as máquinas de montagem."]
 			id: "148A5C927A0DCED1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -22681,7 +22681,7 @@
 				"15F08D296DE33A44"
 				"3461BF0D74E5E8DF"
 			]
-			description: ["Ainda são 64 unidades de 64 A, com adaptação automática."]
+			description: ["§fCumpra o requisito de tensão antes de aumentar a amperagem."]
 			id: "15580C25FF239402"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -22697,7 +22697,7 @@
 				item: "gtmadvancedhatch:iv_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia da Rede §9IV§r"
+			title: "Compartimento de Energia da Rede §9IV§r"
 			x: -0.2015d
 			y: 3.1231d
 		}
@@ -22716,7 +22716,7 @@
 				item: "gtmadvancedhatch:iv_64a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia da Rede §9IV§r 64 A"
+			title: "Compartimento de Energia da Rede §9IV§r 64 A"
 			x: 1.8664d
 			y: 3.1231d
 		}
@@ -22726,7 +22726,7 @@
 				"382F3E7588A0AD5E"
 				"21935776EDBFC65D"
 			]
-			description: ["§fRepita a seção intermediária de trabalho de 3 a 15 vezes.\n§fA capacidade paralela permanece em §b64§f; estender a linha apenas adiciona portas.", "§fUse barramentos de entrada ULV para itens comuns ou um Super Buffer de Padrões.\n§fA ordem dos itens e fluidos não importa.", "§fOs padrões ignoram portadores de dados. Para receitas que exigem pesquisa,\n§fforneça os dados separadamente por meio de uma Escotilha de Acesso a Dados."]
+			description: ["§fRepita a seção central de trabalho de 3 a 15 vezes.\n§fA capacidade paralela continua em §b64§f; estender a linha só adiciona portas.", "§fUse barramentos de entrada ULV para itens comuns ou um Super Buffer de Padrões ME.\n§fA ordem dos itens e fluidos não importa.", "§fOs padrões ignoram os itens de dados. Nas receitas que exigem pesquisa,\n§fforneça os dados à parte, por um Compartimento de Acesso a Dados."]
 			id: "7F8C2ECC7CE2BF20"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -22765,7 +22765,7 @@
 			y: -0.9709d
 		}
 		{
-			description: ["&fA Fornalha de Ligas pode produzir liga de rutênio e irídio."]
+			description: ["§fO Alto-Forno de Ligas não faz a liga de rutênio-irídio; codifique um padrão separado."]
 			id: "7D8241E627194099"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -22797,7 +22797,7 @@
 				"7F8C2ECC7CE2BF20"
 				"15580C25FF239402"
 			]
-			description: ["§fUm multiplicador de duração §b0.2§f dá velocidade cinco vezes maior. Tente 1.2 em geradores para economizar combustível.", "§fOs ajustes variam 0.01 normalmente, 0.1 com Shift e 1 com Ctrl."]
+			description: ["§fUm multiplicador de duração de §b0,2§f deixa tudo cinco vezes mais rápido. Tente 1,2 nos geradores para economizar combustível.", "§fOs ajustes mudam de 0,01 em 0,01 normalmente, 0,1 com Shift e 1 com Ctrl."]
 			icon: "gtceu:auto_configuration_maintenance_hatch"
 			id: "585580AFDFACDDB8"
 			min_required_tasks: 1
@@ -22827,16 +22827,16 @@
 		}
 		{
 			dependencies: ["1FACFECB6C5962E3"]
-			description: ["§fVincule-a como uma escotilha de energia adaptativa. Leve o bastão vinculado ao colocá-la."]
+			description: ["§fVincule-o como um compartimento de energia adaptativo. Ao colocá-lo, leve junto o Pen Drive vinculado."]
 			id: "4E79273DFC21AB6D"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Você já sabe usar, né?"
+			subtitle: "Você já deve saber usar, né"
 			tasks: [{
 				id: "2DB8668459D839CB"
 				item: "gtmadvancedhatch:adaptive_net_parallel_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Controle Paralelo Adaptativa"
+			title: "Compartimento de Controle Paralelo Adaptativo"
 			x: -2.4708d
 			y: 1.2185d
 		}
@@ -22883,7 +22883,7 @@
 				"52F4BB406C323852"
 				"7F8C2ECC7CE2BF20"
 			]
-			description: ["§fSe o seu kit inicial incluiu uma escotilha de acesso a dados criativa, instale-a no banco de dados para pesquisa da Linha de Montagem."]
+			description: ["§fSe o kit inicial trouxe um compartimento de acesso a dados criativo, instale-o no banco de dados para a pesquisa da linha de montagem."]
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:data_bank"
@@ -22926,7 +22926,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "Um pacote de bancos de dados."
+			subtitle: "Um pacotão de banco de dados pra você"
 			tasks: [{
 				id: "24FDC7AF72AB81CA"
 				type: "checkmark"
@@ -22937,7 +22937,7 @@
 		}
 		{
 			dependencies: ["1FACFECB6C5962E3"]
-			description: ["§fPara uma linha de extração dedicada, esta máquina usa menos materiais."]
+			description: ["§fNuma linha de extração dedicada, esta máquina gasta menos material."]
 			icon: "gtceu:large_extractor"
 			id: "744D2169899E5AFD"
 			quest_enhance_disable_scroll_paging: false
@@ -22952,7 +22952,7 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fColoque o controlador, faça a varredura e visualize a construção.", "§fOs materiais vêm primeiro da rede ME sem fio vinculada, depois da rede ME com fio e por último do contêiner vinculado.", "§fEle preenche blocos estruturais faltantes. §6Encaixe escotilhas e barramentos você mesmo."]
+			description: ["§fColoque o controlador, escaneie e veja a prévia da construção.", "§fOs materiais vêm primeiro da rede ME sem fio vinculada, depois da rede ME cabeada e por último do contêiner vinculado.", "§fEle preenche os blocos estruturais que faltam. §6Instale compartimentos e barramentos por conta própria."]
 			id: "5C0FDE482C836394"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"

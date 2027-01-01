@@ -9,7 +9,7 @@
 		{
 			click: "#07D0D7005DA4F446"
 			height: 4.0d
-			hover: ["quest.gtl_enhancedcore.lv.ebf"]
+			hover: ["Alto-Forno Elétrico"]
 			image: "item:gtceu:electric_blast_furnace"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#6653935113B23F52"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.power"]
+			hover: ["Energia Sem Fio"]
 			image: "item:gtl_enhancedcore:lv_crystal_resonator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2D6BB32B642AE8BA"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.parts"]
+			hover: ["Processamento Básico"]
 			image: "item:gtceu:lv_electric_motor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#20F6BF1EDC6EBDC1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.coil"]
+			hover: ["Bobina de Cuproníquel"]
 			image: "item:gtceu:cupronickel_coil_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#07D0D7005DA4F446"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.ebf"]
+			hover: ["Alto-Forno Elétrico"]
 			image: "item:gtceu:lv_muffler_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#11B60450D7F3C188"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.rubber"]
+			hover: ["Alumínio e Borracha"]
 			image: "item:gtceu:aluminium_gear"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#51A6B6CDC90D7E76"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.circuit"]
+			hover: ["Oficina de Circuitos"]
 			image: "item:gtceu:basic_electronic_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#51F0CE5F1BCC78D1"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.materials"]
+			hover: ["Processamento de Materiais"]
 			image: "item:gtceu:steel_plate"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#3A726EDBF7AC5E5B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.transport"]
+			hover: ["Armazenamento e Logística"]
 			image: "item:minecraft:chest"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -108,7 +108,7 @@
 		{
 			click: "#388E5C1034C54D19"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.lv.mv"]
+			hover: ["Rumo ao MV"]
 			image: "item:gtceu:mv_machine_hull"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -183,7 +183,7 @@
 				"7CB85061F0822830"
 				"553B2D61416792DC"
 			]
-			description: ["§fResgate primeiro o §bRessonador de Cristal do End LV§f e o §bCarregador Sem Fio LV§f\npara ligar a energia.", "§fNão desmonte a plataforma a vapor ainda; você ainda precisa dela para as primeiras peças elétricas.", "§fEste capítulo usa o §6Alto-Forno Elétrico§f para fundir alumínio\npara §bCarcaças de Máquina MV§f."]
+			description: ["§fPegue primeiro o §bRessonador de Cristal do End LV§f e o §bCarregador Sem Fio LV§f\npara ligar a energia.", "§fNão desmonte a plataforma a vapor ainda; ela ainda serve para as primeiras peças elétricas.", "§fNeste capítulo, o §6Alto-Forno Elétrico§f funde alumínio\npara as §bCarcaças de Máquina MV§f."]
 			icon: "kubejs:lv_universal_circuit"
 			id: "51B9A72C19F84F0E"
 			quest_enhance_disable_scroll_paging: false
@@ -219,7 +219,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fFaça motores extras. Pistões, bombas e esteiras todos usam.", "§fBraços robóticos, esteiras e bombas também servem como coberturas."]
+			description: ["§fFaça motores sobrando: pistões, bombas e esteiras, todos usam.", "§fBraços robóticos, esteiras e bombas também servem como placas de cobertura."]
 			id: "2D6BB32B642AE8BA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -270,7 +270,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fEstirar fios e fios finos aqui economiza metal em comparação ao alicate de corte."]
+			description: ["§fEstirar fio e fio fino aqui economiza metal em relação ao alicate de corte."]
 			id: "0CF19CAFB3355075"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -297,7 +297,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fA dobradora faz tanto placas quanto folhas;\n§ftroque o número do circuito para cada produto. Veja no JEI.", "§fGuarde parte do bronze para folhas em vez de prensar tudo em placas;\nos Blocos de Bobina de Cuproníquel precisam de folha."]
+			description: ["§fA dobradora faz placas e folhas;\n§ftroque o número do circuito conforme o produto. Veja no JEI.", "§fSepare parte do bronze para folhas, em vez de prensar tudo em placas;\nos Blocos de Bobina de Cuproníquel precisam de folha."]
 			id: "3DC0B933936357B3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -324,7 +324,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fUm torno fabrica hastes, parafusos e outras peças pequenas;\n§fconsulte o JEI para ver as receitas."]
+			description: ["§fO torno faz hastes, parafusos e outras peças pequenas;\n§fveja as receitas no JEI."]
 			id: "048455FFC9BDC82A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -351,7 +351,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fUma extratora derrete metal em fluido;\nenvie por tubos para uma montadora para fazer blocos de bobina.", "§fPara circuitos, use o modo §bmontadora de circuitos§f da plataforma a vapor."]
+			description: ["§fA extratora derrete o metal até virar fluido;\nmande por tubos para um montador e faça os blocos de bobina.", "§fPara circuitos, use o modo §bmontador de circuitos§f da plataforma a vapor."]
 			id: "3E50EE376968519F"
 			min_width: 240
 			quest_enhance_disable_scroll_paging: false
@@ -380,7 +380,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fDerreta lingotes em fluido. Você vai precisar de liga de estanho derretida para as bobinas."]
+			description: ["§fDerreta os lingotes até virarem fluido. As bobinas precisam de liga de estanho derretida."]
 			icon: "gtceu:lv_extractor"
 			id: "63C2FA96C708C125"
 			min_required_tasks: 1
@@ -415,7 +415,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fUse estes para construir um Processador de Raios para conseguir pérolas do Ender cedo."]
+			description: ["§fUse estes para montar um Processador de Raios e pegar pérolas do Ender logo cedo."]
 			hide_dependency_lines: true
 			id: "4357DF535061C2E5"
 			quest_enhance_disable_scroll_paging: false
@@ -453,7 +453,7 @@
 				"66DC685BEC00E4A6"
 				"4357DF535061C2E5"
 			]
-			description: ["§fInstale a cobertura em uma máquina de bloco único para puxar energia da rede sem fio.", "§fMáquinas de bloco único do mesmo nível dentro do alcance do §bCarregador Sem Fio LV§f\nnão precisam mais de receptores individuais."]
+			description: ["§fColoque a placa de cobertura numa máquina de bloco único para puxar energia da rede sem fio.", "§fMáquinas de bloco único do mesmo nível, dentro do alcance do §bCarregador Sem Fio LV§f,\nnão precisam mais de receptor individual."]
 			icon: "gtmthings:lv_wireless_energy_receive_cover"
 			id: "1FA24513965B09A8"
 			min_required_tasks: 1
@@ -493,7 +493,7 @@
 		}
 		{
 			dependencies: ["1FA24513965B09A8"]
-			description: ["§fConfira o saldo da sua rede sem fio.", "§fEnvie energia de geradores comuns para a rede com uma §bInterface de Energia Sem Fio§f."]
+			description: ["§fConfira o saldo da sua rede sem fio.", "§fMande a energia dos geradores comuns para a rede com uma §bInterface de Energia Sem Fio§f."]
 			icon: "gtmthings:wireless_energy_monitor"
 			id: "2658C31A89CF5B24"
 			quest_enhance_disable_scroll_paging: false
@@ -516,7 +516,7 @@
 				"075D368E91231337"
 				"51B9A72C19F84F0E"
 			]
-			description: ["§fSolidifique o pó de pérola do Ender em blocos de pérola e depois quebre-os com um martelo de forja;\n§fconfira a receita no JEI.", "§fQuebrar blocos desse jeito desperdiça menos do que a implosão."]
+			description: ["§fSolidifique o pó de pérola do Ender em blocos e depois quebre os blocos com um martelo de forja;\n§fconfira a receita no JEI.", "§fQuebrar os blocos assim desperdiça menos que implodir."]
 			hide_dependency_lines: true
 			id: "66DC685BEC00E4A6"
 			quest_enhance_disable_scroll_paging: false
@@ -543,7 +543,7 @@
 		}
 		{
 			dependencies: ["4357DF535061C2E5"]
-			description: ["§fFaça pó de pérola do Ender primeiro se faltar pérolas.\n§fEsta máquina também carrega Quartzo Certus e produz Cristais Fluix."]
+			description: ["§fSe faltarem pérolas, faça pó de pérola do Ender primeiro.\n§fEsta máquina também carrega Quartzo Certus e produz Cristais Fluix."]
 			id: "5C831396310E6546"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -572,7 +572,7 @@
 				"3117BF8E4782DB2A"
 				"553B2D61416792DC"
 			]
-			description: ["§fPrepare duas §bEscotilhas de Energia da Rede LV§f para o forno;\napenas uma não dá conta da receita de alumínio."]
+			description: ["§fPrepare dois §bCompartimentos de Energia da Rede LV§f para o alto-forno;\num só não dá conta da receita de alumínio."]
 			id: "32CE144D9A9F0943"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -608,13 +608,13 @@
 				item: "gtmadvancedhatch:lv_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "§7LV§r Escotilha de Energia da Rede"
+			title: "§7LV§r Compartimento de Energia da Rede"
 			x: -2.1625d
 			y: -0.85d
 		}
 		{
 			dependencies: ["3E50EE376968519F"]
-			description: ["§fUse a bobina de tensão para escotilhas de energia.\nOs dois anéis ao redor da câmara do alto-forno usam §6Blocos de Bobina de Cuproníquel§f."]
+			description: ["§fUse a bobina de tensão nos compartimentos de energia.\nOs dois anéis ao redor da câmara do alto-forno levam §6Blocos de Bobina de Cuproníquel§f."]
 			id: "3117BF8E4782DB2A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -646,7 +646,7 @@
 				"7F9F473B8C508676"
 				"36E33432C72763C8"
 			]
-			description: ["§fCada alto-forno precisa de §b16 Blocos de Bobina de Cuproníquel§f,\npostos em dois anéis ao redor da câmara com ambos os centros livres.", "§fUm conjunto completo exige muitos materiais; confira a receita no JEI antes de começar."]
+			description: ["§fCada alto-forno precisa de §b16 Blocos de Bobina de Cuproníquel§f,\nem dois anéis ao redor da câmara, com os dois centros livres.", "§fO conjunto completo pede muitos materiais; confira a receita no JEI antes de começar."]
 			id: "20F6BF1EDC6EBDC1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -767,7 +767,7 @@
 				"32CE144D9A9F0943"
 				"20F6BF1EDC6EBDC1"
 			]
-			description: ["§fInstale duas §bEscotilhas de Energia da Rede LV§f na base do alto-forno,\n§fe coloque o silenciador no centro do teto com espaço livre acima.", "§fFunda alumínio primeiro; confira no JEI a receita e o número do circuito.", "§fUm circuito errado deixa o alto-forno esperando; confira a configuração antes de ligá-lo."]
+			description: ["§fColoque dois §bCompartimentos de Energia da Rede LV§f na base do alto-forno\n§fe o silenciador no centro do teto, com espaço livre acima.", "§fFunda alumínio primeiro; confira no JEI a receita e o número do circuito.", "§fCom o circuito errado, o alto-forno fica esperando; confira a configuração antes de ligar."]
 			id: "07D0D7005DA4F446"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -807,7 +807,7 @@
 		}
 		{
 			dependencies: ["2658C31A89CF5B24"]
-			description: ["§fAgache e clique com o botão direito em uma máquina para fazer overclock; ela acelera, mas consome muito mais energia,\n§ftambém da rede sem fio.", "§fSe a rede estiver curta, o overclock vai derrubar a linha inteira."]
+			description: ["§fAgache e clique com o botão direito numa máquina para dar overclock: ela acelera, mas consome muito mais energia,\n§ftambém da rede sem fio.", "§fSe a rede estiver no limite, o overclock derruba a linha inteira."]
 			id: "1F0CED23E64D8DB5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -833,7 +833,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fObtenha pó de alumínio eletrolisando pós da família da safira;\n§fconfira receitas e rendimentos no JEI."]
+			description: ["§fPegue pó de alumínio eletrolisando os pós da família da safira;\n§fveja receitas e rendimentos no JEI."]
 			hide_dependency_lines: true
 			id: "6E3B42BCBA6064F5"
 			quest_enhance_disable_scroll_paging: false
@@ -862,7 +862,7 @@
 		{
 			dependencies: ["51B9A72C19F84F0E"]
 			dependency_requirement: "one_started"
-			description: ["§fDefina o número do circuito no canto inferior esquerdo; o circuito não é consumido.", "§fInserir um circuito programado físico substitui a configuração.", "§fResgate as células infinitas para cada número de circuito."]
+			description: ["§fDefina o número do circuito no canto inferior esquerdo; o circuito não é consumido.", "§fUm circuito programado físico inserido substitui a configuração.", "§fPegue as células infinitas de cada número de circuito."]
 			hide_dependency_lines: true
 			icon: {
 				Count: 1
@@ -892,7 +892,7 @@
 		}
 		{
 			dependencies: ["6E3B42BCBA6064F5"]
-			description: ["§fO pó de alumínio deve ser fundido em um alto-forno elétrico.\n§fA receita simples é prática; com nitrogênio roda mais rápido."]
+			description: ["§fPó de alumínio só funde no alto-forno elétrico.\n§fA receita simples já resolve; com nitrogênio, roda mais rápido."]
 			id: "73EFFB71A1A827D6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -921,7 +921,7 @@
 				"73EFFB71A1A827D6"
 				"07D0D7005DA4F446"
 			]
-			description: ["§fResgate a recompensa assim que obtiver seu primeiro lingote de alumínio;\n§fplacas de alumínio são essenciais para o próximo nível de carcaças.", "§fPrense os lingotes em placas para fazer §bRevestimentos de Máquina MV§f."]
+			description: ["§fPegue a recompensa assim que sair o primeiro lingote de alumínio;\n§fas placas de alumínio são essenciais para as carcaças do próximo nível.", "§fPrense os lingotes para fazer placas para os §bRevestimentos de Máquina MV§f."]
 			id: "11B60450D7F3C188"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -954,7 +954,7 @@
 				"0877362A9EE36FB3"
 				"006BBE4D312A2E2E"
 			]
-			description: ["§fUm montador de circuitos economiza materiais nos circuitos LV reutilizando um como amostra;\n§fé melhor que fabricar à mão. Confira a receita no JEI."]
+			description: ["§fO montador de circuitos economiza material nos circuitos LV ao reutilizar um como amostra;\n§fsai melhor que fazer à mão. Confira a receita no JEI."]
 			id: "7D399E31506924A0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -980,7 +980,7 @@
 		}
 		{
 			dependencies: ["7D399E31506924A0"]
-			description: ["§fUse um Circuito Eletrônico Bom como amostra para economizar materiais em Circuitos de Controle de Elite;\n§fconfira o layout no JEI."]
+			description: ["§fUse um Circuito Eletrônico Bom de amostra para economizar material nos Circuitos de Controle de Elite;\n§fconfira o layout no JEI."]
 			id: "40C39645B1DE2488"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1011,7 +1011,7 @@
 				"3E50EE376968519F"
 				"51A6B6CDC90D7E76"
 			]
-			description: ["§fFaça §bPlacas de Circuito Fenólico§f em uma montadora;\nconfira as quantidades e o número do circuito no JEI."]
+			description: ["§fFaça §bPlacas de Circuito Fenólico§f num montador;\nconfira as quantidades e o número do circuito no JEI."]
 			hide_dependency_lines: true
 			id: "3A97E85643D2F8AC"
 			quest_enhance_disable_scroll_paging: false
@@ -1038,7 +1038,7 @@
 		}
 		{
 			dependencies: ["3A97E85643D2F8AC"]
-			description: ["§fTroque para o reator químico mais tarde para obter melhor rendimento."]
+			description: ["§fDepois, troque para o reator químico, que rende mais."]
 			id: "006BBE4D312A2E2E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1064,7 +1064,7 @@
 		}
 		{
 			dependencies: ["6D63FB02A50F8249"]
-			description: ["§fFaça este componente em um montador;\n§ffios finos de cobre recozido aumentam o rendimento. Veja no JEI."]
+			description: ["§fFaça este componente no montador;\n§ffio fino de cobre recozido aumenta o rendimento. Veja no JEI."]
 			id: "0877362A9EE36FB3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1093,7 +1093,7 @@
 				"075D368E91231337"
 				"51B9A72C19F84F0E"
 			]
-			description: ["§fOs pós de gálio e arsênio vêm da centrifugação de seus minérios brutos;\n§fconfira no JEI os minérios e o número do circuito.", "§fDefina o circuito da centrífuga antes de alimentá-la."]
+			description: ["§fPó de gálio e de arsênio vêm de centrifugar os minérios brutos deles;\n§fveja no JEI os minérios e o número do circuito.", "§fDefina o circuito da centrífuga antes de alimentá-la."]
 			hide_dependency_lines: true
 			id: "6D63FB02A50F8249"
 			quest_enhance_disable_scroll_paging: false
@@ -1124,7 +1124,7 @@
 				"54034055F57DDAA5"
 				"49ABB341017BAE85"
 			]
-			description: ["§f§bCarcaças de Máquina MV§f podem ser feitas à mão ou na montadora;\na montadora gasta menos materiais. Veja no JEI.", "§fQuando a carcaça estiver pronta, atualize a carcaça da plataforma a vapor para MV também.", "§fAo chegar em MV, troque suas máquinas de bloco único para carregadores sem fio MV também."]
+			description: ["§f§bCarcaças de Máquina MV§f podem ser feitas à mão ou no montador;\nno montador, gasta menos material. Veja no JEI.", "§fCom a carcaça pronta, atualize também a carcaça da plataforma a vapor para MV.", "§fAo chegar ao MV, troque também os carregadores sem fio das máquinas de bloco único para MV."]
 			id: "388E5C1034C54D19"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1142,7 +1142,7 @@
 			]
 			shape: "hexagon"
 			size: 1.75d
-			subtitle: "&fVocê vai precisar de muita&5 i&dm&4a&cg&ei&an&ba&3ç&9ã&1o&f para usar isto"
+			subtitle: "&fVocê precisa de uma &5ima&dgi&4na&cção &ee&ax&btremamente &3cri&9ati&1va&f para usar isto"
 			tasks: [{
 				id: "08CFFDE3C82C9FCF"
 				item: "gtceu:mv_machine_hull"
@@ -1154,7 +1154,7 @@
 		}
 		{
 			dependencies: ["11B60450D7F3C188"]
-			description: ["§fUse a dobradora para placas de alumínio. Guarde esse martelo."]
+			description: ["§fUse a dobradora para as placas de alumínio e guarde esse martelo."]
 			id: "54034055F57DDAA5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1181,7 +1181,7 @@
 		}
 		{
 			dependencies: ["27A9D4E765101CB9"]
-			description: ["&fNo início, use &betanol e ácido sulfúrico&f para produzir etileno e depois polietileno.", "Depois de MV, recomenda-se produzir etileno passivamente pela linha petroquímica."]
+			description: ["§fUse etanol e ácido sulfúrico para fazer etileno e depois polietileno.", "§fPetróleo, óleo bruto e óleo leve também servem. Óleo pesado precisa de uma destilaria MV."]
 			icon: "gtceu:polyethylene_bucket"
 			id: "0037D6BA6A4ABB72"
 			min_required_tasks: 1
@@ -1225,7 +1225,7 @@
 		}
 		{
 			dependencies: ["07D0D7005DA4F446"]
-			description: ["§fEste é o supercondutor LV.", "§fDefina o circuito da centrífuga e processe os minérios brutos;\n§fpirolusita dá manganês, fosfato tricálcico dá fósforo. Veja no JEI."]
+			description: ["§fEste é o supercondutor LV.", "§fConfigure o circuito da centrífuga e processe os minérios brutos;\n§fpirolusita rende manganês, fosfato tricálcico rende fósforo. Veja no JEI."]
 			id: "4EBCDD1E943F7350"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1270,7 +1270,7 @@
 		}
 		{
 			dependencies: ["0BBC0C3FB2E8C800"]
-			description: ["§fUma farm elétrica de mobs.", "§6O modo de entidades pode prejudicar o TPS do servidor§f, especialmente no multiplayer.", "§fEm vez disso, resgate o kit de células infinitas."]
+			description: ["§fUma farm elétrica de mobs.", "§6O modo de entidades pode derrubar o TPS do servidor§f, principalmente no multiplayer.", "§fEm vez disso, pegue o kit de células infinitas."]
 			id: "62B5D5669A535245"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1305,7 +1305,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"屠宰元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Kit de Células de Abate\",\"italic\":false}"
 						}
 						ic: 22L
 						internalCurrentPower: 20000.0d
@@ -1546,7 +1546,7 @@
 		}
 		{
 			dependencies: ["35F31D71CC8B67CF"]
-			description: ["§fFaça cabos de cobre isolados em uma montadora revestindo fios com borracha;\n§fconfira as quantidades no JEI."]
+			description: ["§fFaça cabos de cobre isolados no montador, revestindo os fios com borracha;\n§fconfira as quantidades no JEI."]
 			id: "49ABB341017BAE85"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1576,7 +1576,7 @@
 				"27A9D4E765101CB9"
 				"5D4ADE3F2E57635C"
 			]
-			description: ["§fReaja §bPó de Enxofre§f com §bPó de Borracha Bruta§f em um reator químico,\ndepois extraia a borracha.", "§fBarras e folhas de borracha podem ir direto para a extratora.", "§fO balde de recompensa comporta vários fluidos. Clique com o botão direito no ar para alternar."]
+			description: ["§fReaja o §bPó de Enxofre§f com o §bPó de Borracha Bruta§f no reator químico\ne depois extraia a borracha.", "§fBarras e folhas de borracha podem ir direto para a extratora.", "§fO balde da recompensa guarda vários fluidos. Clique com o botão direito no ar para trocar."]
 			icon: "gtceu:rubber_bucket"
 			id: "35F31D71CC8B67CF"
 			min_required_tasks: 1
@@ -1616,7 +1616,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fComece com borracha. Depois você vai querer vários reatores para plásticos e petróleo."]
+			description: ["§fComece pela borracha. Depois, vários reatores para plásticos e petróleo vão fazer falta."]
 			hide_dependency_lines: true
 			id: "27A9D4E765101CB9"
 			quest_enhance_disable_scroll_paging: false
@@ -1647,7 +1647,7 @@
 				"335ED39019FC62E7"
 				"51B9A72C19F84F0E"
 			]
-			description: ["§fEncontre §bPó de Enxofre§f no §bMundo Antigo§f;\ncentrifugue resina pegajosa para obter §bPó de Borracha Bruta§f."]
+			description: ["§fAche §bPó de Enxofre§f no §bMundo Antigo§f\ne centrifugue resina pegajosa para pegar §bPó de Borracha Bruta§f."]
 			hide_dependency_lines: true
 			id: "5D4ADE3F2E57635C"
 			quest_enhance_disable_scroll_paging: false
@@ -1682,7 +1682,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fMagnetize barras de aço aqui para motores."]
+			description: ["§fMagnetize aqui as barras de aço dos motores."]
 			hide_dependency_lines: true
 			id: "51F0CE5F1BCC78D1"
 			quest_enhance_disable_scroll_paging: false
@@ -1712,7 +1712,7 @@
 				"51B9A72C19F84F0E"
 				"3A726EDBF7AC5E5B"
 			]
-			description: ["§fFaça cobre recozido e ferro forjado ou recicle máquinas indesejadas."]
+			description: ["§fFaça cobre recozido e ferro forjado, ou recicle as máquinas que não quer mais."]
 			hide_dependency_lines: true
 			id: "524AC325E68AEB3A"
 			quest_enhance_disable_scroll_paging: false
@@ -1739,7 +1739,7 @@
 		}
 		{
 			dependencies: ["51F0CE5F1BCC78D1"]
-			description: ["§fMotores precisam de hastes magnéticas. Guarde algumas hastes de aço comuns também."]
+			description: ["§fMotores precisam de hastes magnéticas; guarde também algumas hastes de aço comuns."]
 			id: "18DC7021FF2C7EEB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1765,7 +1765,7 @@
 		}
 		{
 			dependencies: ["524AC325E68AEB3A"]
-			description: ["§fCobre recozido pode substituir cobre em muitas receitas, às vezes com melhores taxas."]
+			description: ["§fO cobre recozido substitui o cobre em muitas receitas, às vezes com rendimento melhor."]
 			id: "31B5C9A6F8FB0BA2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1791,7 +1791,7 @@
 		}
 		{
 			dependencies: ["2D6BB32B642AE8BA"]
-			description: ["§fAs receitas de coleta dependem da dimensão;\n§fuse o circuito correspondente no mundo superplano. Veja o JEI."]
+			description: ["§fA receita de coleta muda conforme a dimensão;\n§fno mundo superplano, use o circuito correspondente. Veja o JEI."]
 			hide_dependency_lines: true
 			id: "5C12B96341807611"
 			quest_enhance_disable_scroll_paging: false
@@ -1883,7 +1883,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fEsteiras e braços robóticos movem itens. Bombas movem fluidos.", "§fClique com o botão direito com uma chave de fenda para mudar a direção de entrada/saída; instale um cartão de filtro para filtrar itens.", "§fCoberturas sem fio funcionam entre dimensões. Mantenha ambas as pontas carregadas."]
+			description: ["§fEsteiras e braços robóticos movem itens. Bombas movem fluidos.", "§fCom uma chave de fenda, clique com o botão direito para mudar a direção de entrada/saída; coloque um cartão de filtro para separar os itens.", "§fPlacas de cobertura sem fio funcionam entre dimensões. Mantenha as duas pontas carregadas."]
 			hide_dependency_lines: true
 			icon: "gtceu:computer_monitor_cover"
 			id: "3A726EDBF7AC5E5B"
@@ -1921,13 +1921,13 @@
 				title: "Placa de Cobertura"
 				type: "checkmark"
 			}]
-			title: "Coberturas"
+			title: "Placas de Cobertura"
 			x: 2.7375d
 			y: 7.5d
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fBarramentos lidam com itens. Escotilhas lidam com fluidos. Faça uma entrada e uma saída de cada.", "§fBarramentos de entrada enormes e conjuntos de entrada enormes não podem ser preenchidos à mão;\n§fconecte um baú ou provedor de padrões.", "§fUm conjunto de entrada comum conta apenas como barramento de itens;\n§fa variante enorme também conta como escotilha de entrada de fluidos."]
+			description: ["§fBarramentos cuidam dos itens; compartimentos, dos fluidos. Faça uma entrada e uma saída de cada um.", "§fBarramento de entrada enorme e conjunto de entrada enorme não dá para encher à mão;\n§fligue um baú ou um fornecedor de padrões.", "§fO conjunto de entrada comum conta só como barramento de itens;\n§fo enorme também conta como compartimento de entrada de fluidos."]
 			hide_dependency_lines: true
 			id: "62A978538C87ED8A"
 			min_required_tasks: 3
@@ -1997,13 +1997,13 @@
 					type: "item"
 				}
 			]
-			title: "Barramentos e escotilhas"
+			title: "Barramentos e compartimentos"
 			x: -10.9625d
 			y: 2.7d
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["Coloque um &bEnd Crystal&f acima do &bLV End Crystal Resonator&f para gerar energia.", "&fO cristal não é consumido.", "&fEspecificação LV: 16 A.", "Conecta automaticamente à rede elétrica sem fio ao ser colocado."]
+			description: ["§fColoque o §bRessonador de Cristal do End LV§f no chão, com um §bCristal do End§f acima, para gerar energia;\no cristal não é consumido.", "§fAguenta 16 A em LV e a recompensa traz 16 conjuntos.\n§fMonte um e confira a geração no monitor.", "§fConfira se todas as unidades entraram na mesma rede sem fio."]
 			icon: "gtl_enhancedcore:lv_crystal_resonator"
 			id: "6653935113B23F52"
 			quest_enhance_disable_scroll_paging: false
@@ -2033,7 +2033,7 @@
 		}
 		{
 			dependencies: ["6653935113B23F52"]
-			description: ["§fUm carregador cobre §b11×11 chunks§f ao seu redor e carrega\n§fmáquinas GT de bloco único carregadas do seu nível ou inferior.", "§fEle consome energia ocioso, e o halo continua girando sem energia;\n§fconfie no monitor para ver a carga real.", "§fUma unidade atende todo um grupo de máquinas do mesmo nível; coloque-o perto do centro da fábrica."]
+			description: ["§fUm carregador cobre §b11×11 chunks§f ao redor e carrega\n§fas máquinas GT de bloco único, já carregadas, do nível dele ou abaixo.", "§fEle consome energia mesmo ocioso, e o halo gira até sem energia;\n§fpara ver a carga de verdade, confie no monitor.", "§fUma unidade atende um grupo inteiro de máquinas do mesmo nível; coloque-a perto do centro da fábrica."]
 			icon: "gtl_enhancedcore:lv_wireless_charger"
 			id: "4DE04903C0537A96"
 			quest_enhance_disable_scroll_paging: false
@@ -2057,7 +2057,7 @@
 				"328D5CF265FCCCA3"
 				"32CE144D9A9F0943"
 			]
-			description: ["&fUse esta máquina para fundição normal; em LV tem &b64 paralelos e 2 threads&f.", "&fNão executa o trabalho de Blast Furnace.", "&7Não executa o trabalho de Blast Furnace."]
+			description: ["§fUse-a para fundição comum: mesmo em LV, são §b64 operações paralelas em dois fios§f.\n§fEla não faz serviço de alto-forno.", "§fReceitas de alto-forno ainda precisam do alto-forno."]
 			hide_dependency_lines: true
 			id: "4DA00E1170D1DEEB"
 			quest_enhance_disable_scroll_paging: false
@@ -2074,7 +2074,7 @@
 		}
 		{
 			dependencies: ["51A6B6CDC90D7E76"]
-			description: ["§fMoldes costumam pedir circuitos universais.", "§fO ME acusa falta mesmo com circuitos do mesmo nível no estoque?\n§fEmpacote-os nos circuitos genéricos exigidos pelo molde.", "§fGuarde alguns de cada nível."]
+			description: ["§fPadrões costumam pedir circuitos universais.", "§fO ME acusa falta mesmo com circuitos do mesmo nível em estoque?\n§fEmpacote-os nos circuitos genéricos que o padrão pede.", "§fGuarde alguns de cada nível."]
 			id: "27BABEEA0F46760A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2106,7 +2106,7 @@
 		}
 		{
 			dependencies: ["388E5C1034C54D19"]
-			description: ["§fDefina estoques-alvo para peças comuns. Ficar abaixo do alvo dispara um pedido de fabricação.", "§fVocê ainda precisa codificar os moldes."]
+			description: ["§fDefina o estoque-alvo das peças comuns. Cair abaixo do alvo dispara um pedido de fabricação.", "§fAinda precisa codificar os padrões."]
 			id: "042A973677EB920E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2119,7 +2119,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fSubstitua blocos em massa nas áreas reivindicadas com carregamento forçado da sua equipe.\n§fOs materiais são retirados do inventário ou da rede ME.", "§fDefina os blocos antigos e novos nos slots fantasma. O trabalho para quando o estoque acabar.", "§fRemova portas, camas e plantas altas manualmente."]
+			description: ["§fTroque blocos em massa nas áreas reivindicadas e com carregamento forçado da equipe.\n§fOs materiais saem do inventário ou da rede ME.", "§fDefina o bloco antigo e o novo nos espaços fantasma. O trabalho para quando acabar o estoque.", "§fRemova portas, camas e plantas altas manualmente."]
 			hide_dependency_lines: true
 			icon: "gtl_enhancedcore:claim_replacement_terminal"
 			id: "7C1BA78A1553825F"
@@ -2170,7 +2170,7 @@
 		}
 		{
 			dependencies: ["32CE144D9A9F0943"]
-			description: ["Na edição Enhanced, os hatches comuns e sem fio de energia foram removidos", "Em seu lugar, os hatches de energia usam a rede elétrica", "O mesmo se aplica aos hatches de laser"]
+			description: ["No Enhanced, os compartimentos de energia comuns e sem fio foram removidos", "No lugar deles, todos viraram compartimentos de energia da rede", "O mesmo vale para os compartimentos de laser"]
 			id: "1FF84129A2CB6D17"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2180,7 +2180,7 @@
 			}]
 			tasks: [{
 				id: "77BA288C79B8EB8B"
-				title: "Sobre os hatches de energia"
+				title: "Sobre os compartimentos de energia"
 				type: "checkmark"
 			}]
 			x: -2.1625d

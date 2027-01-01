@@ -9,7 +9,7 @@
 		{
 			click: "#027197A71E630966"
 			height: 4.58d
-			hover: ["Vacuum Freezer"]
+			hover: ["Congelador a Vácuo"]
 			image: "item:gtceu:vacuum_freezer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4302F67F2B0B22D0"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4302f67f2b0b22d0"]
+			hover: ["Sensores e Controle"]
 			image: "item:minecraft:ender_eye"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#5E9EA7E22BE663AF"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5e9ea7e22be663af"]
+			hover: ["Manutenção de Limpeza Absoluta"]
 			image: "item:gtceu:cleaning_maintenance_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#29450DC426C4E2D6"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.29450dc426c4e2d6"]
+			hover: ["Química HV"]
 			image: "item:gtceu:large_chemical_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#1C320B245EAC8D14"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.1c320b245eac8d14"]
+			hover: ["Microprocessador"]
 			image: "item:gtceu:micro_processor_computer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#0931ECBAAD9252C7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.0931ecbaad9252c7"]
+			hover: ["Titânio na Lua"]
 			image: "item:kubejs:disabled_rocket_tier_1"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#6C41B053B31153E2"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.6c41b053b31153e2"]
+			hover: ["Quiz de Manutenção"]
 			image: "item:minecraft:clock"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -144,7 +144,7 @@
 				"2C75EB0628CB491A"
 				"242AFA510EC14878"
 			]
-			description: ["§fInstale na Fábrica Integrada uma §bescotilha de manutenção de sala limpa§f\n§fantes de fazer o Mainframe de Microprocessador.", "§fMonte o freezer a vácuo antes da viagem à Lua; você precisará dele para o titânio."]
+			description: ["§fInstale na Fábrica Integrada um §bcompartimento de manutenção de sala limpa§f\n§fantes de fazer o Mainframe de Microprocessador.", "§fMonte o congelador a vácuo antes da viagem à Lua; vai precisar dele para o titânio."]
 			icon: "kubejs:hv_universal_circuit"
 			id: "1A48D2DB936FF632"
 			quest_enhance_disable_scroll_paging: false
@@ -166,7 +166,7 @@
 		}
 		{
 			dependencies: ["1A48D2DB936FF632"]
-			description: ["§fComprima pó de gema de volta em gemas. Clique com o botão direito com um martelo de forja para silenciá-la.", "§cEvite baús cheios. Os dados armazenados podem ser lidos incorretamente."]
+			description: ["§fComprima pó de gema de volta em gemas. Clique com o botão direito com um martelo de forja para silenciar a máquina.", "§cEvite baús cheios: os dados guardados podem ser lidos errado."]
 			id: "58936CEB6176A18B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -202,7 +202,7 @@
 		}
 		{
 			dependencies: ["1A48D2DB936FF632"]
-			description: ["§fVoltou dos nanocircuitos? Processe bauxita bruta para obter gálio.", "§fPasse o cursor sobre um item e pressione §bA§f para favoritá-lo no JEI."]
+			description: ["§fVoltou dos nanocircuitos? Processe bauxita bruta para obter gálio.", "§fPasse o cursor sobre um item e pressione §bA§f para marcá-lo como favorito no JEI."]
 			id: "157A951DA379C259"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -262,7 +262,7 @@
 		}
 		{
 			dependencies: ["11186961491B1773"]
-			description: ["§fUsa apenas §bBlocos de Bobina de Cuproníquel§f e faz overclock sem perdas;\nconfira no JEI o circuito para receitas químicas avançadas."]
+			description: ["§fUsa só §bBlocos de Bobina de Cuproníquel§f e faz overclock sem perdas;\nveja no JEI o circuito das receitas químicas avançadas."]
 			id: "29450DC426C4E2D6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -316,7 +316,7 @@
 		}
 		{
 			dependencies: ["4302F67F2B0B22D0"]
-			description: ["§fUse este par para a escotilha de sala limpa e o terminal adaptativo."]
+			description: ["§fUse este par no compartimento de sala limpa e no terminal adaptativo."]
 			id: "26FA6E064EF9FF5B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -342,7 +342,7 @@
 		}
 		{
 			dependencies: ["26FA6E064EF9FF5B"]
-			description: ["§fEsta escotilha fornece condições de sala limpa a qualquer máquina que aceite escotilha de manutenção.\nConcluir esta missão desbloqueia o Quiz das Escotilhas abaixo.", "§fReceitas estéreis e de limpeza absoluta exigem suas respectivas escotilhas."]
+			description: ["§fEste compartimento dá condições de sala limpa a qualquer máquina que aceite compartimento de manutenção.\nConcluir esta quest desbloqueia o Quiz dos Compartimentos abaixo.", "§fReceitas estéreis e de limpeza absoluta exigem os compartimentos correspondentes."]
 			id: "5E9EA7E22BE663AF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -383,7 +383,7 @@
 				"676D1982102F4E79"
 				"242AFA510EC14878"
 			]
-			description: ["§fAtualize primeiro as máquinas que mais gastam energia. O terminal adaptativo economiza voltas pela fábrica depois."]
+			description: ["§fMelhore primeiro as máquinas que mais consomem energia. O terminal adaptativo poupa idas e vindas pela fábrica depois."]
 			id: "75DAAFAD21F1451C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -398,7 +398,7 @@
 				item: "gtmadvancedhatch:hv_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia de Rede §6HV§r"
+			title: "§6HV§r Compartimento de Energia da Rede"
 			x: -1.5888d
 			y: -3.849d
 		}
@@ -422,7 +422,7 @@
 		{
 			dependencies: ["0243CEA5EE705EB0"]
 			dependency_requirement: "one_started"
-			description: ["§fA receita padrão faz §b2 Microprocessadores§f por lote;\na receita SoC faz quatro, mas consome muito mais energia;\nconfira o suprimento da fábrica primeiro.", "§fConfira também os chips NAND e microchips nos níveis mais baixos."]
+			description: ["§fA receita padrão faz §b2 Microprocessadores§f por lote;\na receita SoC faz quatro, mas consome muito mais energia;\nconfira antes o suprimento da fábrica.", "§fVeja também os chips NAND e os microchips dos níveis mais baixos."]
 			id: "3FCF807491579B94"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -440,7 +440,7 @@
 		}
 		{
 			dependencies: ["3FCF807491579B94"]
-			description: ["§fOs processadores devem ser montados em clusters antes de fazer um supercomputador;\n§fveja no JEI quantos são necessários."]
+			description: ["§fMonte os processadores em clusters antes de fazer um supercomputador;\n§fveja no JEI quantos precisa."]
 			id: "18CA398800CC2E1B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -461,7 +461,7 @@
 				"18CA398800CC2E1B"
 				"5E9EA7E22BE663AF"
 			]
-			description: ["§fEquipe a fábrica integrada com uma §bescotilha de sala limpa§f e selecione montagem de circuitos."]
+			description: ["§fEquipe a Fábrica Conjunta com um §bcompartimento de sala limpa§f e selecione o modo de montagem de circuitos."]
 			id: "1C320B245EAC8D14"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -484,7 +484,7 @@
 				"1C320B245EAC8D14"
 				"31B5C9A6F8FB0BA2"
 			]
-			description: ["§fCada mainframe usa supercomputadores e chips de RAM;\n§fprepare o suficiente conforme mostrado no JEI."]
+			description: ["§fCada mainframe usa supercomputadores e chips de RAM;\n§fprepare a quantidade que o JEI mostra."]
 			id: "3461BF0D74E5E8DF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -524,7 +524,7 @@
 		}
 		{
 			dependencies: ["7940CFD732610594"]
-			description: ["§fDeixe um baú vazio para a pescaria acumular peixes com o tempo."]
+			description: ["§fDeixe um baú vazio para a pescaria ir acumulando peixes."]
 			id: "6F85AB2294DA3310"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -543,7 +543,7 @@
 		}
 		{
 			dependencies: ["7940CFD732610594"]
-			description: ["§fEsta máquina só aceita §6Blocos de Bobina de Kanthal§f.\nNão insira os §bBlocos de Bobina de Nicromo§f destinados às melhorias do alto-forno."]
+			description: ["§fEsta máquina só aceita §6Blocos de Bobina de Kanthal§f.\nNão coloque nela os §bBlocos de Bobina de Nicromo§f guardados para melhorar o alto-forno."]
 			id: "0752A7F2C67CDF76"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -558,7 +558,7 @@
 		}
 		{
 			dependencies: ["7940CFD732610594"]
-			description: ["§fColoque uma escotilha de saída por camada a partir da segunda camada;\ndeixe uma camada para cada produto.", "§fUm conjunto de saída ME vai na base e permite deixar a torre mais baixa.", "§fArmazene cada produto separadamente para que um tanque de subproduto cheio não trave a coluna."]
+			description: ["§fColoque um compartimento de saída por camada a partir da segunda;\nreserve uma camada para cada produto.", "§fUm conjunto de saída ME vai na base e permite deixar a torre mais baixa.", "§fGuarde cada produto separado, para um tanque de subproduto cheio não travar a coluna."]
 			id: "2EAAF5A6510D0EFE"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -591,7 +591,7 @@
 		}
 		{
 			dependencies: ["7940CFD732610594"]
-			description: ["§fEnvie lingotes quentes do alto-forno para o freezer a vácuo. O banho químico não resfria os lingotes posteriores."]
+			description: ["§fEnvie os lingotes quentes do alto-forno para o congelador a vácuo. O banho químico não resfria os lingotes seguintes."]
 			id: "027197A71E630966"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -630,7 +630,7 @@
 		}
 		{
 			dependencies: ["027197A71E630966"]
-			description: ["§fGuarde o hélio e o argônio. Metais posteriores os usam como gases de proteção."]
+			description: ["§fGuarde hélio e argônio: metais mais avançados usam os dois como gás de proteção."]
 			icon: "gtceu:liquid_air_bucket"
 			id: "2610283E00EC04E4"
 			min_required_tasks: 1
@@ -709,7 +709,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.32d
-			subtitle: "&fVocê vai precisar de muita&5 i&dm&4a&cg&ei&an&ba&3ç&9ã&1o&f para usar isto"
+			subtitle: "&fVocê precisa de uma &5ima&dgi&4na&cção &ee&ax&btremamente &3cri&9ati&1va&f para usar isto"
 			tasks: [{
 				id: "0B078D6B5E8ADED5"
 				item: "gtceu:ev_machine_hull"
@@ -720,7 +720,7 @@
 		}
 		{
 			dependencies: ["7940CFD732610594"]
-			description: ["§fEste foguete não voa. Resgate os §bfragmentos da Lua§f e passe-os em um coletor para obter rutilo."]
+			description: ["§fEste foguete não voa. Resgate os §bfragmentos de Lua§f e passe-os num coletor para obter rutilo."]
 			icon: {
 				Count: 1
 				id: "kubejs:disabled_rocket_tier_1"
@@ -770,7 +770,7 @@
 				"027197A71E630966"
 				"360787FE602FBF66"
 			]
-			description: ["§fProduza lingotes de titânio quentes a partir de tetracloreto de titânio,\n§fresfrie-os em um congelador a vácuo e depois dobre em placas."]
+			description: ["§fProduza lingotes de titânio quentes a partir de tetracloreto de titânio,\n§fresfrie no congelador a vácuo e depois dobre em placas."]
 			id: "74D9136DE32F9129"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -790,7 +790,7 @@
 		}
 		{
 			dependencies: ["1A48D2DB936FF632"]
-			description: ["§fColoque um §bCristal do End§f acima do §bRessonador de Cristal do End HV§f; ele não é consumido.\nCapacidade nominal de 64 A em HV, bem acima dos níveis inferiores."]
+			description: ["§fColoque um §bCristal do End§f acima do §bRessoador de Cristal do End HV§f; ele não é consumido.\nClassificação de 64 A em HV, bem acima dos níveis anteriores."]
 			id: "33B057D830449C50"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -809,7 +809,7 @@
 		}
 		{
 			dependencies: ["26FA6E064EF9FF5B"]
-			description: ["&fCadastre a impressão digital no terminal e defina a frequência.", "&fDepois, pareie a unidade flash de configuração da rede clicando com o &cbotão esquerdo&f no terminal.", "&fApós configurar, insira 64 unidades de energia da rede do mesmo tier.", "&fOs &bAdaptive Power Grid Energy Hatches&f vinculados", "&fsincronizarão automaticamente a tensão e a amperagem.", "&fAo substituir hatches ou mudar de rede, basta parear novamente."]
+			description: ["§fDefina uma frequência e registre sua digital no terminal;\n§fdepois, com um pendrive de configuração de rede na mão, clique com o botão esquerdo nele para parear.", "§fDepois de parear, coloque Compartimentos de Energia da Rede compatíveis;\n§bCompartimentos de Energia da Rede Adaptativos§f vinculados\nsincronizam tensão e amperagem automaticamente.", "§fTrocou de compartimento ou de rede? É só parear de novo."]
 			icon: "gtmadvancedhatch:adaptive_net_energy_terminal"
 			id: "54B19A2CBD34CB97"
 			min_width: 250
@@ -837,7 +837,7 @@
 				"75DAAFAD21F1451C"
 				"42E88FC72902FC0B"
 			]
-			description: ["§fMantenha o cartão de configuração de rede vinculado no seu inventário.\nUma §bEscotilha de Energia da Rede Adaptativa§f colocada vai captar essa frequência."]
+			description: ["§fMantenha o cartão de configuração de rede vinculado no inventário.\nUm §bCompartimento de Energia da Rede Adaptativo§f colocado capta essa frequência."]
 			id: "3249900DD92CA69E"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -847,13 +847,13 @@
 				item: "gtmadvancedhatch:adaptive_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia da Rede Adaptativa"
+			title: "Compartimento de Energia da Rede Adaptativo"
 			x: -1.5888d
 			y: -7.856d
 		}
 		{
 			dependencies: ["5E9EA7E22BE663AF"]
-			description: ["&fQuatro perguntas de escolha única. Ao iniciar, o cronômetro de &63 minutos&f começa.", "&fO tempo de leitura também conta.", "&fCada pergunta só pode ser respondida uma vez; erros ou tempo esgotado fazem perder a recompensa de acertar tudo.", "&fPrepare-se antes de iniciar."]
+			description: ["§fQuatro perguntas de escolha única. O cronômetro de §6três minutos§f começa ao clicar e inclui o tempo de leitura.", "§fCada pergunta só permite uma tentativa. Errar ou deixar o tempo acabar faz perder a recompensa por pontuação perfeita.", "§fComece somente quando estiver pronto."]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -869,7 +869,7 @@
 					tag: {
 						RepairCost: 0
 						display: {
-							Name: "{\"text\":\"准考证\"}"
+							Name: "{\"text\":\"Cartão de Admissão\"}"
 						}
 					}
 				}
@@ -889,7 +889,7 @@
 		}
 		{
 			dependencies: ["06D09E8BC43510E8"]
-			description: ["§fA. Escotilha de manutenção estéril"]
+			description: ["§fA. Compartimento de manutenção estéril"]
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:cleaning_configuration_maintenance_hatch"
@@ -913,7 +913,7 @@
 		}
 		{
 			dependencies: ["06D09E8BC43510E8"]
-			description: ["§fB. Escotilha de manutenção de sala limpa"]
+			description: ["§fB. Compartimento de manutenção de sala limpa"]
 			hide_until_deps_complete: true
 			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
 			id: "7FF1F735FF45A608"
@@ -936,7 +936,7 @@
 		}
 		{
 			dependencies: ["41DF2F11B50D215C"]
-			description: ["§fPerfeito! Resgate seu prêmio antes que o tempo acabe.", "§fA escotilha adaptativa fornece ambas as condições de gravidade e todos os graus de sala limpa."]
+			description: ["§fPerfeito! Resgate sua recompensa antes que o tempo acabe.", "§fO compartimento adaptativo fornece as duas condições de gravidade e todos os graus de sala limpa."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
@@ -974,7 +974,7 @@
 		}
 		{
 			dependencies: ["06D09E8BC43510E8"]
-			description: ["§fC. Escotilha de manutenção de gravidade zero"]
+			description: ["§fC. Compartimento de manutenção de gravidade zero"]
 			hide_until_deps_complete: true
 			icon: "gtceu:auto_configuration_maintenance_hatch"
 			id: "0B34ACA2402A0058"
@@ -997,7 +997,7 @@
 		}
 		{
 			dependencies: ["06D09E8BC43510E8"]
-			description: ["§fD. Escotilha de manutenção de alta gravidade"]
+			description: ["§fD. Compartimento de manutenção de alta gravidade"]
 			hide_until_deps_complete: true
 			icon: "gtceu:sterile_cleaning_maintenance_hatch"
 			id: "4D2D733A89405697"
@@ -1014,7 +1014,7 @@
 				title: "D"
 				type: "checkmark"
 			}]
-			title: "Questão 1 · D"
+			title: "Pergunta 1 · D"
 			x: -3.0768d
 			y: 7.981d
 		}
@@ -1034,7 +1034,7 @@
 				"5DD9242438F6E9AA"
 			]
 			dependency_requirement: "one_completed"
-			description: ["§fIsso encerra a tentativa, mas há um prêmio de consolação.", "§7Confira as condições da receita da próxima vez que instalar uma escotilha."]
+			description: ["§fIsso encerra a tentativa, mas há uma recompensa de consolação.", "§7Confira as condições da receita da próxima vez que instalar um compartimento."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:cleaning_maintenance_hatch"
@@ -1061,7 +1061,7 @@
 		}
 		{
 			dependencies: ["2A7F74D29E912B5E"]
-			description: ["§fA. Escotilha de manutenção configurável"]
+			description: ["§fA. Compartimento de manutenção configurável"]
 			hide_until_deps_complete: true
 			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
 			id: "7FCCB498E4C0FD04"
@@ -1084,7 +1084,7 @@
 		}
 		{
 			dependencies: ["2A7F74D29E912B5E"]
-			description: ["§fB. Escotilha de manutenção automática configurável"]
+			description: ["§fB. Compartimento de manutenção automática configurável"]
 			hide_until_deps_complete: true
 			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
 			id: "7F954101EBB387D4"
@@ -1107,7 +1107,7 @@
 		}
 		{
 			dependencies: ["2A7F74D29E912B5E"]
-			description: ["§fC. Escotilha de manutenção de gravidade"]
+			description: ["§fC. Compartimento de manutenção de gravidade"]
 			hide_until_deps_complete: true
 			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
 			id: "768283F86ADDF8E8"
@@ -1130,7 +1130,7 @@
 		}
 		{
 			dependencies: ["2A7F74D29E912B5E"]
-			description: ["§fD. Escotilha de manutenção de sala limpa"]
+			description: ["§fD. Compartimento de manutenção de sala limpa"]
 			hide_until_deps_complete: true
 			icon: "gtceu:law_configuration_cleaning_maintenance_hatch"
 			id: "4B50C879B044D374"
@@ -1147,13 +1147,13 @@
 				title: "D"
 				type: "checkmark"
 			}]
-			title: "Questão 2 · D"
+			title: "Pergunta 2 · D"
 			x: 1.815d
 			y: 7.981d
 		}
 		{
 			dependencies: ["7C620702BAD41178"]
-			description: ["§fA. Escotilha de manutenção estéril"]
+			description: ["§fA. Compartimento de manutenção estéril"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
@@ -1177,7 +1177,7 @@
 		}
 		{
 			dependencies: ["7C620702BAD41178"]
-			description: ["§fB. Escotilha de manutenção absolutamente limpa"]
+			description: ["§fB. Compartimento de manutenção de limpeza absoluta"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -1196,13 +1196,13 @@
 				title: "B"
 				type: "checkmark"
 			}]
-			title: "Questão 3 · B"
+			title: "Pergunta 3 · B"
 			x: 6.7068d
 			y: 6.0375d
 		}
 		{
 			dependencies: ["7C620702BAD41178"]
-			description: ["§fC. Escotilha de manutenção de alta gravidade"]
+			description: ["§fC. Compartimento de manutenção de alta gravidade"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
@@ -1226,7 +1226,7 @@
 		}
 		{
 			dependencies: ["7C620702BAD41178"]
-			description: ["§fD. Escotilha de manutenção de sala limpa"]
+			description: ["§fD. Compartimento de manutenção de sala limpa"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch"
@@ -1322,7 +1322,7 @@
 		}
 		{
 			dependencies: ["6BC7FCCE9104490D"]
-			description: ["§fD. Construir em gravidade zero e fornecer alta gravidade com uma escotilha."]
+			description: ["§fD. Construir em gravidade zero e fornecer alta gravidade com um compartimento."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: "gtceu:sterile_configuration_cleaning_maintenance_hatch"
@@ -1340,13 +1340,13 @@
 				title: "D"
 				type: "checkmark"
 			}]
-			title: "Questão 4 · D"
+			title: "Pergunta 4 · D"
 			x: 11.5986d
 			y: 7.981d
 		}
 		{
 			dependencies: ["6C41B053B31153E2"]
-			description: ["§fQual escotilha fornece as condições para produção biológica?"]
+			description: ["§fQual compartimento fornece as condições para a produção biológica?"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -1370,7 +1370,7 @@
 						tag: {
 							RepairCost: 0
 							display: {
-								Name: "{\"text\":\"准考证\"}"
+								Name: "{\"text\":\"Cartão de Admissão\"}"
 							}
 						}
 					}
@@ -1383,7 +1383,7 @@
 		}
 		{
 			dependencies: ["1D20243A62E68499"]
-			description: ["§fQual escotilha permite ajustar a gravidade manualmente?"]
+			description: ["§fQual compartimento permite ajustar a gravidade manualmente?"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -1403,7 +1403,7 @@
 		}
 		{
 			dependencies: ["768283F86ADDF8E8"]
-			description: ["§fQual grau de escotilha é necessário para a linha eco em UEV?"]
+			description: ["§fQual grau de compartimento a linha eco em UEV exige?"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
@@ -1423,7 +1423,7 @@
 		}
 		{
 			dependencies: ["49888F4FF504A796"]
-			description: ["§fSem a escotilha adaptativa, como atender a dois requisitos de gravidade ao mesmo tempo?"]
+			description: ["§fSem o compartimento adaptativo, como atender aos dois requisitos de gravidade ao mesmo tempo?"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			hide_until_deps_complete: true

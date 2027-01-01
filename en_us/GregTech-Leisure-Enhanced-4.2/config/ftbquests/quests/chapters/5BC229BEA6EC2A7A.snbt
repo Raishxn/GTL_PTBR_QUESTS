@@ -9,7 +9,7 @@
 		{
 			click: "#118FDF6D9F868002"
 			height: 5.27d
-			hover: ["quest.gtl_enhancedcore.section.118fdf6d9f868002"]
+			hover: ["Nuclear Fusion Reactor"]
 			image: "item:gtl_enhancedcore:fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#118FDF6D9F868002"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.118fdf6d9f868002"]
+			hover: ["First Fusion"]
 			image: "item:gtl_enhancedcore:fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#09F132EE8A88C872"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.09f132ee8a88c872"]
+			hover: ["Naquadah Smelting"]
 			image: "item:gtceu:naquadah_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#5BB55AABB91EEF9D"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5bb55aabb91eef9d"]
+			hover: ["Crystal Processor"]
 			image: "item:gtceu:crystal_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#2CEEFDACE7B13D5A"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.2ceefdace7b13d5a"]
+			hover: ["Superconductor Materials"]
 			image: "item:gtceu:indium_tin_barium_titanium_cuprate_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#50FFFB0EBEDAE50B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.50fffb0ebedae50b"]
+			hover: ["Computing & Research"]
 			image: "item:gtceu:high_performance_computation_array"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#43A83C00715285B5"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.43a83c00715285b5"]
+			hover: ["Compression Fusion"]
 			image: "item:gtl_enhancedcore:compressed_fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#298369255C8130F7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.298369255c8130f7"]
+			hover: ["Research Station"]
 			image: "item:gtceu:research_station"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -216,7 +216,7 @@
 					type: "item"
 				}
 			]
-			title: "Laser warehouse"
+			title: "Laser hatches"
 			x: 11.6144d
 			y: 0.951d
 		}
@@ -224,7 +224,7 @@
 			description: ["§fLoad Io fragments into the collector to obtain later materials;\n§fcheck JEI for the circuit."]
 			id: "7F92A8EE58AD5BA2"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Needed in large quantities later"
+			subtitle: "You'll need a lot of this in the late game"
 			tasks: [{
 				id: "7247977F19E25C6A"
 				item: "gtceu:naquadah_dust"
@@ -285,7 +285,7 @@
 				item: "gtceu:naquadah_coil_block"
 				type: "item"
 			}]
-			title: "silica coil"
+			title: "Naquadah coils"
 			x: -7.6366d
 			y: -1.2138d
 		}
@@ -374,7 +374,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "The galaxy is still set free"
+			subtitle: "Galacticraft let loose, as always"
 			tasks: [{
 				id: "1382D199FDBDEBF5"
 				item: "kubejs:disabled_rocket_tier_6"
@@ -393,7 +393,7 @@
 				item: "avaritia:infinity_hoe"
 				type: "item"
 			}]
-			subtitle: "Man！"
+			subtitle: "{\"translate\":\"quest.gtl_enhancedcore.guide.2aa63d77b0e86d2e.s\",\"fallback\":\"Man！\"}"
 			tasks: [{
 				id: "07D2F38F2B6D6996"
 				item: "gtceu:fall_king_ingot"
@@ -404,7 +404,7 @@
 		}
 		{
 			dependencies: ["2AA63D77B0E86D2E"]
-			description: ["&fFor example, if the recipe requires 220 to 230,", "&fSet the limits to &b228 to 230&f. Higher accumulated kinetic energy can increase parallelism."]
+			description: ["§fStay inside the recipe's neutron energy range. Use a neutron sensor and a machine control cover on the input.", "§fFor a 220–230 recipe, try §b222–228§f to leave a margin."]
 			hide_dependent_lines: true
 			icon: "gtceu:neutron_activator"
 			id: "766D051A40AB5324"
@@ -544,7 +544,7 @@
 				item: "gtceu:trinium_coil_block"
 				type: "item"
 			}]
-			title: "Caijin Coil"
+			title: "Trinium coils"
 			x: -7.6366d
 			y: 5.175d
 		}
@@ -724,7 +724,7 @@
 				"15580C25FF239402"
 				"25F272243EB904D5"
 			]
-			description: ["Still 64 units at 64 A."]
+			description: [""]
 			icon: "gtmadvancedhatch:luv_2a_net_energy_input_hatch"
 			id: "00B9091E4824D78C"
 			min_required_tasks: 1
@@ -850,7 +850,7 @@
 				id: "05ED873DE0B0FA89"
 				type: "checkmark"
 			}]
-			title: "Crystal chip raw materials"
+			title: "Crystal chip stock"
 			x: 5.2532d
 			y: -1.2138d
 		}
@@ -1027,7 +1027,7 @@
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
 			size: 1.25d
-			subtitle: "The power of Enhanced, kid!"
+			subtitle: "The power of Enhance, kid!"
 			tasks: [{
 				id: "24131D6395D3A48B"
 				item: "gtl_enhancedcore:lanthanide_refining_hub"
@@ -1037,6 +1037,6 @@
 			y: 0.951d
 		}
 	]
-	subtitle: ["Tier 6 · LuV"]
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.luv\",\"fallback\":\"Tier 6 · LuV\"}"]
 	title: "Ludicrous Voltage · LuV"
 }

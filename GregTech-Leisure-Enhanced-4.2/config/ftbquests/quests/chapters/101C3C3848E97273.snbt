@@ -9,7 +9,7 @@
 		{
 			click: "#650980AB3D2A6AF6"
 			height: 4.56d
-			hover: ["Câmara de Coleta de Gás Grande"]
+			hover: ["Grande Coletor de Gás"]
 			image: "item:gtceu:large_gas_collector"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#5CE474BD971D9A4B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5ce474bd971d9a4b"]
+			hover: ["Foguete Tier 2"]
 			image: "item:kubejs:disabled_rocket_tier_2"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#4C43D30FD9B89965"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4c43d30fd9b89965"]
+			hover: ["Energia de Alta Corrente"]
 			image: "item:gtmadvancedhatch:ev_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#4DDFAAF4A8E0622A"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4ddfaaf4a8e0622a"]
+			hover: ["Olho Quântico"]
 			image: "item:gtceu:quantum_eye"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#5B65662B72C369E7"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5b65662b72c369e7"]
+			hover: ["Aço-Tungstênio e Campo de Força"]
 			image: "item:gtceu:tungsten_steel_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#56F6FC6F9E106A2F"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.56f6fc6f9e106a2f"]
+			hover: ["Nanoprocessador"]
 			image: "item:gtceu:nano_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#0889DB18E2C68D67"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.0889db18e2c68d67"]
+			hover: ["Coleta no Espaço Profundo"]
 			image: "item:kubejs:disabled_rocket_tier_4"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -150,7 +150,7 @@
 				"7940CFD732610594"
 				"75DAAFAD21F1451C"
 			]
-			description: ["§fUse um foguete nível 2 para conseguir fragmentos de Marte e garantir tungstênio primeiro.\n§fFalta propeno para o epóxi? Revise a linha de craqueamento HV.", "§fGuarde aço-tungstênio para §bCarcaças de Máquina IV§f e nanochips para melhorias de circuito."]
+			description: ["§fUse um foguete Tier 2 para pegar fragmentos de Marte e garantir o tungstênio primeiro.\n§fFaltando propeno para o epóxi? Reveja a linha de craqueamento HV.", "§fReserve o aço-tungstênio para as §bCarcaças de Máquina IV§f e os nanochips para melhorar os circuitos."]
 			icon: "kubejs:ev_universal_circuit"
 			id: "1E7344C133C99565"
 			quest_enhance_disable_scroll_paging: false
@@ -173,7 +173,7 @@
 		}
 		{
 			dependencies: ["1E7344C133C99565"]
-			description: ["§fResgate os fragmentos de Marte e coloque-os em um coletor para obter tungstênio e radônio."]
+			description: ["§fResgate os fragmentos de Marte e alimente um coletor com eles para obter tungstênio e radônio."]
 			icon: {
 				Count: 1
 				id: "kubejs:disabled_rocket_tier_2"
@@ -205,7 +205,7 @@
 				item: "kubejs:disabled_rocket_tier_2"
 				type: "item"
 			}]
-			title: "Foguete nível 2"
+			title: "Foguete Tier 2"
 			x: -9.5578d
 			y: -0.3714d
 		}
@@ -248,7 +248,7 @@
 				"0931ECBAAD9252C7"
 				"5CE474BD971D9A4B"
 			]
-			description: ["§fDefina a gravidade como §b0§f para gravidade zero, §b1–99§f para gravidade normal ou §b100§f para gravidade alta."]
+			description: ["§fAjuste a gravidade para §b0§f (zero), §b1–99§f (normal) ou §b100§f (alta)."]
 			icon: {
 				Count: 1
 				id: "gtceu:gravity_hatch"
@@ -295,7 +295,7 @@
 		}
 		{
 			dependencies: ["5CE474BD971D9A4B"]
-			description: ["§fGuarde cooperita e bornita brutas para a linha de platina. Receitas em pó também estão disponíveis.", "§fSó para platina e paládio, os minérios próprios são mais rápidos."]
+			description: ["§fReserve cooperita e bornita brutas para a linha de platina. Também há receitas usando o pó.", "§fSe for só platina e paládio, os minérios deles são mais rápidos."]
 			icon: "gtceu:raw_cooperite"
 			id: "1D247D35BFB55469"
 			quest_enhance_disable_scroll_paging: false
@@ -345,7 +345,7 @@
 		}
 		{
 			dependencies: ["5CE474BD971D9A4B"]
-			description: ["§fProcesse minérios individuais de platina e paládio para pequenas quantidades.\n§fConstrua a matriz de refino para separar todos os seis metais do grupo da platina."]
+			description: ["§fProcesse os minérios de platina e paládio separadamente para quantidades pequenas.\n§fMonte a Matriz de Refino de Platina para separar os seis metais do grupo da platina."]
 			id: "04FD2A25CAC86CAB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -370,7 +370,7 @@
 			y: -7.0257d
 		}
 		{
-			description: ["§fFaltando epóxi? Confira a linha de destilação e craqueamento HV para obter propeno."]
+			description: ["§fFaltando epóxi? Confira a linha HV de destilação e craqueamento para conseguir propeno."]
 			id: "10CD26CBAC242280"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -400,7 +400,7 @@
 				"47E43471E5E79714"
 				"157A951DA379C259"
 			]
-			description: ["§fProcessadores são feitos de SMDs;\nSMDs comuns e avançados usam receitas diferentes,\nveja as quantidades no JEI."]
+			description: ["§fOs processadores são feitos com SMDs;\nos comuns e os avançados têm receitas diferentes.\nConfira as quantidades no JEI."]
 			id: "56F6FC6F9E106A2F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -418,7 +418,7 @@
 		}
 		{
 			dependencies: ["0037D6BA6A4ABB72"]
-			description: ["§fUse uma autoclave para fibra de carbono bruta. Plásticos superiores melhoram o rendimento. Processe monazita para obter neodímio."]
+			description: ["§fUse uma autoclave para a fibra de carbono bruta. Plásticos melhores aumentam o rendimento. Processe monazita para obter neodímio."]
 			id: "1D96227373B962A2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -487,7 +487,7 @@
 		}
 		{
 			dependencies: ["5000DCB028460D47"]
-			description: ["§fFavorite o grande coletor de gases e a estufa assim que o mainframe ficar pronto."]
+			description: ["§fFavorite o Grande Coletor de Gás e a Estufa assim que o mainframe ficar pronto."]
 			id: "25F272243EB904D5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -550,7 +550,7 @@
 		}
 		{
 			dependencies: ["7DEEB07D0598019A"]
-			description: ["§fEletrolise os cloretos e redirecione o cloro de volta para a etapa anterior."]
+			description: ["§fEletrolise os cloretos e mande o cloro de volta para a etapa anterior."]
 			icon: "gtceu:tungstic_acid_dust"
 			id: "128C3126D5B5DCF3"
 			quest_enhance_disable_scroll_paging: false
@@ -564,7 +564,7 @@
 		}
 		{
 			dependencies: ["759F26B57097602E"]
-			description: ["§fReduza pó de trióxido de tungstênio com hidrogênio em um reator químico;\n§fconfira a proporção no JEI."]
+			description: ["§fReduza pó de trióxido de tungstênio com hidrogênio num Reator Químico;\n§fconfira a proporção no JEI."]
 			id: "3A8A37094C997BF8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -599,7 +599,7 @@
 		}
 		{
 			dependencies: ["128C3126D5B5DCF3"]
-			description: ["§fDesidrate pó de ácido túngstico para obter pó de trióxido de tungstênio;\n§fconfira o rendimento no JEI."]
+			description: ["§fDesidrate pó de ácido túngstico para obter pó de trióxido de tungstênio.\n§fConfira o rendimento no JEI."]
 			icon: "gtceu:tungsten_trioxide_dust"
 			id: "759F26B57097602E"
 			quest_enhance_disable_scroll_paging: false
@@ -647,7 +647,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.32d
-			subtitle: "&fVocê precisa de uma imaginação absolutamente extraordinária para usar isto."
+			subtitle: "&fVocê precisa de uma &5ima&dgi&4na&cção &ee&ax&btremamente &3cri&9ati&1va&f para usar isto"
 			tasks: [{
 				id: "5999E5B6C7681080"
 				item: "gtceu:iv_machine_hull"
@@ -696,7 +696,7 @@
 				"4CFA7C2E9E272741"
 				"7940CFD732610594"
 			]
-			description: ["Recomenda-se fabricar diretamente 64 unidades de 64 A e inseri-las no hatch adaptativo."]
+			description: [""]
 			id: "4C43D30FD9B89965"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -711,7 +711,7 @@
 				item: "gtmadvancedhatch:ev_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "§5EV§r Escotilha de Energia da Rede"
+			title: "§5EV§r Compartimento de Energia da Rede"
 			x: 3.359d
 			y: -5.1774d
 		}
@@ -733,7 +733,7 @@
 		}
 		{
 			dependencies: ["4C43D30FD9B89965"]
-			description: ["§fUma escotilha de 64 A suporta mais trabalho paralelo. Confira o saldo da sua rede primeiro."]
+			description: ["§fUm compartimento de 64 A aguenta mais operações em paralelo. Confira o saldo da rede antes."]
 			id: "31C3D49708342998"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -747,13 +747,13 @@
 				item: "gtmadvancedhatch:ev_64a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia da Rede §5EV§r 64 A"
+			title: "Compartimento de Energia da Rede §5EV§r 64 A"
 			x: 5.7326d
 			y: -5.1774d
 		}
 		{
 			dependencies: ["25F272243EB904D5"]
-			description: ["&fQuando precisar de madeira ou plantações em quantidade estável, construa uma estufa grande.", "&fO pacote de células de estufa no pequeno mercado só fica disponível na fase &bBiosphere No. 3&f."]
+			description: ["§fMonte isto para ter madeira e plantações de forma estável.\n§fO pacote de estufa do mercado só aparece na §bBiosfera III§f."]
 			id: "42CEF4F4DFBEAA3D"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -805,7 +805,7 @@
 		}
 		{
 			dependencies: ["1EA6BA3CBF4BE5DB"]
-			description: ["§fUm supercondutor EV. Recupere urânio do hexafluoreto de urânio empobrecido."]
+			description: ["§fÉ o supercondutor do EV. Recupere o urânio do hexafluoreto de urânio empobrecido."]
 			id: "7852E4465B3CAF80"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -844,7 +844,7 @@
 			y: 3.5446d
 		}
 		{
-			description: ["§fQuando as estrelas de prêmio acabarem, use processamento por relâmpago e implosão."]
+			description: ["§fQuando acabarem as estrelas de recompensa, use o processamento por relâmpago e a implosão."]
 			id: "631707E722744406"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -865,7 +865,7 @@
 				"0375D068023B13D7"
 				"25F272243EB904D5"
 			]
-			description: ["§fA produção simulada de gás funciona em qualquer dimensão.", "§fColoque um Congelador a Vácuo no barramento ou buffer de entrada para obter ar líquido."]
+			description: ["§fA produção simulada de gás funciona em qualquer dimensão.", "§fColoque um Congelador a Vácuo no barramento ou no buffer de entrada para obter ar líquido."]
 			icon: "gtceu:large_gas_collector"
 			id: "650980AB3D2A6AF6"
 			quest_enhance_disable_scroll_paging: false
@@ -924,13 +924,13 @@
 				item: "kubejs:disabled_rocket_tier_3"
 				type: "item"
 			}]
-			title: "Foguete nível 3"
+			title: "Foguete Tier 3"
 			x: 5.7326d
 			y: -0.3714d
 		}
 		{
 			dependencies: ["14D60DF010FF0396"]
-			description: ["&fVênus 3"]
+			description: ["§fCarregue fragmentos de Vênus quando precisar de Desh.\n§fConfira a receita de coleta no JEI."]
 			id: "7AEC0D308494C0F8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -978,13 +978,13 @@
 				item: "kubejs:disabled_rocket_tier_4"
 				type: "item"
 			}]
-			title: "Foguete nível 4"
+			title: "Foguete Tier 4"
 			x: 9.8358d
 			y: -0.3714d
 		}
 		{
 			dependencies: ["0375D068023B13D7"]
-			description: ["§fMova fragmentos de alto volume para cá. Deixe os coletores pequenos para tarefas avulsas."]
+			description: ["§fTraga para cá os fragmentos em grande volume. Deixe os coletores pequenos para as tarefas avulsas."]
 			id: "1EA774CF3D03C009"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -999,12 +999,12 @@
 		}
 		{
 			dependencies: ["5000DCB028460D47"]
-			description: ["§fA matriz de refino gera todos os seis metais do grupo da platina de uma vez;\n§fdeixe espaço para cada um deles no lado de saída.", "§fConfira no JEI as proporções de entrada e rendimentos."]
+			description: ["§fA Matriz de Refino de Platina gera os seis metais do grupo da platina de uma vez;\n§fdeixe espaço para todos eles no lado da saída.", "§fConfira no JEI as proporções de entrada e os rendimentos."]
 			id: "57079E571BBB7F1D"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 1.32d
-			subtitle: "GLTE é impressionante!"
+			subtitle: "GLTE é de tirar o fôlego"
 			tasks: [{
 				id: "6B607917A2AAE2EB"
 				item: "gtl_enhancedcore:platinum_refining_matrix"
@@ -1015,7 +1015,7 @@
 		}
 		{
 			dependencies: ["1D247D35BFB55469"]
-			description: ["§fUse esses pós para montar a linha de refino."]
+			description: ["§fUse esses pós na linha de refino."]
 			id: "3BC99742ED594D1D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1056,7 +1056,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "Uma ajudinha para começar."
+			subtitle: "Algumas moedas iniciais pra você"
 			tasks: [{
 				id: "444EFBD0C1D093AA"
 				title: "Um Pouco de Capital Inicial"

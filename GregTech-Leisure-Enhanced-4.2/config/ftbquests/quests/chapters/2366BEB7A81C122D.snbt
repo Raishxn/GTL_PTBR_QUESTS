@@ -9,7 +9,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 5.68d
-			hover: ["quest.gtl_enhancedcore.guide.model.uv"]
+			hover: ["Elevador Espacial"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#035C470213E8B4DB"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.035c470213e8b4db"]
+			hover: ["Neutrônio"]
 			image: "item:gtceu:neutronium_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7a7c73d046390488"]
+			hover: ["Elevador Espacial"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#7ADB50ACF5AE1D13"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7adb50acf5ae1d13"]
+			hover: ["Coleta Orbital"]
 			image: "item:gtceu:resource_collection"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#5E7F20C5F8530E1E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5e7f20c5f8530e1e"]
+			hover: ["Bioprocessador"]
 			image: "item:kubejs:bioware_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#43A7282802A06626"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.43a7282802a06626"]
+			hover: ["Chip Vivo"]
 			image: "item:kubejs:bioware_processing_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#53EB6E99F976AF31"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.53eb6e99f976af31"]
+			hover: ["Montagem de Circuitos"]
 			image: "item:gtceu:circuit_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#36A2AF68AE67C70A"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.36a2af68ae67c70a"]
+			hover: ["Produção em Massa de Peças"]
 			image: "item:gtceu:component_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -221,7 +221,7 @@
 				"2719D88ECD353F24"
 				"09BE8A41F4E013CD"
 			]
-			description: ["§fNêutronio alimenta o UHV. Guarde um pouco para o elevador e o silício dopado."]
+			description: ["§fO neutrônio alimenta o UHV. Reserve um pouco para o elevador e para o silício dopado."]
 			id: "035C470213E8B4DB"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -303,7 +303,7 @@
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
 			size: 1.25d
-			subtitle: "O início dos processadores biológicos."
+			subtitle: "O começo do processador biológico"
 			tasks: [{
 				id: "2A747FECF6A9366B"
 				item: "kubejs:bioware_processor"
@@ -351,7 +351,7 @@
 				"2AA1E574BA4327F8"
 				"1DFC7DC123A3D830"
 			]
-			description: ["§fVerifique o estoque de Netherita antes de UHV."]
+			description: ["§fConfira o estoque de netherita antes do UHV."]
 			id: "7204F1B6BCC74F1C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -379,7 +379,7 @@
 		}
 		{
 			dependencies: ["035C470213E8B4DB"]
-			description: ["§fSupercondutor UHV."]
+			description: ["§fÉ o supercondutor do UHV."]
 			id: "1DFC7DC123A3D830"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -430,7 +430,7 @@
 				"776563C5BA327495"
 				"3B098EA4601A7827"
 			]
-			description: ["&fInsira 1 robô no Input Bus para definir a velocidade.", "&fInstale robôs do mesmo tipo no host,", "&faté 64, fornecendo &b128 paralelos&f.", "&fAceita Giant Input Bus ULV,", "&fGiant Input Hatch EV ou Pattern Assembly.", "&bApós trocar robôs, reinsira os padrões para atualizar o cache."]
+			description: ["§fDeixe um robô no barramento de entrada para definir a velocidade. Coloque robôs iguais no controlador,\n§faté 64, para §b128 operações em paralelo§f.", "§fAceita um barramento de entrada ULV enorme, um compartimento de entrada EV enorme ou um Buffer de Padrões.\n§fReinsira os padrões depois de trocar os robôs."]
 			hide_dependency_lines: true
 			icon: "gtceu:circuit_assembly_line"
 			id: "53EB6E99F976AF31"
@@ -492,7 +492,7 @@
 				"1223F5F9BF7FF37F"
 				"333B741B06E49CE8"
 			]
-			description: ["§fRetorne metade das células biológicas de volta ao processo."]
+			description: ["§fMande metade das células biológicas de volta ao processo."]
 			id: "21CF5BE902E89B8A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -509,7 +509,7 @@
 				"53DEE1A65051E06F"
 				"5E86110BBAEA92BA"
 			]
-			description: ["&fA base e o conector do módulo devem coincidir &bexatamente&f com os blocos correspondentes do elevador.", "&fCada tier de tensão do elevador acima de UV multiplica a duração por 0.8.", "&fCada tier adicional do módulo de energia multiplica o limite de paralelos por 4."]
+			description: ["§fAlinhe a base do módulo e o conector §bexatamente§f com o elevador.", "§fCada tier acima de UV multiplica a duração por 0,8. Cada tier de motor quadruplica o limite de paralelismo."]
 			id: "31EDE3D976DE5A33"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -542,7 +542,7 @@
 		}
 		{
 			dependencies: ["31EDE3D976DE5A33"]
-			description: ["§fColete algas alienígenas, telúrio e naquadah enriquecido. Use pó de ouro infundido para melhorar o motor para Mk II."]
+			description: ["§fColete algas alienígenas, telúrio e naquadah enriquecido. Use pó de ouro infundido para subir o motor para Mk II."]
 			id: "6D83BAAC7DB34D51"
 			quest_enhance_disable_scroll_paging: false
 			shape: "pentagon"
@@ -557,7 +557,7 @@
 		}
 		{
 			dependencies: ["7A7C73D046390488"]
-			description: ["§fCarregue fragmentos de Barnard C no coletor para obter seus materiais;\n§fconfira o circuito no JEI."]
+			description: ["§fCarregue fragmentos de Barnard C no coletor para obter os materiais dele.\n§fConfira o circuito no JEI."]
 			id: "12F8275FC06FCFEE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -597,7 +597,7 @@
 				"09BE8A41F4E013CD"
 				"2802E34A99CE1D79"
 			]
-			description: ["§fReserve ambos para o elevador e para a montagem de circuitos."]
+			description: ["§fReserve os dois para o elevador e para a montagem de circuitos."]
 			id: "776563C5BA327495"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -622,7 +622,7 @@
 				"6D83BAAC7DB34D51"
 				"07A5A5AD37710056"
 			]
-			description: ["§fExtração de algas requer alta gravidade. Ajuste a escotilha de gravidade para §6100§f."]
+			description: ["§fExtrair algas exige gravidade alta. Ajuste o compartimento de gravidade para §6100§f."]
 			id: "1B548589C6044A63"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -641,7 +641,7 @@
 				"776563C5BA327495"
 				"035C470213E8B4DB"
 			]
-			description: ["§fAs extensões só se conectam quando a unidade principal e o módulo de motor estão ligados.\n§fO circuito §62§f no barramento de entrada dispensa computação.", "§cNão altere a duração base com uma escotilha configurável.", "§fPressione §bM§f na prévia da estrutura do JEI para ver todos os módulos.\n§fO módulo de motor define a capacidade paralela; a tensão da torre define a velocidade."]
+			description: ["§fAs extensões só conectam com a unidade principal e o módulo de motor ligados.\n§fO circuito §62§f no barramento de entrada dispensa a computação.", "§cNão altere a duração base com um compartimento configurável.", "§fAperte §bM§f na prévia da estrutura no JEI para ver todos os módulos.\n§fO módulo de motor define o paralelismo; a tensão da torre define a velocidade."]
 			hide_dependent_lines: true
 			id: "7A7C73D046390488"
 			quest_enhance_disable_scroll_paging: false
@@ -712,7 +712,7 @@
 		}
 		{
 			dependencies: ["1DFC7DC123A3D830"]
-			description: ["§fConecte a saída de lingotes quentes dos seus altos-fornos."]
+			description: ["§fConecte a saída de lingotes quentes dos altos-fornos."]
 			id: "4500AC22EE5C09F0"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -731,7 +731,7 @@
 				"7204F1B6BCC74F1C"
 				"71C7130610E0294D"
 			]
-			description: ["§fFundição de ligas e alto-forno movidos a laser. §6Instale o silenciador abaixo do controlador.", "§fUse escotilhas comuns para uma receita ou moldes tipados em um Super Buffer de Moldes para pedidos mistos."]
+			description: ["§fFundição de ligas e alto-forno a laser. §6Instale o compartimento silenciador abaixo do controlador.", "§fUse compartimentos comuns para uma receita só, ou padrões com tipo definido num Super Buffer de Padrões ME para pedidos mistos."]
 			id: "1FCD63F77E978107"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -746,7 +746,7 @@
 		}
 		{
 			dependencies: ["7A7C73D046390488"]
-			description: ["§fO Líquido Misterioso vem de fragmentos de Barnard C;\n§fcoloque-os no coletor e confira o circuito no JEI."]
+			description: ["§fO Líquido Misterioso vem dos fragmentos de Barnard C;\n§fcoloque-os no coletor e confira o circuito no JEI."]
 			icon: "gtceu:unknowwater_bucket"
 			id: "333B741B06E49CE8"
 			quest_enhance_disable_scroll_paging: false
@@ -774,7 +774,7 @@
 				item: "gtmadvancedhatch:uv_2a_net_energy_input_hatch"
 				type: "item"
 			}]
-			title: "Escotilha de Energia da Rede §3UV§r"
+			title: "Compartimento de Energia da Rede §3UV§r"
 			x: -11.1525d
 			y: -3.4336d
 		}
@@ -808,7 +808,7 @@
 		}
 		{
 			dependencies: ["035C470213E8B4DB"]
-			description: ["§fDefina a escotilha de gravidade como 0 para gravidade zero, 1 a 99 para normal e 100 para alta gravidade.", "§fEm um ambiente de gravidade zero, ajustar a escotilha para 100 atende a ambos os requisitos."]
+			description: ["§fAjuste o compartimento de gravidade para 0 (gravidade zero), 1 a 99 (normal) ou 100 (gravidade alta).", "§fNum ambiente de gravidade zero, ajustar para 100 atende aos dois requisitos."]
 			hide_dependent_lines: true
 			id: "07A5A5AD37710056"
 			quest_enhance_disable_scroll_paging: false
@@ -826,7 +826,7 @@
 				"02F523E003E1C93D"
 				"035C470213E8B4DB"
 			]
-			description: ["&fAceita somente Laser Target Hatches.", "&fAs receitas de platina, borracha, resina, naquadah e células-tronco podem ser trocadas.", "&bAtenção às bobinas e à temperatura."]
+			description: ["§fSó Compartimentos Alvo de Laser, com um espaço no centro da camada inferior e outro no topo.", "§fConfira as rotas de platina, borracha, resina, naquadah e células-tronco."]
 			id: "16C93F76F74CB8DB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -836,7 +836,7 @@
 				type: "random"
 			}]
 			shape: "rsquare"
-			subtitle: "Nossa, tem uma surpresa!"
+			subtitle: "Caramba! Tem gacha!"
 			tasks: [{
 				id: "42B8B94BB1B32E83"
 				item: "gtceu:chemical_distort"
@@ -890,13 +890,13 @@
 					type: "fluid"
 				}
 			]
-			title: "Água purificada grau 8"
+			title: "Água Purificada Grau 8"
 			x: 0.41d
 			y: 0.809d
 		}
 		{
 			dependencies: ["7204F1B6BCC74F1C"]
-			description: ["§fEconomiza cerca de um quarto dos materiais em peças padrão. Os revestimentos devem ser iguais ou superiores ao nível da receita."]
+			description: ["§fEconomiza cerca de um quarto do material nas peças padrão. Os revestimentos precisam ser do tier da receita ou acima."]
 			id: "36A2AF68AE67C70A"
 			min_width: 210
 			quest_enhance_disable_scroll_paging: false
@@ -926,7 +926,7 @@
 		}
 		{
 			dependencies: ["5D4131C48F9BAE46"]
-			description: ["§fDecaia rádio para obter actínio."]
+			description: ["§fDeixe o rádio decair para obter actínio."]
 			id: "53DEE1A65051E06F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -966,7 +966,7 @@
 				"035C470213E8B4DB"
 				"5F0A175D6704A8D0"
 			]
-			description: ["§fForneça pesquisa por meio de uma Escotilha Alvo Óptica com ou sem fio.\nInstale a Escotilha de Controle de Paralelismo ao lado do barramento de entrada.", "§fSubstitua escotilhas de fluido por buffers se necessário. Mantenha os barramentos de itens."]
+			description: ["§fForneça a pesquisa por um Compartimento Alvo Óptico, com ou sem fio.\nInstale o Compartimento de Controle Paralelo ao lado do barramento de entrada.", "§fTroque os compartimentos de fluido por buffers, se precisar. Mantenha os barramentos de itens."]
 			id: "172FC2F2B20CD187"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -992,7 +992,7 @@
 				"12F8275FC06FCFEE"
 			]
 			dependency_requirement: "one_completed"
-			description: ["§cUse um buffer de saída estendido para lotes muito grandes.", "§fExceder a capacidade de um buffer de saída ME comum pode causar perda de itens."]
+			description: ["§cUse um buffer de saída estendido para lotes muito grandes.", "§fPassar da capacidade de um buffer de saída ME comum pode fazer você perder itens."]
 			hide_dependency_lines: true
 			id: "02BEE3DC9E98AF15"
 			min_required_dependencies: 3
@@ -1016,7 +1016,7 @@
 		}
 		{
 			dependencies: ["7204F1B6BCC74F1C"]
-			description: ["§fEncontre um alvo por faixa usando os controles deslizantes ou campos numéricos. Três luzes verdes significam sintonia perfeita.", "§fAs faixas afetam paralelismo, tensão e depois tempo ou consumo de fluido."]
+			description: ["§fAche um alvo por faixa com os controles deslizantes ou os campos numéricos. Três luzes verdes = sintonia perfeita.", "§fAs faixas afetam, nesta ordem: paralelismo, tensão e tempo ou consumo de fluido."]
 			id: "190C6748DCCE2289"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1029,7 +1029,7 @@
 		}
 		{
 			dependencies: ["2AA1E574BA4327F8"]
-			description: ["§fUma melhoria da fissão. Aceita alvos de laser e uma escotilha paralela para receitas repetidas."]
+			description: ["§fUma evolução da fissão. Aceita alvos de laser e um compartimento de controle paralelo para receitas repetidas."]
 			hide_dependency_lines: true
 			id: "44B2996AEFA0306B"
 			quest_enhance_disable_scroll_paging: false

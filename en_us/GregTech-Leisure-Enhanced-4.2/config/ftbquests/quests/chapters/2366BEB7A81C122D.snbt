@@ -9,7 +9,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 5.68d
-			hover: ["quest.gtl_enhancedcore.guide.model.uv"]
+			hover: ["Space Elevator"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#035C470213E8B4DB"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.035c470213e8b4db"]
+			hover: ["Neutronium"]
 			image: "item:gtceu:neutronium_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7a7c73d046390488"]
+			hover: ["Space Elevator"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#7ADB50ACF5AE1D13"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7adb50acf5ae1d13"]
+			hover: ["Orbital Collection"]
 			image: "item:gtceu:resource_collection"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#5E7F20C5F8530E1E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5e7f20c5f8530e1e"]
+			hover: ["Bioprocessor"]
 			image: "item:kubejs:bioware_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#43A7282802A06626"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.43a7282802a06626"]
+			hover: ["Living Chip"]
 			image: "item:kubejs:bioware_processing_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#53EB6E99F976AF31"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.53eb6e99f976af31"]
+			hover: ["Circuit Assembly"]
 			image: "item:gtceu:circuit_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#36A2AF68AE67C70A"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.36a2af68ae67c70a"]
+			hover: ["Mass Part Production"]
 			image: "item:gtceu:component_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -289,7 +289,7 @@
 					type: "item"
 				}
 			]
-			title: "bioactive adhesive"
+			title: "Bioware SMDs"
 			x: 8.624d
 			y: -1.2856d
 		}
@@ -303,7 +303,7 @@
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
 			size: 1.25d
-			subtitle: "The beginning of biological processors."
+			subtitle: "The start of the biological processor"
 			tasks: [{
 				id: "2A747FECF6A9366B"
 				item: "kubejs:bioware_processor"
@@ -430,7 +430,7 @@
 				"776563C5BA327495"
 				"3B098EA4601A7827"
 			]
-			description: ["&fInsert 1 robot into the Input Bus to determine speed.", "&fInstall matching robots in the host,", "&fup to 64, providing &b128 parallels&f.", "&fAccepts a Giant Input Bus ULV,", "&fGiant Input Hatch EV or Pattern Assembly.", "&bAfter replacing robots, reinsert patterns to refresh the cache."]
+			description: ["§fKeep one robot in the input bus to set speed. Fit matching robots in the controller,\n§fup to 64, for §b128 parallel operations§f.", "§fAccepts a huge ULV input bus, huge EV input hatch or Pattern Buffer.\n§fReinsert the patterns after changing robots."]
 			hide_dependency_lines: true
 			icon: "gtceu:circuit_assembly_line"
 			id: "53EB6E99F976AF31"
@@ -509,7 +509,7 @@
 				"53DEE1A65051E06F"
 				"5E86110BBAEA92BA"
 			]
-			description: ["&fThe module base and connector must align &bexactly&f with the matching elevator blocks.", "&fEach elevator voltage tier above UV multiplies duration by 0.8.", "&fEach additional power module tier multiplies the parallel cap by 4."]
+			description: ["§fAlign the module base and connector §bexactly§f with the elevator.", "§fEach tier above UV multiplies duration by 0.8. Each motor tier quadruples the parallel cap."]
 			id: "31EDE3D976DE5A33"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
@@ -584,7 +584,7 @@
 				item: "kubejs:abyssalalloy_coil_block"
 				type: "item"
 			}]
-			title: "Hell Alloy Coil"
+			title: "Abyssal alloy coils"
 			x: 4.221d
 			y: -1.2856d
 		}
@@ -612,7 +612,7 @@
 					type: "item"
 				}
 			]
-			title: "Orichalcum and Mithril"
+			title: "Orichalcum and mithril"
 			x: -4.9365d
 			y: -5.631d
 		}
@@ -752,10 +752,10 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "51F32C7FCCFA73A7"
-				title: "Unidentified liquid"
+				title: "Unidentified Liquid"
 				type: "checkmark"
 			}]
-			title: "Unidentified liquid"
+			title: "Unknown Liquid"
 			x: 8.624d
 			y: -3.4336d
 		}
@@ -802,7 +802,7 @@
 					type: "fluid"
 				}
 			]
-			title: "discrete antimatter"
+			title: "Discrete antimatter"
 			x: -9.0805d
 			y: 0.809d
 		}
@@ -826,7 +826,7 @@
 				"02F523E003E1C93D"
 				"035C470213E8B4DB"
 			]
-			description: ["&fOnly Laser Target Hatches are accepted.", "&fPlatinum-group, rubber, resin, naquadah and stem-cell recipes can be switched.", "&bPay attention to coil type and temperature."]
+			description: ["§fLaser Target Hatches only, with one slot at the center of the bottom layer and one at the top.", "§fCheck platinum, rubber, resin, naquadah and stem cell routes."]
 			id: "16C93F76F74CB8DB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -836,7 +836,7 @@
 				type: "random"
 			}]
 			shape: "rsquare"
-			subtitle: "Whoa, a twist!"
+			subtitle: "Whoa! There's gacha!"
 			tasks: [{
 				id: "42B8B94BB1B32E83"
 				item: "gtceu:chemical_distort"
@@ -864,7 +864,7 @@
 					type: "fluid"
 				}
 			]
-			title: "active mutation flow"
+			title: "Mutated living solder"
 			x: 12.48d
 			y: -1.2856d
 		}
@@ -956,7 +956,7 @@
 					type: "fluid"
 				}
 			]
-			title: "Polieteretercetona"
+			title: "Polyether ether ketone"
 			x: 6.4225d
 			y: 0.809d
 		}
@@ -1010,7 +1010,7 @@
 				item: "gtceu:me_extended_export_buffer"
 				type: "item"
 			}]
-			title: "Augmented output assembly"
+			title: "Extended ME output buffer"
 			x: -4.9365d
 			y: -1.2856d
 		}
@@ -1056,6 +1056,6 @@
 			y: 0.809d
 		}
 	]
-	subtitle: ["Tier 8 · UV"]
-	title: "ultimate pressure"
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.uv\",\"fallback\":\"Tier 8 · UV\"}"]
+	title: "Ultimate Voltage · UV"
 }

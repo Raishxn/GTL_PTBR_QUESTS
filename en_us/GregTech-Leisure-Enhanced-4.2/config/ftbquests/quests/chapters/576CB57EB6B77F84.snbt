@@ -10,7 +10,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 4.26d
-			hover: ["quest.gtl_enhancedcore.section.25f672cf48091cec"]
+			hover: ["Advanced Superenergy Reactor"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -21,7 +21,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.25f672cf48091cec"]
+			hover: ["Superenergy Reactor"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			click: "#4B77B8E853F123C6"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.4b77b8e853f123c6"]
+			hover: ["10x Draw"]
 			image: "item:gtceu:gold_credit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -43,7 +43,7 @@
 		{
 			click: "#400F0B799A92376E"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.400f0b799a92376e"]
+			hover: ["Wireless Power"]
 			image: "item:kubejs:create_ultimate_battery"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -54,7 +54,7 @@
 		{
 			click: "#7BBBF338330F4793"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.7bbbf338330f4793"]
+			hover: ["Naquadah Reactor"]
 			image: "item:gtceu:large_naquadah_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -65,7 +65,7 @@
 		{
 			click: "#5CA04083FCFD26A8"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.5ca04083fcfd26a8"]
+			hover: ["Artificial Star"]
 			image: "item:gtceu:annihilate_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -76,7 +76,7 @@
 		{
 			click: "#3DEBBDC0BC45921B"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.3debbdc0bc45921b"]
+			hover: ["End Crystal Resonator"]
 			image: "item:gtl_enhancedcore:lv_crystal_resonator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -87,7 +87,7 @@
 		{
 			click: "#262E449DB06D600C"
 			height: 0.825d
-			hover: ["quest.gtl_enhancedcore.section.262e449db06d600c"]
+			hover: ["Extreme Reactor"]
 			image: "item:gtl_enhancedcore:extreme_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -340,7 +340,7 @@
 		}
 		{
 			dependencies: ["19C7474792787EE9"]
-			description: ["&fMaximum &b16,384 A MAX&f."]
+			description: ["§fUp to §b16,384 A MAX§f."]
 			id: "25F672CF48091CEC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -359,7 +359,7 @@
 			}]
 			shape: "hexagon"
 			size: 1.29d
-			subtitle: "Use and stop at any time"
+			subtitle: "Runs on demand"
 			tasks: [{
 				id: "7F7D348C6E55EC07"
 				item: "gtceu:advanced_hyper_reactor"
@@ -423,7 +423,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "super fuel"
+			title: "Hyper Fuels"
 			x: -0.1694d
 			y: -0.2374d
 		}
@@ -452,7 +452,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "Concentrated mixed super fuel"
+			title: "Concentrated Mixed Hyper Fuel"
 			x: 3.2706d
 			y: -2.1974d
 		}
@@ -491,7 +491,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "antimatter fuel rods"
+			title: "Antimatter Fuel Rods"
 			x: 11.8706d
 			y: -0.2374d
 		}
@@ -554,7 +554,7 @@
 		}
 		{
 			dependencies: ["129B3F81E43C237D"]
-			description: ["&fSend the creative power source's energy into the wireless grid via a transformer.", "&fMaximum &b50,331,648 A MAX&f.", "Actual generation is far below the Heart of the Cosmos.", "Recommended only for transition use."]
+			description: ["§fRoute creative power through the transformer into the grid. Up to §b50,331,648 A MAX§f.", "§fMove on to the Heart of the Cosmos when possible."]
 			icon: "gtceu:active_transformer"
 			id: "3B18900343C2F4E3"
 			quest_enhance_disable_scroll_paging: false
@@ -602,7 +602,7 @@
 					command: "summon pig ~ ~ ~ {CustomName:'{\"text\":\"群友\"}', Health:250f, Attributes:[{Name:\"minecraft:generic.max_health\", Base:250}]}"
 					elevate_perms: true
 					id: "30D03FA09433D73A"
-					title: "Summon friends"
+					title: "Summon Group Friends"
 					type: "command"
 				}
 			]
@@ -612,11 +612,11 @@
 				id: "6CB3724BB84C9A26"
 				observe_type: 5
 				timer: 120L
-				title: "Observe group friends"
+				title: "Observe Group Friends"
 				to_observe: "minecraft:pig"
 				type: "observation"
 			}]
-			title: "Observe group friends"
+			title: "Watch a Friend"
 			x: 10.1506d
 			y: 5.9798d
 		}
@@ -636,7 +636,7 @@
 		}
 		{
 			dependencies: ["129B3F81E43C237D"]
-			description: ["Benefits from stellar target hatches and the celestial divergence engine"]
+			description: ["Can benefit from the Stellar Target Hatch and Celestial Divergence Engine boosts"]
 			id: "7927F8C89C624FB2"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -655,7 +655,7 @@
 			id: "5CE941EACA1A8577"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
-			subtitle: "Both have infinity cells"
+			subtitle: "They all have infinite disks"
 			tasks: [
 				{
 					id: "549AFC0058ACCAD7"
@@ -680,10 +680,10 @@
 			size: 1.29d
 			tasks: [{
 				id: "7682BF1C6F278DB3"
-				title: "How to generate electricity"
+				title: "How to Generate Power"
 				type: "checkmark"
 			}]
-			title: "How to generate electricity"
+			title: "Generating Power"
 			x: -12.5706d
 			y: 1.8204d
 		}
@@ -703,7 +703,7 @@
 				id: "7C97F5B20A9553C7"
 				type: "checkmark"
 			}]
-			title: "UEV"
+			title: "{\"translate\":\"quest.gtl_enhancedcore.guide.65de5da645cc596b.t\",\"fallback\":\"UEV\"}"
 			x: 4.99d
 			y: 1.8204d
 		}
@@ -1108,7 +1108,7 @@
 		}
 		{
 			dependencies: ["7577061AE4366606"]
-			description: ["&fPlace an End Crystal &bdirectly above&f the machine; it consumes neither fuel nor the crystal.", "&fLV rating: 16 A.", "&fEach machine generates &b1,024 EU/t&f and deposits power into the grid once per second."]
+			description: ["§fPlace an end crystal §bdirectly above§f the resonator. It uses neither fuel nor the crystal.", "§fRated 16 A. With doubled generation, each LV unit produces §b1,024 EU/t§f. The grid settles every 20 ticks."]
 			id: "3DEBBDC0BC45921B"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1304,7 +1304,7 @@
 				id: "59A2E94BD8CDCB99"
 				type: "checkmark"
 			}]
-			title: "UXV"
+			title: "{\"translate\":\"quest.gtl_enhancedcore.guide.45d10b2563e47799.t\",\"fallback\":\"UXV\"}"
 			x: 8.4306d
 			y: 1.8204d
 		}
@@ -1324,7 +1324,7 @@
 		}
 		{
 			dependencies: ["45D10B2563E47799"]
-			description: ["&b1 mB&f of Concentrated Mixing Hyper Fuel II burns for &b200 ticks&f.", "&fGenerates &b5 × 10¹⁴ EU&f per tick and sends it to the grid every 20 ticks.", "&fInstall at least 1 Fluid Input Hatch on the front.", "&fDoes not accept output or energy hatches,", "&fLaser Source, Laser Target or Parallel Control Hatches.", "&bThe Advanced Hyper Reactor quest granted an infinite fuel cell."]
+			description: ["§b1 mB§f of Concentrated Mixed Hyper Fuel II burns for §b200 ticks§f.", "§fGenerates §b5 × 10¹⁴ EU/t§f and pays the grid every 20 ticks.", "§fFit at least one fluid input hatch on the front.", "§fOutput, energy, laser source, laser target and parallel control hatches are not accepted."]
 			id: "262E449DB06D600C"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -1353,7 +1353,7 @@
 		}
 		{
 			dependencies: ["2D2E3AD3A0BD9BA0"]
-			description: ["If you did not get either item on the left in 50 draws"]
+			description: ["If you don't pull those two on the left in 50 pulls"]
 			disable_toast: true
 			hide_dependent_lines: true
 			hide_details_until_startable: true
@@ -1389,7 +1389,7 @@
 				type: "stat"
 				value: 1
 			}]
-			title: "You won! Your luck is rare and peculiar."
+			title: "You win, your luck is niche and bizarre"
 			x: -6.47d
 			y: -5.0d
 		}
@@ -1415,10 +1415,10 @@
 					type: "item"
 				}
 			]
-			title: "Guaranteed reward"
+			title: "Pity Guarantee"
 			x: -8.05d
 			y: -5.0d
 		}
 	]
-	title: "How to generate electricity"
+	title: "Generating power"
 }
