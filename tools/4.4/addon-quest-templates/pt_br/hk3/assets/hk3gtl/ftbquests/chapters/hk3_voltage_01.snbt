@@ -1,0 +1,1044 @@
+{
+  "filename": "hk3_voltage_01",
+  "id": "4B512CCEA32E6B1B",
+  "title": "Tensão Honkai HBV",
+  "subtitle": [
+    "Tier15-HBV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 16,
+  "icon": "hk3gtl:voltage_machine_casing_hbv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B5599133D72B718",
+      "title": "Além do MAX",
+      "subtitle": "Dados de Observação Atmosférica de Otto",
+      "description": ["O Terminal de Comunicação Pessoal pode receber a carta de Otto. Leia primeiro os dados de observação atmosférica na carta e depois use equipamentos MAX para fabricar a Câmara de Amostragem Criogênica e o Módulo de Medição Diferencial.", "A recompensa desta missão inclui o Tianshu das Miríades e materiais de construção."],
+      "tasks": [
+        {
+          "id": "4B53D67DB22F6091",
+          "type": "checkmark",
+          "title": "Leia o Material Inicial",
+          "tags": [
+            "hk3gtl_quest_guide_start"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "icon": "minecraft:book",
+      "x": -8,
+      "y": 4,
+      "rewards": [
+        {
+          "id": "4B50496FDF16F000",
+          "type": "item",
+          "item": "hk3gtl:ae_nexus",
+          "count": 1
+        },
+        {
+          "id": "4B54FE1B9448E888",
+          "type": "item",
+          "item": "ae2:sky_stone_block",
+          "count": 2428
+        },
+        {
+          "id": "4B5F9E1F34E52511",
+          "type": "item",
+          "item": "minecraft:smooth_quartz",
+          "count": 1265
+        },
+        {
+          "id": "4B5C9D66055CC10B",
+          "type": "item",
+          "item": "ae2:fluix_block",
+          "count": 1214
+        },
+        {
+          "id": "4B5E34A856422894",
+          "type": "item",
+          "item": "gtceu:computer_casing",
+          "count": 606
+        },
+        {
+          "id": "4B5E12733C1450CA",
+          "type": "item",
+          "item": "gtceu:computer_heat_vent",
+          "count": 117
+        },
+        {
+          "id": "4B5DD4E0B34FEF34",
+          "type": "item",
+          "item": "hk3gtl:casing_colored_purple",
+          "count": 463
+        },
+        {
+          "id": "4B5093F5F9F7B95E",
+          "type": "item",
+          "item": "hk3gtl:casing_colored_cyan",
+          "count": 509
+        },
+        {
+          "id": "4B5C912B26BBD263",
+          "type": "item",
+          "item": "hk3gtl:glass_honkai_stabilized",
+          "count": 125
+        },
+        {
+          "id": "4B5A9D1B820B13DB",
+          "type": "item",
+          "item": "minecraft:sea_lantern",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "4B513DF0FBF2683B",
+      "title": "Terminal de Comunicação Pessoal",
+      "subtitle": "Linha de Montagem do Espaço-Tempo · MAX · PH04",
+      "description": ["Monte o terminal usando o Painel Óptico Tátil, o Módulo de Interconexão de Comunicação Duplex e o Módulo de Alimentação Isolada de Baixa Tensão; veja os materiais completos no JEI.", "O terminal já existe; basta colocá-lo no inventário. Após carregá-lo, segure-o na mão e clique com o botão direito para abrir."],
+      "tasks": [
+        {
+          "id": "4B5DF92470253E7E",
+          "type": "item",
+          "item": "hk3gtl:personal_phone",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5599133D72B718"
+      ],
+      "icon": "hk3gtl:personal_phone",
+      "x": -4,
+      "y": 0
+    },
+    {
+      "id": "4B55BDE780E69245",
+      "title": "Os Três Conjuntos de Componentes do Terminal",
+      "subtitle": "Coloque os três componentes prontos no seu inventário antes da montagem final",
+      "description": ["Requer 1 painel óptico sensível ao toque, 1 módulo de interconexão de comunicação duplex e 1 módulo de alimentação isolada de baixa tensão. Todos podem ser fabricados com materiais MAX ou inferiores do modpack base."],
+      "tasks": [
+        {
+          "id": "4B5B2E71FF105FEE",
+          "type": "item",
+          "item": "hk3gtl:phone_optical_touch_panel",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B5380A55BB50CFE",
+          "type": "item",
+          "item": "hk3gtl:phone_duplex_interconnect_module",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B52362CECE0FCA6",
+          "type": "item",
+          "item": "hk3gtl:phone_isolated_lv_power_module",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5599133D72B718"
+      ],
+      "icon": "hk3gtl:phone_optical_touch_panel",
+      "x": -4,
+      "y": 4
+    },
+    {
+      "id": "4B579EC2D054E8A1",
+      "title": "Ler a Primeira Carta de Otto",
+      "subtitle": "Responder ou não à carta fica a seu critério",
+      "description": ["Ainda não recebeu a carta? Retire um circuito de nível MAX do AE para o inventário e aguarde alguns segundos.", "Abra \"A Primeira Carta de Otto\" na central de mensagens do Terminal de Comunicação Pessoal. Qualquer membro da equipe que virar até a última página conclui esta missão de equipe. Se a equipe já respondeu à carta, também conta como concluída.", "Ler a carta primeiro também conta. Após concluir 'Terminal de Comunicação Pessoal', a quest será registrada automaticamente."],
+      "tasks": [
+        {
+          "id": "4B5A102F6C83D9E2",
+          "type": "custom",
+          "title": "Ler a Primeira Carta de Otto",
+          "tags": [
+            "hk3gtl_quest_otto_first_contact_read"
+          ],
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "dependencies": [
+        "4B513DF0FBF2683B"
+      ],
+      "icon": "minecraft:writable_book",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "4B51A5DD7757E7FA",
+      "title": "Componentes de Amostragem e Medição",
+      "subtitle": "Ambas usam alimentação MAX, mas são máquinas diferentes",
+      "description": ["Câmara de Amostragem Criogênica (HBV:R01): use uma Montadora de Precisão; a Montadora comum não processa esta receita. Forneça Hélio, Liga de Solda Fundida, Solda Ativa Supermutante e Infinito Fundido ao mesmo tempo — consulte o JEI para as quantidades exatas. Não requer Circuito Programado.", "Componentes de Medição Diferencial (HBV:R02): use a Linha de Montagem Espaço-Temporal. Basta colocar ambos os produtos no inventário."],
+      "tasks": [
+        {
+          "id": "4B5C8A6C4E508531",
+          "type": "item",
+          "item": "hk3gtl:cryogenic_sampling_chamber",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B5092B0FBB50B21",
+          "type": "item",
+          "item": "hk3gtl:differential_measurement_component",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B579EC2D054E8A1"
+      ],
+      "icon": "hk3gtl:cryogenic_sampling_chamber",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "id": "4B5146F8FCC2CB66",
+      "title": "Protótipo de Detector de Energia Honkai",
+      "subtitle": "Ferramental reutilizável da Torre de Coleta",
+      "description": ["Use a Linha de Montagem Espaço-Temporal para instalar a Câmara de Amostragem Criogênica e o Módulo de Medição Diferencial no detector. A Torre de Coleta usa-o para detectar Energia Honkai no ar líquido, e ele pode ser reutilizado em cada lote de amostragem."],
+      "tasks": [
+        {
+          "id": "4B5DA6B439B42E27",
+          "type": "item",
+          "item": "hk3gtl:prototype_honkai_detector",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51A5DD7757E7FA"
+      ],
+      "icon": "hk3gtl:prototype_honkai_detector",
+      "x": 8,
+      "y": 0
+    },
+    {
+      "id": "4B5D3AE78A2F4B44",
+      "title": "Controlador da Torre de Coleta de Energia Honkai",
+      "subtitle": "Conecte ar líquido e alimentação MAX",
+      "description": ["Monte a Torre de Coleta conforme a estrutura e conecte separadamente a entrada de Ar Líquido e a saída de Energia Honkai Líquida. Deixe o detector protótipo dentro da torre."],
+      "tasks": [
+        {
+          "id": "4B527F35045CA57E",
+          "type": "item",
+          "item": "hk3gtl:i01_honkai_collection_tower",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51A5DD7757E7FA"
+      ],
+      "icon": "hk3gtl:i01_honkai_collection_tower",
+      "x": 8,
+      "y": 4
+    },
+    {
+      "id": "4B52B08CFC461F2C",
+      "title": "Identificação de Energia Honkai",
+      "subtitle": "É possível extrair 100 mB a cada 1.000.000 mB de ar líquido",
+      "description": ["Após ler a primeira carta de Otto, coloque a Sonda Protótipo na Torre de Coleta e defina o Circuito Programável 1. Nenhum dos dois é consumido.", "Depois que sua equipe extrair o primeiro lote de Energia Honkai líquida, vá ao Instituto de Fenômenos Honkai para concluir \"Identificação de Energia Honkai\"."],
+      "tasks": [
+        {
+          "id": "4B546F275EF1842E",
+          "type": "custom",
+          "title": "Concluir Identificação de Energia Honkai",
+          "tags": [
+            "hk3gtl_quest_rn_hed"
+          ],
+          "icon": "hk3gtl:honkai_analysis_sample"
+        }
+      ],
+      "dependencies": [
+        "4B5D3AE78A2F4B44",
+        "4B5146F8FCC2CB66",
+        "4B54B1712D2ED530"
+      ],
+      "icon": "hk3gtl:honkai_analysis_sample",
+      "x": 12,
+      "y": 4
+    },
+    {
+      "id": "4B5225A9FF2B7BE2",
+      "title": "Ampola Espectral Reutilizável",
+      "subtitle": "Devolvido após o término do experimento espectral",
+      "description": ["Sele a Energia Honkai líquida em ampolas. Envie as ampolas vazias devolvidas pela Matriz Espectroscópica de volta à Envasadora para embalar o próximo lote de amostras."],
+      "tasks": [
+        {
+          "id": "4B5C868A741A6871",
+          "type": "item",
+          "item": "hk3gtl:reusable_honkai_optical_ampoule",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:reusable_honkai_optical_ampoule",
+      "x": 12,
+      "y": 0
+    },
+    {
+      "id": "4B5427A9682A52A5",
+      "title": "Filme de Calibração Espectral de Energia Honkai",
+      "subtitle": "Cada lote do experimento espectral inicial consome 4 folhas",
+      "description": ["Envie a membrana de calibração e a ampola selada juntas para a Matriz Espectral. A ampola pode ser reutilizada, mas a membrana de calibração precisa ser reposta a cada lote."],
+      "tasks": [
+        {
+          "id": "4B577098367A7BC7",
+          "type": "item",
+          "item": "hk3gtl:honkai_spectral_calibration_film",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:honkai_spectral_calibration_film",
+      "x": 20,
+      "y": 0
+    },
+    {
+      "id": "4B5972DD84BD42B0",
+      "title": "Controlador da Matriz Espectral de Amostras",
+      "subtitle": "O controlador também requer o componente de medição diferencial",
+      "description": ["Prepare mais um Conjunto de Medição Diferencial para fabricar o controlador. Com a matriz montada, insira as amostras seladas e os filmes de calibração pela entrada."],
+      "tasks": [
+        {
+          "id": "4B542370B6ACA72F",
+          "type": "item",
+          "item": "hk3gtl:i02_spectrum_analysis_array",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51A5DD7757E7FA"
+      ],
+      "icon": "hk3gtl:i02_spectrum_analysis_array",
+      "x": 8,
+      "y": 8
+    },
+    {
+      "id": "4B538C8A0EA657E0",
+      "title": "Selar Amostra Espectral",
+      "subtitle": "Encapsule Energia Honkai Líquida usando uma Envasadora",
+      "description": ["Coloque a Ampola Espectral Reutilizável na Envasadora e injete Energia Honkai Líquida. A Matriz Espectral recebe amostras seladas."],
+      "tasks": [
+        {
+          "id": "4B5E002492E3F2F3",
+          "type": "item",
+          "item": "hk3gtl:honkai_analysis_sample",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B52B08CFC461F2C",
+        "4B5225A9FF2B7BE2"
+      ],
+      "icon": "hk3gtl:honkai_analysis_sample",
+      "x": 16,
+      "y": 4
+    },
+    {
+      "id": "4B5CF2EB987405D1",
+      "title": "Análise Espectral de Amostras",
+      "subtitle": "Coloque o Sensor MAX no slot de ferramental",
+      "description": ["Configure a Matriz Espectral com o Circuito Programado nº 1 e insira a amostra selada junto com 4 filmes de calibração. O circuito e o sensor não são consumidos, e a ampola vazia é devolvida junto com a amostra analisada.", "Após sua equipe concluir o experimento inicial, vá ao Instituto de Pesquisa para finalizar \"Análise Espectral de Amostras\" e desbloquear o Centro de Separação."],
+      "tasks": [
+        {
+          "id": "4B5169BE3F15D266",
+          "type": "custom",
+          "title": "Concluir Análise Espectral de Amostras",
+          "tags": [
+            "hk3gtl_quest_rn_hsa"
+          ],
+          "icon": "hk3gtl:analyzed_honkai_sample"
+        }
+      ],
+      "dependencies": [
+        "4B5427A9682A52A5",
+        "4B538C8A0EA657E0",
+        "4B5972DD84BD42B0"
+      ],
+      "icon": "hk3gtl:analyzed_honkai_sample",
+      "x": 20,
+      "y": 4
+    },
+    {
+      "id": "4B5C2AB0B83916A9",
+      "title": "Controlador do Centro de Separação de Energia Honkai",
+      "subtitle": "Fracionamento, purificação do licor-mãe e recuperação compartilham o mesmo equipamento",
+      "description": ["Após concluir a análise espectral, fabrique o controlador. A destilação fracionada produz múltiplos fluidos e impurezas sólidas simultaneamente — reserve saídas separadas para o líquido bruto, o licor-mãe e os rejeitos."],
+      "tasks": [
+        {
+          "id": "4B5BD17C909DBA36",
+          "type": "item",
+          "item": "hk3gtl:liquid_honkai_fractionation_center",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5CF2EB987405D1"
+      ],
+      "icon": "hk3gtl:liquid_honkai_fractionation_center",
+      "x": 24,
+      "y": 4
+    },
+    {
+      "id": "4B5A8BA1982E056E",
+      "title": "Elemento Filtrante de Separação e Matriz Cristalina",
+      "subtitle": "Tanto a separação quanto a estabilização exigem reposição de consumíveis",
+      "description": ["Produza o Cartucho de Filtro de Separação e a Matriz de Cristalização Direcional usando materiais MAX. Ambas as etapas consomem materiais, então prepare em lotes."],
+      "tasks": [
+        {
+          "id": "4B51C11D7EE37538",
+          "type": "item",
+          "item": "hk3gtl:separation_filter",
+          "count": 4,
+          "consume_items": false
+        },
+        {
+          "id": "4B50A86307A08F61",
+          "type": "item",
+          "item": "hk3gtl:directional_crystallization_matrix",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:separation_filter",
+      "x": 28,
+      "y": 0
+    },
+    {
+      "id": "4B5EFBBF652DADD7",
+      "title": "Extrato Seletivo Fresco",
+      "subtitle": "Prepare um lote de líquido novo antes de fracionar",
+      "description": ["Prepare o líquido de extração no Centro de Separação e envie-o para a destilação fracionada primária. Colete separadamente o efluente de processo gerado como subproduto; o primeiro lote não exige material reciclado."],
+      "tasks": [
+        {
+          "id": "4B5CA2E4D4CBB2DD",
+          "type": "custom",
+          "title": "Conclua um lote: Extratante Seletivo Fresco",
+          "tags": [
+            "hk3gtl_quest_hbv_extractant"
+          ],
+          "icon": "hk3gtl:honkai_selective_extractant_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5C2AB0B83916A9"
+      ],
+      "icon": "hk3gtl:honkai_selective_extractant_bucket",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "id": "4B5932E463E1338F",
+      "title": "Processo de Separação Líquida",
+      "subtitle": "Colete o líquido bruto, o licor-mãe e os subprodutos separadamente",
+      "description": ["Defina o Circuito Programado 4 (não consumido) no Centro de Separação e insira o líquido bruto inicial, o extrator seletivo e os consumíveis.", "Colete separadamente o líquido bruto, o licor-mãe, o reagente analítico, as impurezas sólidas e o extrato residual. Depois que sua equipe reunir um lote dos produtos, conclua \"Processo de Separação Líquida\" no Instituto de Pesquisa."],
+      "tasks": [
+        {
+          "id": "4B5FF1B1CEED8B2B",
+          "type": "custom",
+          "title": "Concluir Processo de Separação Líquida",
+          "tags": [
+            "hk3gtl_quest_rn_lse"
+          ],
+          "icon": "hk3gtl:separation_filter"
+        }
+      ],
+      "dependencies": [
+        "4B5EFBBF652DADD7",
+        "4B5A8BA1982E056E"
+      ],
+      "icon": "hk3gtl:separation_filter",
+      "x": 28,
+      "y": 4
+    },
+    {
+      "id": "4B5613CC20ED2AED",
+      "title": "Purificação de Licor-Mãe e Separação de Partículas",
+      "subtitle": "Partículas Brutas e Meio de Separação são usados para fazer Sementes de Cristal",
+      "description": ["Processe o licor-mãe, o reagente analítico e as impurezas sólidas no Centro de Separação. Reserve também uma saída própria para reagente residual, licor-mãe clarificado e efluente de processo."],
+      "tasks": [
+        {
+          "id": "4B5AC2EE0A4C0444",
+          "type": "item",
+          "item": "hk3gtl:raw_honkai_particle",
+          "count": 320,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5932E463E1338F"
+      ],
+      "icon": "hk3gtl:raw_honkai_particle",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "id": "4B5333987B6B5A43",
+      "title": "Semente Cristalina Honkai",
+      "subtitle": "A Torre de Estabilização consome sementes cristalinas a cada lote",
+      "description": ["Produza cristais-semente a partir de partículas brutas e Meio de Separação Honkai. O meio de separação também é necessário para preparar o meio estabilizador, então não coloque tudo na etapa de semeadura."],
+      "tasks": [
+        {
+          "id": "4B53A338E00C194F",
+          "type": "item",
+          "item": "hk3gtl:honkai_crystal_seed",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5613CC20ED2AED"
+      ],
+      "icon": "hk3gtl:honkai_crystal_seed",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "id": "4B50E15FA6696E03",
+      "title": "Meio Estável Fresco",
+      "subtitle": "O primeiro lote pode ser misturado diretamente com insumos novos",
+      "description": ["Misture o Meio de Separação de Energia Honkai com insumo novo para produzir Meio Estabilizador. Após a Torre de Estabilização descarregar o meio gasto, conecte-o à linha de regeneração."],
+      "tasks": [
+        {
+          "id": "4B5FF7EDB65419F2",
+          "type": "custom",
+          "title": "Conclua um lote: Meio de Estabilização Fresco",
+          "tags": [
+            "hk3gtl_quest_hbv_stabilization_medium"
+          ],
+          "icon": "hk3gtl:honkai_stabilization_medium_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5613CC20ED2AED"
+      ],
+      "icon": "hk3gtl:honkai_stabilization_medium_bucket",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "id": "4B55EB47DE47E9B6",
+      "title": "Refrigerante Industrial Honkai",
+      "subtitle": "Circuito de resfriamento da Torre de Estabilização",
+      "description": ["Use um Misturador para preparar refrigerante fresco. O refrigerante quente sai separadamente da torre de estabilização; armazene-o em um tanque antes de enviá-lo para recondicionamento."],
+      "tasks": [
+        {
+          "id": "4B544F79877EE0D7",
+          "type": "custom",
+          "title": "Conclua um lote: Refrigerante Industrial Honkai",
+          "tags": [
+            "hk3gtl_quest_hbv_coolant"
+          ],
+          "icon": "hk3gtl:honkai_coolant_bucket"
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:honkai_coolant_bucket",
+      "x": 32,
+      "y": 20
+    },
+    {
+      "id": "4B54265A0F8156B7",
+      "title": "Controlador da Torre de Estabilização de Energia Honkai Líquida",
+      "subtitle": "Alimente o líquido bruto, o meio estabilizador e o refrigerante em entradas separadas",
+      "description": ["Após concluir 'Processo de Separação Líquida', fabrique o controlador. Ao montar a Torre de Estabilização, além das três linhas de fluidos, forneça também sementes cristalinas e matriz de cristalização direcional."],
+      "tasks": [
+        {
+          "id": "4B5C34EEF1D35D26",
+          "type": "item",
+          "item": "hk3gtl:liquid_honkai_stabilization_tower",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5932E463E1338F"
+      ],
+      "icon": "hk3gtl:liquid_honkai_stabilization_tower",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "id": "4B5BE03D48DB244E",
+      "title": "Estabilização de Energia Honkai Líquida",
+      "subtitle": "Líquido Estabilizador é usado para impregnar Aço-Alma",
+      "description": ["Configure a Torre de Estabilização com o Circuito Programado 1 (não consumido) e colete o líquido estabilizador e os cristais. Deixe saídas para o meio estabilizador gasto, o líquido residual de cristalização, o refrigerante quente e o resíduo.", "Depois que sua equipe concluir um lote de estabilização, finalize \"Estabilização de Energia Honkai Líquida\" no Instituto de Pesquisa."],
+      "tasks": [
+        {
+          "id": "4B5158267B22C05A",
+          "type": "custom",
+          "title": "Concluir Estabilização de Energia Honkai Líquida",
+          "tags": [
+            "hk3gtl_quest_rn_les"
+          ],
+          "icon": "hk3gtl:honkai_energy_crystal"
+        }
+      ],
+      "dependencies": [
+        "4B55EB47DE47E9B6",
+        "4B5333987B6B5A43",
+        "4B54265A0F8156B7",
+        "4B50E15FA6696E03"
+      ],
+      "icon": "hk3gtl:honkai_energy_crystal",
+      "x": 28,
+      "y": 16
+    },
+    {
+      "id": "4B517CFE24713919",
+      "title": "Base de Soul Steel e Pacote de Folha de Interface",
+      "subtitle": "Duas pré-formas para a pré-mistura SPS",
+      "description": ["Prensa a pré-forma de matriz estrutural e o pacote de folhas de interface de gradiente separadamente com materiais MAX e depois envie ambos para o SPS."],
+      "tasks": [
+        {
+          "id": "4B56C03C1B7C31C0",
+          "type": "item",
+          "item": "hk3gtl:soulium_structural_preform",
+          "count": 32,
+          "consume_items": false
+        },
+        {
+          "id": "4B5F34B2F63E60F7",
+          "type": "item",
+          "item": "hk3gtl:soulium_gradient_foil_pack",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:soulium_structural_preform",
+      "x": 16,
+      "y": 28
+    },
+    {
+      "id": "4B58076AAAF76C4C",
+      "title": "Soul Steel Impregnado do Abismo · Pré-Mistura",
+      "subtitle": "O líquido estabilizador ainda não é necessário na pré-mistura",
+      "description": ["No SPS, transforme as pré-formas, pacotes de folha e demais materiais em tarugos de pré-mistura. O líquido estabilizador pode ser produzido em paralelo — ele será necessário na próxima etapa de impregnação."],
+      "tasks": [
+        {
+          "id": "4B50C64BC1D04FC3",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B517CFE24713919"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_stage_1",
+      "x": 20,
+      "y": 24
+    },
+    {
+      "id": "4B515A66100DA19B",
+      "title": "Soul Steel Impregnado do Abismo · Tarugo Impregnado",
+      "subtitle": "SPS também requer Meio Espacial",
+      "description": ["Envie o bloco bruto pré-misturado ao SPS enquanto fornece o líquido estabilizante e o meio espacial. O bloco impregnado ainda precisa passar por estabilização térmica antes de ser processado em placas e barras."],
+      "tasks": [
+        {
+          "id": "4B5D1B668871D773",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E",
+        "4B58076AAAF76C4C"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_stage_2",
+      "x": 20,
+      "y": 16
+    },
+    {
+      "id": "4B5445E64EC79ED6",
+      "title": "Tarugo Padrão de Soul Steel Impregnado do Abismo",
+      "subtitle": "Tratamento térmico em atmosfera protetora",
+      "description": ["Submeta o tarugo impregnado à estabilização térmica sob atmosfera protetora. O tarugo padrão é processado em duas linhas: uma prensa chapas e a outra produz barras para montar estruturas (frames)."],
+      "tasks": [
+        {
+          "id": "4B5A083186C5464F",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B515A66100DA19B"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_billet",
+      "x": 16,
+      "y": 16
+    },
+    {
+      "id": "4B5F92439E437695",
+      "title": "Placa de Soul Steel Impregnado do Abismo",
+      "subtitle": "Cada Carcaça HBV usa 16 placas",
+      "description": ["Use a receita de primeira fabricação MAX para prensar o Tarugo Padrão em placas. O Tarugo Padrão também é usado em hastes portantes, então planeje os lotes de placas conforme o uso de carcaças."],
+      "tasks": [
+        {
+          "id": "4B5E51C2EBFCA87B",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_plate",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5445E64EC79ED6"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_plate",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "id": "4B5FF5437A48B597",
+      "title": "Haste de Soul Steel Impregnado do Abismo",
+      "subtitle": "Peça estrutural da armação",
+      "description": ["Usine o tarugo padrão em hastes estruturais compostas e envie-as para montar estruturas de aço-alma. Cada carcaça requer dois conjuntos de estruturas."],
+      "tasks": [
+        {
+          "id": "4B5EAB6B9FD2105F",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_rod",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5445E64EC79ED6"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_rod",
+      "x": 12,
+      "y": 20
+    },
+    {
+      "id": "4B5F1B1509FB936A",
+      "title": "Componentes de Estrutura de Soul Steel",
+      "subtitle": "Cada Casing HBV requer 2 armações",
+      "description": ["Monte as estruturas com Hastes de Aço da Alma. Alimente a linha de montagem de carcaças na proporção de 2 estruturas para 16 Placas de Aço da Alma."],
+      "tasks": [
+        {
+          "id": "4B5CAF21C3F6F136",
+          "type": "item",
+          "item": "hk3gtl:abyss_impregnated_soulium_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5FF5437A48B597"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_frame",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "id": "4B5CE12B258170FA",
+      "title": "Revestimento de Máquina de Tensão Honkai HBV",
+      "subtitle": "A primeira fabricação usa energia MAX",
+      "description": ["Cada carcaça requer 16 Placas de Soulium Impregnado do Abismo e 2 Conjuntos de Estrutura de Soulium, além de placas de caos, poliimida e outros materiais do modpack base.", "As primeiras carcaças podem ser fabricadas na tier MAX; apenas a impregnação contínua e a conformação contínua exigem energia HBV."],
+      "tasks": [
+        {
+          "id": "4B5C4562571D7B19",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_hbv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5F1B1509FB936A",
+        "4B5F92439E437695"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hbv",
+      "x": 4,
+      "y": 16
+    },
+    {
+      "id": "4B54B1712D2ED530",
+      "title": "Instituto de Pesquisa e Chassi Industrial",
+      "subtitle": "Os quatro projetos iniciais são pesquisados aqui",
+      "description": ["Reforme carcaças industriais com blocos de máquina MAX e monte o Instituto de Pesquisa de Fenômenos Honkai seguindo a estrutura junto ao seu controlador.", "Sua equipe realiza primeiro o experimento correspondente e depois paga a taxa no Instituto de Pesquisa com Pontos de Pesquisa ou materiais. Ambos os métodos exigem energia."],
+      "tasks": [
+        {
+          "id": "4B5A0B2E755FA7F7",
+          "type": "item",
+          "item": "hk3gtl:abyss_research_analysis_matrix",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B5D31020029F580",
+          "type": "item",
+          "item": "hk3gtl:industrial_port_casing",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5599133D72B718"
+      ],
+      "icon": "hk3gtl:abyss_research_analysis_matrix",
+      "x": 4,
+      "y": 8
+    },
+    {
+      "id": "4B5D6484B5CE7D14",
+      "title": "Refluxo de Licor-Mãe Clarificado",
+      "subtitle": "Centro de Separação · Circuito Programado 1 (não consumido)",
+      "description": ["Envie o licor-mãe clarificado e purificado de volta ao Centro de Separação para extrair outro lote de líquido bruto e subprodutos. O licor-mãe só fica disponível para retorno após a primeira separação."],
+      "tasks": [
+        {
+          "id": "4B5780F09B8ACEDC",
+          "type": "custom",
+          "title": "Conclua um lote: Refluxo de Licor-Mãe Clarificado",
+          "tags": [
+            "hk3gtl_quest_hbv_mother_reflux"
+          ],
+          "icon": "hk3gtl:crude_honkai_energy_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5613CC20ED2AED"
+      ],
+      "icon": "hk3gtl:crude_honkai_energy_bucket",
+      "x": 32,
+      "y": 4
+    },
+    {
+      "id": "4B55059A70EA0AD8",
+      "title": "Regeneração de Meio Estável Usado",
+      "subtitle": "Centro de Separação · Circuito Programável 2 (não consumido)",
+      "description": ["Recupere parte do meio estabilizante a partir do meio gasto e retorne-o à Torre de Estabilização. Armazene o líquido residual restante separadamente."],
+      "tasks": [
+        {
+          "id": "4B5B2D5373A5D7D6",
+          "type": "custom",
+          "title": "Conclua um lote: Regeneração de Meio de Estabilização Residual",
+          "tags": [
+            "hk3gtl_quest_hbv_medium_recycle"
+          ],
+          "icon": "hk3gtl:honkai_stabilization_medium_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E"
+      ],
+      "icon": "hk3gtl:honkai_stabilization_medium_bucket",
+      "x": 36,
+      "y": 12
+    },
+    {
+      "id": "4B50B00190928E93",
+      "title": "Recondicionamento de Refrigerante Quente",
+      "subtitle": "Centro de Separação · Circuito Programado 3 (não consumido)",
+      "description": ["Envie o refrigerante industrial quente de volta ao Centro de Separação para condicionamento. A quantidade recuperada é menor que a consumida; reponha a diferença pelo misturador."],
+      "tasks": [
+        {
+          "id": "4B59932140F0060F",
+          "type": "custom",
+          "title": "Conclua um lote: Recondicionamento de Refrigerante Quente",
+          "tags": [
+            "hk3gtl_quest_hbv_coolant_recycle"
+          ],
+          "icon": "hk3gtl:honkai_coolant_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E"
+      ],
+      "icon": "hk3gtl:honkai_coolant_bucket",
+      "x": 36,
+      "y": 20
+    },
+    {
+      "id": "4B59A15358465868",
+      "title": "Recuperação de Resíduo de Cristalização",
+      "subtitle": "Recupere o Meio de Separação Honkai",
+      "description": ["Devolva o líquido residual de cristalização da Torre de Estabilização ao Centro de Separação. O meio recuperado pode ser usado para produzir sementes de cristal; envie o efluente de processo para um tanque separado."],
+      "tasks": [
+        {
+          "id": "4B5777C8779B0729",
+          "type": "custom",
+          "title": "Conclua um lote: Recuperação de Licor Residual de Cristalização",
+          "tags": [
+            "hk3gtl_quest_hbv_residual_recycle"
+          ],
+          "icon": "hk3gtl:honkai_separation_medium_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E"
+      ],
+      "icon": "hk3gtl:honkai_separation_medium_bucket",
+      "x": 36,
+      "y": 16
+    },
+    {
+      "id": "4B5335F3E77C71D6",
+      "title": "Regeneração de Extrato Seletivo",
+      "subtitle": "Retorne o fluido regenerado para a destilação fracionada primária",
+      "description": ["O líquido de extração residual só pode ser parcialmente regenerado; compense a perda com líquido de extração seletivo fresco."],
+      "tasks": [
+        {
+          "id": "4B5845310EDA8506",
+          "type": "custom",
+          "title": "Conclua um lote: Regeneração de Extratante Seletivo",
+          "tags": [
+            "hk3gtl_quest_hbv_extractant_recycle"
+          ],
+          "icon": "hk3gtl:honkai_selective_extractant_bucket"
+        }
+      ],
+      "dependencies": [
+        "4B5932E463E1338F"
+      ],
+      "icon": "hk3gtl:honkai_selective_extractant_bucket",
+      "x": 36,
+      "y": 8
+    },
+    {
+      "id": "4B50BBFB748CDEBA",
+      "title": "Solidificação de Resíduo Líquido de Processo",
+      "subtitle": "Converta o efluente em resíduo inerte",
+      "description": ["Quando faltar espaço nos tanques, solidifique primeiro o efluente do processo. O resíduo inerte ainda pode ser separado em cinzas e água."],
+      "tasks": [
+        {
+          "id": "4B5E2EBAD60BFF93",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hbv_effluent_solidification"
+          ],
+          "item": "hk3gtl:inactive_fuel_residue",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B5932E463E1338F"
+      ],
+      "icon": "hk3gtl:inactive_fuel_residue",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "id": "4B523278A94C800E",
+      "title": "Separação de Resíduo Inerte",
+      "subtitle": "Ainda resta uma pequena quantidade de líquido residual após a separação",
+      "description": ["Após a separação, o resíduo inerte gera cinzas, água e líquido residual de processo. Além da saída de itens, reserve uma linha dedicada para a água e outra para o resíduo líquido restante."],
+      "tasks": [
+        {
+          "id": "4B5E74B07F696579",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hbv_residue_separation"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B50BBFB748CDEBA"
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 36,
+      "y": 0
+    },
+    {
+      "id": "4B51A65E81ECCCC7",
+      "title": "Impregnação Contínua e Estabilização Térmica HBV",
+      "subtitle": "Com energia HBV, é possível eliminar a transferência de tarugos impregnados",
+      "description": ["Processe o tarugo de pré-mistura, o líquido estabilizador e o meio espacial diretamente em tarugos padrão. As primeiras carcaças ainda podem ser fabricadas em etapas com equipamentos MAX."],
+      "tasks": [
+        {
+          "id": "4B5539C80950DB3D",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hbv_continuous_soulium"
+          ],
+          "item": "hk3gtl:abyss_impregnated_soulium_billet",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E",
+        "4B58076AAAF76C4C"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_billet",
+      "x": 24,
+      "y": 24
+    },
+    {
+      "id": "4B54AC90FFB725D4",
+      "title": "Moldagem Contínua de Componentes Compostos HBV",
+      "subtitle": "Prensagem contínua de placas a partir de Tarugos Padrão",
+      "description": ["Após conectar a energia HBV, os tarugos padrão podem ir direto para a conformação contínua para produzir Placas de Aço da Alma. A receita inicial de MAX continua disponível."],
+      "tasks": [
+        {
+          "id": "4B564986C2441E61",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hbv_continuous_plate"
+          ],
+          "item": "hk3gtl:abyss_impregnated_soulium_plate",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B5445E64EC79ED6"
+      ],
+      "icon": "hk3gtl:abyss_impregnated_soulium_plate",
+      "x": 12,
+      "y": 24
+    },
+    {
+      "id": "4B5FB7AE702E80CA",
+      "title": "Primeiro Lote de Chassis de Tensão Honkai",
+      "subtitle": "Reserve o próximo lote de Soulium para os circuitos de rede cristalina",
+      "description": ["A tier HCV exige chapas, barras, folhas, anéis e fios finos compostos de Aço-Alma. Além do material das carcaças, reserve um lote de Aço-Alma para substratos de circuito e componentes de encapsulamento."],
+      "tasks": [
+        {
+          "id": "4B5B440858270FF7",
+          "type": "checkmark",
+          "title": "Ler as Dicas de Preparo de Circuitos de Rede",
+          "tags": [
+            "hk3gtl_quest_hbv_foundation"
+          ]
+        }
+      ],
+      "dependencies": [
+        "4B5CE12B258170FA"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hbv",
+      "x": 0,
+      "y": 16
+    }
+  ]
+}

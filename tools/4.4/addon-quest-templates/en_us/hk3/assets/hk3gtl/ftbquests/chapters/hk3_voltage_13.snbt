@@ -1,0 +1,1515 @@
+{
+  "filename": "hk3_voltage_13",
+  "id": "4B5878BF7B7C20E6",
+  "title": "World-Forming Voltage WFV",
+  "subtitle": [
+    "Tier27-WFV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 28,
+  "icon": "hk3gtl:voltage_machine_casing_wfv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B5A173AE878AE95",
+      "title": "World Sustainment Prototype Operation",
+      "subtitle": "Each batch produces 4 engineering samples",
+      "description": ["Place the World-Model Carrier and Megastructure Load-Adapter Node as tooling in your team's World Maintenance Test Platform. Feed in Soulium anchoring assemblies, controlled self-organizing nano swarms, Soulium plates, and world-stabilizing medium.", "When the sample is produced, your team also receives the \"World Sustainment\" record."],
+      "dependencies": [
+        "4B58A95952974374"
+      ],
+      "tasks": [
+        {
+          "id": "4B54C2D13D82DA40",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_world_maintenance"
+          ],
+          "item": "hk3gtl:world_maintenance_specimen",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:world_maintenance_specimen",
+      "x": 30,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B52CD74565E718E",
+      "title": "Wonder Component Prefabrication",
+      "subtitle": "Assemble the four composites into universal prefabricated components",
+      "description": ["Feed the four composites (conduction, confinement, reconstruction, and cognition) along with IRV Casings into the prefabrication machine. Collect prefabricated parts, offcuts, and hot coolant, and save this actual prefabrication record to proceed to engineering-acceptance method research."],
+      "dependencies": [
+        "4B5750C272E75E18",
+        "4B5FC4B53A78C492",
+        "4B5266CE4AF9372D",
+        "4B563C2684E9ADDF"
+      ],
+      "tasks": [
+        {
+          "id": "4B596DD146B3BBAB",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_prefabrication"
+          ],
+          "item": "hk3gtl:wonder_prefabricated_component",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:wonder_prefabricated_component",
+      "x": 50,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5750C272E75E18",
+      "title": "High-Dimensional Energy-Conducting Composite",
+      "subtitle": "Route the sustainment sample to the energy-conducting branch",
+      "description": ["After completing civilization-wonder materials and Thunder-core application research, feed in data substrates, maintenance samples, and IRV casings. Polarized electromagnetic materials and force-transfer nodes act as tooling to produce the conducting composite; collect trimmings and spent maintenance medium."],
+      "dependencies": [
+        "4B5BD6FAD33255FB",
+        "4B5D34D3CE84E89A"
+      ],
+      "tasks": [
+        {
+          "id": "4B57DAE19ED3A9DD",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_composite_conducting"
+          ],
+          "item": "hk3gtl:conducting_composite",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:conducting_composite",
+      "x": 34,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5FC4B53A78C492",
+      "title": "High-Dimensional Constraint Composite",
+      "subtitle": "Establish a dedicated composite branch for constraint applications",
+      "description": ["Use the Replica Binding Core and force-transfer nodes as tooling to process data substrates, sustainment samples, and IRV casings. You obtain binding composite while separately collecting offcuts and spent sustainment medium."],
+      "dependencies": [
+        "4B5D34D3CE84E89A"
+      ],
+      "tasks": [
+        {
+          "id": "4B525D9D4BC63CF4",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_composite_confining"
+          ],
+          "item": "hk3gtl:confining_composite",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:confining_composite",
+      "x": 38,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5266CE4AF9372D",
+      "title": "High-Dimensional Reconstruction Composite",
+      "subtitle": "Prepare specialized composite for reconstruction applications",
+      "description": ["Using the Replica Core of Reason and Force-Transfer Node as fixtures, combine the Data Substrate, Sustainment Sample, and IRV Casing into Reconstructed Composite. Keep the actual composite production receipt to continue prefabrication and downstream engineering."],
+      "dependencies": [
+        "4B5DA6E64F338B10",
+        "4B5D34D3CE84E89A"
+      ],
+      "tasks": [
+        {
+          "id": "4B51AE64AB9066F1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_composite_reconstructing"
+          ],
+          "item": "hk3gtl:reconstructing_composite",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:reconstructing_composite",
+      "x": 42,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5C61FAC45F68A8",
+      "title": "High-Dimensional Cognitive Composite",
+      "subtitle": "Prepare an independent material for cognitive engineering",
+      "description": ["Use the Replica Core of Corruption and force-transfer node as tooling to prepare cognitive composite. Collect offcuts and spent medium; finish all four composite types before advancing to general prefabrication."],
+      "dependencies": [
+        "4B5B5795A0A0443D",
+        "4B5D34D3CE84E89A"
+      ],
+      "tasks": [
+        {
+          "id": "4B57CDAAA5272BB3",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_composite_cognitive"
+          ],
+          "item": "hk3gtl:cognitive_composite",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:cognitive_composite",
+      "x": 46,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B54648CE5DE4B8D",
+      "title": "Energy Dispatch Conductor Preparation",
+      "subtitle": "Process the energy-conducting composite into polarized electromagnetic material",
+      "description": ["Process the energy-conducting composite, data substrate, and niobium-titanium fine wire in the energy dispatch machine. The Replica Thunder Core and rectifier switch stack stay as tooling; collect polarized material and hot coolant."],
+      "dependencies": [
+        "4B5750C272E75E18",
+        "4B5CDCC7C5310141"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AD609E3354A91",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_dispatch_conductor"
+          ],
+          "item": "hk3gtl:polarized_electromagnetic_material",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:polarized_electromagnetic_material",
+      "x": 54,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B50F00E0E9881D7",
+      "title": "From IWV to WFV",
+      "subtitle": "Build the World-Sustainment Test Platform first",
+      "description": ["For the initial build, set Programmed Circuit 16 in the Soul Steel Precision Machining Center and convert IWV casings into the platform's starting shell.", "After the platform produces World-Sustaining engineering samples, research Civilization Wonder Materials and switch to the gradient-fiber mass-production recipe."],
+      "dependencies": [
+        "4B50F2B1C6384AFB"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B59F15FF2C8B2",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_iwv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_iwv",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B591FF9F0BA958C",
+      "title": "Civilization Continuity Dielectric Isolation Film",
+      "subtitle": "Apply layered insulation to the new working surface",
+      "description": ["Deposit a new dielectric coating onto the previous platform's dielectric film, incorporating Boundary-Structuring Gradient Fiber Material as its structural layer. Downstream substrates, wafers, and interface parts will all use it."],
+      "dependencies": [
+        "4B5E50CE2001967B"
+      ],
+      "tasks": [
+        {
+          "id": "4B505B0B3E8BBFE6",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_dielectric_film",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_dielectric_film",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B528B3F652C9A4A",
+      "title": "Civilization Continuity Directed Interconnect Mesh",
+      "subtitle": "Branch an independent path for configuration routing",
+      "description": ["Keep the previous platform's interconnect-mesh link units and branch out this platform's paths using new conductors. Route the result to substrate, functional array, and CPU packaging."],
+      "dependencies": [
+        "4B591FF9F0BA958C",
+        "4B583DDDF7D38C97"
+      ],
+      "tasks": [
+        {
+          "id": "4B539878BF28078F",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_interconnect_mesh",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_interconnect_mesh",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5E704DD09737B9",
+      "title": "Civilization Continuity Circuit Substrate",
+      "subtitle": "Laminate the base together with the legacy interface",
+      "description": ["The previous platform's substrate provides the structural base while the printed board carries legacy interfaces. Laminate them with this platform's dielectric film and interconnect mesh to obtain the substrate needed for development."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D63B6054F2176",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_circuit_substrate",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_circuit_substrate",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B510BEB9E372C04",
+      "title": "Civilization Continuity Printed Circuit Board",
+      "subtitle": "Develop the circuit traces onto the new substrate",
+      "description": ["Send the laminated substrate to chemical leaching to produce the Civilization Continuity PCB. Spent etchant leaves through a dedicated output to the existing regeneration branch."],
+      "dependencies": [
+        "4B5E704DD09737B9"
+      ],
+      "tasks": [
+        {
+          "id": "4B58A694CDAA04D9",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_printed_circuit_board",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_printed_circuit_board",
+      "x": 34,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B59601EAB9F4F32",
+      "title": "Civilization Continuity Epitaxial Wafer",
+      "subtitle": "Enable the legacy logic die to read the new working region",
+      "description": ["Use the imaginary-topology logic die as the readout section to grow a new functional working zone on the epitaxial surface. Finished wafers split between logic exposure and RAM imprinting."],
+      "dependencies": [
+        "4B591FF9F0BA958C"
+      ],
+      "tasks": [
+        {
+          "id": "4B54F932645A182E",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_epitaxial_wafer",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_epitaxial_wafer",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5B1D7C445D5D2E",
+      "title": "Civilization Continuity Logic Wafer",
+      "subtitle": "Use masks to define the logic patterns",
+      "description": ["Expose the epitaxial wafer using the circuit lithography mask, then send the logic wafer for dicing. The mask remains in the machine for future batches."],
+      "dependencies": [
+        "4B59601EAB9F4F32"
+      ],
+      "tasks": [
+        {
+          "id": "4B518CE71B545CCE",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_logic_wafer",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_logic_wafer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B51F5B52E20A7A5",
+      "title": "Civilization Continuity Logic Die",
+      "subtitle": "Dice the wafer into packageable dies",
+      "description": ["Dice the logic wafer to obtain Sustained-Civilization Logic Dies. Route the hot Honkai Industrial Coolant produced during dicing back to the existing coolant-conditioning line."],
+      "dependencies": [
+        "4B5B1D7C445D5D2E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AD0B0E3BB91C2",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_logic_die",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_logic_die",
+      "x": 30,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B554A2D53390BB3",
+      "title": "Civilization Continuity RAM Wafer",
+      "subtitle": "Retain the memory array and rebuild the read and isolation layers",
+      "description": ["Laminate the Imaginary-Topological RAM wafer with the Civilizational-Continuity epitaxial wafer. The existing memory array stays in service, while the new wafer and dielectric film handle readout and isolation for this platform."],
+      "dependencies": [
+        "4B59601EAB9F4F32"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DC145F9AB38BE",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_ram_wafer",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_ram_wafer",
+      "x": 54,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B515B42A5B15ED3",
+      "title": "Civilization Continuity RAM Chip",
+      "subtitle": "Supply separate dies for the CPU and shared storage",
+      "description": ["Dice the RAM wafer into individual chips to supply CPU packaging and final assembly. Hook up a waste-heat fluid outlet at the dicing station."],
+      "dependencies": [
+        "4B554A2D53390BB3"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D978E968DE50A",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_ram_chip",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_ram_chip",
+      "x": 30,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5BB0371B42F85B",
+      "title": "Civilization Continuity SMD Capacitor",
+      "subtitle": "Store electrical charge for local power supply",
+      "description": ["Add this platform's dielectric layer and bonding materials onto the previous capacitor to make the Civilization Continuity SMD Capacitor. It is then packaged with the other four component types into a functional array."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B57A37851E6A97C",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_capacitor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_capacitor",
+      "x": 54,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B50D9163D37EA1A",
+      "title": "Civilization Continuity SMD Diode",
+      "subtitle": "Integrate unidirectional conducting devices onto the new platform",
+      "description": ["Preserve the electrical function of the previous-tier diode and add the functional layers and interconnects required by the Civilization Continuity platform. Outputs supply the SMD functional array."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B536A20FC93423B",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_diode",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_diode",
+      "x": 50,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B57E6802B71011C",
+      "title": "Civilization Continuity SMD Resistor",
+      "subtitle": "Provide resistive elements for the new circuit",
+      "description": ["Assemble the prior resistor with this platform's main material and functional layers. Finishing this batch gives the SMD functional array all five required component types."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B410C33F95B92",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_resistor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_resistor",
+      "x": 46,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B53461957C95D2E",
+      "title": "Civilization Continuity SMD Transistor",
+      "subtitle": "Prepare devices for switching and amplifying circuits",
+      "description": ["Finish this platform's packaging on top of the previous-tier transistor and send it to the Sustained-Civilization SMD Functional Array assembly line."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5527BC1A2D7ADE",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_transistor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_transistor",
+      "x": 42,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5D5EE113BA6278",
+      "title": "Civilization Continuity SMD Inductor",
+      "subtitle": "Prepare inductors for power and signal circuits",
+      "description": ["Retain the working section of the previous-tier inductor and add this platform's connection and packaging materials. All five SMD components are now ready for functional array packaging."],
+      "dependencies": [
+        "4B528B3F652C9A4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B9C04E343C4D9",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_inductor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_inductor",
+      "x": 38,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B585951EDE64C1B",
+      "title": "Civilization Continuity SMD Functional Array",
+      "subtitle": "Mount all five component types onto the same carrier board",
+      "description": ["Mount capacitors, diodes, resistors, transistors, and inductors onto the printed circuit substrate per the recipe, wiring them into the directional interconnect mesh. Functional arrays handle local circuitry around the chip."],
+      "dependencies": [
+        "4B510BEB9E372C04",
+        "4B5BB0371B42F85B",
+        "4B50D9163D37EA1A",
+        "4B57E6802B71011C",
+        "4B53461957C95D2E",
+        "4B5D5EE113BA6278"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E24608F2CBE26",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_smd_array",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_smd_array",
+      "x": 34,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5C12E8A340718A",
+      "title": "Civilization Continuity CPU",
+      "subtitle": "Package the die, cache, and local power supply together",
+      "description": ["Package the Imaginary-Topological CPU, new logic die, RAM chip, and functional array into a Civilizational-Continuity CPU. Additional RAM fed during final assembly serves as shared inter-chiplet memory."],
+      "dependencies": [
+        "4B51F5B52E20A7A5",
+        "4B515B42A5B15ED3",
+        "4B585951EDE64C1B"
+      ],
+      "tasks": [
+        {
+          "id": "4B5063E18201D401",
+          "type": "item",
+          "item": "hk3gtl:civilization_endurance_cpu",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_endurance_cpu",
+      "x": 42,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B531BD31DF7D0DE",
+      "title": "World-Forming Topology Routing Slice",
+      "subtitle": "Arrange connection paths for configuration operations",
+      "description": ["Wire the multiaxial Worldweave backplane, Civilization Continuity PCB, and gradient fiber into a routing wafer. The prior interfaces stay as two input domains, and downstream circuits and actuators consume the finished routing wafer directly."],
+      "dependencies": [
+        "4B510BEB9E372C04"
+      ],
+      "tasks": [
+        {
+          "id": "4B52834405226331",
+          "type": "item",
+          "item": "hk3gtl:world_topology_routing_tile",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:world_topology_routing_tile",
+      "x": 38,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B57D01EDBC1C4E4",
+      "title": "Civilization State Checkpoint Core",
+      "subtitle": "Save process status and verification results",
+      "description": ["Package a CPU, RAM, and clock into an independent checkpoint core that handles process state migration and recovery. Working computation for the finished circuit is still done by the compute cores installed during final assembly."],
+      "dependencies": [
+        "4B5C12E8A340718A",
+        "4B531BD31DF7D0DE",
+        "4B58EE50644340CB"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E66CF703FED22",
+          "type": "item",
+          "item": "hk3gtl:civilization_state_checkpoint_core",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_state_checkpoint_core",
+      "x": 46,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B556E81648CE5E5",
+      "title": "Gradient-Path Configuration Actuator Head",
+      "subtitle": "Position and operate along the specified path",
+      "description": ["Add a gradient-path shaping mechanism onto the previous-tier support assembly. Build the actuator head first before installing it into this tier's motors, pistons, pumps, and robot arms."],
+      "dependencies": [
+        "4B57D01EDBC1C4E4",
+        "4B558B4335018F20"
+      ],
+      "tasks": [
+        {
+          "id": "4B5CA52FD8C3FD3D",
+          "type": "item",
+          "item": "hk3gtl:gradient_path_formation_head",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:gradient_path_formation_head",
+      "x": 50,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5E6B8B68D9B5DA",
+      "title": "Staged Leak Isolation Valve",
+      "subtitle": "Isolate the supply loop in segments and reserve drain ports",
+      "description": ["Retain previous-tier channels and build out staged isolation loops with new pipe segments and bulkheads. Complete hermetic assembly and collect the hot Honkai industrial coolant generated during testing."],
+      "dependencies": [
+        "4B58EE50644340CB",
+        "4B5E50CE2001967B"
+      ],
+      "tasks": [
+        {
+          "id": "4B571B0B2731038A",
+          "type": "item",
+          "item": "hk3gtl:staged_leak_isolation_valve",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:staged_leak_isolation_valve",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B59E2A5B60BA9E8",
+      "title": "Causal Reconstruction Processor Mainframe",
+      "subtitle": "Spacetime Assembly Line · IWV Power · WFV:C21",
+      "description": ["Main components: Causal Reconstruction Supercomputer × 2.", "Supporting materials: Civilizational-Continuity RAM Chip × 512, Civilizational-Continuity CPU × 32, Boundary-Structuring Gradient Fiber Material Plate × 128, Directional Energy-Guiding Band Interposer × 16.", "Uses: Zoned Thermal-Stress Isolation Assembly Crafting, Ultimate Honkai Reactor Controller Final Assembly."],
+      "dependencies": [
+        "4B54209CEAB87ACB",
+        "4B57D01EDBC1C4E4",
+        "4B5E6B8B68D9B5DA",
+        "4B558B4335018F20"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AEFA1DD154BD0",
+          "type": "item",
+          "item": "hk3gtl:causal_reconstruction_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:causal_reconstruction_processor_mainframe",
+      "x": 54,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B56F3B0A5BF4A8C",
+      "title": "World-Weave Supercomputer",
+      "subtitle": "Circuit Assembly Line · IWV Power · WFV:C22",
+      "description": ["Main components: World-Weave Processor Assembly × 2.", "Supporting materials: Civilization Continuity RAM Chip × 256, World-Shaping Gradient Fiber Material Composite Fine Wire × 512, Reconstruction Mapping Chip × 8.", "Used for: Final assembly of the World-Weave Processor Mainframe."],
+      "dependencies": [
+        "4B589A4490F6D4F2",
+        "4B57D01EDBC1C4E4",
+        "4B5E6B8B68D9B5DA",
+        "4B558B4335018F20"
+      ],
+      "tasks": [
+        {
+          "id": "4B5ACD2C4E8EE8DB",
+          "type": "item",
+          "item": "hk3gtl:world_weaving_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:world_weaving_computer",
+      "x": 54,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B59DB139B2F5210",
+      "title": "Final-Sequence Computing Processor Assembly",
+      "subtitle": "Circuit Assembly Line · IWV Power · WFV:C23",
+      "description": ["Main components: Final-Order Computing Processor × 2.", "Supporting materials: Civilization Continuity RAM Chip × 128, Worldframe Gradient Fiber Plate × 64, Multiaxial Worldweave Backplane × 4.", "Used for: Final assembly of the End-Sequence Computing Supercomputer."],
+      "dependencies": [
+        "4B57E56EA35B69F4",
+        "4B57D01EDBC1C4E4",
+        "4B5E6B8B68D9B5DA",
+        "4B558B4335018F20"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EB8CEC9BCE706",
+          "type": "item",
+          "item": "hk3gtl:terminal_computation_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:terminal_computation_assembly",
+      "x": 50,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B51716ACB713DCE",
+      "title": "Civilization Continuity Processor",
+      "subtitle": "Circuit Assembly Line · IWV Power · WFV:C24",
+      "description": ["Main parts: Imaginary Reconstruction Processor Mainframe × 2.", "Supporting materials: Sustained-Civilization RAM Wafer × 128, Sustained-Civilization CPU × 8, Civilization-Continuity Logic Die × 32.", "Used for: WFV Electric Motor integrated assembly, WFV Electric Piston integrated assembly."],
+      "dependencies": [
+        "4B57D01EDBC1C4E4",
+        "4B5E6B8B68D9B5DA",
+        "4B558B4335018F20"
+      ],
+      "tasks": [
+        {
+          "id": "4B557715F5575871",
+          "type": "item",
+          "item": "hk3gtl:wfv_processor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:wfv_processor",
+      "x": 46,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B588D52C7941E89",
+      "title": "WFV Electric Motor",
+      "subtitle": "Assembler · IWV Power · WFV:C25",
+      "description": ["Main components: IWV Electric Motor × 2, Civilization-Continuity Processor × 2.", "Supporting materials: Staged Leak Isolation Valve × 4, World-Framing Gradient Fiber Fine Wire × 512, World-Framing Gradient Fiber Rod × 32, World-Framing Gradient Fiber Ring × 32.", "Uses: WFV Electric Piston Integrated Assembly, WFV Electric Pump Integrated Assembly."],
+      "dependencies": [
+        "4B556E81648CE5E5",
+        "4B51716ACB713DCE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5208E39917BAEB",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_wfv",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A4E71F28E7D7B",
+      "title": "WFV Electric Piston",
+      "subtitle": "Assembler · IWV Powered · WFV:C26",
+      "description": ["Main components: Civilization Continuity Processor × 2, WFV Electric Motor × 1.", "Supporting materials: Staged Leak-Isolation Valve × 4, World-Shaping Gradient Fiber Rod × 32, World-Shaping Gradient Fiber Plate × 32, World-Shaping Gradient Fiber Ring × 32.", "Uses: WFV Robot Arm Integrated Assembly, WSV Electric Piston Integrated Assembly."],
+      "dependencies": [
+        "4B588D52C7941E89"
+      ],
+      "tasks": [
+        {
+          "id": "4B54A9CD0DA3B9B5",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_wfv",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B549F522A6157BB",
+      "title": "WFV Electric Pump",
+      "subtitle": "Assembler · IWV Power · WFV:C27",
+      "description": ["Main components: IWV Electric Pump × 2, Civilizational-Continuity Processor × 2, WFV Electric Motor × 1.", "Supporting materials: Civilization State Checkpoint Core × 2, World-Shaping Gradient Fiber Material Plate × 32, World-Shaping Gradient Fiber Material Ring × 64, World-Shaping Gradient Fiber Material Foil × 256.", "Used for: Integrated assembly of the WSV Electric Pump and manufacturing the Zoned Thermal-Stress Isolation Assembly."],
+      "dependencies": [
+        "4B588D52C7941E89"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B10190AEF5AF7",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_wfv",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5E9F7D1509AD77",
+      "title": "WFV Conveyor Module",
+      "subtitle": "Assembler · IWV Powered · WFV:C28",
+      "description": ["Main parts: IWV Conveyor Module × 2, Civilization Continuity Processor × 2, WFV Electric Motor × 2.", "Supporting materials: World-Building Topological Routing Sheet × 4, Civilizational State-Checkpoint Core × 2, Boundary-Structuring Gradient Fiber Material Plate × 32, Boundary-Structuring Gradient Fiber Material Foil × 256.", "Uses: WSV Conveyor Module Integrated Assembly."],
+      "dependencies": [
+        "4B585480E9BCC91D",
+        "4B588D52C7941E89"
+      ],
+      "tasks": [
+        {
+          "id": "4B54CAC5354C2DFC",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_wfv",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5E853D08F25D97",
+      "title": "WFV Robot Arm",
+      "subtitle": "Assembler · IWV Power · WFV:C29",
+      "description": ["Main components: IWV Robot Arm × 2, Civilization-Continuity Processor × 2, WFV Electric Motor × 2.", "Supporting materials: Civilization State-Checkpoint Core × 4, Worldframe Topology Routing Wafer × 8, Worldframe Gradient Fiber Frame × 8, Worldframe Gradient Fiber Rod × 32.", "Used for: Integrated assembly of the WSV Robot Arm and final assembly of the Ultimate Honkai Reactor controller."],
+      "dependencies": [
+        "4B5A4E71F28E7D7B"
+      ],
+      "tasks": [
+        {
+          "id": "4B51753CC7E4C5B6",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_wfv",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B56743739F941C6",
+      "title": "WFV Sensor",
+      "subtitle": "Assembler · IWV Powered · WFV:C30",
+      "description": ["Main components: IWV Sensor × 2, Civilization Continuity Processor × 2.", "Supporting materials: Staged Leak Isolation Valve × 4, World-Framing Gradient Fiber Plate × 32, World-Framing Gradient Fiber Ring × 32, World-Framing Gradient Fiber Foil × 256.", "Use: WFV Field Generator Integrated Assembly, WSV Sensor Integrated Assembly."],
+      "dependencies": [
+        "4B51716ACB713DCE"
+      ],
+      "tasks": [
+        {
+          "id": "4B51DBE455E6F34B",
+          "type": "item",
+          "item": "hk3gtl:sensor_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_wfv",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5C9068264A5507",
+      "title": "WFV Emitter",
+      "subtitle": "Assembler · IWV Power · WFV:C31",
+      "description": ["Main components: IWV Emitter × 2, Civilizational-Continuity Processor × 2.", "Supporting materials: Civilization State Checkpoint Core × 4, Staged Leak-Isolation Valve × 4, World-Shaping Gradient Fiber Material Rod × 32, World-Shaping Gradient Fiber Material Composite Fine Wire × 256.", "Used for: Integrated assembly of the WFV Field Generator and WSV Emitter."],
+      "dependencies": [
+        "4B51716ACB713DCE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5853ECFA749B45",
+          "type": "item",
+          "item": "hk3gtl:emitter_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_wfv",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5189A9A37FFDAE",
+      "title": "WFV Field Generator",
+      "subtitle": "Assembler · IWV Powered · WFV:C32",
+      "description": ["Key components: IWV Field Generator × 2, Civilization Continuity Processor × 2, WFV Emitter × 4, WFV Sensor × 2.", "Supporting materials: Staged Leak-Isolation Valve × 8, Boundary-Structuring Gradient Fiber Material Frame Assembly × 16, Boundary-Structuring Gradient Fiber Material Composite Fine Wire × 1024, Boundary-Structuring Gradient Fiber Material Foil × 512.", "Use: WSV Field Generator Integrated Assembly, Zoned Thermal-Stress Isolation Assembly crafting."],
+      "dependencies": [
+        "4B56743739F941C6",
+        "4B5C9068264A5507"
+      ],
+      "tasks": [
+        {
+          "id": "4B50B6E50F6B3509",
+          "type": "item",
+          "item": "hk3gtl:field_generator_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_wfv",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5DB4D4BB321C46",
+      "title": "Gradient Fiber Spacer Sleeve",
+      "subtitle": "Segment continuous fibers into processing zones",
+      "description": ["Make the Spacer Sleeve from World-Weaving Multiaxial Composite. Downstream continuous fibers are zoned and sized by these spacings, and the sleeve is consumed with the finished material."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B57770C2B1F35E1",
+          "type": "item",
+          "item": "hk3gtl:gradient_fiber_sizing_sleeve",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:gradient_fiber_sizing_sleeve",
+      "x": 30,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B523CE7A995B4FF",
+      "title": "Gradient Fiber Sizing Bath",
+      "subtitle": "Prepare fresh treatment solution for the first fiber batch",
+      "description": ["Prepare the sizing bath from fresh carrier fluid and solid additives to feed pultrusion, gradient processing, and structural layup."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B575B3BA508589B",
+          "type": "custom",
+          "title": "Complete one batch: Gradient-Fiber Sizing Bath",
+          "tags": [
+            "hk3gtl_quest_wfv_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 34,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B54B15FA4260C5F",
+      "title": "Solid Reinforcement Fiber",
+      "subtitle": "First draw out the continuous fiber bundle",
+      "description": ["Form the Worldweave multi-axis base into a backing and pultrude it with continuous fiber cores into bundles. Apply gradient treatment once the solid reinforced fiber is ready."],
+      "dependencies": [
+        "4B5DB4D4BB321C46",
+        "4B523CE7A995B4FF"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F1108DD6F1001",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_stage_1",
+      "x": 38,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B57DFA6F5D538B4",
+      "title": "Zoned Gradient Processing",
+      "subtitle": "Apply graded sizing between spacer sleeves",
+      "description": ["Treat continuous fibers along segments marked by spacing sleeves, adding grain-boundary modulation particles and interface material to obtain measured gradient-treated fiber."],
+      "dependencies": [
+        "4B54B15FA4260C5F"
+      ],
+      "tasks": [
+        {
+          "id": "4B56BC18682EA6EB",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_stage_2",
+      "x": 42,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B55BC5B3A2076F1",
+      "title": "Gradient Fiber Configuration Layup",
+      "subtitle": "Bridge interlayer connections across the ply zones",
+      "description": ["Lay up the treated fibers to pattern, insert Z-axis bundles to connect plies, and use spacer sleeves to preserve spacing, producing a shaped layup blank."],
+      "dependencies": [
+        "4B57DFA6F5D538B4"
+      ],
+      "tasks": [
+        {
+          "id": "4B57EF3F8213F6F4",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_stage_3",
+      "x": 46,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B56476707608210",
+      "title": "World-Forming Gradient Fiber Standard Billet",
+      "subtitle": "Seal the ends while preserving the gradient zones",
+      "description": ["Seal the ports and edges of the shaped billet, then cool and cut it to size. The resulting Standard Billet is further machined into plates, rods, frames, rings, foils, and composite fine wire."],
+      "dependencies": [
+        "4B55BC5B3A2076F1"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F0CE534B43EEC",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_billet",
+      "x": 50,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B52DF9964ED8F7C",
+      "title": "Zoned Gradient Fiber Plate",
+      "subtitle": "Lay gradient fibers across the plate surface by zone",
+      "description": ["Size different surface zones separately and lay fibers at controlled pitch to produce Boundary-Structuring Gradient Fiber Material plates. The previous-tier backing and interface material remain in the finished product."],
+      "dependencies": [
+        "4B56476707608210"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AD4EFD637BC36",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_plate",
+      "x": 54,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5AF78C0F07FAC8",
+      "title": "Fixed-Pitch Gradient Fiber Rod",
+      "subtitle": "Arrange graded fibers along the rod axis",
+      "description": ["Lay fibers in a gradient along the rod axis and secure the bundle with end-spacing sleeves to produce Gradient Fiber Rods."],
+      "dependencies": [
+        "4B56476707608210"
+      ],
+      "tasks": [
+        {
+          "id": "4B56B6528174A548",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_rod",
+      "x": 54,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B558B4335018F20",
+      "title": "Graded-Node Fiber Frame",
+      "subtitle": "Transition layer by layer at the nodes",
+      "description": ["Retain the continuous beam core and lay graded transition plies at the frame nodes to build the gradient fiber frame."],
+      "dependencies": [
+        "4B5AF78C0F07FAC8"
+      ],
+      "tasks": [
+        {
+          "id": "4B57E87B952ED07E",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_frame",
+      "x": 50,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B58EE50644340CB",
+      "title": "Directionally Wound Gradient Ring",
+      "subtitle": "Apply zoned sizing around the circumference",
+      "description": ["Lay fibers circumferentially with gradual layer transitions at the joints to make the connecting gradient ring."],
+      "dependencies": [
+        "4B5AF78C0F07FAC8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DE0500289FB59",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_ring",
+      "x": 46,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B5E50CE2001967B",
+      "title": "Segment-Sized Gradient Foil",
+      "subtitle": "Lay cut-to-length microfiber tape into a thin layer",
+      "description": ["Lay the sized microfiber ribbons in zones across thin foil, preserving each zone's gradient and edge seal to create gradient foil."],
+      "dependencies": [
+        "4B52DF9964ED8F7C"
+      ],
+      "tasks": [
+        {
+          "id": "4B50AC143557ECF0",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_foil",
+      "x": 42,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B583DDDF7D38C97",
+      "title": "Fixed-Pitch Fiber Composite Fine Wire",
+      "subtitle": "Keep a continuous core and anchor the ends",
+      "description": ["Apply segmented sizing and continuous fiber layup along the wire core, then seal the edges and secure the ends to form composite fine wire."],
+      "dependencies": [
+        "4B5AF78C0F07FAC8"
+      ],
+      "tasks": [
+        {
+          "id": "4B53025B09A6C950",
+          "type": "item",
+          "item": "hk3gtl:worldforming_gradient_fiber_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_fine_wire",
+      "x": 38,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B580FDD510DA71E",
+      "title": "WFV Machine Casing",
+      "subtitle": "Initial build uses 4 IWV Casings per block; mass production uses only 1",
+      "description": ["Initial build: after completing \"World Sustainment Test\", set Programmed Circuit 16 in the Soul Steel Precision Machining Center. Convert 4 IWV Machine Casings plus IWV-line auxiliaries into 1 WFV Machine Casing for the World Sustainment Test Platform.", "Mass production: after finishing \"Civilization Wonder Materials\" and \"Bubble Universe Coordinate Resolution\", switch to gradient fiber plates, frames, and rings. Each block needs only 1 IWV machine block, and base crafting time is halved."],
+      "dependencies": [
+        "4B5B07B90B75E8EC",
+        "4B50F2B1C6384AFB"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F1DF3D6C7D8E4",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wfv",
+      "x": 16,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B592BD1312EA808",
+      "title": "Disassemble the WFV Machine Casing",
+      "subtitle": "Recycle complete IWV casings",
+      "description": ["Disassemble the casing layer by layer to recover half of the intact gradient fiber plates, frames, and rings. Damaged parts go to sorted scrap; dedicated functional components and encapsulants are consumed."],
+      "dependencies": [
+        "4B580FDD510DA71E",
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B573554D6997260",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wfv_n14"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_iwv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_iwv",
+      "x": 0,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5146703249C567",
+      "title": "World-Forming Gradient Fiber Scrap Separation",
+      "subtitle": "75% recovered, 25% solidified",
+      "description": ["Elute gradient fiber scrap with Soulsteel process solvent, then centrifuge. The recovered fraction can be remade into solid reinforcing fibers. Collect spent solvent separately and send the remaining quarter of tailings to solidification."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B57A52F9B381E2C",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wfv_n15"
+          ],
+          "item": "hk3gtl:worldforming_gradient_fiber_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_recovered_fraction",
+      "x": 4,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5B9063E57084C5",
+      "title": "Rebuild solid reinforcement fiber",
+      "subtitle": "Physical reinforcement fibers can be remade from the recovered fraction",
+      "description": ["Recovered components only replace part of the main bulk material; top up fresh stock per recipe and keep full functional additives. Next steps: zoned gradient treatment, spaced fiber layup, and final sizing."],
+      "dependencies": [
+        "4B5DB4D4BB321C46",
+        "4B523CE7A995B4FF"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E41BBC6DCA326",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wfv_n16"
+          ],
+          "item": "hk3gtl:worldforming_gradient_fiber_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:worldforming_gradient_fiber_stage_1",
+      "x": 8,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5A3B7B349E75BF",
+      "title": "World-Forming Gradient Fiber Tailings Containment",
+      "subtitle": "Process only non-rebuildable gradient fiber tailings",
+      "description": ["Solidify the separated tailings into ash, usable as ordinary ash. Route the recoverable fraction separately to remake physical reinforcement fibers."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B584C6D92028B4F",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wfv_n17"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 12,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B56C50E895C73C6",
+      "title": "Megastructure Load-Transfer Node",
+      "subtitle": "Unite beams, anchors, and swap interfaces into load-bearing nodes",
+      "description": ["Assemble the megastructure load-transfer node in existing machines. Join beams, anchors, and replaceable interfaces first before feeding it into main controller crafting for world-maintenance and megastructure facilities."],
+      "dependencies": [
+        "4B53368AA813BE19",
+        "4B58094B09D418D5"
+      ],
+      "tasks": [
+        {
+          "id": "4B5615B0F3B75A2F",
+          "type": "item",
+          "item": "hk3gtl:structural_load_transfer_node",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:structural_load_transfer_node",
+      "x": 0,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B58A95952974374",
+      "title": "World Sustainment Test Platform Controller",
+      "subtitle": "The platform shell uses WFV Machine Casings",
+      "description": ["After completing RN-WME, link the specimen's load and energy-flow interfaces with the dedicated components to assemble the platform controller.", "Craft the first batch of outer shells in the Soulsteel Precision Machining Center using Programmed Circuit 16—no need to research \"Civilization Wonder Materials\" first."],
+      "dependencies": [
+        "4B5B07B90B75E8EC",
+        "4B5944B034A510E0",
+        "4B50F2B1C6384AFB",
+        "4B56C50E895C73C6"
+      ],
+      "tasks": [
+        {
+          "id": "4B59C4248C38ED66",
+          "type": "item",
+          "item": "hk3gtl:i37_world_maintenance_trial_platform",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i37_world_maintenance_trial_platform",
+      "x": 12,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5D34D3CE84E89A",
+      "title": "Civilization Wonder Material Synthesis Center Controller",
+      "subtitle": "Feed the four functional material series separately",
+      "description": ["Complete RN-WMS research, build the dedicated feed components first, then assemble the Civilization Wonder Material Synthesis Center controller. Keep the feed interfaces for all four material families separate."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F5EAB04531841",
+          "type": "item",
+          "item": "hk3gtl:i40_civilization_wonder_material_synthesis_center",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i40_civilization_wonder_material_synthesis_center",
+      "x": 4,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B563C2684E9ADDF",
+      "title": "Wonder Component Prefabrication Plant Controller",
+      "subtitle": "Prepare alignment and load-bearing interfaces for megastructure prefabs",
+      "description": ["After completing RN-WPF research, craft the Wonder Component Prefabrication Factory controller. Once the factory is built, the main controller of your first Wonder will be crafted there."],
+      "dependencies": [
+        "4B5418002D905162"
+      ],
+      "tasks": [
+        {
+          "id": "4B569981C02941EC",
+          "type": "item",
+          "item": "hk3gtl:i42_wonder_component_prefabrication_factory",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i42_wonder_component_prefabrication_factory",
+      "x": 8,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5D42853DBE1968",
+      "title": "Civilization Engineering Acceptance Methodology",
+      "subtitle": "RN-CEE · Legacy Tech Reverse-Engineering Lab · Programmed Circuit #7 (not consumed)",
+      "description": ["Inspection input: World-Maintenance Engineering Sample × 1 (returned), Paper × 2. The baseline sample is reusable.", "Verify the acceptance method against known standards to ensure it separates passing and failing specimens. Completing the research unlocks the Civilization Engineering Acceptance Center; each wonder's operating results must still be accepted individually.", "Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (the advanced institute adjusts based on material pressure).", "Formal research: 3,600 ticks, 135,107,988,821,114,880 EU/t (combined across active energy hatches)."],
+      "dependencies": [
+        "4B52CD74565E718E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5244CE407F4FC8",
+          "type": "custom",
+          "title": "Complete Civilization Engineering Acceptance Methodology",
+          "tags": [
+            "hk3gtl_quest_rn_cee"
+          ],
+          "icon": "hk3gtl:world_maintenance_specimen"
+        }
+      ],
+      "icon": "hk3gtl:world_maintenance_specimen",
+      "x": 0,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5793B57FF95411",
+      "title": "Civilization Wonder Materials",
+      "subtitle": "RN-WMS · Legacy Technology Reverse-Engineering Lab · Programmed Circuit 6 (not consumed)",
+      "description": ["Inspection input: World-Maintenance Engineering Sample × 1 (returned), Paper × 2. The baseline sample is reusable.", "Your team must first finish one world sustainment cycle on the World Sustainment Test Platform, then submit the engineering sample for inspection with the Standard Honkai Energy Sample in the tooling slot. Completing the research unlocks megastructure materials for the first wonder in the Civilization Wonder Material Synthesis Center.", "Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (adjusted by material pressure in advanced institutes).", "Formal research: 3,360 ticks, 33,776,997,205,278,720 EU/t (total across valid energy hatches)."],
+      "dependencies": [
+        "4B5A173AE878AE95"
+      ],
+      "tasks": [
+        {
+          "id": "4B58A1F33D3C2C30",
+          "type": "custom",
+          "title": "Complete Civilization Wonder Materials",
+          "tags": [
+            "hk3gtl_quest_rn_wms"
+          ],
+          "icon": "hk3gtl:civilization_singularity"
+        }
+      ],
+      "icon": "hk3gtl:civilization_singularity",
+      "x": 4,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5418002D905162",
+      "title": "Wonder Component Prefabrication",
+      "subtitle": "RN-WPF · Legacy Reverse-Engineering Lab · Programmed Circuit #17 (not consumed)",
+      "description": ["Inspection input: High-Dimensional Energy-Conducting Composite × 1 (returned), Paper × 2. The baseline sample is reusable.", "Sample production batches from the Civilization Wonder Material Synthesis Center and inspect interfaces, tolerances, and load capacity. Test coupons are for inspection only. Completing the research unlocks prefabricating all component series in the Wonder Component Prefab Factory.", "Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (adjusted by material pressure in advanced institutes).", "Formal research: 3,360 ticks, 33,776,997,205,278,720 EU/t (total across valid energy hatches)."],
+      "dependencies": [
+        "4B5C61FAC45F68A8"
+      ],
+      "tasks": [
+        {
+          "id": "4B543BBCB8E79D3B",
+          "type": "custom",
+          "title": "Complete Wonder Component Prefabrication",
+          "tags": [
+            "hk3gtl_quest_rn_wpf"
+          ],
+          "icon": "hk3gtl:extreme_casting_material"
+        }
+      ],
+      "icon": "hk3gtl:extreme_casting_material",
+      "x": 8,
+      "y": 42,
+      "optional": false
+    }
+  ]
+}

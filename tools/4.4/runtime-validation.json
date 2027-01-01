@@ -1,0 +1,120 @@
+{
+  "status": "PASS: three isolated dedicated-server smoke tests; no graphical client, authenticated multiplayer, or all-machine gameplay claim",
+  "tested_archive_sha256": "72effc6a8402de0b4492295ea6d0437443775aa0df8e6db605d6a0986b22cafb",
+  "forge_runtime_tar_sha256": "0fd098ab12fe36f3e8c99897a49fa15060208a0f25d2eea1a232a68b8f1931a8",
+  "server_jar_files": 75,
+  "mod_file_crc_unchanged_after_runs": true,
+  "minecraft": "1.20.1",
+  "forge": "47.4.16",
+  "java": "21.0.13.1",
+  "network_isolated_loopback_only": true,
+  "max_heap_gib": 6,
+  "runs": [
+    {
+      "test": "pt-br-normal-new",
+      "pass": true,
+      "total_process_seconds": 49.2,
+      "done_seconds": 4.585,
+      "recipes": 62892,
+      "chapter_groups": 3,
+      "chapters": 39,
+      "quests": 2179,
+      "reward_tables": 7,
+      "exit_code": 0,
+      "fatal_count": 0,
+      "all_dimensions_saved": true,
+      "kubejs_8_scripts_no_errors": true,
+      "warning_counts": {
+        "old_gtladditions_mixin_targets": 27,
+        "avaritia_recipe_fallback": 2,
+        "client_dist_class_access": 12,
+        "namespace_hostname": 3,
+        "auth_fetch_offline_expected": 1
+      }
+    },
+    {
+      "test": "pt-br-normal-reopen",
+      "pass": true,
+      "total_process_seconds": 39.9,
+      "done_seconds": 0.853,
+      "recipes": 62892,
+      "chapter_groups": 3,
+      "chapters": 39,
+      "quests": 2179,
+      "reward_tables": 7,
+      "exit_code": 0,
+      "fatal_count": 0,
+      "all_dimensions_saved": true,
+      "kubejs_8_scripts_no_errors": true,
+      "warning_counts": {
+        "old_gtladditions_mixin_targets": 27,
+        "avaritia_recipe_fallback": 2,
+        "client_dist_class_access": 12,
+        "namespace_hostname": 0,
+        "auth_fetch_offline_expected": 1
+      }
+    },
+    {
+      "test": "pt-br-skyblock-new",
+      "pass": true,
+      "total_process_seconds": 48.3,
+      "done_seconds": 8.517,
+      "recipes": 62892,
+      "chapter_groups": 3,
+      "chapters": 39,
+      "quests": 2179,
+      "reward_tables": 7,
+      "exit_code": 0,
+      "fatal_count": 0,
+      "all_dimensions_saved": true,
+      "kubejs_8_scripts_no_errors": true,
+      "warning_counts": {
+        "old_gtladditions_mixin_targets": 27,
+        "avaritia_recipe_fallback": 2,
+        "client_dist_class_access": 12,
+        "namespace_hostname": 0,
+        "auth_fetch_offline_expected": 1
+      }
+    }
+  ],
+  "world_generation": {
+    "normal": {
+      "overworld_generator_type": "minecraft:noise",
+      "settings": "minecraft:overworld",
+      "level_dat_present": true
+    },
+    "skyblock": {
+      "overworld_generator_type": "skyblockbuilder:noise_based",
+      "settings": "minecraft:overworld",
+      "level_dat_present": true
+    }
+  },
+  "runtime_quest_audit": {
+    "snbt_files": 50,
+    "object_count": 5533,
+    "distinct_object_ids": 5533,
+    "counts": {
+      "chapter_groups": 2,
+      "root": 46,
+      "quests": 2179,
+      "tasks": 2426,
+      "rewards": 880
+    },
+    "duplicate_ids": {},
+    "parse_errors": []
+  },
+  "addon_template_runtime_evidence": {
+    "gtlel_chapter_generated": true,
+    "hk3_chapters_generated": 17,
+    "gtlel_pt_sample": true,
+    "hk3_pt_sample": true
+  },
+  "known_limitations": [
+    "Nonfatal legacy GTLAdditions mixin target ClassNotFoundException warnings; need targeted gameplay QA of affected machines.",
+    "Two Avaritia infinity catalyst KubeJS recipe parse fallbacks to vanilla, no boot failure; confirm functional recipes before stable.",
+    "Forge skips one client-only JAR in the 75-file server pack; client-class accesses logged and caught.",
+    "Authentication Yggdrasil request fails by design in network-isolated test; no authenticated client tested.",
+    "Initial hostname warning in first namespace; isolated hostname added for subsequent boots.",
+    "GUI, translations in graphical client, save migration from user world, and English/Chinese server variants not tested."
+  ]
+}

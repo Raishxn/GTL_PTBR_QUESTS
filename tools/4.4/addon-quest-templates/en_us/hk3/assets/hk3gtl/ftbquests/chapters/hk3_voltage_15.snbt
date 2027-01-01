@@ -1,0 +1,1150 @@
+{
+  "filename": "hk3_voltage_15",
+  "id": "4B5A7F0760EDDB2A",
+  "title": "Integration Voltage CIV",
+  "subtitle": [
+    "Tier29-CIV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 30,
+  "icon": "hk3gtl:voltage_machine_casing_civ",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B5DC75B96526111",
+      "title": "From WSV to CIV",
+      "subtitle": "Co-assembly of the four systems: Energy-Conduction, Constraint, Reconstruction, and Cognition",
+      "description": ["Manufacture the four modules separately, then mount them onto the isolated backplate for co-curing. When assembling CIV casings, retain independent ports for all four systems.", "Conflicting-report reviews and wonder research rely on prior operating logs—preserve reports from distinct sources."],
+      "dependencies": [
+        "4B586D17875499F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B52786F32408A41",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wsv",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B58A59D17904637",
+      "title": "Four-System Interoperability Backplane",
+      "subtitle": "Reserve independent ports for all four systems",
+      "description": ["Combine previous-tier interfaces with Four-System Civilizational Unified Base Material into an interconnected backplane. All four systems link through their dedicated ports; downstream circuits and actuators take the entire backplane."],
+      "dependencies": [
+        "4B5DCD37A1A4F6E4",
+        "4B52C7B2C8A73F92",
+        "4B58558AF88A1976"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DE98196D58242",
+          "type": "item",
+          "item": "hk3gtl:quadrisystem_interoperability_backplane",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quadrisystem_interoperability_backplane",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5191B649C767F6",
+      "title": "Four-System State Coordinator",
+      "subtitle": "Align status and acknowledgment signals across all systems",
+      "description": ["Package local compute, memory, and timing into a State Coordinator to align and confirm status across all four systems. Working mainframes are supplied separately during final assembly."],
+      "dependencies": [
+        "4B58A59D17904637",
+        "4B54D6847FD5957F",
+        "4B5949A42E56A093"
+      ],
+      "tasks": [
+        {
+          "id": "4B540EBE2A0C7C0D",
+          "type": "item",
+          "item": "hk3gtl:quadrisystem_state_reconciler",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quadrisystem_state_reconciler",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5CCF2A903FF555",
+      "title": "Domain-Interlocked Operation Core",
+      "subtitle": "Complete inter-domain interlocking before executing mechanical operations",
+      "description": ["Assemble the domain-partitioned interlock mechanism on the previous-tier support, routing operating conditions from all four systems into a single actuator core. The finished unit installs into this tier's motion and transport components."],
+      "dependencies": [
+        "4B5191B649C767F6",
+        "4B510892DE6F743E",
+        "4B525BAF22D76495"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DC2E2DE669B78",
+          "type": "item",
+          "item": "hk3gtl:domain_interlocked_manipulator_core",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:domain_interlocked_manipulator_core",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B52162F5A7D0B45",
+      "title": "Four-System Heat-Exchange Hub",
+      "subtitle": "Route out four separate heat-exchange loops",
+      "description": ["Assemble four independent heat-exchange interfaces into the Heat Exchange Hub, preserving each system's supply and return loops. Discharge hot coolant generated during hermetic assembly separately."],
+      "dependencies": [
+        "4B54D6847FD5957F",
+        "4B5DCD37A1A4F6E4",
+        "4B5EAB5D0766FEF5"
+      ],
+      "tasks": [
+        {
+          "id": "4B5ACBC1EDC96332",
+          "type": "item",
+          "item": "hk3gtl:quadrisystem_thermal_exchange_hub",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quadrisystem_thermal_exchange_hub",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B59451C718B1F9B",
+      "title": "Final-Sequence Computing Processor Mainframe",
+      "subtitle": "Spacetime Assembly Line · WSV Power · CIV:C05",
+      "description": ["Main components: Final-Order Computing Supercomputer × 2.", "Supporting materials: Sustained-Civilization RAM Wafer × 512, Sustained-Civilization CPU × 32, Four-System Unified Civilization Base Material Plate × 128, Multiaxial Worldweave Backplate × 16.", "Use: Replaceable Service Interface Pod crafting and Herrscher of Sentience · Myriad Phenomena · Civilization Consensus Matrix master controller crafting."],
+      "dependencies": [
+        "4B5191B649C767F6",
+        "4B52162F5A7D0B45",
+        "4B510892DE6F743E",
+        "4B5F2E4515DC981D"
+      ],
+      "tasks": [
+        {
+          "id": "4B5971B79C005A47",
+          "type": "item",
+          "item": "hk3gtl:terminal_computation_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:terminal_computation_processor_mainframe",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5A1B643F27B96F",
+      "title": "Civilization Continuity Supercomputer",
+      "subtitle": "Circuit Assembly Line · WSV Power · CIV:C06",
+      "description": ["Main parts: Civilization Continuity Processor Assembly × 2.", "Supporting materials: Civilization Continuity RAM Chip × 256, Civilization Four-System Unified Base Material Composite Fine Wire × 512, World-Shaping Topological Routing Chip × 8.", "Usage: Integrated CIV Electric Motor assembly, Integrated CIV Electric Piston assembly."],
+      "dependencies": [
+        "4B5191B649C767F6",
+        "4B52162F5A7D0B45",
+        "4B510892DE6F743E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C1953329673DE",
+          "type": "item",
+          "item": "hk3gtl:civ_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civ_computer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B55115F4A7426F9",
+      "title": "CIV Electric Motor",
+      "subtitle": "Assembler · WSV Power · CIV:C07",
+      "description": ["Main parts: WSV Electric Motor × 2, Civilization Continuity Supercomputer × 2.", "Supporting materials: Quad-System Heat Exchange Hub × 4, Civilization Quad-System Unified Base Composite Fine Wire × 512, Civilization Quad-System Unified Base Rod × 32, Civilization Quad-System Unified Base Ring × 32.", "Used for: Integrated assembly of the CIV Electric Piston and CIV Electric Pump."],
+      "dependencies": [
+        "4B5CCF2A903FF555",
+        "4B5A1B643F27B96F",
+        "4B55C1E63A21B3A4"
+      ],
+      "tasks": [
+        {
+          "id": "4B57399DFE96293A",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_civ",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5D45371582EB09",
+      "title": "CIV Electric Piston",
+      "subtitle": "Assembler · WSV Power · CIV:C08",
+      "description": ["Main components: Civilizational-Continuity Supercomputer × 2, CIV Electric Motor × 1.", "Supporting materials: Four-System Heat-Exchange Hub × 4, Civilization Four-System Integrated Base Rod × 32, Civilization Four-System Integrated Base Plate × 32, Civilization Four-System Integrated Base Ring × 32.", "Used for: CIV Robot Arm Integrated Assembly, CEV Electric Piston Integrated Assembly."],
+      "dependencies": [
+        "4B55115F4A7426F9",
+        "4B55FCCCC9EE2F63"
+      ],
+      "tasks": [
+        {
+          "id": "4B572A45C9519A5E",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_civ",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5681A8C14DB9E0",
+      "title": "CIV Electric Pump",
+      "subtitle": "Assembler · WSV Power · CIV:C09",
+      "description": ["Main components: WSV Electric Pump × 2, Sustained-Civilization Supercomputer × 2, CIV Electric Motor × 1.", "Supporting materials: Four-System State Coordinator × 2, Four-System Civilizational Unified Base Material Plate × 32, Four-System Civilizational Unified Base Material Ring × 64, Four-System Civilizational Unified Base Material Foil × 256.", "Used for: CEV Electric Pump integrated assembly, Swappable Service Interface Bay fabrication."],
+      "dependencies": [
+        "4B55115F4A7426F9",
+        "4B5A9C26C12082CA"
+      ],
+      "tasks": [
+        {
+          "id": "4B529E6F52FB0BAD",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_civ",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5686CEF885ED13",
+      "title": "CIV Conveyor Module",
+      "subtitle": "Assembler · WSV Power · CIV:C10",
+      "description": ["Key components: WSV Conveyor Module × 2, Civilization Continuity Supercomputer × 2, CIV Electric Motor × 2.", "Supporting materials: Four-System Interop Backplate × 4, Four-System State Coordinator × 2, Four-System Unified Civilization Base Material Plate × 32, Four-System Unified Civilization Base Material Foil × 256.", "Used for: CEV Conveyor Module Integrated Assembly."],
+      "dependencies": [
+        "4B55115F4A7426F9",
+        "4B5564A4DB90FCDB"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B3AB5CF1B9A4F",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_civ",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5AA2239404F68C",
+      "title": "CIV Robot Arm",
+      "subtitle": "Assembler · WSV Power · CIV:C11",
+      "description": ["Main components: WSV Robot Arm × 2, Civilization-Continuity Supercomputer × 2, CIV Electric Motor × 2.", "Supporting materials: Four-System State Coordinator × 4, Four-System Interconnect Backplane × 8, Four-System Integrated Civilization Matrix Frame Assembly × 8, Four-System Integrated Civilization Matrix Rod × 32.", "Used for: CEV Robot Arm integrated assembly, Herrscher of Sentience · Myriad · Civilization Consensus Matrix Master Controller fabrication."],
+      "dependencies": [
+        "4B5D45371582EB09",
+        "4B5FC954E717BFB4"
+      ],
+      "tasks": [
+        {
+          "id": "4B512A52BB3F7D16",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_civ",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5EBFF8A38C06F2",
+      "title": "CIV Sensor",
+      "subtitle": "Assembler · WSV Power · CIV:C12",
+      "description": ["Key components: WSV Sensor × 2, Civilization Continuity Supercomputer × 2.", "Supporting materials: Four-System Heat-Exchange Hub × 4, Four-System Civilizational Unified Base Material Plate × 32, Four-System Civilizational Unified Base Material Ring × 32, Four-System Civilizational Unified Base Material Foil × 256.", "Used for: CIV Field Generator integrated assembly, CEV Sensor integrated assembly."],
+      "dependencies": [
+        "4B5A1B643F27B96F",
+        "4B59AE764DF3481F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B90045D0BF7B4",
+          "type": "item",
+          "item": "hk3gtl:sensor_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_civ",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B502D8896D1E3DC",
+      "title": "CIV Emitter",
+      "subtitle": "Assembler · WSV Power · CIV:C13",
+      "description": ["Main components: WSV Emitter × 2, Sustained-Civilization Supercomputer × 2.", "Supporting materials: Quad-System State Coordinator × 4, Quad-System Heat Exchange Hub × 4, Civilization Quad-System Unified Base Rod × 32, Civilization Quad-System Unified Base Composite Fine Wire × 256.", "Used for: CIV Field Generator Integrated Assembly, CEV Emitter Integrated Assembly."],
+      "dependencies": [
+        "4B5A1B643F27B96F",
+        "4B558B1BB8FB35FA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B89053B236A08",
+          "type": "item",
+          "item": "hk3gtl:emitter_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_civ",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B56BA011C237249",
+      "title": "CIV Field Generator",
+      "subtitle": "Assembler · WSV Power · CIV:C14",
+      "description": ["Main components: WSV Field Generator × 2, Civilization Continuity Supercomputer × 2, CIV Emitter × 4, CIV Sensor × 2.", "Supporting materials: Four-System Heat-Exchange Hub × 8, Four-System Unified Civilization Base Material Frame Assembly × 16, Four-System Unified Civilization Base Material Composite Fine Wire × 1024, Four-System Unified Civilization Base Material Foil × 512.", "Use: CEV Field Generator Integrated Assembly, Replaceable Service Interface Pod crafting."],
+      "dependencies": [
+        "4B5EBFF8A38C06F2",
+        "4B502D8896D1E3DC",
+        "4B5DD049049F9406"
+      ],
+      "tasks": [
+        {
+          "id": "4B520CD783EABFBB",
+          "type": "item",
+          "item": "hk3gtl:field_generator_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_civ",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A255D80872580",
+      "title": "Four-System Isolation Backplane",
+      "subtitle": "Route each of the four functions to its own output port",
+      "description": ["Use Boundary-Stabilizing Confinement Shell Material to fabricate an isolated backplane with through-interconnects and insulated edges. The four branches — conduction, confinement, reconstruction, and cognition — each use this backplane."],
+      "dependencies": [
+        "4B5D42853DBE1968",
+        "4B5BBBF746435F75"
+      ],
+      "tasks": [
+        {
+          "id": "4B5183A214C18B85",
+          "type": "item",
+          "item": "hk3gtl:four_system_isolation_backplane",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:four_system_isolation_backplane",
+      "x": 30,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5E9B11E6FC3F4A",
+      "title": "Four-System Interface Coupling Agent",
+      "subtitle": "Prepare a shared bonding medium for the four-way modules",
+      "description": ["Formulate the interface coupling agent using Tuning Origin Gold, stabilized liquid Honkai energy, and fresh carrier liquid, then route it to the four module crafting stations."],
+      "dependencies": [
+        "4B5D42853DBE1968"
+      ],
+      "tasks": [
+        {
+          "id": "4B5276BBE0E3A66B",
+          "type": "custom",
+          "title": "Complete 1 batch: Four-System Interface Coupling Agent",
+          "tags": [
+            "hk3gtl_quest_civ_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 34,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B59702C72F8EA6A",
+      "title": "Independent Energy-Conducting Module",
+      "subtitle": "Route energy-conducting material into an independent channel",
+      "description": ["Built on stable-bound confinement shell material, connect imaginary-coupled energy-band fine wire and impedance-graded coupling tape to the isolating backplane to craft the standalone energy-guiding module."],
+      "dependencies": [
+        "4B5A255D80872580",
+        "4B5E9B11E6FC3F4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B58D4D87EBA5869",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_1",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_1",
+      "x": 38,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5C31D41A029BA9",
+      "title": "Independent Constraint Module",
+      "subtitle": "Seal the anchor boundary and isolation layer together",
+      "description": ["Mount the anchored load-bearing ring, crack-arrest interlayer, and interface materials onto a separate backplate to make the Constraint System Module."],
+      "dependencies": [
+        "4B5A255D80872580",
+        "4B5E9B11E6FC3F4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B31D59A7DB423",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_2",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_2",
+      "x": 42,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5E8E45E6A73A2C",
+      "title": "Independent Reconstruction Module",
+      "subtitle": "Load actual replenishment stock into the reconstruction branch",
+      "description": ["Apply imaginary-reconstruction master alloy, composition-makeup feedstock, and anti-erosion coating onto the world-stabilizing containment shell body, then seal the makeup zone."],
+      "dependencies": [
+        "4B5A255D80872580",
+        "4B5E9B11E6FC3F4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5901C0CB15E41B",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_3",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_3",
+      "x": 46,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B54DDB801CC10C5",
+      "title": "Independent Cognitive Module",
+      "subtitle": "Read out zone status over independent lines",
+      "description": ["Combine a Soulium data substrate, quantum-bridge processor, clock-recovery assembly, and differential measurement bridge into a zoned readout circuit, then package it as a cognition module."],
+      "dependencies": [
+        "4B5A255D80872580",
+        "4B5E9B11E6FC3F4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C38947CE47003",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_4",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_4",
+      "x": 50,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B57F0E902E7596D",
+      "title": "Four-Series Co-Cured Billet",
+      "subtitle": "Merge only after all four modules are ready",
+      "description": ["Feed the separately built conduction, binding, reconstruction, and cognition modules into the co-curing step together. All four must be physically ready, with each interface routed out separately by the isolated backplate."],
+      "dependencies": [
+        "4B59702C72F8EA6A",
+        "4B5C31D41A029BA9",
+        "4B5E8E45E6A73A2C",
+        "4B54DDB801CC10C5"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C9BC1F8B2EB57",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_5",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_5",
+      "x": 54,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B581957530663C4",
+      "title": "Civilization Four-System Integrated Base Material Standard Billet",
+      "subtitle": "Encapsulate the four ports and finish sizing",
+      "description": ["Seal electrical, thermal, material, and readout interfaces onto the co-cured billet, then size it after cooling. The output supplies this tier's six forms and subsequent perpetual-service materials."],
+      "dependencies": [
+        "4B57F0E902E7596D"
+      ],
+      "tasks": [
+        {
+          "id": "4B56A6FD26C9D675",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_billet",
+      "x": 54,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B56648313820E90",
+      "title": "Four-System Zoned Integrated Plate",
+      "subtitle": "Lead four separate interfaces out from the plate surface",
+      "description": ["Attach the Energy-Conduction, Constraint, Reconstruction, and Cognition zones separately onto the backplate to make the Four-System Partitioned Integration Plate."],
+      "dependencies": [
+        "4B581957530663C4"
+      ],
+      "tasks": [
+        {
+          "id": "4B57D7E7C6D0E1BA",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_plate",
+      "x": 50,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5169DF2F36CDFE",
+      "title": "Four-Way Isolated Integrated Rod",
+      "subtitle": "Terminate each of the four internal rod channels separately",
+      "description": ["Keep four isolated channels inside the rod, terminating and encapsulating each one separately to make the unified rod."],
+      "dependencies": [
+        "4B581957530663C4",
+        "4B57C2F795B813DC"
+      ],
+      "tasks": [
+        {
+          "id": "4B52E2D49D6C9F5B",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_rod",
+      "x": 46,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B510892DE6F743E",
+      "title": "Four-System Independent-Port Frame",
+      "subtitle": "Assign each corner interface to one of the four systems",
+      "description": ["Install each system's independent interface at the four corners of the frame and connect them with a through-array to make the Four-System Independent Port Frame."],
+      "dependencies": [
+        "4B5169DF2F36CDFE",
+        "4B508B22870E1F24"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D24FA0B039DE1",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_frame",
+      "x": 42,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B54D6847FD5957F",
+      "title": "Four-Quadrant Integrated Interface Ring",
+      "subtitle": "Reserve one set of system ports in each quadrant",
+      "description": ["Lay interfaces and isolation layers across four quadrants, then close them into a ring while preserving each system's own dedicated ports."],
+      "dependencies": [
+        "4B5169DF2F36CDFE",
+        "4B56216F4E2D7726"
+      ],
+      "tasks": [
+        {
+          "id": "4B59710FB5CCDE66",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_ring",
+      "x": 38,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5DCD37A1A4F6E4",
+      "title": "Four-System Windowed Isolation Foil",
+      "subtitle": "Lead out the contacts from each thin section separately",
+      "description": ["Machine the backplane into thin sections, cut windows, and laminate while connecting each of the four system contacts separately to produce the windowed isolation foil."],
+      "dependencies": [
+        "4B56648313820E90",
+        "4B50212A69B5E25E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F122D43C47633",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_foil",
+      "x": 34,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B52C7B2C8A73F92",
+      "title": "Four-Way Independent Composite Fine Wire",
+      "subtitle": "Split sixteen fine wires into four distinct bundles",
+      "description": ["Split the fine wires into four channels of four wires each, then wrap them separately with insulating film and shielding to keep each system's connection independent."],
+      "dependencies": [
+        "4B5169DF2F36CDFE",
+        "4B588F9018481E6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B50F7715FD468EC",
+          "type": "item",
+          "item": "hk3gtl:civilization_quadrisystem_matrix_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_fine_wire",
+      "x": 30,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5C0187E115F91B",
+      "title": "CIV Machine Casing",
+      "subtitle": "Outfit the previous-tier core with four-system materials",
+      "description": ["Using a WSV machine block as the core, mount four-system integrated plates, frames, rings, and ports to craft your first batch of CIV machine blocks. Initial crafting runs at WSV tier."],
+      "dependencies": [
+        "4B56648313820E90",
+        "4B510892DE6F743E",
+        "4B54D6847FD5957F",
+        "4B586D17875499F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B538FB14C02E36B",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_civ",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_civ",
+      "x": 30,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B59EBCC9EE3BC68",
+      "title": "Disassemble the CIV Machine Casing",
+      "subtitle": "Recover an intact WSV casing",
+      "description": ["Disassemble the casing layer by layer to recover half of the intact four-system unified plates, frames, and rings. Damaged pieces go into sorted scrap; dedicated functional parts and potting materials are consumed during teardown."],
+      "dependencies": [
+        "4B5C0187E115F91B"
+      ],
+      "tasks": [
+        {
+          "id": "4B58EFBCC94FC75A",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_civ_n16"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_wsv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wsv",
+      "x": 30,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B51CC05798CB04F",
+      "title": "Civilization Four-System Integrated Base Material Scrap Separation",
+      "subtitle": "75% recovered, 25% solidified",
+      "description": ["Elute four-system integrated material scrap with Soul Steel process solvent and centrifuge it. Recovered components remake conduction, binding, reconstruction, and cognition modules. Collect spent solvent separately; the remaining quarter goes to solidification."],
+      "dependencies": [
+        "4B5D42853DBE1968"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A0EBF97877405",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_civ_n17"
+          ],
+          "item": "hk3gtl:civilization_quadrisystem_matrix_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_recovered_fraction",
+      "x": 34,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B5E901714948949",
+      "title": "Rebuild the four independent system modules",
+      "subtitle": "The guiding, confinement, reconstruction, and cognition modules can all be remade from recovered components",
+      "description": ["Recovered components can only replace part of the bulk material; top up the remainder with fresh material and supply full amounts of all functional additives. Next step: assemble all four modules separately, then co-cure."],
+      "dependencies": [
+        "4B5A255D80872580",
+        "4B5E9B11E6FC3F4A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F5A25AFD47B07",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_civ_n18"
+          ],
+          "item": "hk3gtl:civilization_quadrisystem_matrix_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:civilization_quadrisystem_matrix_stage_1",
+      "x": 38,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B53686EBA2472F9",
+      "title": "Civilization Four-System Integrated Base Material Tailings Containment",
+      "subtitle": "Process only non-rebuildable quad-system unified material tailings",
+      "description": ["Solidify the separated tailings into ash, usable as ordinary ash. Route the recoverable fraction separately to remake the four modules: conduction, confinement, reconstruction, and cognition."],
+      "dependencies": [
+        "4B5D42853DBE1968"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A79F8C06F4246",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_civ_n19"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 42,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B59DD5C06C14D59",
+      "title": "Independent Failover Assembly",
+      "subtitle": "Leave separate disconnect interfaces for energy, constraint, and control branches",
+      "description": ["Assemble each branch's disconnect interfaces into an independent failover switch assembly for four-system engineering and downstream facilities."],
+      "dependencies": [
+        "4B5D8D141FECC519",
+        "4B5A9C26C12082CA",
+        "4B5DD049049F9406"
+      ],
+      "tasks": [
+        {
+          "id": "4B50129BC5E04C0C",
+          "type": "item",
+          "item": "hk3gtl:independent_failover_manifold",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:independent_failover_manifold",
+      "x": 0,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B51C820096302E2",
+      "title": "Civilization Cognition Dome Controller",
+      "subtitle": "Complete initial build preparations at the previous-tier research institute",
+      "description": ["First finish the Civilization Cognitive Dome engineering trial and formal RN-CLE research at the previous-tier institute, then craft the Civilization Cognitive Dome controller to expand your research facilities."],
+      "dependencies": [
+        "4B55EF1E9B3DACDA",
+        "4B59DD5C06C14D59",
+        "4B5FC954E717BFB4",
+        "4B586D17875499F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B59893FD0C13D2B",
+          "type": "item",
+          "item": "hk3gtl:s05_civilization_cognition_dome",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:s05_civilization_cognition_dome",
+      "x": 4,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5E0F6DC2D857F5",
+      "title": "Herrscher of Death · Vitality · Matter Regeneration Ark Master Controller",
+      "subtitle": "Crafted in: Herrscher of Ice · Eternal Frost · Cryogenic Condensate Factory",
+      "description": ["After finishing RN-CCF and RN-MRA, follow the blueprint to build the Herrscher of Death · Vitality · Matter Regeneration Ark. Regenerating materials still takes power, so keep the Ark supplied. The controller for the Herrscher of Flame · Calamity · Stellar Foundry is also crafted by the Ark."],
+      "dependencies": [
+        "4B5DA22287EEF846",
+        "4B594D940B461D0C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C527480F7B139",
+          "type": "item",
+          "item": "hk3gtl:w07_matter_regeneration_ark",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:w07_matter_regeneration_ark",
+      "x": 30,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B50C398C1A91D2B",
+      "title": "Herrscher of Fire · Calamity Flame · Stellar Forge Master Controller",
+      "subtitle": "Craft machine: Herrscher of Death · Genesis · Matter Regeneration Ark",
+      "description": ["The Herrscher of Flamescion · Calamity Flame · Stellar Smelting Furnace requires RN-MRA and RN-SFF research. Build the furnace from the blueprint to validate extreme-heat operating conditions, then fire it up to craft the main controller for the Herrscher of Sentience · Myriad · Civilizational Consensus Matrix."],
+      "dependencies": [
+        "4B59E02E7D6A402B",
+        "4B5E0F6DC2D857F5"
+      ],
+      "tasks": [
+        {
+          "id": "4B51496FE452A8F3",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k08"
+          ],
+          "item": "hk3gtl:w08_stellar_casting_furnace",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w08_stellar_casting_furnace",
+      "x": 0,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B55CCA4D601F13B",
+      "title": "Herrscher of Earth · Fallen Star · Gravitational Singularity Foundry Master Controller",
+      "subtitle": "Crafted in: Herrscher of Sentience · Myriad · Civilization Consensus Matrix",
+      "description": ["Test simulated seeds do not count as civilization-engineering singularities. After finishing RN-CKV and RN-GSF, build Herrscher of Earth · Fallen Star · Gravitational Singularity Foundry Well to blueprint; only then can you certify singularity crafting and build the Herrscher of Dominance · Thousand Laws · Distributed Industrial Dominion Array master controller."],
+      "dependencies": [
+        "4B5049156571FB42",
+        "4B500FF210FA8348"
+      ],
+      "tasks": [
+        {
+          "id": "4B53BB6F3E31259C",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k10"
+          ],
+          "item": "hk3gtl:w10_gravitational_singularity_forge",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w10_gravitational_singularity_forge",
+      "x": 4,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B59A48A5F3C2FD2",
+      "title": "Herrscher of Binding · Discipline · Domain-Wide Energy Constraint Wall Master Controller",
+      "subtitle": "Crafted in: Herrscher of Dominance · Thousand Laws · Distributed Industrial Command Array",
+      "description": ["After finishing RN-DIO and RN-ECB, build the Herrscher of Binding · Discipline · Global Energy Containment Wall per the blueprint. During acceptance testing, record energy flow both with binding engaged and disengaged. Next, use it to craft the Herrscher of Corruption · Corroded Realm · Self-Computing Research Mother-Machine controller."],
+      "dependencies": [
+        "4B5DBCCB3FAC3E98",
+        "4B529183EBE8C67D"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F3A77F762206C",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k12"
+          ],
+          "item": "hk3gtl:w12_global_energy_constraint_wall",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w12_global_energy_constraint_wall",
+      "x": 8,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B55D60F52DF9C9F",
+      "title": "Conflicting Report Audit",
+      "subtitle": "Cross-check the original report, independent retests, and formula results",
+      "description": ["In the engineering test equipment, compare both original reports, the arbitrary-precision check, and the formula output. Separate recorded facts, derived inferences, and inconclusive elements to produce a contradiction-verification record."],
+      "dependencies": [
+        "4B5446D7FAF60899"
+      ],
+      "tasks": [
+        {
+          "id": "4B54834AF0F0B8EA",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_contradiction_review"
+          ],
+          "item": "hk3gtl:analyzed_honkai_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:analyzed_honkai_sample",
+      "x": 30,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B522E39065BAE09",
+      "title": "Myriad Civilization Consensus Matrix",
+      "subtitle": "RN-CKV · Civilization Engineering Acceptance Center · Programmed Circuit #7 (not consumed)",
+      "description": ["Inspection input: World-Model Carrier × 1 (returned), Paper × 2. The baseline sample is reusable.", "Preserve source texts and experimental origins; after independent re-verification, distinguish facts, inferences, and open questions. Research unlocks verifying knowledge with Herrscher of Sentience · Myriad · Civilization Consensus Matrix.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B51C820096302E2",
+        "4B55D60F52DF9C9F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5964A8A8624B71",
+          "type": "custom",
+          "title": "Complete the Myriad Civilization Consensus Matrix",
+          "tags": [
+            "hk3gtl_quest_rn_ckv"
+          ],
+          "icon": "hk3gtl:cognitive_composite"
+        }
+      ],
+      "icon": "hk3gtl:cognitive_composite",
+      "x": 0,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B53A013546F4FF4",
+      "title": "Thousand-Law Distributed Industrial Dominion",
+      "subtitle": "RN-DIO · Civilization Engineering Acceptance Center · Programmed Circuit 20 (not consumed)",
+      "description": ["Submit for inspection: Industrial Operations Drone × 1 (returned), Paper × 2. The reference sample is reusable.", "While the Civilization Energy Dispatch Hub's consumption reduction is active, have a second HK3 multiblock on the same team consume output produced by the first. The Acceptance Center verifies both batch records.", "Completing the research unlocks the Herrscher of Domination · Thousand Laws · Distributed Industrial Dominion Array; run its coordination recipe to obtain the Proof of Dominion.", "Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (adjusted by material pressure in advanced institutes).", "Formal research: 5,100 ticks, 2,161,727,821,137,838,080 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B51C820096302E2",
+        "4B5FED87D8CDDF57"
+      ],
+      "tasks": [
+        {
+          "id": "4B5993D6F13C6E7B",
+          "type": "custom",
+          "title": "Complete Thousand-Law Distributed Industrial Dominion",
+          "tags": [
+            "hk3gtl_quest_rn_dio"
+          ],
+          "icon": "hk3gtl:civilization_singularity"
+        }
+      ],
+      "icon": "hk3gtl:civilization_singularity",
+      "x": 4,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5DBCCB3FAC3E98",
+      "title": "Discipline Energy Constraint Wall",
+      "subtitle": "RN-ECB · Civilizational Engineering Acceptance Center · Programmed Circuit 19 (not consumed)",
+      "description": ["Submission: Replica Herrscher of Binding Core × 1 (returned), Paper × 2. The reference sample is reusable.", "Record input and output separately with restraint engaged and released. Suppressed energy is not refunded to your account. After researching, build the Herrscher of Binding · Precept · Domain-Wide Energy Restraint Wall and validate the energy barrier.", "Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (adjusted by material pressure in advanced institutes).", "Formal research: 3,840 ticks, 540,431,955,284,459,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B572144C9B98E32",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BE77AF39C2F75",
+          "type": "custom",
+          "title": "Complete the Discipline Energy Constraint Wall",
+          "tags": [
+            "hk3gtl_quest_rn_ecb"
+          ],
+          "icon": "hk3gtl:confining_composite"
+        }
+      ],
+      "icon": "hk3gtl:confining_composite",
+      "x": 8,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5049156571FB42",
+      "title": "Fallen Star Gravitational Singularity Foundry",
+      "subtitle": "RN-GSF · Civilization Engineering Acceptance Center · Programmed Circuit #6 (not consumed)",
+      "description": ["Submission: Soulsteel Anchoring Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Correlate compression responses with simulated-seed process logs; this test produces no civilization-engineering singularity. Research unlocks building the Herrscher of Earth · Fallen Star · Gravitational Singularity Foundry Well and certifying singularity production.", "Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (adjusted by material pressure in advanced institutes).", "Formal research: 3,840 ticks, 540,431,955,284,459,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B574F1B6BD2B7AE",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5460FF3138F797",
+          "type": "custom",
+          "title": "Complete Fallen Star Gravitational Singularity Foundry",
+          "tags": [
+            "hk3gtl_quest_rn_gsf"
+          ],
+          "icon": "hk3gtl:civilization_singularity"
+        }
+      ],
+      "icon": "hk3gtl:civilization_singularity",
+      "x": 12,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5DA22287EEF846",
+      "title": "Vitality Matter Regeneration Ark",
+      "subtitle": "RN-MRA · Civilizational Engineering Acceptance Center · Programmed Circuit 17 (not consumed)",
+      "description": ["Submit for inspection: Recovered Fuel Shell Material × 1 (returned), Paper × 2. Reference samples are reusable.", "Verify inputs, recovered outputs, and non-recoverable residues batch by batch. Each batch counts only once; acceptance grants no extra recovered material. Research unlocks regenerating materials in Herrscher of Death · Vitality · Matter Regeneration Ark—the recycling process still consumes energy.", "Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (adjusted by material pressure in advanced institutes).", "Formal research: 3,840 ticks, 540,431,955,284,459,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B528AA97B0DF3A7",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B570195B1173278",
+          "type": "custom",
+          "title": "Complete the Vitality Matter Regeneration Ark",
+          "tags": [
+            "hk3gtl_quest_rn_mra"
+          ],
+          "icon": "hk3gtl:reconstructing_composite"
+        }
+      ],
+      "icon": "hk3gtl:reconstructing_composite",
+      "x": 16,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B59E02E7D6A402B",
+      "title": "Calamity Flame Stellar Forging",
+      "subtitle": "RN-SFF · Civilization Engineering Acceptance Center · Programmed Circuit 18 (not consumed)",
+      "description": ["Submission: Limit-Forged Material × 1 (returned), Paper × 2. The reference sample is reusable.", "Check the high-temperature processing, cooling, and power-draw logs. The test piece is for inspection only. After researching, build the Herrscher of Flamescion · Calamity Flame · Stellar Forge Furnace to produce formal outputs and validate extreme-heat operation.", "Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (adjusted by material pressure in advanced institutes).", "Formal research: 3,840 ticks, 540,431,955,284,459,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B5C00437CD0C5D8",
+        "4B537DFEF740AACB",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B528C97123B2ECA",
+          "type": "custom",
+          "title": "Complete Calamity Flame Stellar Forging",
+          "tags": [
+            "hk3gtl_quest_rn_sff"
+          ],
+          "icon": "hk3gtl:extreme_casting_material"
+        }
+      ],
+      "icon": "hk3gtl:extreme_casting_material",
+      "x": 20,
+      "y": 42,
+      "optional": false
+    }
+  ]
+}

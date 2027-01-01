@@ -1,0 +1,1640 @@
+{
+  "filename": "hk3_voltage_08",
+  "id": "4B54B990B6155A8C",
+  "title": "Anchoring Voltage QAV",
+  "subtitle": [
+    "Tier22-QAV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 23,
+  "icon": "hk3gtl:voltage_machine_casing_qav",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B50E097E4620CD6",
+      "title": "Spatial Calibration Module Manufacturing",
+      "subtitle": "Calibrate spatial interfaces with the Replica Void Core",
+      "description": ["Process a Soulsteel Data Substrate and Replica Core of Void in the Replica Divine Key Assembly Center to craft the Spatial Calibration Module. Retain the Cryogenic Differential-Pressure Isolation Manifold fixture; the module continues to serve in observation, beacons, and future spatial engineering."],
+      "dependencies": [
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B03A6D23C5531",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_spatial_module"
+          ],
+          "item": "hk3gtl:spatial_calibration_module",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 30,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5128436BF42BF8",
+      "title": "Divine Key Encapsulation Frame",
+      "subtitle": "First complete the assembly of one real Divine Key component",
+      "description": ["Assemble the Soulsteel data substrate and packaging parts into the Divine Key frame. The actual assembly record supports follow-up Divine Key research and initial review, while the frame continues into the finished replica."],
+      "dependencies": [
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5896E90C4A08F8",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_key_housing"
+          ],
+          "item": "hk3gtl:divine_key_housing",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:divine_key_housing",
+      "x": 34,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5E53F8300CA9AF",
+      "title": "Replica Star of Eden",
+      "subtitle": "Complete final packaging for the Replica Rock Core",
+      "description": ["Combine the Divine Key Frame with the Replica Rock Core to craft the Replica Star of Eden, preparing it for upcoming related projects."],
+      "dependencies": [
+        "4B533F2846778D65"
+      ],
+      "tasks": [
+        {
+          "id": "4B5FD1840FDFBA4F",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_imitation_star_of_eden"
+          ],
+          "item": "hk3gtl:imitation_star_of_eden",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imitation_star_of_eden",
+      "x": 38,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5BF1D51D97F209",
+      "title": "Copy the Replica Hyperion Blueprint",
+      "subtitle": "Place both the original blueprint and the copy in your inventory",
+      "description": ["Use the existing Replica Hyperion Blueprint as the master copy, feeding in substrate, paper, and analytical reagent. The master and payload bay are retained, while spent reagent is collected separately. The quest requires two blueprints."],
+      "dependencies": [
+        "4B5E49064FACFD59"
+      ],
+      "tasks": [
+        {
+          "id": "4B57A94BBCE313AD",
+          "type": "item",
+          "item": "hk3gtl:imitation_hyperion_blueprint",
+          "count": 2,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imitation_hyperion_blueprint",
+      "x": 42,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5427832AA9F882",
+      "title": "Strengthen beacon observation",
+      "subtitle": "Cosmic Juggernaut Beacon · Programmed Circuit #2 (not consumed)",
+      "description": ["After receiving the Cocoon tech authorization from the first trial meeting, perform an amplified observation using the beacon. All three samples are returned; World Bubble coordinate research requires this boosted signal log."],
+      "dependencies": [
+        "4B5488E425C5FF10",
+        "4B50E097E4620CD6"
+      ],
+      "tasks": [
+        {
+          "id": "4B57D3862CE029D5",
+          "type": "custom",
+          "title": "Complete one batch: Enhanced Beacon Observation",
+          "tags": [
+            "hk3gtl_quest_existing_enhanced_beacon_signal"
+          ],
+          "icon": "hk3gtl:spatial_calibration_module"
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 30,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B5BD6FAD33255FB",
+      "title": "Electromagnetic response working conditions",
+      "subtitle": "Obtain polarized materials from the Replica Thunder Core",
+      "description": ["Process the Soulsteel data substrate with the Replica Thunder Core in the assembly center to produce polarized electromagnetic material. Collect hot coolant and save the electromagnetic response log for the dedicated Thunder research."],
+      "dependencies": [
+        "4B524978C39A250C",
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5827533612C0C8",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_electromagnetic_worktest"
+          ],
+          "item": "hk3gtl:polarized_electromagnetic_material",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:polarized_electromagnetic_material",
+      "x": 46,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B538067A289069C",
+      "title": "Cryogenic condensation working conditions",
+      "subtitle": "Preparation of cryogenic samples and temperature control recording",
+      "description": ["Process the Soulium data substrate with the Imitation Ice Core to obtain deep-cryogenic condensed material. Simultaneously save the actual cryogenic operating conditions and cooling receipts for verification in the Permafrost special research."],
+      "dependencies": [
+        "4B54533414333ADC",
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D41D5CE9B9482",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_cryogenic_worktest"
+          ],
+          "item": "hk3gtl:cryogenic_condensed_material",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:cryogenic_condensed_material",
+      "x": 50,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B537DFEF740AACB",
+      "title": "Extreme casting conditions",
+      "subtitle": "Preparation of precursor materials required for extremely hot processing",
+      "description": ["Treat a Soulsteel Data Substrate with the Replica Core of Flame to obtain extreme-casting material. Collect hot coolant and high-temperature operating logs to advance reactor and Blazing Flame research."],
+      "dependencies": [
+        "4B59EE579EB6CE9A",
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B543E8C83FD9E54",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_flame_worktest"
+          ],
+          "item": "hk3gtl:extreme_casting_material",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:extreme_casting_material",
+      "x": 54,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B574F1B6BD2B7AE",
+      "title": "Gravitational compression conditions",
+      "subtitle": "Replica Divine Key Assembly Center · Programmed Circuit #6 (not consumed)",
+      "description": ["Use the replica rock core as tooling to record compression and release responses for Fallen Star research. The Soulsteel data substrate is returned intact."],
+      "dependencies": [
+        "4B533F2846778D65"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B8A1181104688",
+          "type": "custom",
+          "title": "Complete one batch: Gravitational Compression Regime",
+          "tags": [
+            "hk3gtl_quest_existing_compression_worktest"
+          ],
+          "icon": "hk3gtl:soulium_data_substrate"
+        }
+      ],
+      "icon": "hk3gtl:soulium_data_substrate",
+      "x": 54,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B582C794236C289",
+      "title": "Fluid transport conditions",
+      "subtitle": "Replica Divine Key Assembly Center · Programmed Circuit #18 (not consumed)",
+      "description": ["Use the Replica Wind Core as tooling to collect hot coolant. The substrate is returned intact; the transport and heat-exchange records feed the Long Wind research."],
+      "dependencies": [
+        "4B55C2FACF1A9B92",
+        "4B5B36362C6BF5DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EF3912EC2F10A",
+          "type": "custom",
+          "title": "Complete one batch: Fluid Transport Operating Condition",
+          "tags": [
+            "hk3gtl_quest_existing_flow_worktest"
+          ],
+          "icon": "hk3gtl:soulium_data_substrate"
+        }
+      ],
+      "icon": "hk3gtl:soulium_data_substrate",
+      "x": 50,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B5A997BBB8B2A33",
+      "title": "Train Navigation Module Working Conditions",
+      "subtitle": "Fabricate a Hyperion Navigation Module in the Stationary Train",
+      "description": ["Send the spatial calibration module, data substrate, and packages into the Cosmic Juggernaut train and connect a stable transport medium. Keep the cryogenic differential-pressure isolation manifold tooling to craft the Imitation Hyperion Navigation Module."],
+      "dependencies": [
+        "4B54804DF6CCFEB5",
+        "4B5A3E4A2B3E1509"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A324A4A928572",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_train_navigation_module"
+          ],
+          "item": "hk3gtl:hyperion_navigation_module",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:hyperion_navigation_module",
+      "x": 46,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B5B4A3512E04E63",
+      "title": "Formal Bubble World Coordinate Solving",
+      "subtitle": "Connect probe observations to available target coordinates",
+      "description": ["Process the spatial probe and data substrate in the Coordinate Analysis Center and save the formal solution receipt. The world-model carrier and quadrature phase receiver remain as tooling; the resulting logs advance unmanned mining research."],
+      "dependencies": [
+        "4B58834EE21DFE00",
+        "4B58488BA5061858"
+      ],
+      "tasks": [
+        {
+          "id": "4B51E5C75C89902C",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_coordinate_solution"
+          ],
+          "item": "hk3gtl:spatial_calibration_module",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 42,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B5062E5553D873F",
+      "title": "From QEV to QAV",
+      "subtitle": "Three-Axis Anchoring and Unmanned Mining",
+      "description": ["Pre-tension the triaxial anchor cables before grouting to transfer load. Once the anchor field cures, the load-bearing billet is machined into QAV Casing components.", "Each dispatch console extraction consumes one located real bubble universe. Mining again requires a new target."],
+      "dependencies": [
+        "4B575076D5F34203"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AE2157B821EDE",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_qev",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_qev",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B51516BB43A2C92",
+      "title": "Triaxial Anchoring Interposer",
+      "subtitle": "Connect the dual input fields to the three-axis reference",
+      "description": ["Combine the three-axis reference and working-domain isolation layer onto the previous tier's interface, then connect this tier's printed board, clock, and lead-out structure."],
+      "dependencies": [
+        "4B5B35081715CDC4",
+        "4B5DE9FBF4314D00",
+        "4B579EB8767AA2A4"
+      ],
+      "tasks": [
+        {
+          "id": "4B59BFBEF1588A80",
+          "type": "item",
+          "item": "hk3gtl:triaxial_anchor_interposer",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:triaxial_anchor_interposer",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5324A618054C1B",
+      "title": "Reference-Frame Anchored Decoder",
+      "subtitle": "Reading reference frame changes and anchor point drift",
+      "description": ["Attach the prior decoder module to the triaxial interposer and package local compute, memory, and timing. It supplies reference-frame transforms and drift readings for downstream components."],
+      "dependencies": [
+        "4B51516BB43A2C92",
+        "4B5D238ED26E8E21",
+        "4B592BB2320D03D1"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A34289BF60F4A",
+          "type": "item",
+          "item": "hk3gtl:reference_frame_anchor_decoder",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:reference_frame_anchor_decoder",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B50D905A2FCF195",
+      "title": "Anchor-Gap Positioning Actuator",
+      "subtitle": "Actively locate anchor gaps on existing supports",
+      "description": ["Keep the previous-tier dual-channel support and add this tier's load-bearing structure and decoding control to build a positioning actuator ready for QAV components."],
+      "dependencies": [
+        "4B5324A618054C1B",
+        "4B5CE948D6826C57",
+        "4B59CDF9DC283EED"
+      ],
+      "tasks": [
+        {
+          "id": "4B53ACACDCC89F13",
+          "type": "item",
+          "item": "hk3gtl:anchor_gap_positioner",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchor_gap_positioner",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5CD42AFC17A634",
+      "title": "Anchor Field Airtight Lead-Out Assembly",
+      "subtitle": "Let the anchorage field interface and supply loop be led out separately",
+      "description": ["Expand the previous-tier thermal balance structure by adding independent pipe sections and bulkheads. Seal the anchor-field lead-out ports while preserving airtightness and loop isolation."],
+      "dependencies": [
+        "4B5D238ED26E8E21",
+        "4B5B35081715CDC4",
+        "4B509AAFC7A4F423"
+      ],
+      "tasks": [
+        {
+          "id": "4B5184B5CA348C3C",
+          "type": "item",
+          "item": "hk3gtl:anchored_hermetic_feedthrough",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_hermetic_feedthrough",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5E9201BCC7CA0F",
+      "title": "QAV Quantum-Coherent Processor Mainframe",
+      "subtitle": "Spacetime Assembly Line · QEV Power · QAV:C05",
+      "description": ["Main components: Quantum-Coherent Supercomputer × 2.", "Supporting materials: Quantum Coherent RAM Chip × 512, Quantum Coherent CPU × 32, Anchored Superlattice Structural Plate × 128, Vacuum-Shielded Quantum Socket × 16.", "Used for: Integrated assembly of the QAV Electric Motor and QAV Electric Piston."],
+      "dependencies": [
+        "4B5324A618054C1B",
+        "4B5CD42AFC17A634",
+        "4B5CE948D6826C57"
+      ],
+      "tasks": [
+        {
+          "id": "4B577660E366234F",
+          "type": "item",
+          "item": "hk3gtl:qav_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:qav_processor_mainframe",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B55250A84B8285D",
+      "title": "QAV Quantum Interference Supercomputer",
+      "subtitle": "Circuit Assembly Line · QEV Powered · QAV:C06",
+      "description": ["Main components: Quantum Interference Processor Assembly × 2.", "Supporting materials: Quantum Coherence RAM Wafer × 256, Anchored Superlattice Load-Bearing Material Fine Wire × 512, Interferometric Optical Routing Chip × 8.", "Used for: Quantum Interference Processor Mainframe final assembly."],
+      "dependencies": [
+        "4B5324A618054C1B",
+        "4B5CD42AFC17A634",
+        "4B5CE948D6826C57",
+        "4B5359A2298535A1"
+      ],
+      "tasks": [
+        {
+          "id": "4B50C86974F9FAB6",
+          "type": "item",
+          "item": "hk3gtl:quantum_interference_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quantum_interference_computer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B529EB0B03153EF",
+      "title": "QAV Entanglement Anchoring Processor Assembly",
+      "subtitle": "Circuit Assembly Line · QEV Power · QAV:C07",
+      "description": ["Main components: Entanglement Anchoring Processor × 2.", "Supporting materials: Quantum Coherence RAM Chip × 128, Anchored Superlattice Structural Plate × 64, Dual-Tagging Interface × 4.", "Usage: Final assembly of the Entanglement-Anchored Supercomputer."],
+      "dependencies": [
+        "4B5324A618054C1B",
+        "4B5CD42AFC17A634",
+        "4B5CE948D6826C57",
+        "4B56A3DE443E58AA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DDEBCC9CA5B8B",
+          "type": "item",
+          "item": "hk3gtl:entanglement_anchor_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:entanglement_anchor_assembly",
+      "x": 54,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5B6BFD76C82E31",
+      "title": "QAV Imaginary Anchoring Processor",
+      "subtitle": "Circuit Assembly Line · QEV Power · QAV:C08",
+      "description": ["Main components: Quantum-Coherent Supercomputer × 2.", "Supporting materials: Quantum Coherence RAM Wafer × 128, Quantum Coherence CPU × 8, Quantum Coherence Logic Die × 32.", "Used for: Final assembly of the Imaginary-Anchored Processor Assembly."],
+      "dependencies": [
+        "4B5324A618054C1B",
+        "4B5CD42AFC17A634",
+        "4B5CE948D6826C57"
+      ],
+      "tasks": [
+        {
+          "id": "4B566E99F43FA103",
+          "type": "item",
+          "item": "hk3gtl:imaginary_anchoring_processor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_anchoring_processor",
+      "x": 54,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5240DAAA1DA7E0",
+      "title": "QAV Electric Motor",
+      "subtitle": "Assembler · QEV Power · QAV:C09",
+      "description": ["Key components: QEV Electric Motor × 2, Quantum Coherent Processor Mainframe × 2.", "Supporting materials: Anchor-Field Hermetic Lead-Out Assembly × 4, Anchored Superlattice Load-Bearing Material Composite Fine Wire × 512, Anchored Superlattice Load-Bearing Material Rod × 32, Anchored Superlattice Load-Bearing Material Ring × 32.", "Used for: QAV Electric Piston Integrated Assembly, QAV Electric Pump Integrated Assembly."],
+      "dependencies": [
+        "4B50D905A2FCF195",
+        "4B5E9201BCC7CA0F",
+        "4B58815DF49B28EF"
+      ],
+      "tasks": [
+        {
+          "id": "4B548ED6F37B46D1",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_qav",
+      "x": 50,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5A5529AE68733C",
+      "title": "QAV Electric Piston",
+      "subtitle": "Assembler · QEV Power · QAV:C10",
+      "description": ["Main components: Quantum-Coherent Processor Mainframe × 2, QAV Electric Motor × 1.", "Supporting materials: Hermetic Anchor-Field Lead-Out Assembly × 4, Anchored Superlattice Structural Rod × 32, Anchored Superlattice Structural Plate × 32, Anchored Superlattice Structural Ring × 32.", "Used for: QAV Robot Arm integrated assembly, IMV Electric Piston integrated assembly."],
+      "dependencies": [
+        "4B5240DAAA1DA7E0",
+        "4B5B68E1E179BBC1"
+      ],
+      "tasks": [
+        {
+          "id": "4B50D68A7741F404",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_qav",
+      "x": 38,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5BC3E4DF1E7FF5",
+      "title": "QAV Electric Pump",
+      "subtitle": "Assembler · QEV Power · QAV:C11",
+      "description": ["Main parts: QEV Electric Pump × 2, Quantum Coherence Processor Mainframe × 2, QAV Electric Motor × 1.", "Supporting materials: Reference-Frame Anchoring Decoder × 2, Anchored Superlattice Load-Bearing Material Plate × 32, Anchored Superlattice Load-Bearing Material Ring × 64, Anchored Superlattice Load-Bearing Material Foil × 256.", "Uses: IMV Electric Pump Integrated Assembly, Differential-Pressure Containment Liner Assembly Crafting."],
+      "dependencies": [
+        "4B5240DAAA1DA7E0",
+        "4B5C9BB775F30E7B"
+      ],
+      "tasks": [
+        {
+          "id": "4B50E64A0F68598B",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_qav",
+      "x": 34,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B51ECAED0BBA537",
+      "title": "QAV Conveyor Module",
+      "subtitle": "Assembler · QEV Power · QAV:C12",
+      "description": ["Main components: QEV Conveyor Module × 2, Quantum Coherent Processor Mainframe × 2, QAV Electric Motor × 2.", "Supporting materials: Triaxial Anchoring Interposer × 4, Reference-Frame Anchoring Decoder × 2, Anchored Superlattice Load-Bearing Material Plate × 32, Anchored Superlattice Load-Bearing Material Foil × 256.", "Uses: IMV Conveyor Module Integrated Assembly."],
+      "dependencies": [
+        "4B5240DAAA1DA7E0",
+        "4B5EAC0CC749BDEF"
+      ],
+      "tasks": [
+        {
+          "id": "4B57635B600737C5",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_qav",
+      "x": 30,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B563E5F7F702155",
+      "title": "QAV Robot Arm",
+      "subtitle": "Assembler · QEV Power · QAV:C13",
+      "description": ["Main components: QEV Robot Arm × 2, Quantum Coherence Processor Mainframe × 2, QAV Electric Motor × 2.", "Supporting materials: Reference-Frame Anchor Decoder × 4, Triaxial Anchoring Interposer × 8, Anchored Superlattice Structural Frame × 8, Anchored Superlattice Structural Rod × 32.", "Used for: IMV Robot Arm integrated assembly, Large Honkai Energy Reactor Controller final assembly."],
+      "dependencies": [
+        "4B5A5529AE68733C",
+        "4B5953B3CED349F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B5660402E12DB5B",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_qav",
+      "x": 34,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5B1A1507CBB1F7",
+      "title": "QAV Sensor",
+      "subtitle": "Assembler · QEV Power · QAV:C14",
+      "description": ["Main components: QEV Sensor × 2, Quantum Coherent Processor Mainframe × 2.", "Supporting materials: Hermetic Anchor-Field Lead-Out Assembly × 4, Anchored Superlattice Structural Plate × 32, Anchored Superlattice Structural Ring × 32, Anchored Superlattice Structural Foil × 256.", "Usage: Integrated QAV Field Generator assembly, Integrated IMV Sensor assembly."],
+      "dependencies": [
+        "4B5E9201BCC7CA0F",
+        "4B5528655154A3ED"
+      ],
+      "tasks": [
+        {
+          "id": "4B5609D485AB466C",
+          "type": "item",
+          "item": "hk3gtl:sensor_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_qav",
+      "x": 46,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B57663E413585E3",
+      "title": "QAV Emitter",
+      "subtitle": "Assembler · QEV Power · QAV:C15",
+      "description": ["Main parts: QEV Emitter × 2, Quantum Coherence Processor Mainframe × 2.", "Supporting materials: Reference-Frame Anchor Decoder × 4, Anchor-Field Hermetic Lead-Out Assembly × 4, Anchored Superlattice Load-Bearing Material Rod × 32, Anchored Superlattice Load-Bearing Material Composite Fine Wire × 256.", "Used for: QAV Field Generator integrated assembly, IMV Emitter integrated assembly."],
+      "dependencies": [
+        "4B5E9201BCC7CA0F",
+        "4B5983D18028736A"
+      ],
+      "tasks": [
+        {
+          "id": "4B56B0C321FC2618",
+          "type": "item",
+          "item": "hk3gtl:emitter_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_qav",
+      "x": 42,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B524A0412C3A425",
+      "title": "QAV Force Field Generator",
+      "subtitle": "Assembler · QEV Power · QAV:C16",
+      "description": ["Key components: QEV Field Generator × 2, Quantum Coherent Processor Mainframe × 2, QAV Emitter × 4, QAV Sensor × 2.", "Supporting materials: Anchor-Field Airtight Feedthrough Assembly × 8, Anchored Superlattice Load-Bearing Material Frame Assembly × 16, Anchored Superlattice Load-Bearing Material Fine Wire × 1024, Anchored Superlattice Load-Bearing Material Foil × 512.", "Usage: Integrated IMV Field Generator assembly, Differential-Pressure Containment Liner Assembly manufacturing."],
+      "dependencies": [
+        "4B5B1A1507CBB1F7",
+        "4B57663E413585E3",
+        "4B5B09F891F81B91"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B4943DFDE0FFB",
+          "type": "item",
+          "item": "hk3gtl:field_generator_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_qav",
+      "x": 30,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5BA4B1A961AD76",
+      "title": "Triaxial Pretensioned Anchor Cable",
+      "subtitle": "First make the actual load-bearing anchor cable",
+      "description": ["Manufacture anchor cables from the previous-tier paired lattice and structural parts. Subsequent triaxial tensioning, interface coating, and shaping all consume these elements."],
+      "dependencies": [
+        "4B54F7A441537AA1"
+      ],
+      "tasks": [
+        {
+          "id": "4B56DA1A67C5544E",
+          "type": "item",
+          "item": "hk3gtl:triaxial_anchor_tendon",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:triaxial_anchor_tendon",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5113D26D467BBB",
+      "title": "Anchor Cable Stress-Transfer Grouting",
+      "subtitle": "Transfer the anchor cable load into the material body",
+      "description": ["Mix the grout from fresh materials to prepare the interface wetting and load-transfer medium. It supplies coating, tensioning assembly, and subsequent shaping processes."],
+      "dependencies": [
+        "4B5B96C20B5486BC",
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B54AA41B4E909BD",
+          "type": "custom",
+          "title": "Complete one batch: Anchor-Cable Stress-Transfer Grouting",
+          "tags": [
+            "hk3gtl_quest_qav_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B54CF65DDCCCD2A",
+      "title": "Directionally Constrained Coating Blank",
+      "subtitle": "Pre-embed the anchor cable end in the mating matrix",
+      "description": ["Coat the complete previous-tier substrate with a directional interface, embed the anchor-cable ends, and grout them in place so tension loads transfer through the interface into the main body."],
+      "dependencies": [
+        "4B5BA4B1A961AD76",
+        "4B5113D26D467BBB"
+      ],
+      "tasks": [
+        {
+          "id": "4B59EDA760F3F9FB",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_stage_1",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5AC2693129E448",
+      "title": "Triaxial Anchoring Load-Bearing Blank",
+      "subtitle": "Tension in three directions and then lock",
+      "description": ["Route the anchor cables along three axes, pre-tension each one, and lock them down. Pair with load-bearing rods, thrust stops, and bearings to transfer load into the coated matrix."],
+      "dependencies": [
+        "4B54CF65DDCCCD2A"
+      ],
+      "tasks": [
+        {
+          "id": "4B59C066A2270512",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_stage_2",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5D68226259FC65",
+      "title": "Anchor-Field Solidified Blank",
+      "subtitle": "After the physical tensioning is completed, solidify the interface",
+      "description": ["Cure the responsive interface onto the tensioned load-bearing blank to equalize contact loads. Preserve the triaxial force-transfer structure, then machine the end faces."],
+      "dependencies": [
+        "4B5AC2693129E448"
+      ],
+      "tasks": [
+        {
+          "id": "4B572FC46BC594E2",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_stage_3",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B55F2097B59F62F",
+      "title": "Anchored Superlattice Load-Bearing Material Standard Blank",
+      "subtitle": "Seal the exposed anchor cable ends after the length is determined.",
+      "description": ["Machine the end faces and seal exposed anchor cables to maintain triaxial load transfer. Standard billets proceed from here into six engineering forms."],
+      "dependencies": [
+        "4B5D68226259FC65"
+      ],
+      "tasks": [
+        {
+          "id": "4B518F9D350AD360",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_billet",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5FE62607DF1612",
+      "title": "Anchored Superlattice Load-Bearing Material Plate",
+      "subtitle": "Planar lay-ups bear load together with the thickness direction",
+      "description": ["Composite the Standard Billet with prior-tier plates, laying up in-plane plies and through-thickness ties. After grouting consolidation, it forms a load-bearing plate."],
+      "dependencies": [
+        "4B55F2097B59F62F"
+      ],
+      "tasks": [
+        {
+          "id": "4B59460D13A3AD8F",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_plate",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5B0D8BECDD8667",
+      "title": "Anchored Superlattice Load-Bearing Material Rod",
+      "subtitle": "Tension along the rod core and grout the end face to transmit force",
+      "description": ["Axially pre-tension the fine anchor cables and use end-face grouting to transfer the load into the rod body. Finished rods continue feeding frame, ring, and fine-wire fabrication."],
+      "dependencies": [
+        "4B55F2097B59F62F",
+        "4B5385AC86625747"
+      ],
+      "tasks": [
+        {
+          "id": "4B5CED751D0DB2E2",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_rod",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5CE948D6826C57",
+      "title": "Anchored Superlattice Load-Bearing Material Frame",
+      "subtitle": "Let the beam-corner anchor cables transmit the bending moment",
+      "description": ["Join the rods with the previous tier's frame, arranging anchor cables and load-transfer interfaces at the beam corners so the entire frame shares joint loads."],
+      "dependencies": [
+        "4B5B0D8BECDD8667",
+        "4B5802FBE1CFDB67"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D07C270975AF9",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_frame",
+      "x": 20,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5D238ED26E8E21",
+      "title": "Anchored Superlattice Load-Bearing Material Ring",
+      "subtitle": "The circumferential fibers and thrust surface jointly bear the force",
+      "description": ["Machine the load-bearing ring and install circumferential reinforcement and thrust structures. After grouting the interfaces in place, proceed to final casing assembly."],
+      "dependencies": [
+        "4B5B0D8BECDD8667",
+        "4B50B7179E3F37D8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EB5C508606A86",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_ring",
+      "x": 16,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5B35081715CDC4",
+      "title": "Anchored Superlattice Load-Bearing Material Foil",
+      "subtitle": "Reinforce thin layers with spreadable microcables",
+      "description": ["Composite the plate with the upstream thin foil and lay down a layer of carbon-nanotube micro-cables. After rolling thin, keep the load-bearing structure ready for packaging."],
+      "dependencies": [
+        "4B5FE62607DF1612",
+        "4B5B808A4014F1E3"
+      ],
+      "tasks": [
+        {
+          "id": "4B54BA20B3C28518",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_foil",
+      "x": 12,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5DE9FBF4314D00",
+      "title": "Anchored Superlattice Load-Bearing Material Composite Fine Wire",
+      "subtitle": "Continuous micro-bundle tensile support, end anchoring, and retention",
+      "description": ["Combine continuous micro-bundles, metal conductors, and thin insulation, locking the ends with anchor cables to create composite fine wire."],
+      "dependencies": [
+        "4B5B0D8BECDD8667",
+        "4B5B5E09A6EE0493"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E9981E66405A8",
+          "type": "item",
+          "item": "hk3gtl:anchored_superlattice_structure_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_fine_wire",
+      "x": 8,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5792CC8C53B87D",
+      "title": "First Batch of QAV Machine Casings",
+      "subtitle": "Install the triaxial load-bearing structure into the complete QEV casing",
+      "description": ["Gather this tier's plates, frames, and rings and mount them onto a complete QEV Machine Casing. Tension the anchor cables, inject load-transfer grout, and seal the interfaces to obtain your first QAV casings."],
+      "dependencies": [
+        "4B5FE62607DF1612",
+        "4B5CE948D6826C57",
+        "4B5D238ED26E8E21",
+        "4B575076D5F34203"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E90920AEE95EA",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_qav",
+      "x": 4,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B519447EE37117D",
+      "title": "QAV Casing Layered Disassembly",
+      "subtitle": "The previous-tier core is retained, and the outer layer is sorted and recycled.",
+      "description": ["Extract the intact QEV core and recover part of the load-bearing plates, frames, and rings. The remaining body becomes sorted scrap for further separation."],
+      "dependencies": [
+        "4B5792CC8C53B87D"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E8631A9990096",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_qav_n14"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_qev",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_qev",
+      "x": 0,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B57FEAD1D60670D",
+      "title": "QAV Classified Waste Separation",
+      "subtitle": "Separate bulk components eligible for replenishment",
+      "description": ["Wash surface deposits off the scrap, then centrifuge to separate the recoverable bulk from non-recyclable tailings. Route each to the reconstruction and solidification stages respectively."],
+      "dependencies": [
+        "4B5B96C20B5486BC",
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B581EFCA220D924",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_qav_n15"
+          ],
+          "item": "hk3gtl:anchored_superlattice_structure_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_recovered_fraction",
+      "x": 4,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B563815A9812551",
+      "title": "QAV Recycled Component Replenishment Reconstruction",
+      "subtitle": "Re-establish the interface between coating and anchor cable",
+      "description": ["Blend the recovered body with fresh previous-tier matrix and re-add anchor cables, fibers, and grout. The output goes back to the directional constraint-coated blank for triaxial tensioning, curing, and cutting."],
+      "dependencies": [
+        "4B5BA4B1A961AD76",
+        "4B5113D26D467BBB"
+      ],
+      "tasks": [
+        {
+          "id": "4B55956EECFE6857",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_qav_n16"
+          ],
+          "item": "hk3gtl:anchored_superlattice_structure_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:anchored_superlattice_structure_stage_1",
+      "x": 8,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B577B0E20011BC1",
+      "title": "QAV Tailings Solidification",
+      "subtitle": "Putting the finishing touches on the sealing of irrecoverable load-bearing materials",
+      "description": ["Encapsulate non-recoverable tailings into inert residue to obtain ash, completing the recovery handling for this portion of anchoring material."],
+      "dependencies": [
+        "4B5B96C20B5486BC",
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E0F91A7E8FA94",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_qav_n17"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 12,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B520DD98472FB32",
+      "title": "Unmanned Mining Payload Bay",
+      "subtitle": "Pack sampling, operation, and return storage together",
+      "description": ["Integrate sampling vessels, cutting payload, and return storage. Dispatch machines, resource probes, and industrial drones all require the payload bay first."],
+      "dependencies": [
+        "4B500BE5B02F854A",
+        "4B54D2F9D45C6F00",
+        "4B5C9BB775F30E7B",
+        "4B5B09F891F81B91"
+      ],
+      "tasks": [
+        {
+          "id": "4B549D2518BDAACB",
+          "type": "item",
+          "item": "hk3gtl:prospecting_payload_cartridge",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:prospecting_payload_cartridge",
+      "x": 30,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B50A56F1F891F7F",
+      "title": "Bubble World Unmanned Mining Dispatch Station",
+      "subtitle": "Manage access and payload for unmanned missions",
+      "description": ["After finishing unmanned mining research, craft the Dispatch Console controller. Connect the drone entry/exit and payload interfaces to keep preparing mining missions."],
+      "dependencies": [
+        "4B59A732020238B2",
+        "4B575076D5F34203"
+      ],
+      "tasks": [
+        {
+          "id": "4B515E981393FBA2",
+          "type": "item",
+          "item": "hk3gtl:i26_world_bubble_unmanned_mining_dispatch",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i26_world_bubble_unmanned_mining_dispatch",
+      "x": 34,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5CA50A7DDB3C98",
+      "title": "Legacy Technology Reverse-Engineering Lab",
+      "subtitle": "Prepare disassembly and inspection equipment for the legacy components brought back",
+      "description": ["After completing legacy tech research, craft the Reverse-Engineering Lab controller. Hook up the sampling payload and prior engineering parts to begin teardown and replication work."],
+      "dependencies": [
+        "4B56C2D92B2592ED"
+      ],
+      "tasks": [
+        {
+          "id": "4B56A45B166597CD",
+          "type": "item",
+          "item": "hk3gtl:i32_relic_technology_reverse_laboratory",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i32_relic_technology_reverse_laboratory",
+      "x": 38,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5DF7A3DE7C0765",
+      "title": "Unmanned Resource Probe",
+      "subtitle": "Add sampling and return storage to the spatial probe",
+      "description": ["Upgrade the space observation probe with a payload bay and sample-isolation structure. Finishing the build generates an actual unmanned assembly record for later research checks."],
+      "dependencies": [
+        "4B520DD98472FB32",
+        "4B5953B3CED349F0",
+        "4B58834EE21DFE00"
+      ],
+      "tasks": [
+        {
+          "id": "4B585900D48A925A",
+          "type": "item",
+          "item": "hk3gtl:unmanned_resource_probe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:unmanned_resource_probe",
+      "x": 42,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B583CD45E971C47",
+      "title": "Industrial Operations Drone",
+      "subtitle": "Install actual actuators on the detection platform",
+      "description": ["Start from the unmanned resource probe and add working payloads and actuators, expanding the unmanned platform from sampling to industrial operations while retaining its manufacturing record."],
+      "dependencies": [
+        "4B5DF7A3DE7C0765"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F60206F090C85",
+          "type": "item",
+          "item": "hk3gtl:industrial_work_drone",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:industrial_work_drone",
+      "x": 46,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B587E7100C837E4",
+      "title": "Reverse-Engineering Reproduction Sample",
+      "subtitle": "Turn real mining legacy data into research samples",
+      "description": ["Feed legacy records, substrates, and standard samples brought back from real mining into the Reverse Lab to create a reproduced sample. Collect spent analytical reagents and keep track of the data's provenance."],
+      "dependencies": [
+        "4B5CA50A7DDB3C98"
+      ],
+      "tasks": [
+        {
+          "id": "4B5269111434FFF2",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_reverse_engineering_specimen"
+          ],
+          "item": "hk3gtl:reverse_engineering_specimen",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:reverse_engineering_specimen",
+      "x": 38,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B5CB334EBC7110A",
+      "title": "Unmanned Real Bubble World Mining",
+      "subtitle": "Each mining run consumes one located World Bubble",
+      "description": ["Send an unmined, located real bubble universe along with a detector and spatial probe into the dispatch console. Each batch yields a resource bundle, and the bubble universe is consumed.", "Mining again requires a different target. Auxiliary fabrication neither consumes a Bubble Universe nor grants mining rewards."],
+      "dependencies": [
+        "4B50A56F1F891F7F"
+      ],
+      "tasks": [
+        {
+          "id": "4B594FB4E932FD43",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_unmanned_mining_dispatch"
+          ],
+          "item": "hk3gtl:worn_resource_probe",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:worn_resource_probe",
+      "x": 34,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B535AC10CB8CB3B",
+      "title": "Replica Cosmic Juggernaut",
+      "subtitle": "RN-CJK · Replica Divine Key Assembly Center · Programmed Circuit 10 (not consumed)",
+      "description": ["Inspect: Imitation Herrscher of the Void Core × 1 (returned), Paper × 2. The reference sample is reusable.", "Repeatedly calibrate against the same known coordinates to obtain a stable reading. After researching, build the beacon and stationary train separately from their blueprints; test pieces cannot replace formed structures. The final-review dimension is outside the usable scope.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."],
+      "dependencies": [
+        "4B5128436BF42BF8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E3A961B2A4F29",
+          "type": "custom",
+          "title": "Complete the Replica Cosmic Juggernaut",
+          "tags": [
+            "hk3gtl_quest_rn_cjk"
+          ],
+          "icon": "hk3gtl:i45_imitation_thousand_realms_train"
+        }
+      ],
+      "icon": "hk3gtl:i45_imitation_thousand_realms_train",
+      "x": 0,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5F116FA97D7110",
+      "title": "Divine Key Component Assembly",
+      "subtitle": "RN-DKE · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 1 (not consumed)",
+      "description": ["Inspection input: Circuit Packaging Assembly × 1 (returned), Paper × 2. The baseline sample is reusable.", "Test core packaging, interfaces, and shutdown behavior. Research unlocks the Replica Divine Key Assembly Center. Trial builds are for inspection only—each Divine Key has its own dedicated research.", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."],
+      "dependencies": [
+        "4B5407261AA82797",
+        "4B5FE5619D5A09F9"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E1D8FEFFC3D25",
+          "type": "custom",
+          "title": "Complete Divine Key component assembly",
+          "tags": [
+            "hk3gtl_quest_rn_dke"
+          ],
+          "icon": "hk3gtl:divine_key_housing"
+        }
+      ],
+      "icon": "hk3gtl:divine_key_housing",
+      "x": 4,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B5B96C20B5486BC",
+      "title": "Enhanced Reality Stabilization",
+      "subtitle": "RN-ERA · Honkai Sample Spectral Analysis Array · Programmed Circuit 1 (not consumed)",
+      "description": ["Submission: Soulsteel Anchoring Assembly × 1 (returned), Paper × 2. The reference sample is reusable.", "Keep the baseline consistent to compare stability drift before and after reinforcement. The test needs materials and power and can run in the current mode. Completing it unlocks advanced stabilization media and core recipes for the Reality Anchor.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B5F2FBB98E65C9E",
+        "4B5E4351A34E6E51"
+      ],
+      "tasks": [
+        {
+          "id": "4B585D43462CF5DB",
+          "type": "custom",
+          "title": "Complete enhanced reality stabilization",
+          "tags": [
+            "hk3gtl_quest_rn_era"
+          ],
+          "icon": "hk3gtl:soulium_anchor_component"
+        }
+      ],
+      "icon": "hk3gtl:soulium_anchor_component",
+      "x": 4,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5E49064FACFD59",
+      "title": "Replica Hyperion Blueprint Analysis",
+      "subtitle": "RN-HBD · Legacy Technology Reverse-Engineering Lab · Programmed Circuit 18 (not consumed)",
+      "description": ["After researching legacy tech reverse-engineering methods, dispatch unmanned World Bubble mining missions to recover Ship Engineering Archives from eligible runs.", "Analyze the raw archives to obtain the Replica Hyperion Blueprint and research logs. Each discovery is recorded once and grants one blueprint. Finishing the research unlocks engineering files for the replica ship.", "Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (the Advanced Research Institute adjusts for material pressure).", "Formal research: 1,620 ticks, 32,985,348,833,280 EU/t (combined across valid energy hatches)."],
+      "dependencies": [
+        "4B5CA50A7DDB3C98"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E990386559768",
+          "type": "custom",
+          "title": "Complete Replica Hyperion blueprint analysis",
+          "tags": [
+            "hk3gtl_quest_rn_hbd"
+          ],
+          "icon": "hk3gtl:imitation_hyperion_blueprint"
+        }
+      ],
+      "icon": "hk3gtl:imitation_hyperion_blueprint",
+      "x": 8,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B581DA378E5DC04",
+      "title": "Replica Ship Hull Components",
+      "subtitle": "RN-HCC · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 3 (not consumed)",
+      "description": ["Submit for inspection: Soul Steel Data Substrate × 1 (returned), Paper × 2. Reference samples are reusable.", "Machine and inspect keel connectors and propulsion interfaces. Test pieces are for inspection only. Completing the research unlocks hull parts in the Soulsteel Precision Machining Center and construction rigs in the Nanorobot Assembly Array, with no imaginary materials needed.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B5E49064FACFD59"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E9260570B61F6",
+          "type": "custom",
+          "title": "Complete replica ship hull components",
+          "tags": [
+            "hk3gtl_quest_rn_hcc"
+          ],
+          "icon": "hk3gtl:hyperion_keel_segment"
+        }
+      ],
+      "icon": "hk3gtl:hyperion_keel_segment",
+      "x": 16,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B50C826B7C24906",
+      "title": "Replica Ship System Integration",
+      "subtitle": "RN-HVI · Replica Divine Key Assembly Center · Programmed Circuit 11 (not consumed)",
+      "description": ["Inspection input: Replica Hyperion Navigation Module × 1 (returned), Paper × 2. The baseline sample is reusable.", "Commission power, control, and navigation interfaces together on the test loop, then shut down cleanly. The full ship can be built later. Research unlocks assembling and certifying the replica Hyperion; the full ship is still required for graduation.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B581DA378E5DC04"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A8CF9B4FC6FD6",
+          "type": "custom",
+          "title": "Complete replica ship system integration",
+          "tags": [
+            "hk3gtl_quest_rn_hvi"
+          ],
+          "icon": "hk3gtl:hyperion_navigation_module"
+        }
+      ],
+      "icon": "hk3gtl:hyperion_navigation_module",
+      "x": 0,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B56C2D92B2592ED",
+      "title": "Legacy Technology Analysis",
+      "subtitle": "RN-LTA · Honkai Sample Spectral Analysis Array · Programmed Circuit #31 (not consumed)",
+      "description": ["Submit for inspection: Real Mining Legacy Data × 1 (returned), Paper × 2. Reference samples are reusable.", "Use testing consumables to analyze records returned by unmanned missions and cross-check the original mission's success log. Ancient relic items require matching provenance. Completing the research unlocks physical reverse-engineering and log verification in the Legacy Tech Reverse Lab.", "Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (the Advanced Research Institute adjusts for material pressure).", "Formal research: 1,620 ticks, 32,985,348,833,280 EU/t (combined across valid energy hatches)."],
+      "dependencies": [
+        "4B5CB334EBC7110A"
+      ],
+      "tasks": [
+        {
+          "id": "4B503D52DC07630C",
+          "type": "custom",
+          "title": "Complete legacy technology analysis",
+          "tags": [
+            "hk3gtl_quest_rn_lta"
+          ],
+          "icon": "hk3gtl:reverse_engineering_specimen"
+        }
+      ],
+      "icon": "hk3gtl:reverse_engineering_specimen",
+      "x": 12,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5488E425C5FF10",
+      "title": "Quantum Institute Engineering",
+      "subtitle": "RN-QLE · Quantum Anomaly Observation Array · Programmed Circuit 2 (not consumed)",
+      "description": ["After the first successful quantum observation, simply keep the original records and equipment provenance — no repeat observation or sample resubmission is needed. After researching, you can build the Tier 3 Quantum Domain Institute to research World Bubble analysis.", "Research cost: 960 research points, or QCV Circuit × 4, Tungstensteel Plate × 72 (the advanced institute adjusts based on material pressure).", "Formal research: 960 ticks, 8,246,337,208,320 EU/t (combined across valid Energy Hatches)."],
+      "dependencies": [
+        "4B5DF7A7F7C2A319"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F15D0D5E9EDB9",
+          "type": "custom",
+          "title": "Complete the Quantum Research Institute project",
+          "tags": [
+            "hk3gtl_quest_rn_qle"
+          ],
+          "icon": "hk3gtl:spatial_probe"
+        }
+      ],
+      "icon": "hk3gtl:spatial_probe",
+      "x": 16,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5CD71B4E04B8A3",
+      "title": "Initial Observation of Quantum Anomalies",
+      "subtitle": "RN-QOM · Replica Cosmic Juggernaut · Beacon · Programmed Circuit 1 (not consumed)",
+      "description": ["Observe using 1 spatial calibration module and the reusable Honkai baseline sample. Retrieve the module after the beacon outputs to grant your team the observation record. Completing the research lets you observe the Sea of Quanta with the Quantum Anomaly Observation Array.", "Research cost: 960 research points, or QCV Circuit × 4, Tungstensteel Plate × 72 (the advanced institute adjusts based on material pressure).", "Formal research: 960 ticks, 8,246,337,208,320 EU/t (combined across valid Energy Hatches)."],
+      "dependencies": [
+        "4B57D65F2C2B4B06"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E70C662FA8E9A",
+          "type": "custom",
+          "title": "Complete initial observation of quantum anomalies",
+          "tags": [
+            "hk3gtl_quest_rn_qom"
+          ],
+          "icon": "hk3gtl:spatial_probe"
+        }
+      ],
+      "icon": "hk3gtl:spatial_probe",
+      "x": 20,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B533F2846778D65",
+      "title": "Replica Star of Eden",
+      "subtitle": "RN-SEK · Replica Divine Key Assembly Center · Programmed Circuit 13 (not consumed)",
+      "description": ["Inspect: Imitation Herrscher of Earth Core × 1 (returned), Paper × 2. The reference sample is reusable.", "Compare compression and release responses within the specified range. The test only outputs inspection pieces. Completing the research unlocks the 9th Divine Key for singularities and Simulated World Bubbles (does not grant time acceleration).", "Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (adjusted by material pressure in advanced institutes).", "Formal research: 840 ticks, 2,061,584,302,080 EU/t (total across valid energy hatches)."],
+      "dependencies": [
+        "4B54FB191FF02254",
+        "4B5128436BF42BF8"
+      ],
+      "tasks": [
+        {
+          "id": "4B57FE9050FFF2DE",
+          "type": "custom",
+          "title": "Complete the Replica Star of Eden",
+          "tags": [
+            "hk3gtl_quest_rn_sek"
+          ],
+          "icon": "hk3gtl:imitation_star_of_eden"
+        }
+      ],
+      "icon": "hk3gtl:imitation_star_of_eden",
+      "x": 24,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B500BE5B02F854A",
+      "title": "Unmanned Operating Unit Assembly",
+      "subtitle": "RN-UAA · Honkai Sample Spectral Analysis Array · Programmed Circuit #2 (not consumed)",
+      "description": ["Submit for inspection: Unprogrammed Nanobot × 1 (returned), Paper × 2. The reference sample is reusable.", "Test actuator drive, command response, and halt functions. This trial does not dispatch a mining mission. After research, the Soulsteel Precision Machining Center supplies parts to build probes and drones in the Nanobot Assembly Array.", "Use the World Bubble Autonomous Mining Dispatch Station to run missions. Repairs additionally require UPR research.", "Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (the Advanced Research Institute adjusts for material pressure).", "Formal research: 1,620 ticks, 32,985,348,833,280 EU/t (combined across valid energy hatches)."],
+      "dependencies": [
+        "4B54804DF6CCFEB5"
+      ],
+      "tasks": [
+        {
+          "id": "4B560E7AFD01E071",
+          "type": "custom",
+          "title": "Complete unmanned operating unit assembly",
+          "tags": [
+            "hk3gtl_quest_rn_uaa"
+          ],
+          "icon": "hk3gtl:industrial_work_drone"
+        }
+      ],
+      "icon": "hk3gtl:industrial_work_drone",
+      "x": 12,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B59A732020238B2",
+      "title": "Unmanned Bubble World Mining",
+      "subtitle": "RN-UED · Nanorobot Assembly Array · Programmed Circuit #4 (not consumed)",
+      "description": ["Submit for inspection: Space Observation Probe × 1 (returned), Paper × 2. Reference samples are reusable.", "Verify target identity and status, then check navigation, payload, comms, and return protocols on the test bench. The bench yields no resources. Research unlocks dispatch-console mining; each located real bubble universe can only be mined once, yielding fluids as well.", "Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (the Advanced Research Institute adjusts for material pressure).", "Formal research: 1,620 ticks, 32,985,348,833,280 EU/t (combined across valid energy hatches)."],
+      "dependencies": [
+        "4B5B4A3512E04E63",
+        "4B5DF7A3DE7C0765"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C2015930B181B",
+          "type": "custom",
+          "title": "Complete unmanned Bubble World mining",
+          "tags": [
+            "hk3gtl_quest_rn_ued"
+          ],
+          "icon": "hk3gtl:unmanned_resource_probe"
+        }
+      ],
+      "icon": "hk3gtl:unmanned_resource_probe",
+      "x": 24,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B5FE5619D5A09F9",
+      "title": "Replica Void Core",
+      "subtitle": "RN-VCA · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 5 (not consumed)",
+      "description": ["Submit for inspection: Honkai Crystal Seed × 1 (returned), Paper × 2. Reference samples are reusable.", "Measure spatial positioning deviation against the same baseline, recording the tooling, field, and test-crystal sources. After researching, you can craft the Imitation Void Core and research spatial components.", "Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (the advanced institute adjusts based on material pressure).", "Formal research: 720 ticks, 515,396,075,520 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B5B96C20B5486BC"
+      ],
+      "tasks": [
+        {
+          "id": "4B545B1407712981",
+          "type": "custom",
+          "title": "Complete the Replica Void Core",
+          "tags": [
+            "hk3gtl_quest_rn_vca"
+          ],
+          "icon": "hk3gtl:imitation_void_core"
+        }
+      ],
+      "icon": "hk3gtl:imitation_void_core",
+      "x": 8,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B54804DF6CCFEB5",
+      "title": "Bubble World Coordinate Analysis",
+      "subtitle": "RN-WCP · Quantum Anomaly Observation Array · Programmed Circuit 1 (not consumed)",
+      "description": ["Submit for inspection: Space Observation Probe × 1 (returned), Paper × 2. Reference samples are reusable.", "Fit target error against raw observations. The experiment only produces a research record. After researching, solve formal coordinates in the Bubble Universe Coordinate Resolver for unmanned missions.", "Research cost: 1,440 research points, or QCV Circuit × 6 and Naquadah Alloy Plate × 72 (adjusted by material pressure in advanced institutes).", "Formal research: 1,440 ticks, 8,246,337,208,320 EU/t (combined across active energy hatches)."],
+      "dependencies": [
+        "4B5427832AA9F882",
+        "4B5DAE3681232992"
+      ],
+      "tasks": [
+        {
+          "id": "4B5072E26AD74851",
+          "type": "custom",
+          "title": "Complete Bubble World coordinate analysis",
+          "tags": [
+            "hk3gtl_quest_rn_wcp"
+          ],
+          "icon": "hk3gtl:spatial_calibration_module"
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 20,
+      "y": 36,
+      "optional": false
+    }
+  ]
+}
