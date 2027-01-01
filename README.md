@@ -48,10 +48,13 @@ O **10th** usa o [pacote funcional fornecido pelo mantenedor](https://drive.goog
 
 ## Arquivos de tradução
 
+**Enhanced 4.4 (candidata em revisão; binários privados):** [instruções e fontes](tools/4.4/README.md). Os addons novos devem ser fornecidos localmente pelo usuário; sem alterações nas releases existentes.
+
 Para quem já tem uma instância e deseja aplicar a tradução manualmente, os arquivos continuam disponíveis no repositório. Use somente a pasta correspondente à versão exata do seu modpack.
 
 | Versão | Português do Brasil | English |
 | --- | --- | --- |
+| GregTech Leisure Enhanced 4.4 (candidata) | [PT-BR](GregTech-Leisure-Enhanced-4.4/) | [English](en_us/GregTech-Leisure-Enhanced-4.4/) |
 | GregTech Leisure 增强版 3.9.3 | [PT-BR](GregTech-Leisure-Enhanced-3.9.3/) | [English](en_us/GregTech-Leisure-Enhanced-3.9.3/) |
 | GregTech Leisure 增强版 3.8 | [PT-BR](GregTech-Leisure-Enhanced-3.8/) | [English](en_us/GregTech-Leisure-Enhanced-3.8/) |
 | GregTech Leisure 增强版 3.1 | [PT-BR](GregTech-Leisure-Enhanced-3.1/) | [English](en_us/GregTech-Leisure-Enhanced-3.1/) |

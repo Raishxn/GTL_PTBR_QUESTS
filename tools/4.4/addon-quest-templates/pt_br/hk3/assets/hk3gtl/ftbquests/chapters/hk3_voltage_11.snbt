@@ -1,0 +1,1603 @@
+{
+  "filename": "hk3_voltage_11",
+  "id": "4B595DD41265D085",
+  "title": "Tensão de Reconstrução IRV",
+  "subtitle": [
+    "Tier25-IRV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 26,
+  "icon": "hk3gtl:voltage_machine_casing_irv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B5B4E2E70BE302B",
+      "title": "Réplica do Arquivo do Vazio",
+      "subtitle": "Instale o Núcleo da Razão imitado na estrutura da Chave Divina",
+      "description": ["Após concluir a pesquisa correspondente, combine a estrutura de Chave Divina e o Núcleo da Razão Réplica no centro de montagem para fabricar uma réplica do Arquivo do Vazio. O Coletor de Isolamento de Pressão Diferencial Criogênica é mantido como ferramenta."],
+      "dependencies": [
+        "4B526B218167CA96"
+      ],
+      "tasks": [
+        {
+          "id": "4B57FBE594BC2BD0",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_imitation_void_archives"
+          ],
+          "item": "hk3gtl:imitation_void_archives",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imitation_void_archives",
+      "x": 0,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B585FD4ED211C2C",
+      "title": "Réplica do Juramento de Judas",
+      "subtitle": "Conclua o encapsulamento final do Núcleo de Restrição Imitado",
+      "description": ["Monte a estrutura da Chave Divina com a réplica do núcleo de restrição para criar a réplica do Juramento de Judá, preservando a pesquisa e a rastreabilidade dos componentes."],
+      "dependencies": [
+        "4B5A928D87B43C2A"
+      ],
+      "tasks": [
+        {
+          "id": "4B58D5DE860C1DE1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_imitation_oath_of_judah"
+          ],
+          "item": "hk3gtl:imitation_oath_of_judah",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imitation_oath_of_judah",
+      "x": 4,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B572144C9B98E32",
+      "title": "Condições de Abertura e Fechamento de Restrição",
+      "subtitle": "Centro de Montagem de Chaves Divinas Imitadas · Circuito Programado 5 (não consumido)",
+      "description": ["Use o Núcleo de Restrição Réplica como ferramenta para registrar separadamente a resposta e o resfriamento com a restrição ativada e desativada, para conferência na pesquisa de Disciplina. O substrato inspecionado é devolvido intacto."],
+      "dependencies": [
+        "4B5A928D87B43C2A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BB4A0E8494CD1",
+          "type": "custom",
+          "title": "Conclua um lote: Ciclo de Abertura e Fechamento de Restrição",
+          "tags": [
+            "hk3gtl_quest_existing_binding_worktest"
+          ],
+          "icon": "hk3gtl:soulium_data_substrate"
+        }
+      ],
+      "icon": "hk3gtl:soulium_data_substrate",
+      "x": 8,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B5F5CC41DB9BC86",
+      "title": "Condições de Ancoragem Imaginária",
+      "subtitle": "Matriz de Ancoragem do Espaço Imaginário · Circuito Programado 1 (não consumido)",
+      "description": ["Insira o conjunto de ancoragem e o módulo de calibração e forneça meio de estabilização. Ambos os itens são devolvidos; conecte o meio usado a outra saída. As pesquisas de coleta e sustentação exigem este registro de ancoragem."],
+      "dependencies": [
+        "4B5C8D8E0D9C8913"
+      ],
+      "tasks": [
+        {
+          "id": "4B547CE288F104FA",
+          "type": "custom",
+          "title": "Conclua um lote: Regime de Ancoragem Imaginária",
+          "tags": [
+            "hk3gtl_quest_existing_imaginary_anchor"
+          ],
+          "icon": "hk3gtl:soulium_anchor_component"
+        }
+      ],
+      "icon": "hk3gtl:soulium_anchor_component",
+      "x": 12,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B5E2B16BECEA3F2",
+      "title": "Captura Integral de Mundo-Bolha Real",
+      "subtitle": "Matriz de Captura Integral de Bolhas de Mundo · Circuito Programado 1 (não consumido)",
+      "description": ["Prepare um contêiner de contenção vazio, componentes de ancoragem e meio de restrição para capturar um universo-bolha real. Após selá-lo, guarde o registro de captura para a pesquisa de reciclagem de terminação."],
+      "dependencies": [
+        "4B527B4505AD67DB"
+      ],
+      "tasks": [
+        {
+          "id": "4B509E3A5AB5D77F",
+          "type": "custom",
+          "title": "Concluir 1 lote: Captura Integral de Bolha de Mundo Real",
+          "tags": [
+            "hk3gtl_quest_existing_world_bubble_capture"
+          ],
+          "icon": "hk3gtl:sealed_real_world_bubble"
+        }
+      ],
+      "icon": "hk3gtl:sealed_real_world_bubble",
+      "x": 16,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B53196505DB3E55",
+      "title": "Encerramento e Reciclagem de Mundo-Bolha Real",
+      "subtitle": "Conclua uma liquidação real em um alvo já capturado",
+      "description": ["Envie um Universo Bolha real selado junto com o conjunto de terminação para a recicladora a fim de concluir a recuperação de término e salvar o registro daquele alvo. Colete restos do vaso, fragmentos de Soulium e refrigerante quente antes de prosseguir para a pesquisa de construção simulada."],
+      "dependencies": [
+        "4B5AE7672501970C"
+      ],
+      "tasks": [
+        {
+          "id": "4B51311EE0549922",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_world_bubble_termination"
+          ],
+          "item": "hk3gtl:bubble_container_remnant",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:bubble_container_remnant",
+      "x": 20,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B5ADBB041563AE4",
+      "title": "Construção de Mundo-Bolha Simulado",
+      "subtitle": "Inicie um novo lote de simulação a partir de uma semente material",
+      "description": ["Insira Sementes de Matéria, Placas de Aço da Alma, Substratos de Dados e um Núcleo de Restrição Réplica no Construtor para iniciar um novo lote simulado. Registre a origem da construção para obter um Universo-Bolha Simulado Instável e prosseguir com pesquisa e processamento."],
+      "dependencies": [
+        "4B5CB701BE9957C3"
+      ],
+      "tasks": [
+        {
+          "id": "4B521320D5567951",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_simulated_world_construction"
+          ],
+          "item": "hk3gtl:unstable_simulated_world_bubble",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:unstable_simulated_world_bubble",
+      "x": 24,
+      "y": 32,
+      "optional": true
+    },
+    {
+      "id": "4B54B882F404DD20",
+      "title": "Estabilização de Mundo-Bolha Simulado",
+      "subtitle": "Conclua a estabilização do mesmo lote de construção",
+      "description": ["Envie a Bolha de Mundo simulada construída e os componentes de ancoragem ao estabilizador, consumindo meio de sustentação e refrigerante. Preserve a identidade do lote para receber a Bolha de Mundo Simulada Estabilizada e o recibo real de estabilização."],
+      "dependencies": [
+        "4B50C16AC50F4768"
+      ],
+      "tasks": [
+        {
+          "id": "4B57B256077AA6C1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_simulated_world_stabilization"
+          ],
+          "item": "hk3gtl:stable_simulated_world_bubble",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:stable_simulated_world_bubble",
+      "x": 24,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5BD7EC611C294E",
+      "title": "Encerramento e Reciclagem de Mundo-Bolha Simulado",
+      "subtitle": "Integre a construção, estabilização e reciclagem do mesmo lote",
+      "description": ["Envie o mesmo lote de Bolhas de Mundo simuladas, já construídas e estabilizadas, para a recicladora. Conclua a liquidação de encerramento e colete os restos do recipiente e sementes de matéria; o recibo completo do mesmo lote fecha a cadeia de registros simulados exigida para a segunda auditoria."],
+      "dependencies": [
+        "4B5318E2082C834E"
+      ],
+      "tasks": [
+        {
+          "id": "4B59F9B786633760",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_simulated_world_termination"
+          ],
+          "item": "hk3gtl:bubble_container_remnant",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:bubble_container_remnant",
+      "x": 20,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B58ABAB7F336F17",
+      "title": "Condições de Operação do Módulo de Retransmissão de Rota",
+      "subtitle": "Fabrique um módulo de calibração espacial para os equipamentos da rota",
+      "description": ["Envie duas sondas espaciais, substrato de dados e encapsulamento para o equipamento de rota junto com meio de transporte estável. O sinalizador e o estojo de rede mundial permanecem como gabaritos, gerando o módulo de calibração para a engenharia espacial seguinte."],
+      "dependencies": [
+        "4B55DE40DABD7BDD"
+      ],
+      "tasks": [
+        {
+          "id": "4B52BD418C6B63BC",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_route_relay_module"
+          ],
+          "item": "hk3gtl:spatial_calibration_module",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 16,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B5BBAC5EA88F163",
+      "title": "Comparação de Fontes dos Três Domínios",
+      "subtitle": "Verifique separadamente a coleta, a construção simulada e a observação imaginária",
+      "description": ["Processe a amostra padrão no Laboratório de Engenharia Reversa e confira registros reais de três lotes distintos: coleta líquida, construção simulada e observação imaginária. Guarde a origem dos três domínios e os resultados da análise para depuração de interfaces e revalidação futura."],
+      "dependencies": [
+        "4B5C5F6C9A6EBA8C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5266346FE208F4",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_three_domain_analysis"
+          ],
+          "item": "hk3gtl:analyzed_honkai_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:analyzed_honkai_sample",
+      "x": 12,
+      "y": 36,
+      "optional": true
+    },
+    {
+      "id": "4B509B843BB675ED",
+      "title": "De ICV para IRV",
+      "subtitle": "Reconstrução de Ligas e Comparação de Três Domínios",
+      "description": ["Reponha primeiro a composição da carga triada, depois realize fusão, recozimento e alívio de pressão. Ao fabricar a carcaça, mantenha o Bloco de Carcaça ICV intacto.", "Universos-Bolha reais e simulados têm cada um sua própria recicladora de encerramento. Mantenha os registros de origem separados ao fazer comparações entre os três domínios."],
+      "dependencies": [
+        "4B56262CD0FE0662"
+      ],
+      "tasks": [
+        {
+          "id": "4B53A79AF97C1899",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_icv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_icv",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5A107779BBFE70",
+      "title": "Chip de Mapeamento de Reconstrução",
+      "subtitle": "Salve o mapeamento de conexões para as interfaces de reconstrução",
+      "description": ["Processe o interposer de condução direcional junto com placas, folhas e fios de liga de reconstrução para fabricar o chip de mapeamento. Esse chip fornece pontos de conexão verificáveis pelos equipamentos seguintes."],
+      "dependencies": [
+        "4B55FA9B6755D3AE",
+        "4B51AB271C65658D",
+        "4B5858E0D29AF645"
+      ],
+      "tasks": [
+        {
+          "id": "4B5700D5400727DB",
+          "type": "item",
+          "item": "hk3gtl:reconstruction_mapping_tile",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:reconstruction_mapping_tile",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5E0DA0C9780DBB",
+      "title": "Escalonador de Topologia Reversível",
+      "subtitle": "Salve separadamente a tabela de mapeamento estrutural e a sequência de operações",
+      "description": ["Conecte o chip de mapeamento ao núcleo escalonador anterior e encapsule CPU e RAM locais. O Escalonador Topológico Reversível gerencia a tabela de conexões e a ordem de execução das tarefas de reconstrução."],
+      "dependencies": [
+        "4B504A00AE9D3080",
+        "4B5A107779BBFE70",
+        "4B5C12D4075281D2"
+      ],
+      "tasks": [
+        {
+          "id": "4B56E51F72E0BE34",
+          "type": "item",
+          "item": "hk3gtl:reversible_topology_scheduler",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:reversible_topology_scheduler",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B51D732F51F5539",
+      "title": "Junta de Remanufatura Indexável",
+      "subtitle": "Permita que as juntas de reconstrução façam posicionamento indexado",
+      "description": ["Adicione hastes e anéis de liga de reconstrução e um escalonador ao bloco servo isolado para montar a articulação de remanufatura. Ela já reserva estrutura de alinhamento e pré-carga para desmontagens repetidas."],
+      "dependencies": [
+        "4B5D8F353CB429BB",
+        "4B5E0DA0C9780DBB",
+        "4B53A74264E8AA6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5276C165E37FF6",
+          "type": "item",
+          "item": "hk3gtl:indexed_remanufacture_joint",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:indexed_remanufacture_joint",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5ACE2380A763DC",
+      "title": "Bloco Trocador de Calor para Meios Separados",
+      "subtitle": "Realize a troca térmica separada entre diferentes meios de processo",
+      "description": ["Expanda canais independentes e portas de drenagem na placa fria de contracorrente original. O bloco trocador de calor permite que as operações de reconstrução tratem meios distintos antes de retorná-los aos seus circuitos."],
+      "dependencies": [
+        "4B5516FD206DEE91",
+        "4B5C12D4075281D2",
+        "4B51AB271C65658D"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B17C37B1753CE",
+          "type": "item",
+          "item": "hk3gtl:segregated_media_exchange_block",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:segregated_media_exchange_block",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5ED1C5745F2E12",
+      "title": "Mainframe de Processador de Ancoragem Imaginária",
+      "subtitle": "Conecte o mapeamento estrutural ao mainframe de ancoragem",
+      "description": ["Use dois supercomputadores do estágio anterior como unidades de computação e instale o chip de mapeamento, o escalonador e o bloco trocador de calor de meios separados. Assim o mainframe gerencia o estado das conexões de reconstrução."],
+      "dependencies": [
+        "4B53A7CC1286325B",
+        "4B5E0DA0C9780DBB",
+        "4B5ACE2380A763DC",
+        "4B53A74264E8AA6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B59FD5D25C7F569",
+          "type": "item",
+          "item": "hk3gtl:imaginary_anchoring_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_anchoring_processor_mainframe",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5D33359A605FEA",
+      "title": "Supercomputador de Reconstrução Imaginária",
+      "subtitle": "Integre a computação de reconstrução e o armazenamento compartilhado",
+      "description": ["Una dois conjuntos de processador do nível anterior em um supercomputador, adicionando RAM compartilhada e estrutura de liga de reconstrução. As tarefas de interface são gerenciadas pelo escalonador topológico."],
+      "dependencies": [
+        "4B5E0DA0C9780DBB",
+        "4B5ACE2380A763DC",
+        "4B53A74264E8AA6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C7C3EA2AE0C16",
+          "type": "item",
+          "item": "hk3gtl:irv_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:irv_computer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B585ADA0A40EFE7",
+      "title": "Conjunto de Processador de Reconstrução Causal",
+      "subtitle": "Mantenha pontos de conexão verificáveis no conjunto computacional",
+      "description": ["Combine o Processador de Reconstrução Causal anterior com o chip de mapeamento e os módulos de resfriamento e escalonamento deste nível. O conjunto continua abastecendo a computação de tecelagem de mundo e os atuadores seguintes."],
+      "dependencies": [
+        "4B52BA4C892CF039",
+        "4B5E0DA0C9780DBB",
+        "4B5ACE2380A763DC",
+        "4B53A74264E8AA6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B53514E8CC97C17",
+          "type": "item",
+          "item": "hk3gtl:causal_reconstruction_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:causal_reconstruction_assembly",
+      "x": 54,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5D9240452A2528",
+      "title": "Processador de Tecitura do Mundo",
+      "subtitle": "Conclua os dispositivos de computação da tecitura do mundo",
+      "description": ["Conecte o conjunto completo do estágio anterior à nova estrutura de mapeamento e escalonamento, instalando memória compartilhada e refrigeração segregada. O processador abastece os equipamentos Tecemundo seguintes."],
+      "dependencies": [
+        "4B5E0DA0C9780DBB",
+        "4B5ACE2380A763DC",
+        "4B53A74264E8AA6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B51082AE7D8490B",
+          "type": "item",
+          "item": "hk3gtl:world_weaving_processor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:world_weaving_processor",
+      "x": 54,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B56F24FD29A2397",
+      "title": "Motor Elétrico IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C09",
+      "description": ["Componentes principais: Motor Elétrico ICV × 2, Supercomputador de Reconstrução Imaginária × 2.", "Materiais complementares: Bloco Trocador de Calor de Meios Segregados × 4, Fio Fino Composto de Liga-Mãe de Reconstrução Imaginária × 512, Barra de Liga-Mãe de Reconstrução Imaginária × 32, Anel de Liga-Mãe de Reconstrução Imaginária × 32.", "Uso: Montagem integrada do Pistão Elétrico IRV e da Bomba Elétrica IRV."],
+      "dependencies": [
+        "4B5ADBC654FD075A",
+        "4B51D732F51F5539",
+        "4B5D33359A605FEA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BFB5E776A6672",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_irv",
+      "x": 50,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B561F9B4DFFF5FE",
+      "title": "Pistão Elétrico IRV",
+      "subtitle": "Montadora · Alimentada por ICV · IRV:C10",
+      "description": ["Componentes principais: Supercomputador de Reconstrução Imaginária × 2, Motor Elétrico IRV × 1.", "Materiais auxiliares: Bloco Trocador de Calor Multimídia × 4, Barra de Liga-mãe de Reconstrução Imaginária × 32, Placa de Liga-mãe de Reconstrução Imaginária × 32, Anel de Liga-mãe de Reconstrução Imaginária × 32.", "Uso: montagem integrada do Braço Robótico IRV, montagem integrada do Pistão Elétrico IWV."],
+      "dependencies": [
+        "4B5BA315DA657B47",
+        "4B56F24FD29A2397"
+      ],
+      "tasks": [
+        {
+          "id": "4B5239BE6FA68B7C",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_irv",
+      "x": 38,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5C0479AE802EA5",
+      "title": "Bomba Elétrica IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C11",
+      "description": ["Componentes principais: Bomba Elétrica ICV × 2, Supercomputador de Reconstrução Imaginária × 2, Motor Elétrico IRV × 1.", "Materiais complementares: Escalonador de Topologia Reversível × 2, Placa de Liga-Mestre de Reconstrução Imaginária × 32, Anel de Liga-Mestre de Reconstrução Imaginária × 64, Folha de Liga-Mestre de Reconstrução Imaginária × 256.", "Uso: Montagem Integrada de Bomba Elétrica IWV, fabricação da Pilha de Chaves Retificadoras Segmentadas."],
+      "dependencies": [
+        "4B5D193DE5C2E2BD",
+        "4B56F24FD29A2397"
+      ],
+      "tasks": [
+        {
+          "id": "4B55586217D759ED",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_irv",
+      "x": 34,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B562188ED56D095",
+      "title": "Módulo de Esteira IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C12",
+      "description": ["Componentes principais: Módulo de Esteira ICV × 2, Supercomputador de Reconstrução Imaginária × 2, Motor Elétrico IRV × 2.", "Materiais auxiliares: Chip de Mapeamento de Reconstrução × 4, Escalonador Topológico Reversível × 2, Placa de Liga-Mestre de Reconstrução Imaginária × 32, Folha de Liga-Mestre de Reconstrução Imaginária × 256.", "Uso: montagem integrada do Módulo de Esteira IWV."],
+      "dependencies": [
+        "4B50E9A4DA5B625B",
+        "4B56F24FD29A2397"
+      ],
+      "tasks": [
+        {
+          "id": "4B58F1C749EBC8FD",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_irv",
+      "x": 30,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5EEF4595E0877B",
+      "title": "Braço Robótico IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C13",
+      "description": ["Componentes principais: Braço Robótico ICV × 2, Supercomputador de Reconstrução Imaginária × 2, Motor Elétrico IRV × 2.", "Materiais auxiliares: Escalonador Topológico Reversível × 4, Chip de Mapeamento de Reconstrução × 8, Conjunto de Estrutura de Liga-Mestra de Reconstrução Imaginária × 8, Haste de Liga-Mestra de Reconstrução Imaginária × 32.", "Uso: Montagem Integrada de Braço Robótico IWV, montagem final do Controlador do Hub Retificador de Energia Imaginária."],
+      "dependencies": [
+        "4B53BF5C8FB823E3",
+        "4B561F9B4DFFF5FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A6BE6E5A6CFF0",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_irv",
+      "x": 34,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5B4ED784F8069B",
+      "title": "Sensor IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C14",
+      "description": ["Componentes principais: Sensor ICV × 2, Supercomputador de Reconstrução Imaginária × 2.", "Materiais complementares: Bloco Trocador de Calor de Meios Segregados × 4, Chapa de Liga-Mãe de Reconstrução Imaginária × 32, Anel de Liga-Mãe de Reconstrução Imaginária × 32, Folha de Liga-Mãe de Reconstrução Imaginária × 256.", "Uso: Montagem Integrada do Gerador de Campo IRV, Montagem Integrada do Sensor IWV."],
+      "dependencies": [
+        "4B5ABFDF19A0A33D",
+        "4B5D33359A605FEA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5089C7195196BD",
+          "type": "item",
+          "item": "hk3gtl:sensor_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_irv",
+      "x": 46,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5F8F94848446F8",
+      "title": "Emissor IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C15",
+      "description": ["Componentes principais: Emissor ICV × 2, Supercomputador de Reconstrução Imaginária × 2.", "Materiais complementares: Escalonador de Topologia Reversível × 4, Bloco Trocador de Calor de Meios Separados × 4, Barra de Liga-Mestre de Reconstrução Imaginária × 32, Fio Fino Composto de Liga-Mestre de Reconstrução Imaginária × 256.", "Uso: Montagem Integrada de Gerador de Campo IRV, Montagem Integrada de Emissor IWV."],
+      "dependencies": [
+        "4B5DFDB2A827F525",
+        "4B5D33359A605FEA"
+      ],
+      "tasks": [
+        {
+          "id": "4B557B23475EDE03",
+          "type": "item",
+          "item": "hk3gtl:emitter_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_irv",
+      "x": 42,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B536F4EABD4A6C1",
+      "title": "Gerador de Campo de Força IRV",
+      "subtitle": "Montadora · Energia ICV · IRV:C16",
+      "description": ["Componentes principais: Gerador de Campo ICV × 2, Supercomputador de Reconstrução Imaginária × 2, Emissor IRV × 4, Sensor IRV × 2.", "Materiais auxiliares: Bloco Trocador de Calor de Meios Segregados × 8, Conjunto de Estrutura de Liga-Mestre de Reconstrução Imaginária × 16, Fio Fino Composto de Liga-Mestre de Reconstrução Imaginária × 1024, Folha de Liga-Mestre de Reconstrução Imaginária × 512.", "Uso: montagem integrada do Gerador de Campo IWV, fabricação da Pilha de Chaves Retificadoras Segmentadas."],
+      "dependencies": [
+        "4B5F472E0F24ECF5",
+        "4B5B4ED784F8069B",
+        "4B5F8F94848446F8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C6173DF492A49",
+          "type": "item",
+          "item": "hk3gtl:field_generator_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_irv",
+      "x": 30,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5323CDF34FBF11",
+      "title": "Material de Reposição de Reconstrução",
+      "subtitle": "Prepare primeiro um suprimento totalmente novo de composição",
+      "description": ["Prepare a carga de reposição a partir das chapas condutoras anteriores e pós metálicos frescos. O primeiro lote de liga de reconstrução obtém sua composição dessa linha independente; a linha de reciclagem se conecta depois."],
+      "dependencies": [
+        "4B5FCE050AB21FEF",
+        "4B59F40187D45DFA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F35EB1EFF77DB",
+          "type": "item",
+          "item": "hk3gtl:reconstruction_composition_charge",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:reconstruction_composition_charge",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B592C39965F122F",
+      "title": "Fundente de Homogeneização de Reconstrução",
+      "subtitle": "Prepare um novo fundente para a etapa de homogeneização",
+      "description": ["Misture solvente de processo, Energia Honkai estabilizada e fluido espacial em um fundente homogeneizador e adicione agentes umectantes e dispersantes. Usado em preenchimento, reposição e conformação."],
+      "dependencies": [
+        "4B5FCE050AB21FEF"
+      ],
+      "tasks": [
+        {
+          "id": "4B58F7A7E23CCD36",
+          "type": "custom",
+          "title": "Concluir 1 lote: Fluxo de Homogeneização de Composição Reconstruída",
+          "tags": [
+            "hk3gtl_quest_irv_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5972DB662ACA13",
+      "title": "Material Precursor de Reconstrução Triado",
+      "subtitle": "Use uma carcaça ICV nova para carregar o material precursor",
+      "description": ["Misture em lotes a base de faixa condutora, material de reposição e Soulium para formar a carga triada de reconstrução. Conclua primeiro uma produção inteira com material novo antes de processar sucata antiga."],
+      "dependencies": [
+        "4B5323CDF34FBF11",
+        "4B592C39965F122F"
+      ],
+      "tasks": [
+        {
+          "id": "4B58C68EBC6B27BF",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_stage_1",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A9BE55B90DE53",
+      "title": "Reponha os materiais e ajuste em um tarugo de liga",
+      "subtitle": "Complete todos os componentes necessários para a reconstrução",
+      "description": ["Adicione insumos de reposição declaradamente consumidos e partículas moduladoras de contorno de grão ao material anterior, permitindo que o fluxo molhe a interface. O tarugo de liga resultante segue para o recozimento de fusão."],
+      "dependencies": [
+        "4B5972DB662ACA13"
+      ],
+      "tasks": [
+        {
+          "id": "4B579462AB43DF85",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_stage_2",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B54AEA642F57FB3",
+      "title": "Tarugo Recozido por Fusão de Reconstrução",
+      "subtitle": "Primeiro funda as juntas e depois realize o recozimento",
+      "description": ["Reconstrua a interface da liga com uma camada fina de ligação por difusão, controlando a orientação cristalina com a folha orientada existente. Faça o recozimento após a fusão para obter o tarugo reconstruído pronto para alívio de tensão."],
+      "dependencies": [
+        "4B5A9BE55B90DE53"
+      ],
+      "tasks": [
+        {
+          "id": "4B52B798685FE740",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_stage_3",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B564701EFE5A89C",
+      "title": "Tarugo Padrão de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Alivie as tensões internas e depois sele a superfície",
+      "description": ["Submeta o tarugo recozido ao condicionamento de tensão, aplique a camada protetora superficial e resfrie até o corte final. O tarugo padrão sai dessa etapa; refrigerante quente e solução de condicionamento residual são descarregados separadamente."],
+      "dependencies": [
+        "4B54AEA642F57FB3"
+      ],
+      "tasks": [
+        {
+          "id": "4B57908768FAE8A7",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_billet",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5C28B4D0219CF4",
+      "title": "Placa de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Complete a composição da superfície da placa antes de unir",
+      "description": ["Combine o tarugo padrão com a placa condutora anterior, recompondo os componentes necessários da face para obter a placa de liga de reconstrução por ligação por difusão e alívio de tensão."],
+      "dependencies": [
+        "4B564701EFE5A89C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F265BF52C43F4",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_plate",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5C227BCE87D1A0",
+      "title": "Haste de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Reponha o núcleo da haste e deixe uma camada de alívio de pressão",
+      "description": ["Complete a liga ao longo do núcleo da haste anterior e aplique uma camada externa fina de ligação. As hastes compósitas seguem abastecendo estruturas, anéis e fios finos."],
+      "dependencies": [
+        "4B556778AEBFB12D",
+        "4B564701EFE5A89C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AA1CB3F8931C6",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_rod",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B53A74264E8AA6F",
+      "title": "Conjunto de Estrutura de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Reponha separadamente as juntas da estrutura de reconstrução",
+      "description": ["Mantenha a estrutura anterior como esqueleto contínuo e funda as juntas de canto usando barras deste estágio e material de reposição. Após montada, a estrutura sustenta carcaças IRV e equipamentos eletrônicos."],
+      "dependencies": [
+        "4B54BDB7E73E5568",
+        "4B5C227BCE87D1A0"
+      ],
+      "tasks": [
+        {
+          "id": "4B53FC167692C249",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_frame",
+      "x": 20,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5C12D4075281D2",
+      "title": "Anel de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Faça reposição local na abertura do anel e depois recoza",
+      "description": ["Forme um anel contínuo com barras de reconstrução e anéis do nível anterior, unindo a junta com material adicional. Após o alívio de tensão, o anel é usado nas conexões e encapsulamentos deste nível."],
+      "dependencies": [
+        "4B5DE43995DE47BB",
+        "4B5C227BCE87D1A0"
+      ],
+      "tasks": [
+        {
+          "id": "4B54A150783323DF",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_ring",
+      "x": 16,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B51AB271C65658D",
+      "title": "Folha de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Incorpore a transição de composição na camada fina",
+      "description": ["Refine primeiro os componentes de reposição e depois faça a ligação por difusão entre a placa de liga reconstruída e a folha anterior. A camada gradiente une superfícies de trabalho com composições distintas."],
+      "dependencies": [
+        "4B5CDD530DF0530D",
+        "4B5C28B4D0219CF4"
+      ],
+      "tasks": [
+        {
+          "id": "4B5442F896907604",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_foil",
+      "x": 12,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5858E0D29AF645",
+      "title": "Fio Fino Composto de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Reconstrua microcamadas de liga ao redor do núcleo de fio contínuo",
+      "description": ["Preserve o núcleo contínuo do fio fino composto anterior, adicionando componentes de liga e formando um revestimento fino. O fio pronto abastece as interfaces eletrônicas deste nível."],
+      "dependencies": [
+        "4B5E95308F894527",
+        "4B5C227BCE87D1A0"
+      ],
+      "tasks": [
+        {
+          "id": "4B5277312ADD9DDF",
+          "type": "item",
+          "item": "hk3gtl:imaginary_reconstructed_alloy_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_fine_wire",
+      "x": 8,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5047CFCF54095D",
+      "title": "Carcaça de Máquina IRV",
+      "subtitle": "Conclua a carcaça IRV com liga de reconstrução recém-produzida",
+      "description": ["Monte chapas, estruturas, anéis e acessórios de interface desta tier sobre um Bloco Mecânico ICV intacto. As primeiras carcaças seguem a rota de reposição, recozimento por fusão e alívio de tensão."],
+      "dependencies": [
+        "4B56262CD0FE0662",
+        "4B5C28B4D0219CF4",
+        "4B53A74264E8AA6F",
+        "4B5C12D4075281D2"
+      ],
+      "tasks": [
+        {
+          "id": "4B5ABFEE2674F674",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_irv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_irv",
+      "x": 4,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B58D78CB6592823",
+      "title": "Desmontagem em Camadas da Carcaça IRV",
+      "subtitle": "Remova as camadas reutilizáveis da carcaça",
+      "description": ["Desmonte o Bloco de Máquina IRV camada por camada, mantendo o núcleo ICV e recuperando parte das placas, estruturas e anéis. O corpo danificado vira sucata classificada; camadas finas e insumos de união são consumidos."],
+      "dependencies": [
+        "4B5047CFCF54095D"
+      ],
+      "tasks": [
+        {
+          "id": "4B594D3A7CEA18A1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_n14"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_icv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_icv",
+      "x": 30,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B526962D238FB21",
+      "title": "Componentes Recuperados de Liga-Mestra de Reconstrução Imaginária",
+      "subtitle": "Separe a liga degradada em corpo principal e rejeitos",
+      "description": ["Elua o refugo triado com solvente e centrifugue para extrair a fração reconstruível. Três quartos do material seguem para reposição, e o rejeito restante vai para solidificação."],
+      "dependencies": [
+        "4B5FCE050AB21FEF"
+      ],
+      "tasks": [
+        {
+          "id": "4B5FF0FBDFAFF7D3",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_n15"
+          ],
+          "item": "hk3gtl:imaginary_reconstructed_alloy_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_recovered_fraction",
+      "x": 34,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B56C31918DE41CA",
+      "title": "Refabricação de Material Reciclado IRV",
+      "subtitle": "O corpo principal recuperado também precisa ter sua composição reposta",
+      "description": ["Substitua metade do corpo principal novo por componentes recuperados, readicione todos os auxiliares funcionais e produza a carga de reconstrução. Em seguida, siga normalmente com reposição, fusão, recozimento e alívio de pressão."],
+      "dependencies": [
+        "4B5323CDF34FBF11",
+        "4B592C39965F122F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5ABE97015B2BB7",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_n16"
+          ],
+          "item": "hk3gtl:imaginary_reconstructed_alloy_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reconstructed_alloy_stage_1",
+      "x": 38,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B58CE8B88BF118B",
+      "title": "Solidificação de Rejeitos IRV",
+      "subtitle": "Sele os rejeitos de reconstrução em resíduo inerte",
+      "description": ["Solidifique a fração degradada separada com concreto. Ela sai do ciclo de reconstrução de ligas e pode então ser usada como cinza comum."],
+      "dependencies": [
+        "4B5FCE050AB21FEF"
+      ],
+      "tasks": [
+        {
+          "id": "4B5852D24C63ABE5",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_n17"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 42,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5243C159E2EDD1",
+      "title": "Ressonador de Referência Imaginária",
+      "subtitle": "Separe a referência de observação do campo de ancoragem ativo",
+      "description": ["Monte o material principal anterior com um módulo de referência independente para formar o ressonador usado na comparação de desvios entre observação e campo de âncora. As matrizes de observação e estruturas de ancoragem usam o ressonador completo."],
+      "dependencies": [
+        "4B5FF4F0C65CED8B",
+        "4B5D193DE5C2E2BD",
+        "4B5F472E0F24ECF5"
+      ],
+      "tasks": [
+        {
+          "id": "4B58A74CBCE61C12",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_f01"
+          ],
+          "item": "hk3gtl:imaginary_reference_resonator",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_reference_resonator",
+      "x": 0,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B54FCE963897479",
+      "title": "Matriz de Observação da Árvore Imaginária",
+      "subtitle": "Reserve uma referência de calibração para a primeira observação imaginária",
+      "description": ["Instale os conjuntos de observação e calibração independente no controlador da matriz. Em seguida, realize a primeira observação de contato imaginário para obter os registros exigidos pela engenharia do instituto."],
+      "dependencies": [
+        "4B5DECCFE43C883B",
+        "4B5FF4F0C65CED8B",
+        "4B5D193DE5C2E2BD",
+        "4B53BF5C8FB823E3",
+        "4B5F472E0F24ECF5",
+        "4B56262CD0FE0662"
+      ],
+      "tasks": [
+        {
+          "id": "4B514F579FE4A825",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_k34"
+          ],
+          "item": "hk3gtl:i34_imaginary_tree_observation_array",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:i34_imaginary_tree_observation_array",
+      "x": 4,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B5C8D8E0D9C8913",
+      "title": "Matriz de Ancoragem do Espaço Imaginário",
+      "subtitle": "Conecte posicionamento, acoplamento e isolamento de sobrecarga",
+      "description": ["Monte o controlador da Matriz de Ancoragem do Espaço Imaginário, conectando referências independentes e interfaces do campo de ancoragem. Concluída a estrutura, execute as operações de conexão conforme os regimes de ancoragem desbloqueados."],
+      "dependencies": [
+        "4B5A07D34090C572"
+      ],
+      "tasks": [
+        {
+          "id": "4B50C78D2F8D9230",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_k35"
+          ],
+          "item": "hk3gtl:i35_imaginary_space_anchoring_array",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:i35_imaginary_space_anchoring_array",
+      "x": 8,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B593B79B2C2A8E1",
+      "title": "Instituto de Sustentação Mundial",
+      "subtitle": "Atualize o instituto de pesquisa após concluir a pesquisa do estágio anterior",
+      "description": ["Conclua o projeto do Instituto de Pesquisa Imaginário no instituto anterior e depois fabrique o controlador do Instituto de Pesquisa de Sustentação de Mundo. A primeira construção usa materiais e registros de observação já existentes."],
+      "dependencies": [
+        "4B5C5F6C9A6EBA8C"
+      ],
+      "tasks": [
+        {
+          "id": "4B529B37E7573336",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_irv_s04"
+          ],
+          "item": "hk3gtl:s04_world_maintenance_institute",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:s04_world_maintenance_institute",
+      "x": 12,
+      "y": 46,
+      "optional": true
+    },
+    {
+      "id": "4B5FE4E54508ABEF",
+      "title": "Núcleo de Restrição Imitado",
+      "subtitle": "RN-BCA · Matriz de Análise Espectral de Amostras de Energia Honkai · Circuito Programado 8 (não consumido)",
+      "description": ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Mantenha a entrada idêntica e meça separadamente a transmissão e a supressão do fluxo de energia, registrando o consumo e a saída restante. Após a pesquisa, você poderá fabricar o Núcleo do Vínculo Réplica e isolar fluxos de energia.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5B96C20B5486BC"
+      ],
+      "tasks": [
+        {
+          "id": "4B592C34BDB52288",
+          "type": "custom",
+          "title": "Concluir o Núcleo de Restrição Imitado",
+          "tags": [
+            "hk3gtl_quest_rn_bca"
+          ],
+          "icon": "hk3gtl:imitation_binding_core"
+        }
+      ],
+      "icon": "hk3gtl:imitation_binding_core",
+      "x": 30,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B53AFBD8F5499DB",
+      "title": "Recipiente de Restrição de Mundo-Bolha",
+      "subtitle": "RN-BCC · Centro de Montagem de Chaves Divinas Réplica · Circuito Programado 9 (não consumido)",
+      "description": ["Enviar para inspeção: Invólucro de Contenção Defeituoso × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Use o invólucro vazio para testar a vedação e a estabilidade de campo, sem precisar capturar uma Bolha de Mundo antes. Após a pesquisa, fabrique o invólucro e a interface no Centro de Usinagem de Precisão de Aço-Alma e sele/calibre no Centro de Montagem de Chaves Divinas Réplicas para obter o Recipiente Vazio de Contenção de Bolha de Mundo.", "Custo da pesquisa: 2160 Pontos de Pesquisa, ou Circuito QAV × 6 e Placa de Liga de Naquadah × 88 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 1.800 ticks, 131.941.395.333.120 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5A928D87B43C2A",
+        "4B54804DF6CCFEB5"
+      ],
+      "tasks": [
+        {
+          "id": "4B5661ABCCE3B38A",
+          "type": "custom",
+          "title": "Concluir o Recipiente de Restrição de Mundo-Bolha",
+          "tags": [
+            "hk3gtl_quest_rn_bcc"
+          ],
+          "icon": "hk3gtl:empty_bubble_containment_vessel"
+        }
+      ],
+      "icon": "hk3gtl:empty_bubble_containment_vessel",
+      "x": 34,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5A07D34090C572",
+      "title": "Ancoragem do Espaço Imaginário",
+      "subtitle": "RN-IAA · Centro de Montagem de Réplicas de Chaves Divinas · Circuito Programado nº 3 (não consumido)",
+      "description": ["Inspeção: Conjunto de Ancoragem de Aço-Alma × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Use a ferramenta espacial atual para verificar a estabilidade de conexão, conferindo os registros de observação e lotes de preparo da Matriz de Observação da Árvore Imaginária. Após a pesquisa, você poderá fabricar os componentes de ancoragem da Matriz de Ancoragem do Espaço Imaginário e realizar testes de conexão.", "Custo da pesquisa: 4040 Pontos de Pesquisa, ou Circuito ICV × 8 e Placa de Neutrônio × 104 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 2.880 ticks, 2.111.062.325.329.920 EU/t (soma das escotilhas de energia válidas)."],
+      "dependencies": [
+        "4B593B79B2C2A8E1"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AFF1C41B5C06E",
+          "type": "custom",
+          "title": "Concluir a Ancoragem do Espaço Imaginário",
+          "tags": [
+            "hk3gtl_quest_rn_iaa"
+          ],
+          "icon": "hk3gtl:soulium_anchor_component"
+        }
+      ],
+      "icon": "hk3gtl:soulium_anchor_component",
+      "x": 34,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5C5F6C9A6EBA8C",
+      "title": "Engenharia do Instituto de Pesquisa Imaginária",
+      "subtitle": "RN-ILE · Matriz de Observação da Árvore Imaginária · Circuito Programado nº 1 (não consumido)",
+      "description": ["Após a primeira observação imaginária bem-sucedida, envie o equipamento original, os parâmetros de operação e os registros de observação. Não é preciso repetir a observação nem concluir antes a engenharia de sustentação do mundo. Libera o Instituto de Pesquisa de Sustentação do Mundo Nível 4.", "Custo de pesquisa: 3030 pontos de pesquisa, ou Circuito ICV × 6 e Placa de Liga de Naquadah × 104 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 2,160 ticks, 2,111,062,325,329,920 EU/t (total combinado das escotilhas de energia válidas)."],
+      "dependencies": [
+        "4B54FCE963897479"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B766B6EBD6E9C",
+          "type": "custom",
+          "title": "Concluir a Engenharia do Instituto de Pesquisa Imaginária",
+          "tags": [
+            "hk3gtl_quest_rn_ile"
+          ],
+          "icon": "hk3gtl:spatial_calibration_module"
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 38,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5DECCFE43C883B",
+      "title": "Primeira Observação do Vínculo Imaginário",
+      "subtitle": "RN-IOP · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado 2 (não consumido)",
+      "description": ["Envio para inspeção: Portador de Modelo de Mundo × 1 (devolvido) e Papel × 2. A amostra de referência é reutilizável.", "Compare os regimes e logs de encerramento existentes: verifique primeiro a mudança de estado dentro do mesmo lote, depois compare alvos diferentes. Após a pesquisa, a Matriz de Observação da Árvore Imaginária poderá realizar a primeira observação imaginária, cujos registros servem para aprimorar o instituto.", "Custo de pesquisa: 3030 pontos de pesquisa, ou Circuito ICV × 6 e Placa de Liga de Naquadah × 104 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 2,160 ticks, 2,111,062,325,329,920 EU/t (total combinado das escotilhas de energia válidas)."],
+      "dependencies": [
+        "4B5AC8840C9BC9EB",
+        "4B5BD7EC611C294E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5374973DA0E79F",
+          "type": "custom",
+          "title": "Concluir a Primeira Observação do Vínculo Imaginário",
+          "tags": [
+            "hk3gtl_quest_rn_iop"
+          ],
+          "icon": "hk3gtl:spatial_calibration_module"
+        }
+      ],
+      "icon": "hk3gtl:spatial_calibration_module",
+      "x": 30,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5A928D87B43C2A",
+      "title": "Réplica do Juramento de Judas",
+      "subtitle": "RN-JOK · Centro de Montagem de Réplicas de Chaves Divinas · Circuito Programado nº 12 (não consumido)",
+      "description": ["Inspeção: Núcleo Réplica da Herrscher da Restrição × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Com a entrada fixa, ative e depois desative a restrição para medir a resposta do circuito e o consumo elétrico. Após pesquisar, você poderá usar o processo de restrição da 11ª Chave Divina; a energia suprimida não é convertida em eletricidade.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."],
+      "dependencies": [
+        "4B5FE4E54508ABEF",
+        "4B5128436BF42BF8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5254FFD16D98DD",
+          "type": "custom",
+          "title": "Concluir a Réplica do Juramento de Judas",
+          "tags": [
+            "hk3gtl_quest_rn_jok"
+          ],
+          "icon": "hk3gtl:imitation_oath_of_judah"
+        }
+      ],
+      "icon": "hk3gtl:imitation_oath_of_judah",
+      "x": 46,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5CDBDB34190D72",
+      "title": "Análise Cruzada de Dados Extradimensionais",
+      "subtitle": "RN-LTB · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado 13 (não consumido)",
+      "description": ["Enviar para inspeção: Dados Legados de Mineração Real × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Cruze dados e registros de processo de fontes diferentes. A rota cooperativa exige autorização de dados; a rota independente basta com dados independentes. Conclua qualquer uma delas para melhorar a análise de arquivos.", "Custo da pesquisa: 2160 Pontos de Pesquisa, ou Circuito QAV × 6 e Placa de Liga de Naquadah × 88 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 1.800 ticks, 131.941.395.333.120 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B526B218167CA96",
+        "4B5CA50A7DDB3C98"
+      ],
+      "tasks": [
+        {
+          "id": "4B58ED9722B733A5",
+          "type": "custom",
+          "title": "Concluir a Análise Cruzada de Dados Extradimensionais",
+          "tags": [
+            "hk3gtl_quest_rn_ltb"
+          ],
+          "icon": "hk3gtl:reverse_engineering_specimen"
+        }
+      ],
+      "icon": "hk3gtl:reverse_engineering_specimen",
+      "x": 30,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B5DA6E64F338B10",
+      "title": "Núcleo da Razão Imitado",
+      "subtitle": "RN-RCA · Matriz de Análise Espectral de Amostras Honkai · Circuito Programado 4 (não consumido)",
+      "description": ["Enviar para inspeção: Semente de Cristal Honkai × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Compare com a estrutura de componentes conhecidos. O teste não duplica itens. Após a pesquisa, você poderá usar o Núcleo Réplica da Razão para construir produtos de tier inferior já desbloqueados na lista de fabricação.", "Custo de pesquisa: 580 pontos de pesquisa, ou Circuito HDV × 4 e Placa de Aço-Tungstênio × 56 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 720 ticks, 515.396.075.520 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5F2FBB98E65C9E",
+        "4B5407261AA82797"
+      ],
+      "tasks": [
+        {
+          "id": "4B5601807F5A49AC",
+          "type": "custom",
+          "title": "Concluir o Núcleo da Razão Imitado",
+          "tags": [
+            "hk3gtl_quest_rn_rca"
+          ],
+          "icon": "hk3gtl:imitation_reason_core"
+        }
+      ],
+      "icon": "hk3gtl:imitation_reason_core",
+      "x": 42,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5C62FF4A7DBDB8",
+      "title": "Construção de Mundo-Bolha Simulado",
+      "subtitle": "RN-SWC · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programável 1 (não consumido)",
+      "description": ["Envio para inspeção: Portador de Modelo de Mundo × 1 (devolvido) e Papel × 2. A amostra de referência é reutilizável.", "Conclua primeiro uma reciclagem de terminação de universo-bolha real antes de preparar amostras e validar o modelo. Apenas concluir a tarefa WTR ainda deixa faltando o registro de terminação.", "O teste não gera um Universo Bolha minerável. Após a pesquisa, você poderá construir diretamente com o Construtor de Universo Bolha Simulado, sem precisar de produtos do Motor de Reencarnação para o primeiro lote.", "Custo de pesquisa: 2580 Pontos de Pesquisa, ou Circuito IMV × 6 e Placa de Liga de Naquadah × 96 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 1.980 ticks, 527.765.581.332.480 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B533F2846778D65",
+        "4B53196505DB3E55",
+        "4B5CA50A7DDB3C98"
+      ],
+      "tasks": [
+        {
+          "id": "4B57FCAA2626D158",
+          "type": "custom",
+          "title": "Concluir a Construção de Mundo-Bolha Simulado",
+          "tags": [
+            "hk3gtl_quest_rn_swc"
+          ],
+          "icon": "hk3gtl:unstable_simulated_world_bubble"
+        }
+      ],
+      "icon": "hk3gtl:unstable_simulated_world_bubble",
+      "x": 46,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B59EB10C899A33B",
+      "title": "Encerramento e Reciclagem de Mundo-Bolha Simulado",
+      "subtitle": "RN-SWR · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado nº 14 (não consumido)",
+      "description": ["Inspeção: Conjunto de Terminação de Bolha de Mundo × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Forneça insumos e energia para validar o controle de terminação. O lote original permanece estável e não recicla recursos antes da hora; a pesquisa libera a Recicladora de Terminação de Universos-Bolha Simulados, contabilizando simulações e reciclagens reais separadamente.", "Custo de pesquisa: 2580 Pontos de Pesquisa, ou Circuito IMV × 6 e Placa de Liga de Naquadah × 96 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 1.980 ticks, 527.765.581.332.480 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B54B882F404DD20"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EF97ABA517A6D",
+          "type": "custom",
+          "title": "Concluir o Encerramento e Reciclagem de Mundo-Bolha Simulado",
+          "tags": [
+            "hk3gtl_quest_rn_swr"
+          ],
+          "icon": "hk3gtl:world_model_carrier"
+        }
+      ],
+      "icon": "hk3gtl:world_model_carrier",
+      "x": 50,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5E2A17490F6E44",
+      "title": "Estabilização de Mundo-Bolha Simulado",
+      "subtitle": "RN-SWS · Construtor de Bolhas de Mundo Simuladas · Circuito Programado nº 1 (não consumido)",
+      "description": ["Conclua uma construção no Construtor de Bolhas de Mundo Simuladas e salve o lote inicial, o erro do modelo e o log de fluxo de energia. Não é preciso estabilizar essa bolha antes. A pesquisa permite manter a operação com o controlador de estabilização e coletar os mesmos tipos de recurso de uma Bolha de Mundo real.", "Custo de pesquisa: 2580 Pontos de Pesquisa, ou Circuito IMV × 6 e Placa de Liga de Naquadah × 96 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 1.980 ticks, 527.765.581.332.480 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5ADBB041563AE4"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BCC6CDC2F6696",
+          "type": "custom",
+          "title": "Concluir a Estabilização de Mundo-Bolha Simulado",
+          "tags": [
+            "hk3gtl_quest_rn_sws"
+          ],
+          "icon": "hk3gtl:stable_simulated_world_bubble"
+        }
+      ],
+      "icon": "hk3gtl:stable_simulated_world_bubble",
+      "x": 54,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5FCE050AB21FEF",
+      "title": "Reparo de Unidade Não Tripulada",
+      "subtitle": "RN-UPR · Matriz de Montagem de Nanorrobôs · Circuito Programado nº 5 (não consumido)",
+      "description": ["Enviar para inspeção: Drone Operário Desgastado × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Localize a falha e verifique se o dispositivo pode ser reparado. Após a inspeção, o item original é devolvido com a durabilidade intacta. O reparo formal ocorre na Matriz de Montagem de Nanorrobôs, e cada dispositivo só é devolvido uma vez.", "Custo da pesquisa: 2160 Pontos de Pesquisa, ou Circuito QAV × 6 e Placa de Liga de Naquadah × 88 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 1.800 ticks, 131.941.395.333.120 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5CB334EBC7110A"
+      ],
+      "tasks": [
+        {
+          "id": "4B51E5BB2F4FE219",
+          "type": "custom",
+          "title": "Concluir o Reparo de Unidade Não Tripulada",
+          "tags": [
+            "hk3gtl_quest_rn_upr"
+          ],
+          "icon": "hk3gtl:industrial_work_drone"
+        }
+      ],
+      "icon": "hk3gtl:industrial_work_drone",
+      "x": 54,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B526B218167CA96",
+      "title": "Réplica do Arquivo do Vazio",
+      "subtitle": "RN-VAK · Centro de Montagem de Chaves Divinas Réplica · Circuito Programado 14 (não consumido)",
+      "description": ["Enviar para inspeção: Réplica do Núcleo da Herrscher da Razão × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Verifique a estrutura e os laços de controle conforme a lista de fabricação existente. O experimento apenas registra os resultados. Após a pesquisa, você recebe permissão para pesquisar a 1ª Chave Divina e os arquivos da Era Anterior; os demais tópicos ainda devem ser concluídos separadamente.", "Custo da pesquisa: 760 Pontos de Pesquisa, ou Circuito QSV × 4 e Placa de Aço de Tungstênio × 64 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 840 ticks, 2.061.584.302.080 EU/t (soma das escotilhas de energia válidas)."],
+      "dependencies": [
+        "4B5DA6E64F338B10",
+        "4B5128436BF42BF8"
+      ],
+      "tasks": [
+        {
+          "id": "4B581EB4A5CE26BC",
+          "type": "custom",
+          "title": "Concluir a Réplica do Arquivo do Vazio",
+          "tags": [
+            "hk3gtl_quest_rn_vak"
+          ],
+          "icon": "hk3gtl:imitation_void_archives"
+        }
+      ],
+      "icon": "hk3gtl:imitation_void_archives",
+      "x": 42,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5AC8840C9BC9EB",
+      "title": "Retransmissão de Rota Interdimensional Não Tripulada",
+      "subtitle": "RN-VRC · Laboratório de Engenharia Reversa de Legado · Circuito Programado nº 16 (não consumido)",
+      "description": ["Enviar para inspeção: Sonda de Observação Espacial × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Compare missões bem-sucedidas e rotas de alvos diferentes. Coordenadas idênticas ou relatórios duplicados contam como um único alvo. Após pesquisar, use a estação de retransmissão para organizar missões multialvo; a mineração individual continua sob responsabilidade da estação de despacho.", "Custo de pesquisa: 2580 Pontos de Pesquisa, ou Circuito IMV × 6 e Placa de Liga de Naquadah × 96 (institutos avançados ajustam conforme a pressão de materiais).", "Pesquisa formal: 1.980 ticks, 527.765.581.332.480 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5E2A17490F6E44"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C7A15BC4B034F",
+          "type": "custom",
+          "title": "Concluir a Retransmissão de Rota Interdimensional Não Tripulada",
+          "tags": [
+            "hk3gtl_quest_rn_vrc"
+          ],
+          "icon": "hk3gtl:spatial_probe"
+        }
+      ],
+      "icon": "hk3gtl:spatial_probe",
+      "x": 38,
+      "y": 30,
+      "optional": false
+    },
+    {
+      "id": "4B5BC0B208AF6B1C",
+      "title": "Captura Integral de Mundo-Bolha Real",
+      "subtitle": "RN-WBC · Centro de Montagem de Réplicas de Chaves Divinas · Circuito Programável 15 (não consumido)",
+      "description": ["Inspeção: Recipiente Vazio de Contenção de Bolha de Mundo × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Forneça energia e insumos para validar a capacidade do contêiner, os limites e os dados de trava. O estado do alvo e o número de minerações não mudam. A pesquisa libera o selamento de Universos-Bolha reais na Matriz de Captura; contêineres vazios e selados são contabilizados separadamente.", "Custo da pesquisa: 2160 Pontos de Pesquisa, ou Circuito QAV × 6 e Placa de Liga de Naquadah × 88 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 1.800 ticks, 131.941.395.333.120 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B53AFBD8F5499DB",
+        "4B59A732020238B2"
+      ],
+      "tasks": [
+        {
+          "id": "4B5093BC8C71942A",
+          "type": "custom",
+          "title": "Concluir a Captura Integral de Mundo-Bolha Real",
+          "tags": [
+            "hk3gtl_quest_rn_wbc"
+          ],
+          "icon": "hk3gtl:sealed_real_world_bubble"
+        }
+      ],
+      "icon": "hk3gtl:sealed_real_world_bubble",
+      "x": 34,
+      "y": 34,
+      "optional": false
+    },
+    {
+      "id": "4B5278C607A98950",
+      "title": "Encerramento e Reciclagem de Mundo-Bolha Real",
+      "subtitle": "RN-WTR · Centro de Montagem de Chaves Divinas Imitadas · Circuito Programado 16 (não consumido)",
+      "description": ["Inspeção: Módulo de Calibração Espacial × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Confira o registro de captura e calcule o limite de terminação. Durante o teste o alvo permanece selado sem gerar recursos; a terminação formal ocorre na Recicladora de Terminação de Universos-Bolha Reais e, após recuperar recursos e tratar resíduos, o universo-bolha original não pode ser restaurado.", "Custo da pesquisa: 2160 Pontos de Pesquisa, ou Circuito QAV × 6 e Placa de Liga de Naquadah × 88 (ajustado pela pressão de materiais no instituto avançado).", "Pesquisa formal: 1.800 ticks, 131.941.395.333.120 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5E2B16BECEA3F2"
+      ],
+      "tasks": [
+        {
+          "id": "4B55923277BE872A",
+          "type": "custom",
+          "title": "Concluir o Encerramento e Reciclagem de Mundo-Bolha Real",
+          "tags": [
+            "hk3gtl_quest_rn_wtr"
+          ],
+          "icon": "hk3gtl:world_matter_seed"
+        }
+      ],
+      "icon": "hk3gtl:world_matter_seed",
+      "x": 50,
+      "y": 30,
+      "optional": false
+    }
+  ]
+}

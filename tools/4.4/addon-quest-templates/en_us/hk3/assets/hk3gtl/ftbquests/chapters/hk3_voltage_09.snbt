@@ -1,0 +1,1801 @@
+{
+  "filename": "hk3_voltage_09",
+  "id": "4B5E36C9041AEDD0",
+  "title": "Imaginary Voltage IMV",
+  "subtitle": [
+    "Tier23-IMV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 24,
+  "icon": "hk3gtl:voltage_machine_casing_imv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B5B68B8C11CA404",
+      "title": "From QAV to IMV",
+      "subtitle": "Phase-Transfer Ceramics and Bubble Universe Containment",
+      "description": ["The ceramic precursor slurry must undergo phase transfer and impurity-removing quenching before it becomes the ceramic matrix used for casings.", "Capturing a whole real bubble universe requires an empty container. Store any bubble universes meant for further research separately so they aren't sent into the Termination Recycler."],
+      "dependencies": [
+        "4B5792CC8C53B87D"
+      ],
+      "tasks": [
+        {
+          "id": "4B59960B27978125",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_qav",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_qav",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5487FC42B1F9B4",
+      "title": "Imaginary Topology Dielectric Isolation Film",
+      "subtitle": "Separate the ceramic phase boundary first",
+      "description": ["Laminate the new ceramic foil onto the quantum-coherent dielectric film and apply this tier's dielectric coating. The finished film insulates working zones within imaginary-topology circuits."],
+      "dependencies": [
+        "4B54804DF6CCFEB5",
+        "4B5313D7F4421690"
+      ],
+      "tasks": [
+        {
+          "id": "4B50F1BD2D822F94",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_dielectric_film",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_dielectric_film",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B50716301E829FE",
+      "title": "Imaginary Topology Directional Interconnect Network",
+      "subtitle": "Wire each work area individually",
+      "description": ["Reuse the connection units from the previous platform's mesh and run independent branches with ceramic composite fine wire. Dielectric film stays between branches for later substrates and functional arrays."],
+      "dependencies": [
+        "4B5487FC42B1F9B4",
+        "4B5E86444626FE39"
+      ],
+      "tasks": [
+        {
+          "id": "4B504C1EBAB132A3",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_interconnect_mesh",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_interconnect_mesh",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5D8A011ADB9399",
+      "title": "Imaginary Topology Circuit Substrate",
+      "subtitle": "Press the new circuit onto the physical substrate",
+      "description": ["Use the previous platform's substrate as the base; the PCB retains the legacy interface. Laminate the new film, interconnect mesh, and etched layer together to form the carrier substrate for imaginary topology circuits."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B596E767771C7D1",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_circuit_substrate",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_circuit_substrate",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B51E08379C2635B",
+      "title": "Imaginary Topology Printed Circuit Substrate",
+      "subtitle": "Circuit development is performed separately",
+      "description": ["Send the laminated substrate into a Chemical Bath to develop, routing an outlet for spent etching solution. Once the printed circuit is finished, mount the SMD array and phase-interface chips."],
+      "dependencies": [
+        "4B5D8A011ADB9399"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F4991FD2C046D",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_printed_circuit_board",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_printed_circuit_board",
+      "x": 34,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B57CA656C981438",
+      "title": "Imaginary Topology Epitaxial Wafer",
+      "subtitle": "Leave an epitaxial surface for the new work area",
+      "description": ["Deposit a thin ceramic layer and dielectric film onto the wafer, keeping the previous platform's logic dies as the readout section. The epitaxial wafer then splits into logic exposure and memory imprinting."],
+      "dependencies": [
+        "4B5487FC42B1F9B4"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BFD2809E8F55D",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_epitaxial_wafer",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_epitaxial_wafer",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5E081B12D3C1D7",
+      "title": "Imaginary Topology Logic Wafer",
+      "subtitle": "Use masks to define the logic patterns",
+      "description": ["Expose the epitaxial wafer to form an imaginary-topology logic wafer. The lithography mask stays as tooling while the finished wafer proceeds to dicing."],
+      "dependencies": [
+        "4B57CA656C981438"
+      ],
+      "tasks": [
+        {
+          "id": "4B58FAB0A9D488B6",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_logic_wafer",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_logic_wafer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B542D6818BF47CD",
+      "title": "Imaginary Topology Logic Die",
+      "subtitle": "Eight dies are cut from each wafer",
+      "description": ["Dice the logic wafer into bare dies and route the hot coolant back to the existing coolant-conditioning line. The dies proceed to this tier's CPU packaging."],
+      "dependencies": [
+        "4B5E081B12D3C1D7"
+      ],
+      "tasks": [
+        {
+          "id": "4B579B4A6C23B50B",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_logic_die",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_logic_die",
+      "x": 30,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B54C8E8C74E7748",
+      "title": "Imaginary Topology RAM Wafer",
+      "subtitle": "The storage array is imprinted with the read layer",
+      "description": ["Retain the memory array from the previous-platform RAM wafer, then add this tier's epitaxial wafer and isolation film to form a RAM wafer with independent readout structures."],
+      "dependencies": [
+        "4B57CA656C981438"
+      ],
+      "tasks": [
+        {
+          "id": "4B5521115E0ED31A",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_ram_wafer",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_ram_wafer",
+      "x": 54,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B54B54E955AD203",
+      "title": "Imaginary Topology RAM Chip",
+      "subtitle": "Cut out packageable RAM chips",
+      "description": ["Dice the memory wafer into sixteen RAM chips. Collect the coolant return separately; the chips supply local CPU cache and shared memory for finished circuits."],
+      "dependencies": [
+        "4B54C8E8C74E7748"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AD842DF808041",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_ram_chip",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_ram_chip",
+      "x": 30,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5EE5748DB3B293",
+      "title": "Imaginary Topology SMD Capacitor",
+      "subtitle": "Prepare capacitors for local power supply",
+      "description": ["Wire the Quantum Coherence Capacitor to this tier's interconnect mesh and isolation film, then encapsulate the ceramic working face. These capacitors handle energy storage and filtering for the Imaginary Topology Functional Array."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5375D23ADB76A5",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_capacitor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_capacitor",
+      "x": 54,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B51694864DF470A",
+      "title": "Imaginary Topology SMD Diode",
+      "subtitle": "Preserve unidirectional conduction",
+      "description": ["Fit the previous-tier diode into this tier's insulation and interconnect structure. Unidirectional conduction carries over while the new package links into imaginary-topology circuitry."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B55440325D26631",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_diode",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_diode",
+      "x": 50,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5C90DF614F4FA0",
+      "title": "Imaginary Topology SMD Resistor",
+      "subtitle": "Set resistors for current and signals",
+      "description": ["Package the upstream resistors together with graphene resistive material, completing the new platform's leads and isolation layers. It joins the other four device types to form the surface-mount array."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B511EBF4BFEFD87",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_resistor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_resistor",
+      "x": 46,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B56CABECA569D7B",
+      "title": "Imaginary Topology SMD Transistor",
+      "subtitle": "Connect the switch unit to the new interface",
+      "description": ["Retain the previous tier's transistor switching core while adding this tier's dielectric isolation and ceramic packaging. Finished units supply the functional array and CPU fabrication."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B58B96B63E99C84",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_transistor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_transistor",
+      "x": 42,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5BCC04774B2217",
+      "title": "Imaginary Topology SMD Inductor",
+      "subtitle": "Install inductors for local circuits",
+      "description": ["Package the previous-tier inductor, Neutronium Ring, and new interconnect structure. The inductor provides magnetic energy storage in the circuit, serving a distinct electrical role from the capacitor."],
+      "dependencies": [
+        "4B50716301E829FE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5FEC31FDF7E98B",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_inductor",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_inductor",
+      "x": 38,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B5AB7BD5FC938EE",
+      "title": "Imaginary Topology SMD Functional Array",
+      "subtitle": "Five types of SMDs converge here",
+      "description": ["After crafting the capacitor, diode, resistor, transistor, and inductor separately, assemble them into an array on the printed board. Each component type is consumed by the array."],
+      "dependencies": [
+        "4B51E08379C2635B",
+        "4B5EE5748DB3B293",
+        "4B51694864DF470A",
+        "4B5C90DF614F4FA0",
+        "4B56CABECA569D7B",
+        "4B5BCC04774B2217"
+      ],
+      "tasks": [
+        {
+          "id": "4B591EC0F3CFFA19",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_smd_array",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_smd_array",
+      "x": 34,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B588700D5979D78",
+      "title": "Imaginary Topology CPU",
+      "subtitle": "Encapsulating CPU calculations and local cache",
+      "description": ["Mount the logic die, RAM chips, and functional array onto the previous platform's CPU. Internal cache is packaged with the CPU, while final circuit assembly adds separate shared memory."],
+      "dependencies": [
+        "4B542D6818BF47CD",
+        "4B54B54E955AD203",
+        "4B5AB7BD5FC938EE"
+      ],
+      "tasks": [
+        {
+          "id": "4B53330DB67AF695",
+          "type": "item",
+          "item": "hk3gtl:imaginary_topology_cpu",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_topology_cpu",
+      "x": 42,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B53C6CE36D51EBD",
+      "title": "Imaginary Phase-Interface Chip",
+      "subtitle": "Leave a conductive window in the ceramic barrier",
+      "description": ["Mount the triaxial anchoring interposer onto this tier's ceramic base to complete the Phase-Interface Chip. The printed board and isolation film are integrated directly into the finished part."],
+      "dependencies": [
+        "4B51E08379C2635B",
+        "4B51516BB43A2C92"
+      ],
+      "tasks": [
+        {
+          "id": "4B53BB465D5F82EE",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_boundary_die",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_boundary_die",
+      "x": 38,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B52202C1C9DFE9D",
+      "title": "Phase-Transfer Protocol Core",
+      "subtitle": "First define the transfer sequence and stop state",
+      "description": ["Connect the phase-interface chip to the protocol core, using CPU and RAM to store local state. Downstream circuits monitor the interface and control the phase-transfer sequence through this core."],
+      "dependencies": [
+        "4B588700D5979D78",
+        "4B53C6CE36D51EBD",
+        "4B53DA1823327C30",
+        "4B5E9201BCC7CA0F"
+      ],
+      "tasks": [
+        {
+          "id": "4B54095E48B25CCE",
+          "type": "item",
+          "item": "hk3gtl:phase_transition_protocol_core",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:phase_transition_protocol_core",
+      "x": 46,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B526888442D8B32",
+      "title": "Phase-Isolated Actuator Housing",
+      "subtitle": "Install actuator supports in the isolated work area",
+      "description": ["Add ceramic rods, rings, and frames around the existing positioning actuator to assemble a phase-isolated housing. The housing mounts this tier's actuator mechanism while the old support continues handling positioning."],
+      "dependencies": [
+        "4B52202C1C9DFE9D",
+        "4B510189BD9FF3DE",
+        "4B50D905A2FCF195"
+      ],
+      "tasks": [
+        {
+          "id": "4B5029EBA7A9D7DD",
+          "type": "item",
+          "item": "hk3gtl:phase_isolated_actuator_shell",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:phase_isolated_actuator_shell",
+      "x": 50,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5271D0B2788189",
+      "title": "Quench Regenerative Cold Block",
+      "subtitle": "Keep quench return flow separate from circuit cooling",
+      "description": ["Extend the existing airtight channels with extra pipe sections, bulkheads, and insulating liners to assemble a recuperator cold block. Route hot coolant out separately for phase-transfer gear and circuit thermal control."],
+      "dependencies": [
+        "4B54804DF6CCFEB5",
+        "4B53DA1823327C30",
+        "4B5313D7F4421690",
+        "4B5CD42AFC17A634"
+      ],
+      "tasks": [
+        {
+          "id": "4B5CE2AFAD53CB8E",
+          "type": "item",
+          "item": "hk3gtl:quench_recovery_coldblock",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quench_recovery_coldblock",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B59F20F03D7B54A",
+      "title": "Quantum Interference Processor Mainframe",
+      "subtitle": "Combine two sets of previous-tier computers into a mainframe",
+      "description": ["Keep the full compute sections of two Quantum Interference Supercomputers, attaching phase-interface chips, protocol cores, and regenerative cold blocks to finish mainframe assembly."],
+      "dependencies": [
+        "4B52202C1C9DFE9D",
+        "4B5271D0B2788189",
+        "4B510189BD9FF3DE",
+        "4B55250A84B8285D"
+      ],
+      "tasks": [
+        {
+          "id": "4B524854D008581B",
+          "type": "item",
+          "item": "hk3gtl:quantum_interference_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:quantum_interference_processor_mainframe",
+      "x": 54,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5880F608778EC5",
+      "title": "Entanglement Anchoring Supercomputer",
+      "subtitle": "Adding shared storage to entanglement-anchored computations",
+      "description": ["Assemble two Entangled-Anchor Processor Assemblies into a supercomputer. The protocol core manages phase-interface state while external RAM provides shared memory across compute units."],
+      "dependencies": [
+        "4B52202C1C9DFE9D",
+        "4B5271D0B2788189",
+        "4B510189BD9FF3DE",
+        "4B529EB0B03153EF"
+      ],
+      "tasks": [
+        {
+          "id": "4B573492C44912E9",
+          "type": "item",
+          "item": "hk3gtl:entanglement_anchor_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:entanglement_anchor_computer",
+      "x": 54,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5F0E553E48D54F",
+      "title": "Imaginary Anchoring Processor Assembly",
+      "subtitle": "Group imaginary anchor processors",
+      "description": ["Use the complete prior-tier processor as the compute core, then add phase-interface readout, cooling, and ceramic load-bearing structure. This assembly upgrades further into ICV circuits."],
+      "dependencies": [
+        "4B52202C1C9DFE9D",
+        "4B5271D0B2788189",
+        "4B510189BD9FF3DE",
+        "4B5B6BFD76C82E31"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C95114BBD672E",
+          "type": "item",
+          "item": "hk3gtl:imaginary_anchoring_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_anchoring_assembly",
+      "x": 50,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B56A2A62D5DD2F1",
+      "title": "Imaginary Reconstruction Processor",
+      "subtitle": "Complete the basic computing device of IMV",
+      "description": ["Wire the previous-tier processor mainframe to this tier's CPU, protocol core, and shared memory to craft the Imaginary-Reconstructed Processor. The eight core IMV components draw their control circuits from here."],
+      "dependencies": [
+        "4B52202C1C9DFE9D",
+        "4B5271D0B2788189",
+        "4B510189BD9FF3DE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5836B4CBCF50FB",
+          "type": "item",
+          "item": "hk3gtl:imv_processor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imv_processor",
+      "x": 46,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B508A428D36AFE9",
+      "title": "IMV Electric Motor",
+      "subtitle": "Assembler · QAV Power · IMV:C25",
+      "description": ["Main components: QAV Electric Motor × 2, Imaginary Reconstruction Processor × 2.", "Supporting materials: Quench-Regenerative Cold Block × 4, Imaginary Phase-Transfer Ceramic Base Fine Wire × 512, Imaginary Phase-Transfer Ceramic Base Rod × 32, Imaginary Phase-Transfer Ceramic Base Ring × 32.", "Used for: IMV Electric Piston integrated assembly, IMV Electric Pump integrated assembly."],
+      "dependencies": [
+        "4B526888442D8B32",
+        "4B56A2A62D5DD2F1",
+        "4B5240DAAA1DA7E0"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F5ED00125EAC4",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_imv",
+      "x": 42,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B53243A2A319FF7",
+      "title": "IMV Electric Piston",
+      "subtitle": "Assembler · QAV Power · IMV:C26",
+      "description": ["Main parts: Imaginary Reconstruction Processor × 2, IMV Electric Motor × 1.", "Supporting materials: Quench-Regenerative Cold Block × 4, Imaginary Phase-Transfer Ceramic Base Material Rod × 32, Imaginary Phase-Transfer Ceramic Base Material Plate × 32, Imaginary Phase-Transfer Ceramic Base Material Ring × 32.", "Usage: Integrated IMV Robot Arm assembly, Integrated ICV Electric Piston assembly."],
+      "dependencies": [
+        "4B508A428D36AFE9",
+        "4B5A5529AE68733C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AD46058F68E8A",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_imv",
+      "x": 30,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5D969F4892DC6A",
+      "title": "IMV Electric Pump",
+      "subtitle": "Assembler · QAV Power · IMV:C27",
+      "description": ["Key components: QAV Electric Pump × 2, Imaginary Reconstruction Processor × 2, IMV Electric Motor × 1.", "Supporting materials: Phase-Transfer Protocol Core × 2, Imaginary Phase-Transfer Ceramic Matrix Plate × 32, Imaginary Phase-Transfer Ceramic Matrix Ring × 64, Imaginary Phase-Transfer Ceramic Matrix Foil × 256.", "Usage: Integrated ICV Electric Pump assembly, Seed-World Lattice Cassette manufacturing."],
+      "dependencies": [
+        "4B508A428D36AFE9",
+        "4B5BC3E4DF1E7FF5"
+      ],
+      "tasks": [
+        {
+          "id": "4B555113F909AE70",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_imv",
+      "x": 30,
+      "y": 24,
+      "optional": false
+    },
+    {
+      "id": "4B5C7D9B868E9219",
+      "title": "IMV Conveyor Module",
+      "subtitle": "Assembler · QAV Power · IMV:C28",
+      "description": ["Main components: QAV Conveyor Module × 2, Imaginary Reconstruction Processor × 2, IMV Electric Motor × 2.", "Supporting materials: Imaginary Phase-Interface Chip × 4, Phase-Transfer Protocol Core × 2, Imaginary Phase-Transfer Ceramic Base Plate × 32, Imaginary Phase-Transfer Ceramic Base Foil × 256.", "Usage: Integrated ICV Conveyor Module assembly."],
+      "dependencies": [
+        "4B508A428D36AFE9",
+        "4B51ECAED0BBA537"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E0EAF633338A7",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_imv",
+      "x": 34,
+      "y": 24,
+      "optional": false
+    },
+    {
+      "id": "4B5A9A6838F5C653",
+      "title": "IMV Robot Arm",
+      "subtitle": "Assembler · QAV Power · IMV:C29",
+      "description": ["Main components: QAV Robot Arm × 2, Imaginary Reconstruction Processor × 2, IMV Electric Motor × 2.", "Supporting materials: Phase-Transfer Protocol Core × 4, Imaginary Phase-Interface Chip × 8, Imaginary Phase-Transfer Ceramic Base Material Frame Assembly × 8, Imaginary Phase-Transfer Ceramic Base Material Rod × 32.", "Uses: ICV Robot Arm Integrated Assembly, Simulated World Bubble Constructor Controller Final Assembly."],
+      "dependencies": [
+        "4B53243A2A319FF7",
+        "4B563E5F7F702155"
+      ],
+      "tasks": [
+        {
+          "id": "4B591A04EC376C7B",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_imv",
+      "x": 42,
+      "y": 24,
+      "optional": false
+    },
+    {
+      "id": "4B5BAD20ECD3657C",
+      "title": "IMV Sensor",
+      "subtitle": "Assembler · QAV Power · IMV:C30",
+      "description": ["Main parts: QAV Sensor × 2, Imaginary Reconstruction Processor × 2.", "Supporting materials: Quench-Regenerative Cold Block × 4, Imaginary Phase-Transfer Ceramic Base Material Plate × 32, Imaginary Phase-Transfer Ceramic Base Material Ring × 32, Imaginary Phase-Transfer Ceramic Base Material Foil × 256.", "Uses: IMV Field Generator Integrated Assembly, ICV Sensor Integrated Assembly."],
+      "dependencies": [
+        "4B56A2A62D5DD2F1",
+        "4B5B1A1507CBB1F7"
+      ],
+      "tasks": [
+        {
+          "id": "4B50662F6BD7D2BF",
+          "type": "item",
+          "item": "hk3gtl:sensor_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_imv",
+      "x": 38,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5397FCABDA9FE8",
+      "title": "IMV Emitter",
+      "subtitle": "Assembler · QAV Power · IMV:C31",
+      "description": ["Main components: QAV Emitter × 2, Imaginary Reconstruction Processor × 2.", "Supporting materials: Phase-Transfer Protocol Core × 4, Quench Heat-Recovery Cold Block × 4, Imaginary Phase-Transfer Ceramic Matrix Rod × 32, Imaginary Phase-Transfer Ceramic Matrix Fine Wire × 256.", "Use: IMV Field Generator Integrated Assembly, ICV Emitter Integrated Assembly."],
+      "dependencies": [
+        "4B56A2A62D5DD2F1",
+        "4B57663E413585E3"
+      ],
+      "tasks": [
+        {
+          "id": "4B5410A7438A547F",
+          "type": "item",
+          "item": "hk3gtl:emitter_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_imv",
+      "x": 34,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5B509C3E1D5776",
+      "title": "IMV Force Field Generator",
+      "subtitle": "Assembler · QAV Power · IMV:C32",
+      "description": ["Key components: QAV Field Generator × 2, Imaginary Reconstruction Processor × 2, IMV Emitter × 4, IMV Sensor × 2.", "Supporting materials: Quenched Recuperator Cold Block × 8, Imaginary Phase-Transfer Ceramic Base Frame Assembly × 16, Imaginary Phase-Transfer Ceramic Base Composite Fine Wire × 1024, Imaginary Phase-Transfer Ceramic Base Foil × 512.", "Usage: Integrated ICV Field Generator assembly, Seed-World Lattice Cassette manufacturing."],
+      "dependencies": [
+        "4B5BAD20ECD3657C",
+        "4B5397FCABDA9FE8",
+        "4B524A0412C3A425"
+      ],
+      "tasks": [
+        {
+          "id": "4B58CA2E11B19CC4",
+          "type": "item",
+          "item": "hk3gtl:field_generator_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_imv",
+      "x": 38,
+      "y": 24,
+      "optional": false
+    },
+    {
+      "id": "4B51BD9AC12E0B48",
+      "title": "Phase-Boundary Transfer Ceramic Nucleating Material",
+      "subtitle": "Preparing nucleating materials for ceramic phase boundaries",
+      "description": ["Prepare the nucleating agent required for phase-boundary transfer on the previous tier's plate. It is consumed during the ceramic process to control formation of the subsequent ceramic phase."],
+      "dependencies": [
+        "4B5FE62607DF1612"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BBD7A77DD0D72",
+          "type": "item",
+          "item": "hk3gtl:phase_boundary_ceramic_nucleant",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:phase_boundary_ceramic_nucleant",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B58995F28EDFECA",
+      "title": "Phase-Transfer Ceramic Sol",
+      "subtitle": "First use new materials to prepare the first batch of sol",
+      "description": ["Mix fresh carrier liquid and ceramic components into phase-transfer sol. Initial production draws from this line; spent carrier handling can be set up afterward."],
+      "dependencies": [
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B57F404242595FF",
+          "type": "custom",
+          "title": "Complete 1 batch: Phase-Transfer Ceramic Sol",
+          "tags": [
+            "hk3gtl_quest_imv_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A36E170448DCB",
+      "title": "Ceramic Precursor Slurry",
+      "subtitle": "Place the ceramic slurry onto the solid substrate",
+      "description": ["Use QAV substrate to carry the ceramic precursor slurry, add nucleation and interface agents, then send it to phase transfer. The protective resin coat is applied only after high-temperature steps."],
+      "dependencies": [
+        "4B51BD9AC12E0B48",
+        "4B58995F28EDFECA"
+      ],
+      "tasks": [
+        {
+          "id": "4B55C15E04903FDC",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_stage_1",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5E5E1BDAE86CAB",
+      "title": "Controlled Phase-Transfer Blank",
+      "subtitle": "The ceramic phase is formed first and then the interface is transferred",
+      "description": ["Process the precursor slurry in the Supercritical Synthesizer using nucleating agents to form a defined ceramic structure. Spatial fluid participates as the transfer medium."],
+      "dependencies": [
+        "4B5A36E170448DCB"
+      ],
+      "tasks": [
+        {
+          "id": "4B57914D81F76BA8",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_stage_2",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B51EA4B4DF52A21",
+      "title": "Quenched Impurity-Removal Ceramic Blank",
+      "subtitle": "Quenching and wet impurity removal are completed together",
+      "description": ["Cool the phase-transferred billet and wash away surface impurities. Drain hot coolant and non-recyclable waste fluid separately; the treated ceramic billet goes to low-temperature pore sealing."],
+      "dependencies": [
+        "4B5E5E1BDAE86CAB"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DCA7BFE4540B5",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_stage_3",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B52A27A5FFE5740",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Standard Blank",
+      "subtitle": "Apply the protective layer last",
+      "description": ["Once high-temperature phase transfer finishes, seal the ceramic pores with a coating array and add a protective polymer layer. Final sizing yields this tier's standard blank."],
+      "dependencies": [
+        "4B51EA4B4DF52A21"
+      ],
+      "tasks": [
+        {
+          "id": "4B5409CD289CE6E7",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_billet",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5B0B519F2E3201",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Plate",
+      "subtitle": "Ceramic slices are attached to the load-bearing backing plate",
+      "description": ["Slice standard billets and bond them with previous-tier plates and contact layers. The finished plates are used for IMV Casings, phase-interface chips, and downstream energy-conducting bands."],
+      "dependencies": [
+        "4B52A27A5FFE5740"
+      ],
+      "tasks": [
+        {
+          "id": "4B50EC9E77FA2EA1",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_plate",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B551135A9953520",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Rod",
+      "subtitle": "Metal rod core carrying ceramic cladding",
+      "description": ["Shape the ceramic body into strips and clad them around a continuous metal rod core. The metal core provides toughness and continuous support, while the outer ceramic layer supplies insulation."],
+      "dependencies": [
+        "4B52A27A5FFE5740",
+        "4B5B0D8BECDD8667"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E7FC954A24BD4",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_rod",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B510189BD9FF3DE",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Frame Components",
+      "subtitle": "Connecting ceramic insulating beams with corner pieces",
+      "description": ["Join ceramic beams with the previous-tier frame, adding metal connectors and flexible joint layers at the corners. The frame then supports IMV casings and circuit assemblies."],
+      "dependencies": [
+        "4B551135A9953520",
+        "4B5CE948D6826C57"
+      ],
+      "tasks": [
+        {
+          "id": "4B52D4A5D6348BDE",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_frame",
+      "x": 20,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B53DA1823327C30",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Ring",
+      "subtitle": "Allow expansion joint for ceramic ring",
+      "description": ["Wrap ceramic sector plates around the previous-tier ring and join each segment with a flexible bonding layer. The new ring feeds into hermetic interfaces, casings, and actuator assembly."],
+      "dependencies": [
+        "4B551135A9953520",
+        "4B5D238ED26E8E21"
+      ],
+      "tasks": [
+        {
+          "id": "4B5102FDDC78A940",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_ring",
+      "x": 16,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5313D7F4421690",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Foil",
+      "subtitle": "Deposition of ceramic layer on thin metal foil",
+      "description": ["Form the thin ceramic layer first, then low-temperature seal its edges. The backing foil keeps the thin sheet continuous for dielectric films and chip packaging."],
+      "dependencies": [
+        "4B5B0B519F2E3201",
+        "4B5B35081715CDC4"
+      ],
+      "tasks": [
+        {
+          "id": "4B50A4A97643A15E",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_foil",
+      "x": 12,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5E86444626FE39",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Composite Fine Wire",
+      "subtitle": "Adding ceramic insulation to a continuous metal core",
+      "description": ["Coat existing metal fine wire with a thin ceramic layer. The continuous core handles conduction, while the shell serves for this tier's interconnect mesh and cryo-isolated wiring."],
+      "dependencies": [
+        "4B551135A9953520",
+        "4B5DE9FBF4314D00"
+      ],
+      "tasks": [
+        {
+          "id": "4B585BF6AD907B44",
+          "type": "item",
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_fine_wire",
+      "x": 8,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B5B197DD2CD1C96",
+      "title": "IMV Machine Casing",
+      "subtitle": "Install the ceramic working layer into the IMV casing",
+      "description": ["Keep a complete QAV Machine Block and install the ceramic plates, frames, rings, ports, and seals. Materials produced by earlier-tier machines are enough to finish your first batch of casings."],
+      "dependencies": [
+        "4B5B0B519F2E3201",
+        "4B510189BD9FF3DE",
+        "4B53DA1823327C30",
+        "4B5792CC8C53B87D"
+      ],
+      "tasks": [
+        {
+          "id": "4B55472AA8782F13",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_imv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_imv",
+      "x": 4,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B532C29B77787DE",
+      "title": "IMV Casing Layered Disassembly",
+      "subtitle": "Disassemble the retired IMV casing",
+      "description": ["After layered disassembly, recover the QAV core and part of the intact ceramic form. The remaining body becomes sorted scrap; terminals, solder, and sealing materials are consumed during teardown."],
+      "dependencies": [
+        "4B5B197DD2CD1C96"
+      ],
+      "tasks": [
+        {
+          "id": "4B530B2B9752F65F",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_n14"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_qav",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_qav",
+      "x": 30,
+      "y": 34,
+      "optional": true
+    },
+    {
+      "id": "4B5DAEB02D96FEF4",
+      "title": "Imaginary Phase-Transfer Ceramic Base Material Recycled Components",
+      "subtitle": "Separate the reconstructible ceramic components",
+      "description": ["Wash off deposits with Soulsteel process solvent, then centrifuge to separate recoverable material from tailings. The rebuildable fraction makes up three quarters of the body and routes separately for replenishment."],
+      "dependencies": [
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5344F56374CA0A",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_n15"
+          ],
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_recovered_fraction",
+      "x": 34,
+      "y": 34,
+      "optional": true
+    },
+    {
+      "id": "4B52B7D13D3FD0E0",
+      "title": "IMV Recycled Material Remanufacturing",
+      "subtitle": "Recycled ceramics are still remade from precursor slurry",
+      "description": ["Mix recovered components with fresh base material and add back the nucleation and interface additives needed for this batch. The resulting slurry repeats phase transfer, quenching, and pore sealing."],
+      "dependencies": [
+        "4B51BD9AC12E0B48",
+        "4B58995F28EDFECA"
+      ],
+      "tasks": [
+        {
+          "id": "4B57713F11D0832D",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_n16"
+          ],
+          "item": "hk3gtl:imaginary_phase_transfer_ceramic_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_phase_transfer_ceramic_stage_1",
+      "x": 38,
+      "y": 34,
+      "optional": true
+    },
+    {
+      "id": "4B58594CCCCF2831",
+      "title": "IMV Tailings Solidification",
+      "subtitle": "Seal the failed ceramic tailings",
+      "description": ["Solidify the non-recyclable separated tailings with concrete to obtain inert residue. This fraction exits the current ceramic recycling loop."],
+      "dependencies": [
+        "4B5DA9B39AA3192A"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EA6D9F6B49372",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_n17"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 42,
+      "y": 34,
+      "optional": true
+    },
+    {
+      "id": "4B589702DC029F9A",
+      "title": "Differential-Pressure Containment Liner Assembly",
+      "subtitle": "Attach independent pressure monitoring to containment lining",
+      "description": ["Assemble the spatial vessel liner and differential-pressure monitoring port into one unit. Manufacture it first in your existing Precision Machining Center, then use it for formal containment vessels and capture facilities."],
+      "dependencies": [
+        "4B53AFBD8F5499DB",
+        "4B5BC3E4DF1E7FF5",
+        "4B524A0412C3A425"
+      ],
+      "tasks": [
+        {
+          "id": "4B53FE64FCC43820",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_f01"
+          ],
+          "item": "hk3gtl:differential_containment_liner",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:differential_containment_liner",
+      "x": 0,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B58B6FC383BF579",
+      "title": "Large Honkai Energy Reactor",
+      "subtitle": "Connect the segmented rod positions and high-pressure heat exchange interface",
+      "description": ["Craft the Large Reactor controller with existing machines, installing segmented rod-position control and high-pressure heat-exchange modules. Once crafted, build the facility according to the Large Reactor's structure and power specs."],
+      "dependencies": [
+        "4B52FD45022F2AFE",
+        "4B5BC3E4DF1E7FF5",
+        "4B563E5F7F702155",
+        "4B524A0412C3A425",
+        "4B5792CC8C53B87D"
+      ],
+      "tasks": [
+        {
+          "id": "4B51D6556AD7D9D4",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_k21"
+          ],
+          "item": "hk3gtl:i21_large_honkai_reactor",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:i21_large_honkai_reactor",
+      "x": 4,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B527B4505AD67DB",
+      "title": "Full Bubble World Capture Array",
+      "subtitle": "Connect the container, containment field, and leak isolation",
+      "description": ["Install the dedicated containment assembly into the capture array controller. The array only enters the real World Bubble capture process once empty containers and valid target coordinates are ready."],
+      "dependencies": [
+        "4B5BC0B208AF6B1C",
+        "4B5BC3E4DF1E7FF5",
+        "4B563E5F7F702155",
+        "4B524A0412C3A425",
+        "4B5792CC8C53B87D"
+      ],
+      "tasks": [
+        {
+          "id": "4B52D945A28A8DBC",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_k27"
+          ],
+          "item": "hk3gtl:i27_world_bubble_capture_array",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:i27_world_bubble_capture_array",
+      "x": 8,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5AE7672501970C",
+      "title": "Real Bubble World Termination & Recovery Machine",
+      "subtitle": "Leave an independent outlet for real Bubble World recovery",
+      "description": ["Assemble the Termination Recycler controller, hooking up the terminator, residue sorter, and fluid outlet. Once ready, use it to process properly sealed real bubble universes."],
+      "dependencies": [
+        "4B5278C607A98950"
+      ],
+      "tasks": [
+        {
+          "id": "4B50C961B28A76E4",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_k28"
+          ],
+          "item": "hk3gtl:i28_world_bubble_termination_reclaimer",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:i28_world_bubble_termination_reclaimer",
+      "x": 12,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B50F95FD0FE0059",
+      "title": "Empty Bubble World Containment Vessel",
+      "subtitle": "Build the empty container first, then prepare for capture",
+      "description": ["Combine the empty shell, constraint interface, and containment liner in the Divine Key Assembly Center, then calibrate the field and seal it. Once ready, pass the empty vessel to the real World Bubble capture pipeline."],
+      "dependencies": [
+        "4B53AFBD8F5499DB",
+        "4B5BC3E4DF1E7FF5",
+        "4B563E5F7F702155",
+        "4B524A0412C3A425"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B68CD5220E7C6",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_g04"
+          ],
+          "item": "hk3gtl:empty_bubble_containment_vessel",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:empty_bubble_containment_vessel",
+      "x": 16,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5D57814FE4D3C3",
+      "title": "Bubble World Termination Component",
+      "subtitle": "Provide independent manufacturing source for termination devices",
+      "description": ["Assemble previously available calibration and structural parts into Termination Components. These are genuinely consumed during termination operations for both real and simulated World Bubbles."],
+      "dependencies": [
+        "4B5278C607A98950"
+      ],
+      "tasks": [
+        {
+          "id": "4B535716C01E7C80",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_imv_g06"
+          ],
+          "item": "hk3gtl:bubble_termination_charge",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:bubble_termination_charge",
+      "x": 20,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5BA171379664CC",
+      "title": "Imaginary Fuel Coupling Tooling Assembly",
+      "subtitle": "Durable tooling for the Enriched Honkai Fuel Refinery",
+      "description": ["When formulating Imaginary-Coupled Honkai Fuel, place the tooling in the tooling slot of the Enriched Honkai Fuel Refinery. It is retained after each batch for continuous reuse."],
+      "dependencies": [
+        "4B52FD45022F2AFE"
+      ],
+      "tasks": [
+        {
+          "id": "4B5FA383D72AC9DA",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_energy_t03"
+          ],
+          "item": "hk3gtl:imaginary_fuel_coupling_fixture",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:imaginary_fuel_coupling_fixture",
+      "x": 30,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5FFE2FA5B8C97F",
+      "title": "Fresh Imaginary-Coupled Honkai Fuel Preparation",
+      "subtitle": "High-energy operating regimes for the Large Honkai Reactor",
+      "description": ["The Enriched Honkai Fuel Refinery produces 64,000 mB of Imaginary-Coupled Honkai Fuel per batch. Route the refining residual liquor to a separate output.", "Prepare 4 mB of makeup fluid per fuel rod. When using bundled rods, calculate based on the actual rod count inside each bundle."],
+      "dependencies": [
+        "4B5BA171379664CC"
+      ],
+      "tasks": [
+        {
+          "id": "4B517A9C0867E464",
+          "type": "custom",
+          "title": "Complete 1 batch: Fresh Imaginary-Coupled Honkai Fuel Synthesis",
+          "tags": [
+            "hk3gtl_quest_energy_f03"
+          ],
+          "icon": "hk3gtl:imaginary_fuel_coupling_fixture"
+        }
+      ],
+      "icon": "hk3gtl:imaginary_fuel_coupling_fixture",
+      "x": 34,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5D8B4510122249",
+      "title": "Large Honkai Energy Reactor · Honkai Fuel Rod",
+      "subtitle": "Standard rods are low-cost and ideal for initial power generation",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of Honkai fuel rods per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B54E0188C577242",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Honkai Fuel Rod",
+          "tags": [
+            "hk3gtl_quest_energy_i21_01"
+          ],
+          "icon": "hk3gtl:honkai_fuel_rod"
+        }
+      ],
+      "icon": "hk3gtl:honkai_fuel_rod",
+      "x": 0,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5AF9C193C1225E",
+      "title": "Large Honkai Energy Reactor · Concentrated Honkai Fuel Rod",
+      "subtitle": "Enriched rods have a long cycle and the highest thermal load",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of concentrated Honkai fuel rods per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D12677A3E6BA8",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Enriched Honkai Fuel Rods",
+          "tags": [
+            "hk3gtl_quest_energy_i21_02"
+          ],
+          "icon": "hk3gtl:dense_honkai_fuel_rod"
+        }
+      ],
+      "icon": "hk3gtl:dense_honkai_fuel_rod",
+      "x": 4,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5A512F4D2B08FF",
+      "title": "Large Honkai Energy Reactor · Adsorbed Carbon-Core Honkai Fuel Cartridge",
+      "subtitle": "Porous carbon carriers have lower thermal load",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of adsorbent carbon-core Honkai fuel cartridges per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B53D195F3D7B4E8",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Adsorbed-Carbon-Core Honkai Fuel Cartridge",
+          "tags": [
+            "hk3gtl_quest_energy_i21_03"
+          ],
+          "icon": "hk3gtl:honkai_carbon_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_carbon_fuel",
+      "x": 8,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B59A5EA531887E6",
+      "title": "Large Honkai Energy Reactor · Molecular-Sieve Directional Energy-Carrying Rod",
+      "subtitle": "Molecular sieves run at lower power with steady energy release",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of molecular-sieve directional energy rods per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B57DE25ECE28C44",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Molecular-Sieve Directional Energy-Carrier Rods",
+          "tags": [
+            "hk3gtl_quest_energy_i21_04"
+          ],
+          "icon": "hk3gtl:honkai_zeolite_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_zeolite_fuel",
+      "x": 12,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5B164EEDF57442",
+      "title": "Large Honkai Energy Reactor · Silica-Gel Solidified Honkai Fuel Particles",
+      "subtitle": "Uniform gel dispersion, suited for long-cycle operation",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of silica-gel-solidified Honkai fuel granules per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A2C0FA30EE7F9",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Silica-Gel Solidified Honkai Fuel Pellets",
+          "tags": [
+            "hk3gtl_quest_energy_i21_05"
+          ],
+          "icon": "hk3gtl:honkai_silica_gel_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_silica_gel_fuel",
+      "x": 16,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B52EC57B8BA6349",
+      "title": "Large Honkai Energy Reactor · Silicon Carbide Porous Ceramic Fuel Rod",
+      "subtitle": "Heat-resistant ceramic balances power output and heat dissipation",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of silicon-carbide porous ceramic fuel rods per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E6C38A18EAAF3",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Silicon Carbide Porous Ceramic Fuel Rods",
+          "tags": [
+            "hk3gtl_quest_energy_i21_06"
+          ],
+          "icon": "hk3gtl:honkai_silicon_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_silicon_carbide_fuel",
+      "x": 20,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5E1C5E408060A6",
+      "title": "Large Honkai Energy Reactor · Boron Carbide Gradient-Particle Fuel Cartridge",
+      "subtitle": "Gradient particles confine energy locally, yielding higher HW output",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of boron-carbide gradient-particle fuel cartridges per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B533005462E2551",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Boron Carbide Gradient-Pellet Fuel Cartridge",
+          "tags": [
+            "hk3gtl_quest_energy_i21_07"
+          ],
+          "icon": "hk3gtl:honkai_boron_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_boron_carbide_fuel",
+      "x": 24,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B594DF57FFFFA74",
+      "title": "Large Honkai Energy Reactor · Zirconium Oxide Gradient Ceramic Fuel Bead",
+      "subtitle": "Ceramic beads withstand high temperatures and require stronger cooling",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of zirconia-gradient ceramic fuel beads per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A9595FD85FC7F",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Zirconia Gradient Ceramic Fuel Beads",
+          "tags": [
+            "hk3gtl_quest_energy_i21_08"
+          ],
+          "icon": "hk3gtl:honkai_zirconia_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_zirconia_fuel",
+      "x": 24,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5A01890D5DA8E5",
+      "title": "Large Honkai Energy Reactor · Diamond-Copper Skeleton Honkai Fuel Core",
+      "subtitle": "High-conductivity skeletons reduce coolant consumption",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of diamond-copper skeleton Honkai fuel cores per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F7138DD09BE6C",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Diamond-Copper Skeleton Honkai Fuel Core",
+          "tags": [
+            "hk3gtl_quest_energy_i21_09"
+          ],
+          "icon": "hk3gtl:honkai_diamond_copper_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_diamond_copper_fuel",
+      "x": 20,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5163920A7A0E32",
+      "title": "Large Honkai Energy Reactor · Graphene-Intercalated Honkai Fuel Sheet",
+      "subtitle": "The interlayer heat-conducting mesh balances power generation and HW output",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of graphene-interlayer Honkai fuel plates per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B57C0A0AE369AC9",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Graphene Intercalated Honkai Fuel Sheets",
+          "tags": [
+            "hk3gtl_quest_energy_i21_10"
+          ],
+          "icon": "hk3gtl:honkai_graphene_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_graphene_fuel",
+      "x": 16,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B58C9A8796A786A",
+      "title": "Large Honkai Energy Reactor · Titanium Carbide Cermet Fuel Block",
+      "subtitle": "Highest power output and shortest cycle, with the highest fuel and cooling consumption",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of titanium-carbide cermet fuel blocks per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D66927AEC200D",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Titanium Carbide Cermet Fuel Block",
+          "tags": [
+            "hk3gtl_quest_energy_i21_11"
+          ],
+          "icon": "hk3gtl:honkai_titanium_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_titanium_carbide_fuel",
+      "x": 12,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B580B91DC7A6A67",
+      "title": "Large Honkai Energy Reactor · Alumina-Insulated Microbead Fuel Bed",
+      "subtitle": "Ceramic microbeads deliver high output over a longer runtime cycle",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of alumina-insulating microbead fuel beds per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D56B65A4049D5",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · Alumina-Insulated Microbead Fuel Beds",
+          "tags": [
+            "hk3gtl_quest_energy_i21_12"
+          ],
+          "icon": "hk3gtl:honkai_alumina_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_alumina_fuel",
+      "x": 8,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5EDF98AEBC94D1",
+      "title": "Large Honkai Energy Reactor · Tungsten Microchannel Honkai Fuel Cartridge",
+      "subtitle": "Tungsten skeletons are suited for high-power generation and also supply more HW",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of tungsten-microchannel Honkai fuel cartridges per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B59AEB3E4018975",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · Tungsten Microchannel Honkai Fuel Cartridge",
+          "tags": [
+            "hk3gtl_quest_energy_i21_13"
+          ],
+          "icon": "hk3gtl:honkai_tungsten_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_tungsten_fuel",
+      "x": 4,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B514DE6340A7812",
+      "title": "Large Honkai Energy Reactor · PTFE Cold-End Membrane Fuel Cartridge",
+      "subtitle": "The low-heat membrane carrier favors HW output with lower cooling demand",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of PTFE cold-end membrane fuel cartridges per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EA435227F1C58",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Energy Reactor · PTFE Cold-End Membrane Fuel Cartridge",
+          "tags": [
+            "hk3gtl_quest_energy_i21_14"
+          ],
+          "icon": "hk3gtl:honkai_ptfe_membrane_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_ptfe_membrane_fuel",
+      "x": 0,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B50222A3B881CAF",
+      "title": "Large Honkai Energy Reactor · PBI Cold-End Microcapsule Fuel Particles",
+      "subtitle": "Microcapsules have the longest operating cycle and high HW output",
+      "description": ["Set Programmed Circuit 2 (not consumed) in the Large Honkai Energy Reactor. Load 4 set(s) of PBI cold-end microcapsule fuel pellets per parallel lane; use any variant to complete a batch.", "Imaginary-Coupled Honkai fuel consumption per parallel: single rod 16 mB, 4-bundle 64 mB, 8-bundle 128 mB, 16-bundle 256 mB.", "The same fuel type automatically uses the maximum parallel count allowed by stock and free spent-fuel output space, without ordinary overclocking. JEI already includes the 100,000× HW multiplier. Provide enough coolant for the parallel count and reserve a hot-fluid output."],
+      "dependencies": [
+        "4B5FFE2FA5B8C97F",
+        "4B58B6FC383BF579"
+      ],
+      "tasks": [
+        {
+          "id": "4B5DDED7CCE3FFB4",
+          "type": "custom",
+          "title": "Complete one batch: Large Honkai Reactor · PBI Cold-End Microcapsule Fuel Pellets",
+          "tags": [
+            "hk3gtl_quest_energy_i21_15"
+          ],
+          "icon": "hk3gtl:honkai_pbi_microcapsule_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_pbi_microcapsule_fuel",
+      "x": 0,
+      "y": 60,
+      "optional": true
+    },
+    {
+      "id": "4B52FD45022F2AFE",
+      "title": "Large Reactor Engineering",
+      "subtitle": "RN-LRE · Honkai Energy Sample Spectral Analysis Array · Programmed Circuit 2 (not consumed)",
+      "description": ["Submit for inspection: Fuel Encapsulation Assembly × 1 (returned), Paper × 2. Fixtures are not consumed.", "High-load operating logs must include equipment, actual consumption, and heat balance. Completing the research unlocks building and powering the Large Honkai Reactor.", "Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (adjusted by material pressure in advanced institutes).", "Formal research: 1,800 ticks, 131,941,395,333,120 EU/t (combined valid energy hatches)."],
+      "dependencies": [
+        "4B50866329B1DB0E",
+        "4B540C3CD6E1C789",
+        "4B5DAE3681232992"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EC8B317D7A47D",
+          "type": "custom",
+          "title": "Complete the large reactor project",
+          "tags": [
+            "hk3gtl_quest_rn_lre"
+          ],
+          "icon": "hk3gtl:reactor_stabilizer"
+        }
+      ],
+      "icon": "hk3gtl:reactor_stabilizer",
+      "x": 0,
+      "y": 32,
+      "optional": false
+    }
+  ]
+}

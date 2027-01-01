@@ -1,0 +1,1539 @@
+{
+  "filename": "hk3_voltage_03",
+  "id": "4B5ACE4E99B04D5C",
+  "title": "Resonance Voltage HRV",
+  "subtitle": [
+    "Tier17-HRV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 18,
+  "icon": "hk3gtl:voltage_machine_casing_hrv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B51EEA9FC0829EF",
+      "title": "From HCV to HRV",
+      "subtitle": "Soulsteel polymerization, annealing, and precision machining",
+      "description": ["Requires HCV Machine Casings and the \"Honkai-Resistant Coating\" research. Testing the controlled swarm uses Programmed Circuit #14, which is not consumed.", "Soulium can only be polymerized after cladding the nanoswarm. After annealing, the rough blank goes to precision machining; the finished product is used for resonant lattices and HRV Casings.", "The Injector must power the controller's bound player. Coating takes 192,000 HW per batch, while polymerization and annealing each take 460,800 HW per batch."],
+      "tasks": [
+        {
+          "id": "4B54BBF74370B91C",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_hcv",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B553E01794C87A6",
+          "type": "custom",
+          "title": "Complete Honkai-Resistant Cladding Research",
+          "tags": [
+            "hk3gtl_quest_hrv_start"
+          ],
+          "icon": "hk3gtl:coated_nano_swarm"
+        }
+      ],
+      "dependencies": [],
+      "icon": "hk3gtl:voltage_machine_casing_hcv",
+      "x": 0,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5638D73E5A1265",
+      "title": "Ceramic Through-Hole Plate",
+      "subtitle": "Open the via hole first and do the conductive layer later",
+      "description": ["Drill through-holes into existing HCV ceramic composite plates. Send the drilled plates to metallization; through-conductors will be connected in the next step."],
+      "tasks": [
+        {
+          "id": "4B5961F6D5E2C36A",
+          "type": "item",
+          "item": "hk3gtl:ceramic_drilled_interposer",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:ceramic_drilled_interposer",
+      "x": 4,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5DA21B24CF30E1",
+      "title": "Ceramic Through-Interconnect Array",
+      "subtitle": "Pass the line through the isolation layer",
+      "description": ["Activate the via walls, deposit the conductive layer, then connect the core wires and surface interconnects. New circuits, detectors, and HRV Casings all draw materials from here."],
+      "tasks": [
+        {
+          "id": "4B5176191F95E7A9",
+          "type": "item",
+          "item": "hk3gtl:ceramic_feedthrough_array",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5638D73E5A1265"
+      ],
+      "icon": "hk3gtl:ceramic_feedthrough_array",
+      "x": 8,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5E6A657C280B07",
+      "title": "Microchannel Circuit Cold Plate",
+      "subtitle": "Connect cooling to high-energy circuits",
+      "description": ["Assemble the microchannel manifold, composite plate, and small tubes into a cold plate. This line continuously supplies the cooling components needed by processors and field-control devices."],
+      "tasks": [
+        {
+          "id": "4B536E106493761C",
+          "type": "item",
+          "item": "hk3gtl:microchannel_circuit_cold_plate",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5DA21B24CF30E1"
+      ],
+      "icon": "hk3gtl:microchannel_circuit_cold_plate",
+      "x": 8,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5ECB02D25F251F",
+      "title": "Constraint Compensation Clock Module",
+      "subtitle": "Align the timing of each work domain",
+      "description": ["The nuclear clock provides the reference, the CPU reads feedback and compensation tables, and synchronization nodes coordinate each execution domain. Once assembled into a module, it continues supplying processors and instrumentation parts."],
+      "tasks": [
+        {
+          "id": "4B506E2896E47D3E",
+          "type": "item",
+          "item": "hk3gtl:constraint_compensated_clock_module",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5DA21B24CF30E1"
+      ],
+      "icon": "hk3gtl:constraint_compensated_clock_module",
+      "x": 12,
+      "y": 2,
+      "optional": false
+    },
+    {
+      "id": "4B52CFD71DFDD8B7",
+      "title": "Ceramic-Isolated Magnetic Bearing",
+      "subtitle": "Provide solid support for moving parts",
+      "description": ["Use magnetic circuits and coils to support the shaft system while isolating the high-potential working zone. Motors, conveyors, and robot arms all consume this bearing."],
+      "tasks": [
+        {
+          "id": "4B56AF3A63A6F874",
+          "type": "item",
+          "item": "hk3gtl:ceramic_magnetic_bearing",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:ceramic_magnetic_bearing",
+      "x": 12,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B598D3600DC6623",
+      "title": "Ceramic Composite Bellows Seal",
+      "subtitle": "Seal the fluid path and moving boundary together",
+      "description": ["Metal load-bearing rings and polymer interlayers handle displacement, while the composite sheath provides insulation and wear resistance. Pistons and pumps source their seals here."],
+      "tasks": [
+        {
+          "id": "4B5704290F9D88F1",
+          "type": "item",
+          "item": "hk3gtl:ceramic_bellows_seal",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:ceramic_bellows_seal",
+      "x": 16,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B56FA52585A498B",
+      "title": "HCV Soul Steel Lattice Processor Assembly",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E07",
+      "description": ["Key components: Soulsteel Lattice Processor × 4.", "Supporting materials: Honkai Lattice CPU × 8, Honkai Lattice RAM Chip × 256, Constraint-Compensated Clock Module × 4, Constraint-Gradient Composite Frame Assembly × 4, Lattice Laminated Interface Prepreg × 32.", "Used for: HCV Electric Motor, HCV Electric Piston."],
+      "tasks": [
+        {
+          "id": "4B5022BF903893CC",
+          "type": "item",
+          "item": "hk3gtl:hcv_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5ECB02D25F251F",
+        "4B5E6A657C280B07"
+      ],
+      "icon": "hk3gtl:hcv_assembly",
+      "x": 16,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B59FADA795D826B",
+      "title": "HCV Rhythm-Coupling Processor",
+      "subtitle": "Trans-Spacetime Assembly Line · HBV Powered · HRV:E08",
+      "description": ["Key components: Soulsteel Lattice Processor × 4, HBV Field Generator × 4, HBV Emitter × 4, HBV Sensor × 4.", "Supporting materials: Honkai Lattice CPU × 8, Honkai Lattice RAM Chip × 256, Containment Gradient Composite Foil × 256, Containment Gradient Composite Frame Assembly × 4, Containment Gradient Composite Fine Wire × 256.", "Used for: HRV Rhythm-Coupled Processor Assembly."],
+      "tasks": [
+        {
+          "id": "4B5C6EA681D62F5A",
+          "type": "item",
+          "item": "hk3gtl:rhythmic_coupling_processor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5ECB02D25F251F",
+        "4B5E6A657C280B07"
+      ],
+      "icon": "hk3gtl:rhythmic_coupling_processor",
+      "x": 16,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5A7F42C3464580",
+      "title": "HCV Electric Motor",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E09",
+      "description": ["Main components: HBV Electric Motor × 2, Soulium Lattice Processor Assembly × 2.", "Supporting materials: Constraint-Gradient Composite Fine Wire × 256, Constraint-Gradient Composite Ring × 32, Ceramic-Isolated Magnetic Bearing × 4, Honkai Lattice Dielectric Isolation Film × 32.", "Used for: HCV Electric Piston, HCV Electric Pump."],
+      "tasks": [
+        {
+          "id": "4B5E29CF7AD53EE1",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B56FA52585A498B",
+        "4B52CFD71DFDD8B7"
+      ],
+      "icon": "hk3gtl:electric_motor_hcv",
+      "x": 20,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5455B5587935BF",
+      "title": "HCV Electric Piston",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E10",
+      "description": ["Key components: Soulsteel Lattice Processor Assembly × 2, HCV Electric Motor × 1.", "Supporting materials: Constraint-Gradient Composite Plate × 16, Constraint-Gradient Composite Ring × 32, Ceramic Composite Bellows Seal × 4, Ceramic-Isolated Magnetic Bearing × 2.", "Used for: HCV Robot Arm, HRV Electric Piston."],
+      "tasks": [
+        {
+          "id": "4B573DCB436B6A60",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5A7F42C3464580",
+        "4B598D3600DC6623"
+      ],
+      "icon": "hk3gtl:electric_piston_hcv",
+      "x": 24,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B5B91EB2C5FA7BE",
+      "title": "HCV Electric Pump",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E11",
+      "description": ["Main components: HBV Electric Pump × 2, Soulsteel Lattice Processor Assembly × 2, HCV Electric Motor × 1.", "Supporting materials: Confinement Gradient Composite Foil × 128, Ceramic Composite Bellows Seal × 4, Soulsteel Microchannel Distribution Manifold × 4, Microchannel Circuit Cold Plate × 2.", "Used for: HRV Electric Pump, Small Honkai Energy Reactor Controller."],
+      "tasks": [
+        {
+          "id": "4B53B7AE64005EBB",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5A7F42C3464580",
+        "4B598D3600DC6623"
+      ],
+      "icon": "hk3gtl:electric_pump_hcv",
+      "x": 24,
+      "y": 4,
+      "optional": false
+    },
+    {
+      "id": "4B5E62915BAC761F",
+      "title": "HCV Conveyor Belt",
+      "subtitle": "Trans-Spacetime Assembly Line · HBV Powered · HRV:E12",
+      "description": ["Main components: HBV Conveyor Module × 2, Soulium Lattice Processor Assembly × 2, HCV Electric Motor × 2.", "Supporting materials: Constraint-Gradient Composite Foil × 128, Honkai Lattice Directional Interconnect Mesh × 32, Ceramic-Isolated Magnetic Bearing × 4, Ceramic Composite Bellows Seal × 2.", "Used for: HRV Conveyor Module."],
+      "tasks": [
+        {
+          "id": "4B5C12EFE98B707D",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5A7F42C3464580",
+        "4B598D3600DC6623"
+      ],
+      "icon": "hk3gtl:conveyor_module_hcv",
+      "x": 24,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B57DD0F01E336D7",
+      "title": "HCV Robotic Arm",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E13",
+      "description": ["Main parts: HBV Robot Arm × 2, Soul Steel Lattice Processor Assembly × 2, HCV Electric Motor × 2.", "Supporting materials: Containment Gradient Composite Frame Assembly × 4, Honkai Lattice Printed Circuit Board × 8, Ceramic-Isolated Magnetic Bearing × 4, Containment Compensation Clock Module × 2.", "Used for: HRV Robot Arm, Fuel Rod Packaging Array Controller."],
+      "tasks": [
+        {
+          "id": "4B52D1E5F9CA1460",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5455B5587935BF"
+      ],
+      "icon": "hk3gtl:robot_arm_hcv",
+      "x": 28,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B561776CF8C5AAC",
+      "title": "HCV Sensor",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E14",
+      "description": ["Key components: HBV Sensor × 2, Soulsteel Lattice Processor Assembly × 2.", "Supporting materials: Honkai Lattice RAM Wafer × 128, Ceramic Through-Interconnect Array × 8, Microchannel Circuit Cold Plate × 4, Constraint-Compensated Clock Module × 2.", "Usage: HCV Field Generator, Differential Resonant Measurement Bridge Calibration Package."],
+      "tasks": [
+        {
+          "id": "4B5152F0AD3EEEAE",
+          "type": "item",
+          "item": "hk3gtl:sensor_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B56FA52585A498B"
+      ],
+      "icon": "hk3gtl:sensor_hcv",
+      "x": 24,
+      "y": 16,
+      "optional": false
+    },
+    {
+      "id": "4B5B4A431672AFA6",
+      "title": "HCV Emitter",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E15",
+      "description": ["Main components: HBV Emitter × 2, Soulsteel Lattice Processor Assembly × 2.", "Supporting materials: Honkai Lattice Logic Die × 16, Ceramic Through-Interconnect Array × 8, Microchannel Circuit Cold Plate × 4, Constraint-Compensated Clock Module × 2.", "Use: HCV Field Generator, HRV Harmonic-Coupled Processor Assembly."],
+      "tasks": [
+        {
+          "id": "4B558E94C872503D",
+          "type": "item",
+          "item": "hk3gtl:emitter_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B56FA52585A498B"
+      ],
+      "icon": "hk3gtl:emitter_hcv",
+      "x": 28,
+      "y": 10,
+      "optional": false
+    },
+    {
+      "id": "4B523DAF3EE00C05",
+      "title": "HCV Field Generator",
+      "subtitle": "Spacetime Assembly Line · HBV Power · HRV:E16",
+      "description": ["Main parts: HBV Field Generator × 2, Soul Steel Lattice Processor Assembly × 2, HCV Emitter × 4, HCV Sensor × 2.", "Supporting materials: Honkai Lattice CPU × 4, Ceramic Through-Via Interconnect Array × 8, Microchannel Circuit Cold Plate × 4, Constraint-Compensated Clock Module × 4.", "Use: HRV Harmonic-Coupled Processor Assembly, HRV Field Generator."],
+      "tasks": [
+        {
+          "id": "4B5E05080AD54A36",
+          "type": "item",
+          "item": "hk3gtl:field_generator_hcv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5B4A431672AFA6",
+        "4B561776CF8C5AAC"
+      ],
+      "icon": "hk3gtl:field_generator_hcv",
+      "x": 32,
+      "y": 12,
+      "optional": false
+    },
+    {
+      "id": "4B52023452A874DC",
+      "title": "Adapted Substrate Nano-Growth Research",
+      "subtitle": "Spectroscopic Array · Programmed Circuit #19 (not consumed)",
+      "description": ["Submit the controlled nano swarm for inspection, retrieve the sample, and complete the topic at the Research Institute. The first batch of adapter substrates can still use the original recipe."],
+      "tasks": [
+        {
+          "id": "4B521DE153D126EE",
+          "type": "custom",
+          "title": "Complete Adapted Substrate Nano-Growth Research",
+          "tags": [
+            "hk3gtl_quest_rn_cbs"
+          ],
+          "icon": "hk3gtl:honkai_adapted_circuit_substrate"
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:honkai_adapted_circuit_substrate",
+      "x": 0,
+      "y": -8,
+      "optional": true
+    },
+    {
+      "id": "4B5DFFE8E43A3568",
+      "title": "Nanotemplate Directional Growth Substrate",
+      "subtitle": "One batch requires 38,400 HW",
+      "description": ["Let the controlled swarm and HBV processor participate in growth as reusable tools. Structural and functional materials are consumed as usual, and the machine runs at 32 HW/t for 1,200 ticks."],
+      "tasks": [
+        {
+          "id": "4B58FD1FA7AC60B8",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_substrate_growth"
+          ],
+          "item": "hk3gtl:honkai_adapted_circuit_substrate",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B52023452A874DC"
+      ],
+      "icon": "hk3gtl:honkai_adapted_circuit_substrate",
+      "x": 4,
+      "y": -8,
+      "optional": true
+    },
+    {
+      "id": "4B57DC4F6BB9CE55",
+      "title": "Tier 1 Liquid Honkai Energy Detector",
+      "subtitle": "Complete RN-DMT detector calibration first",
+      "description": ["Use Programmed Circuit #1 (not consumed) for the calibration experiment. Upgrading requires the original detector, through-interconnects, and differential measurement components."],
+      "tasks": [
+        {
+          "id": "4B58CED555EA9F9A",
+          "type": "item",
+          "item": "hk3gtl:liquid_honkai_detector",
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4B5B7C947B5E5CF8",
+          "type": "custom",
+          "title": "Complete Detector Calibration Research",
+          "tags": [
+            "hk3gtl_quest_hrv_detector"
+          ],
+          "icon": "hk3gtl:liquid_honkai_detector"
+        }
+      ],
+      "dependencies": [
+        "4B5DA21B24CF30E1"
+      ],
+      "icon": "hk3gtl:liquid_honkai_detector",
+      "x": 8,
+      "y": -8,
+      "optional": true
+    },
+    {
+      "id": "4B5F6190B5873F19",
+      "title": "Honkai-Resistant Cladding Array",
+      "subtitle": "First build the Honkai-Resistant Cladding Array",
+      "description": ["The controller uses HCV casings, while building the array also requires HDV casings. First assemble HRV casings using Programmed Circuit 1, then switch to Circuit 2: 2 HRV casings plus supporting materials make 1 HDV casing.", "After the array is formed, apply the coating to the controlled nano swarm."],
+      "tasks": [
+        {
+          "id": "4B51D586FE4D80F4",
+          "type": "item",
+          "item": "hk3gtl:i13_honkai_resistant_coating_array",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:i13_honkai_resistant_coating_array",
+      "x": 4,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5DCCEEED3B64AC",
+      "title": "Nano-Barrier Ceramic Dispersion",
+      "subtitle": "Connect fresh dispersion first",
+      "description": ["Prepare the dispersion liquid in the Precursor Preparation Kettle for resistant coatings and later resonant precursors. Start the first batch straight from fresh materials."],
+      "tasks": [
+        {
+          "id": "4B57415AF5D1FC85",
+          "type": "custom",
+          "title": "Complete one batch: Nano-Barrier Ceramic Dispersion",
+          "tags": [
+            "hk3gtl_quest_hrv_dispersion"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "dependencies": [
+        "4B51EEA9FC0829EF"
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 4,
+      "y": 28,
+      "optional": false
+    },
+    {
+      "id": "4B5E921AB4D9FB4C",
+      "title": "Fresh Honkai-Resistant Coating",
+      "subtitle": "Independent supply of covered wire",
+      "description": ["Mix the ceramic dispersion with the remaining film-forming materials to create the coating. Collect the spent coating separately for later regeneration."],
+      "tasks": [
+        {
+          "id": "4B53C191EA06BF30",
+          "type": "custom",
+          "title": "Complete one batch: Fresh Honkai-Resistant Coating",
+          "tags": [
+            "hk3gtl_quest_hrv_coating"
+          ],
+          "icon": "hk3gtl:coated_nano_swarm"
+        }
+      ],
+      "dependencies": [
+        "4B5DCCEEED3B64AC"
+      ],
+      "icon": "hk3gtl:coated_nano_swarm",
+      "x": 8,
+      "y": 28,
+      "optional": false
+    },
+    {
+      "id": "4B5BD8E2DAD676FC",
+      "title": "Anti-Erosion Coating Nanoswarm",
+      "subtitle": "One batch requires 192,000 HW",
+      "description": ["Send eight controlled swarms into the coating array to produce eight coated swarms. The machine runs at 64 HW/t for 3,000 ticks; afterward, take one unit to test polymerization suitability."],
+      "tasks": [
+        {
+          "id": "4B5E9B5E3CAB2D65",
+          "type": "item",
+          "item": "hk3gtl:coated_nano_swarm",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5F6190B5873F19",
+        "4B5E921AB4D9FB4C"
+      ],
+      "icon": "hk3gtl:coated_nano_swarm",
+      "x": 8,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5D35B3254D971A",
+      "title": "Soul Steel Polymer Die-Casting Research",
+      "subtitle": "Spectral Array · Programmed Circuit 20 (not consumed)",
+      "description": ["Test whether the coated nano-swarm is suitable for polymerization, then finish the topic at the Research Institute. The tested sample is returned; prepare per-batch materials separately for actual die casting."],
+      "tasks": [
+        {
+          "id": "4B5889300E76E375",
+          "type": "custom",
+          "title": "Complete Soul Steel Polymer Die-Casting Research",
+          "tags": [
+            "hk3gtl_quest_rn_spc"
+          ],
+          "icon": "hk3gtl:soulium_proto_mass"
+        }
+      ],
+      "dependencies": [
+        "4B5BD8E2DAD676FC"
+      ],
+      "icon": "hk3gtl:soulium_proto_mass",
+      "x": 12,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B50B01F95E6AD33",
+      "title": "Soul Steel Polymer Die-Casting Machine",
+      "subtitle": "Build a Soul Steel Polymer Die-Casting Machine for the first batch of rough blanks",
+      "description": ["The controller uses HCV Casings. The structure also requires CIV Casings; for the initial build, set Programmed Circuit 3 in a MAX Assembler and craft 1 using 2 HDV Casings and supporting materials.", "The machines, molds, and grain-boundary particles can be prepared separately; once everything is ready, start the first polymerization batch."],
+      "tasks": [
+        {
+          "id": "4B589C3C51E0D973",
+          "type": "item",
+          "item": "hk3gtl:soulium_polymerization_die_caster",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5D35B3254D971A"
+      ],
+      "icon": "hk3gtl:soulium_polymerization_die_caster",
+      "x": 16,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B56BB6F4C8B7001",
+      "title": "Soul Steel Grain-Boundary Modulated Particles",
+      "subtitle": "Preparation of grain boundary components from fresh raw materials",
+      "description": ["Produce grain boundary particles in the Preparation Kettle for Soulsteel polymerization and resonant growth. Particles in the residue can be recovered afterward."],
+      "tasks": [
+        {
+          "id": "4B56C42F51D02883",
+          "type": "item",
+          "item": "hk3gtl:soulium_grain_boundary_inoculant",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5D35B3254D971A"
+      ],
+      "icon": "hk3gtl:soulium_grain_boundary_inoculant",
+      "x": 16,
+      "y": 28,
+      "optional": false
+    },
+    {
+      "id": "4B5D6CA32492934D",
+      "title": "Soul Steel Polymer Mold",
+      "subtitle": "Prepare tooling before the first die casting",
+      "description": ["Craft the mold using existing HCV and MAX materials. After die casting completes, the mold is retained for reuse in the next batch."],
+      "tasks": [
+        {
+          "id": "4B58118EA3C4DAFA",
+          "type": "item",
+          "item": "hk3gtl:soulium_casting_mold",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5D35B3254D971A"
+      ],
+      "icon": "hk3gtl:soulium_casting_mold",
+      "x": 16,
+      "y": 24,
+      "optional": false
+    },
+    {
+      "id": "4B514F6965902A9B",
+      "title": "Controlled Soul Steel Polymer Die-Casting",
+      "subtitle": "One batch requires 460,800 HW",
+      "description": ["Feed the coated swarm, grain-boundary particles, and remaining matrix raw materials into the Die-Casting Machine; the mold is retained as a tool. After 4,800 ticks at 96 HW/t, you obtain the first batch of crude Soul Steel billet."],
+      "tasks": [
+        {
+          "id": "4B5DC8770536C79A",
+          "type": "item",
+          "item": "hk3gtl:soulium_proto_mass",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B50B01F95E6AD33",
+        "4B56BB6F4C8B7001",
+        "4B5D6CA32492934D"
+      ],
+      "icon": "hk3gtl:soulium_proto_mass",
+      "x": 20,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5BC58B8D006F63",
+      "title": "Soul Steel Reconstruction Annealing Research",
+      "subtitle": "Spectral Array · Programmed Circuit 20 (not consumed)",
+      "description": ["Run non-destructive testing on a crude Soulsteel blank to determine annealing parameters. The blank is returned in full; completing the research unlocks the Soulsteel Restructuring Annealing Furnace."],
+      "tasks": [
+        {
+          "id": "4B541C230419FAD8",
+          "type": "custom",
+          "title": "Complete Soul Steel Reconstruction Annealing Research",
+          "tags": [
+            "hk3gtl_quest_rn_sra"
+          ],
+          "icon": "hk3gtl:stabilized_soulium_proto_mass"
+        }
+      ],
+      "dependencies": [
+        "4B514F6965902A9B"
+      ],
+      "icon": "hk3gtl:stabilized_soulium_proto_mass",
+      "x": 24,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5D30E1AA5674F6",
+      "title": "Soul Steel Reconstruction Annealing Furnace",
+      "subtitle": "Connect the Soul Steel Reconstruction Annealing Furnace to the rough blank output",
+      "description": ["Craft the annealing furnace controller with existing materials and connect stabilizing medium, coolant, and gas. Complete this heat treatment before researching machining tolerances."],
+      "tasks": [
+        {
+          "id": "4B5B285FD26E52EA",
+          "type": "item",
+          "item": "hk3gtl:soulium_reconstruction_annealing_furnace",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5BC58B8D006F63"
+      ],
+      "icon": "hk3gtl:soulium_reconstruction_annealing_furnace",
+      "x": 28,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B54CA117091E5C1",
+      "title": "Soul Steel Reconstruction and Stress Annealing",
+      "subtitle": "One batch requires 460,800 HW",
+      "description": ["Anneal 32 crude billets into an equal number of stabilized billets. The machine runs at 96 HW/t for 4,800 ticks, discharging spent medium and hot coolant separately."],
+      "tasks": [
+        {
+          "id": "4B55402732E49C27",
+          "type": "item",
+          "item": "hk3gtl:stabilized_soulium_proto_mass",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5D30E1AA5674F6"
+      ],
+      "icon": "hk3gtl:stabilized_soulium_proto_mass",
+      "x": 32,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B560A45C8B1AB68",
+      "title": "Soul Steel Precision Machining Research",
+      "subtitle": "Spectral Array · Programmed Circuit 20 (not consumed)",
+      "description": ["Submit the stabilized blank for inspection to measure machining tolerances. The test returns the blank; completing the research unlocks the Soulium Precision Machining Center."],
+      "tasks": [
+        {
+          "id": "4B58E80CB999F893",
+          "type": "custom",
+          "title": "Complete Soul Steel Precision Machining Research",
+          "tags": [
+            "hk3gtl_quest_rn_spm"
+          ],
+          "icon": "hk3gtl:soulium_data_substrate"
+        }
+      ],
+      "dependencies": [
+        "4B54CA117091E5C1"
+      ],
+      "icon": "hk3gtl:soulium_data_substrate",
+      "x": 36,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B500587A0E150CD",
+      "title": "Soul Steel Precision Machining Center",
+      "subtitle": "The Soul Steel Precision Machining Center is built from existing materials",
+      "description": ["Craft the Machining Center controller and connect upstream inputs. The first machining center is built using existing HCV and MAX materials."],
+      "tasks": [
+        {
+          "id": "4B5B4F75A20CA6A8",
+          "type": "item",
+          "item": "hk3gtl:soulium_precision_processing_center",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B560A45C8B1AB68",
+        "4B5B003300000001"
+      ],
+      "icon": "hk3gtl:soulium_precision_processing_center",
+      "x": 40,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5748036139BD2F",
+      "title": "Soul Steel Precision Cut-to-Length Ingot",
+      "subtitle": "First batch of official Soul Steel ingots",
+      "description": ["Trim the outer cladding and cut the stabilized blank to length to obtain thirty-two Soulsteel ingots. Store the minor machining shavings separately; plates and fine wires continue from the finished ingots."],
+      "tasks": [
+        {
+          "id": "4B51733C6F3A9981",
+          "type": "item",
+          "item": "hk3gtl:soulium_ingot",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B500587A0E150CD"
+      ],
+      "icon": "hk3gtl:soulium_ingot",
+      "x": 44,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B51CE2915C66F8C",
+      "title": "Soul Steel Pressure-Bearing Functional Plate",
+      "subtitle": "The substrate, surface layer and prepreg are processed together",
+      "description": ["Bond Soulsteel ingots with face sheets and reinforcing plates into composite plates. Subsequent thin damping layers, seed-crystal tooling, and data substrates all draw from here."],
+      "tasks": [
+        {
+          "id": "4B51A8DB0E8F76DD",
+          "type": "item",
+          "item": "hk3gtl:soulium_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5748036139BD2F"
+      ],
+      "icon": "hk3gtl:soulium_plate",
+      "x": 44,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5A3460FEB6E1C7",
+      "title": "Soul Steel Insulated Composite Fine Wire",
+      "subtitle": "Conductive core and insulating layer are available at the same time",
+      "description": ["Draw Soul Steel ingots into fine wire and apply the conductive and insulating layers. Data substrates and later assemblies continue using this finished wire."],
+      "tasks": [
+        {
+          "id": "4B5E84778EAF981A",
+          "type": "item",
+          "item": "hk3gtl:fine_soulium_wire",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5748036139BD2F"
+      ],
+      "icon": "hk3gtl:fine_soulium_wire",
+      "x": 48,
+      "y": 26,
+      "optional": false
+    },
+    {
+      "id": "4B5CBD6067065B87",
+      "title": "Soul Steel Data Substrate",
+      "subtitle": "One batch requires 102,400 HW",
+      "description": ["Assemble proper Soulium plates, fine wire, and HCV circuits into a data substrate. The machine runs at 32 HW/t for 3,200 ticks, so verify the HW balance of the same bound owner first."],
+      "tasks": [
+        {
+          "id": "4B5642713A6CBDE3",
+          "type": "item",
+          "item": "hk3gtl:soulium_data_substrate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B56FA52585A498B",
+        "4B51CE2915C66F8C",
+        "4B5A3460FEB6E1C7"
+      ],
+      "icon": "hk3gtl:soulium_data_substrate",
+      "x": 48,
+      "y": 20,
+      "optional": false
+    },
+    {
+      "id": "4B5C3F0875E3F9DA",
+      "title": "Fresh resonant lattice growth solution",
+      "subtitle": "Lattice growth starts with new materials",
+      "description": ["Mix the growth solution in the Preparation Kettle to maintain a steady supply for directional growth. Collect spent growth solution centrally; regeneration comes online afterward."],
+      "tasks": [
+        {
+          "id": "4B5CD7570C3C6756",
+          "type": "custom",
+          "title": "Complete one batch: Fresh Resonant Lattice Growth Solution",
+          "tags": [
+            "hk3gtl_quest_hrv_growth_liquid"
+          ],
+          "icon": "hk3gtl:soulium_grain_boundary_inoculant"
+        }
+      ],
+      "dependencies": [
+        "4B560A45C8B1AB68"
+      ],
+      "icon": "hk3gtl:soulium_grain_boundary_inoculant",
+      "x": 48,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5F5CD57F09E906",
+      "title": "Grain-Boundary Resonance Damping Thin Layer",
+      "subtitle": "Prepare interlayer materials for growth zones and structural parts",
+      "description": ["Process finished Soulium plates with the upstream reinforcement sheets, prepregs, and anchoring mesh into thin damping layers. Forming, engineering shapes, and Casing assembly all use them."],
+      "tasks": [
+        {
+          "id": "4B5BC1685B79D946",
+          "type": "item",
+          "item": "hk3gtl:resonance_damping_interlayer",
+          "count": 64,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51CE2915C66F8C"
+      ],
+      "icon": "hk3gtl:resonance_damping_interlayer",
+      "x": 40,
+      "y": 28,
+      "optional": false
+    },
+    {
+      "id": "4B5C4F3D0D0BBA6B",
+      "title": "Resonant Orientation Seed Core",
+      "subtitle": "Reusable tooling for directional growth",
+      "description": ["First craft the seed core using existing Soulsteel along with HCV and MAX materials. Directional growth reads the seed and retains it after full completion."],
+      "tasks": [
+        {
+          "id": "4B57BB11EAD7A1C0",
+          "type": "item",
+          "item": "hk3gtl:resonance_texture_seed",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B56FA52585A498B",
+        "4B51CE2915C66F8C"
+      ],
+      "icon": "hk3gtl:resonance_texture_seed",
+      "x": 40,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B59CB1801437563",
+      "title": "Resonant Lattice Nano-Dispersed Precursor",
+      "subtitle": "One batch requires 422,400 HW",
+      "description": ["Perform nanodispersion in the coating array by introducing thirty-two HCV bodies into an equal amount of precursor. The machine runs at 96 HW/t for 4,400 ticks."],
+      "tasks": [
+        {
+          "id": "4B5BFFC2B32747AA",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B560A45C8B1AB68"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_stage_1",
+      "x": 36,
+      "y": 40,
+      "optional": false
+    },
+    {
+      "id": "4B53A71BFCA14E34",
+      "title": "Seed-Induced Directional Growth",
+      "subtitle": "One batch requires 665,600 HW",
+      "description": ["Feed the precursor into the Annealing Furnace, using a seed core to constrain growth direction. After 5,200 ticks at 128 HW/t, you get a directional-growth billet; route spent growth fluid to a separate outlet."],
+      "tasks": [
+        {
+          "id": "4B547DABCBFAE621",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5F5CD57F09E906",
+        "4B5C3F0875E3F9DA",
+        "4B59CB1801437563",
+        "4B5C4F3D0D0BBA6B"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_stage_2",
+      "x": 32,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B524E28126D3E07",
+      "title": "Resonant Orientation and Precision Shaping",
+      "subtitle": "One batch requires 665,600 HW",
+      "description": ["Control orientation and grain-boundary stress in the Machining Center to shape growth billets into formed lattice billets. Runs at 128 HW/t for 5,200 ticks."],
+      "tasks": [
+        {
+          "id": "4B565053C51CD1D9",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B53A71BFCA14E34"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_stage_3",
+      "x": 28,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B556A1CCAFC2BA0",
+      "title": "Oriented Lattice Surface Shaping",
+      "subtitle": "One batch requires 230,400 HW",
+      "description": ["Return the shaped blank to the coating array for surface finishing to obtain thirty-two qualified standard blanks. After running at 64 HW/t for 3,600 ticks, plates, rods, and other forms branch off from here."],
+      "tasks": [
+        {
+          "id": "4B5F7A3323B7FD4D",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B524E28126D3E07"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_billet",
+      "x": 24,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B55EC67D39B287C",
+      "title": "Oriented Lattice Pressure-Bearing Plate",
+      "subtitle": "The casing requires sixteen blocks",
+      "description": ["Process the standard blank and HCV backing into pressure plates, reserving separate output for casings and functional foils."],
+      "tasks": [
+        {
+          "id": "4B542E31462B5C69",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B556A1CCAFC2BA0"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_plate",
+      "x": 20,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5BD74AFAB9A072",
+      "title": "Oriented Lattice Load-Bearing Rod",
+      "subtitle": "The frame and sealing ring continue to branch from here",
+      "description": ["Fit a load-bearing core and insulating layer into the lattice matrix to make rods. Frames, rings, and composite fine wires continue to use them."],
+      "tasks": [
+        {
+          "id": "4B5CB3AB43B74A9C",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B556A1CCAFC2BA0"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_rod",
+      "x": 20,
+      "y": 40,
+      "optional": false
+    },
+    {
+      "id": "4B51CBC2FE337110",
+      "title": "Resonant Isolation Frame Components",
+      "subtitle": "The casing requires two pieces",
+      "description": ["Assemble eight rods with a full HCV frame and an Infinity frame to obtain one vibration-isolation frame. Connectors and damping layers are supplied separately per the recipe."],
+      "tasks": [
+        {
+          "id": "4B503F02CBA4973F",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5BD74AFAB9A072"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_frame",
+      "x": 16,
+      "y": 40,
+      "optional": false
+    },
+    {
+      "id": "4B5C0DA6D127F76C",
+      "title": "Resonant Isolation Seal Ring",
+      "subtitle": "The casing requires sixteen pieces",
+      "description": ["Machine rods into sealing rings and add the sealing face layer. Once you have the plates, frames, and rings needed for the casing, you can proceed to final assembly."],
+      "tasks": [
+        {
+          "id": "4B5076867BAA270B",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5BD74AFAB9A072"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_ring",
+      "x": 16,
+      "y": 44,
+      "optional": false
+    },
+    {
+      "id": "4B5AA557CF2AB776",
+      "title": "Oriented Functional Composite Foil",
+      "subtitle": "The plate continues to be thinned",
+      "description": ["Roll the pressure plate thin and bond a functional surface layer onto it. Together with fine wire, it supplies downstream electronics and equipment manufacturing."],
+      "tasks": [
+        {
+          "id": "4B5894410743D750",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B55EC67D39B287C"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_foil",
+      "x": 16,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B549F63C308765B",
+      "title": "Resonant Composite Fine Wire",
+      "subtitle": "Reserve wiring for subsequent work domains",
+      "description": ["Draw composite fine wires from rods while fully feeding in the previous-tier HCV wire. Stock finished wire according to downstream machine demand."],
+      "tasks": [
+        {
+          "id": "4B5B56CDF63F8C28",
+          "type": "item",
+          "item": "hk3gtl:resonance_oriented_lattice_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B5BD74AFAB9A072"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_fine_wire",
+      "x": 20,
+      "y": 48,
+      "optional": false
+    },
+    {
+      "id": "4B537C1393006CC9",
+      "title": "HRV Resonance Voltage Machine Casing",
+      "subtitle": "Mass production uses HCV power; initial build uses MAX power",
+      "description": ["After completing \"Self-Organizing Nano Programming\" and \"Soulium Precision Machining\", switching to the HCV recipe is recommended for mass production. Each block uses 1 HCV Casing, 16 oriented lattice load-bearing plates, 2 resonant vibration-isolation frames, and 16 resonant isolation sealing rings, plus shielding, interconnect, fastening, and potting materials.", "The MAX circuit #1 recipe is meant for initial setup and consumes more loose parts and fluids. Remember to update your AE patterns when switching recipes."],
+      "tasks": [
+        {
+          "id": "4B5C1EDE568BCDDD",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_hrv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "dependencies": [
+        "4B51CBC2FE337110",
+        "4B55EC67D39B287C",
+        "4B5C0DA6D127F76C"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hrv",
+      "x": 12,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B56D20ECA8DE73E",
+      "title": "Soul Steel Machining Chip Replenishment Repolymerization",
+      "subtitle": "Open this line once the machining chips return",
+      "description": ["Supplement real machining shavings with coating swarm, precursor solution, and other required components to recycle them into crude Soulium blanks. The recycled blanks then undergo annealing and sizing."],
+      "tasks": [
+        {
+          "id": "4B53CB9128DC48BF",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_swarf_recovery"
+          ],
+          "item": "hk3gtl:soulium_proto_mass",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B5748036139BD2F"
+      ],
+      "icon": "hk3gtl:soulium_proto_mass",
+      "x": 52,
+      "y": 54,
+      "optional": true
+    },
+    {
+      "id": "4B56B1DB58EA5FDA",
+      "title": "Lossy Honkai-Resistant Coating Regeneration",
+      "subtitle": "8,000 mB of waste coating yields 4,000 mB of finished product",
+      "description": ["Send spent coating to the Regeneration Tower and replenish filters, solvents, and film-forming materials. Regeneration uses HBV power, while fresh coating continues making up losses."],
+      "tasks": [
+        {
+          "id": "4B563AC44674A6D6",
+          "type": "custom",
+          "title": "Complete one batch: Lossy Regeneration of Honkai-Resistant Coating",
+          "tags": [
+            "hk3gtl_quest_hrv_coating_recovery"
+          ],
+          "icon": "hk3gtl:coated_nano_swarm"
+        }
+      ],
+      "dependencies": [
+        "4B5BD8E2DAD676FC"
+      ],
+      "icon": "hk3gtl:coated_nano_swarm",
+      "x": 4,
+      "y": 54,
+      "optional": true
+    },
+    {
+      "id": "4B57D28E5420D095",
+      "title": "Polymerization Residue Crystal Nucleus Sorting",
+      "subtitle": "Recover particles from real polymerization residue",
+      "description": ["Leach the polymerization residue in the preparation vessel, top up with titanium and attuned source gold, and separate usable grain-boundary particles. Deactivated nano-components and wastewater are discharged separately."],
+      "tasks": [
+        {
+          "id": "4B52B1499313CDC0",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_inoculant_recovery"
+          ],
+          "item": "hk3gtl:soulium_grain_boundary_inoculant",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B514F6965902A9B"
+      ],
+      "icon": "hk3gtl:soulium_grain_boundary_inoculant",
+      "x": 40,
+      "y": 54,
+      "optional": true
+    },
+    {
+      "id": "4B5D7551240A5C4F",
+      "title": "HRV Integrated Soul Steel Annealing and Sizing",
+      "subtitle": "Four hundred and twenty seconds reduced to one hundred and twenty seconds",
+      "description": ["Once you have HRV Casings and HRV power connected, you can merge annealing and sizing in the Machining Center. All solid and fluid inputs from both original steps remain, plus an extra 230,400 HW per batch."],
+      "tasks": [
+        {
+          "id": "4B52C4BF4995E953",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_anneal_continuous"
+          ],
+          "item": "hk3gtl:soulium_ingot",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B537C1393006CC9"
+      ],
+      "icon": "hk3gtl:soulium_ingot",
+      "x": 4,
+      "y": 40,
+      "optional": true
+    },
+    {
+      "id": "4B56E0A8546920BC",
+      "title": "HRV Casing Overhaul and Disassembly",
+      "subtitle": "Recover the previous-stage casing and some components",
+      "description": ["Dismantle one HRV casing to recover an HCV casing, some lattice components, and sorted scrap. Shielding, fastening, insulation, and potting materials are consumed during overhaul."],
+      "tasks": [
+        {
+          "id": "4B5D4EEF0A4AD291",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_casing_service"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_hcv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B537C1393006CC9"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hcv",
+      "x": 8,
+      "y": 48,
+      "optional": true
+    },
+    {
+      "id": "4B56811CD786020F",
+      "title": "HRV Lossy Sorted Waste Separation",
+      "subtitle": "Recyclable phase separated from final tailings",
+      "description": ["Send the sorted scrap to the centrifugal separation center to obtain recovered components and final tailings. Use the recovered components to reformulate precursors, and inertize the tailings separately."],
+      "tasks": [
+        {
+          "id": "4B5C902644A7FD17",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_scrap_separation"
+          ],
+          "item": "hk3gtl:resonance_oriented_lattice_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B556A1CCAFC2BA0"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_recovered_fraction",
+      "x": 28,
+      "y": 54,
+      "optional": true
+    },
+    {
+      "id": "4B583698911880B5",
+      "title": "HRV Recovered-Component Reformulated Precursor",
+      "subtitle": "After completing the dispersion function, return to the growth process",
+      "description": ["Recombine recovered components with fresh HCV matrix, control swarm, and required interface materials into precursor. The output continues through directional growth, shaping, and surface finishing."],
+      "tasks": [
+        {
+          "id": "4B56B78A1062E670",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_precursor_recovery"
+          ],
+          "item": "hk3gtl:resonance_oriented_lattice_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B56811CD786020F"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_stage_1",
+      "x": 32,
+      "y": 58,
+      "optional": true
+    },
+    {
+      "id": "4B5B7C1BB8921667",
+      "title": "Resonant Growth Solution Fractionation Regeneration",
+      "subtitle": "32,000 mB of waste liquid yields 24,000 mB of growth solution",
+      "description": ["Treat spent growth fluid in the Centrifugal Separation Center, then replenish grain-boundary particles, solvent, and purification consumables to recover part of the active growth fluid."],
+      "tasks": [
+        {
+          "id": "4B537C13A7B9A85C",
+          "type": "custom",
+          "title": "Complete one batch: Fractional Regeneration of Resonant Growth Solution",
+          "tags": [
+            "hk3gtl_quest_hrv_growth_liquid_recovery"
+          ],
+          "icon": "hk3gtl:soulium_grain_boundary_inoculant"
+        }
+      ],
+      "dependencies": [
+        "4B53A71BFCA14E34"
+      ],
+      "icon": "hk3gtl:soulium_grain_boundary_inoculant",
+      "x": 40,
+      "y": 58,
+      "optional": true
+    },
+    {
+      "id": "4B5F63D8A588FAD1",
+      "title": "HRV Historical Rejected Material Disassembly",
+      "subtitle": "Processing routes set aside for old inventory",
+      "description": ["Rejected batches in storage can be broken down into sorted scrap and tailings. Produce your first qualified standard billets via the step-by-step process above."],
+      "tasks": [
+        {
+          "id": "4B5CB83B314795D0",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_legacy_reject"
+          ],
+          "item": "hk3gtl:resonance_oriented_lattice_classified_scrap",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B560A45C8B1AB68"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_classified_scrap",
+      "x": 24,
+      "y": 58,
+      "optional": true
+    },
+    {
+      "id": "4B521EF6780A5406",
+      "title": "HRV Integrated Lattice Growth and Shaping",
+      "subtitle": "Seven hundred seconds reduced to one hundred and eighty seconds",
+      "description": ["After acquiring HRV casings and HRV power, combine growth, shaping, and surface finishing in the machining center. All item and fluid inputs are preserved; it runs at 192 HW/t for 3,600 ticks, totaling 691,200 HW."],
+      "tasks": [
+        {
+          "id": "4B533DAEC482E681",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_growth_continuous"
+          ],
+          "item": "hk3gtl:resonance_oriented_lattice_billet",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B537C1393006CC9"
+      ],
+      "icon": "hk3gtl:resonance_oriented_lattice_billet",
+      "x": 4,
+      "y": 44,
+      "optional": true
+    },
+    {
+      "id": "4B5AF7E3350B9CCD",
+      "title": "HRV Final Tailings Inerting",
+      "subtitle": "Finish processing the last tailings",
+      "description": ["Send non-recoverable tailings to the centrifugal separation center for inertization, discharging ash and the corresponding waste. Reserve space for this final outlet in your factory layout as well."],
+      "tasks": [
+        {
+          "id": "4B5B586091281923",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_hrv_tail"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B56811CD786020F"
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 24,
+      "y": 54,
+      "optional": true
+    },
+    {
+      "id": "4B51372F71E2A4E1",
+      "title": "First Batch of Resonance Voltage Casings",
+      "subtitle": "Soul Steel and oriented lattices must remain in production",
+      "description": ["HRV casings are used in both compact reactors and HDV casing assembly. Keep the Soulsteel and oriented-lattice lines running, and collect wastewater and solid tailings separately."],
+      "tasks": [
+        {
+          "id": "4B538A2E499D9EA7",
+          "type": "checkmark",
+          "title": "Read the casing material hint",
+          "tags": [
+            "hk3gtl_quest_hrv_foundation"
+          ]
+        }
+      ],
+      "dependencies": [
+        "4B537C1393006CC9"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hrv",
+      "x": 8,
+      "y": 36,
+      "optional": false
+    },
+    {
+      "id": "4B5B003300000001",
+      "title": "Initial HDV Casing Recipe",
+      "subtitle": "Initial Casings for the Soulium Precision Machining Center",
+      "description": ["After completing \"Liquid Honkai Energy Stabilization\", use a MAX Assembler with Programmed Circuit 1 to assemble 2 HBV casings and supporting materials into 1 HRV casing.", "Switch to Programmed Circuit #2 and combine 2 HRV casings with supporting materials to craft 1 HDV casing. Both steps require abyssal-impregnated Soulsteel components; check JEI for exact quantities.", "After unlocking the standard recipes in the HDV chapter, switch to HRV-powered recipes for mass production."],
+      "tasks": [
+        {
+          "id": "4B5B003300000002",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_hdv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "dependencies": [
+        "4B5BE03D48DB244E"
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_hdv",
+      "x": 40,
+      "y": 16,
+      "optional": false
+    }
+  ]
+}

@@ -1,0 +1,1783 @@
+{
+  "filename": "hk3_voltage_14",
+  "id": "4B5F2B889F6CCDEA",
+  "title": "Tensão de Estabilização do Mundo WSV",
+  "subtitle": [
+    "Tier28-WSV"
+  ],
+  "group": "68CBF1606D696C68",
+  "order_index": 29,
+  "icon": "hk3gtl:voltage_machine_casing_wsv",
+  "default_quest_shape": "rsquare",
+  "quests": [
+    {
+      "id": "4B591448503FE870",
+      "title": "Verificação de Resultado de Etapas Finitas",
+      "subtitle": "Verifique de forma independente os resultados de cálculo e o estado de parada",
+      "description": ["Leia o recibo do cálculo anterior no equipamento de teste de engenharia e confira passos, estado de parada e total usando uma fórmula independente. Salve o registro validado para leitura nas pesquisas de engenharia seguintes."],
+      "dependencies": [
+        "4B52E449306ED7FC",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B596BDD2C7F5AC9",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_bounded_result_verification"
+          ],
+          "item": "hk3gtl:honkai_reference_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:honkai_reference_sample",
+      "x": 30,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5132710E761772",
+      "title": "Amostragem de Fonte de Discrepância",
+      "subtitle": "Faça ambas as larguras de bits lerem a mesma amostra finita",
+      "description": ["Obtenha o mesmo conjunto de entradas das três fontes de domínio existentes e acumule-o separadamente em canais de 32 bits e 64 bits. Guarde os dois relatórios originais com a mesma definição de amostra e execute uma reverificação independente."],
+      "dependencies": [
+        "4B55EF1E9B3DACDA",
+        "4B5802E842FF9314"
+      ],
+      "tasks": [
+        {
+          "id": "4B521F4F7FD7240B",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_contradictory_source_sampling"
+          ],
+          "item": "hk3gtl:analyzed_honkai_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:analyzed_honkai_sample",
+      "x": 34,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5446D7FAF60899",
+      "title": "Reverificação Independente de Amostra Conflitante",
+      "subtitle": "Recalcule em ordem inversa usando inteiros de precisão arbitrária",
+      "description": ["No laboratório de engenharia reversa, leia a mesma amostra mantida pela etapa anterior e faça a soma reversa com inteiros de precisão arbitrária. Salve o resultado completo e os dois relatórios originais antes de encaminhar para revisão nos equipamentos de engenharia."],
+      "dependencies": [
+        "4B5132710E761772"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C8F0E53DD06F0",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_contradiction_sample_retest"
+          ],
+          "item": "hk3gtl:honkai_reference_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:honkai_reference_sample",
+      "x": 46,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5FED87D8CDDF57",
+      "title": "Verificação de Ordem de Escalonamento Entre Máquinas",
+      "subtitle": "Dois multiblocos HK3 da mesma equipe devem processar em sequência",
+      "description": ["Mantenha o Centro de Despacho de Energia da Civilização montado e carregado. Após a primeira máquina produzir a saída, a segunda consome o mesmo material e conclui sua saída; os dois registros são pareados automaticamente para verificação no Centro de Aceitação de Engenharia da Civilização.", "Por exemplo, faça primeiro uma comparação de três domínios no Laboratório de Engenharia Reversa de Tecnologia Legada e depois envie a Amostra de Energia Honkai Analisada resultante à Câmara de Programação Auto-Organizacional de Nanomateriais para crescimento direcional de substratos adaptativos com molde nano controlado."],
+      "dependencies": [
+        "4B5D9AB5C693811A",
+        "4B55EF1E9B3DACDA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AE31A870EB127",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_cross_machine_order_verification"
+          ],
+          "item": "hk3gtl:honkai_reference_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:honkai_reference_sample",
+      "x": 38,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5E768E561F880E",
+      "title": "De WFV a WSV",
+      "subtitle": "Material de casca de restrição e aceitação de maravilhas",
+      "description": ["Insira camadas antirruptura entre as fibras em gradiente para formar um tarugo multicamadas. Após o pré-tratamento contra fadiga, usine placas, armações e anéis para Casings.", "O Centro de Aceitação de Engenharia da Civilização precisa verificar os registros de operação. O escalonamento entre máquinas também exige que a segunda máquina use o produto da primeira."],
+      "dependencies": [
+        "4B580FDD510DA71E"
+      ],
+      "tasks": [
+        {
+          "id": "4B5CA503172B9F16",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_wfv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wfv",
+      "x": 0,
+      "y": 0,
+      "optional": false
+    },
+    {
+      "id": "4B58558AF88A1976",
+      "title": "Barramento de Limite de Restrição",
+      "subtitle": "Conecte os domínios de restrição independentes ao mesmo barramento",
+      "description": ["Conecte uma fronteira de restrição independente à interface da placa de roteamento topológico estrutural para fabricar o Barramento de Fronteira de Restrição. A nova PCB, filme e material principal já vão integrados; depois basta usar o barramento pronto."],
+      "dependencies": [
+        "4B531BD31DF7D0DE",
+        "4B50212A69B5E25E",
+        "4B588F9018481E6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B597EA185E474B5",
+          "type": "item",
+          "item": "hk3gtl:confinement_boundary_bus",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:confinement_boundary_bus",
+      "x": 30,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5DA9F231445ED9",
+      "title": "Votador de Isolamento de Falhas",
+      "subtitle": "Verifique o estado de falha e o resultado da comutação",
+      "description": ["Encapsule CPU local, RAM e clock em um votador de isolamento de falhas para verificação de estado, isolamento e confirmação de comutação do domínio de restrição."],
+      "dependencies": [
+        "4B51716ACB713DCE",
+        "4B58558AF88A1976",
+        "4B56216F4E2D7726"
+      ],
+      "tasks": [
+        {
+          "id": "4B57CDAA5746F100",
+          "type": "item",
+          "item": "hk3gtl:fault_containment_voter",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:fault_containment_voter",
+      "x": 38,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B525BAF22D76495",
+      "title": "Conjunto Servo de Limite Redundante",
+      "subtitle": "Adicione suporte redundante para operações de limite",
+      "description": ["Adicione um servomecanismo de fronteira ao conjunto atuador do estágio anterior. Ele gerencia operações de borda e paradas por incompatibilidade deste nível, mantendo os suportes anteriores."],
+      "dependencies": [
+        "4B556E81648CE5E5",
+        "4B5DA9F231445ED9",
+        "4B508B22870E1F24"
+      ],
+      "tasks": [
+        {
+          "id": "4B51003511F2C08E",
+          "type": "item",
+          "item": "hk3gtl:redundant_boundary_servo",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:redundant_boundary_servo",
+      "x": 42,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5EAB5D0766FEF5",
+      "title": "Bloco de Circuito de Serviço Independente",
+      "subtitle": "Derive separadamente o circuito de alimentação e o desvio",
+      "description": ["Preserve os canais anteriores e monte circuitos independentes de fornecimento com desvio por domínio. Após a vedação hermética, envie o líquido de rejeição térmica de volta à linha de tratamento de refrigerante."],
+      "dependencies": [
+        "4B5E6B8B68D9B5DA",
+        "4B56216F4E2D7726",
+        "4B50212A69B5E25E"
+      ],
+      "tasks": [
+        {
+          "id": "4B53E11FD76BB7B6",
+          "type": "item",
+          "item": "hk3gtl:isolated_service_loop_block",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:isolated_service_loop_block",
+      "x": 34,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5D8D141FECC519",
+      "title": "Mainframe de Processador de Tecitura do Mundo",
+      "subtitle": "Linha de Montagem Transespaço-Tempo · Alimentada por WFV · WSV:C05",
+      "description": ["Componentes principais: Supercomputador de Tecelagem de Mundo × 2.", "Materiais auxiliares: Wafer de RAM de Continuidade da Civilização × 512, CPU de Continuidade da Civilização × 32, Placa de Revestimento de Contenção Estabilizador de Mundo × 128, Chip de Mapeamento de Reconstrução × 16.", "Uso: fabricação do Conjunto Independente de Failover, construção inicial do controlador da Cúpula de Cognição Civilizacional."],
+      "dependencies": [
+        "4B56F3B0A5BF4A8C",
+        "4B5DA9F231445ED9",
+        "4B5EAB5D0766FEF5",
+        "4B508B22870E1F24"
+      ],
+      "tasks": [
+        {
+          "id": "4B586F32D26AAA16",
+          "type": "item",
+          "item": "hk3gtl:world_weaving_processor_mainframe",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:world_weaving_processor_mainframe",
+      "x": 46,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5F2E4515DC981D",
+      "title": "Supercomputador de Cálculo da Sequência Final",
+      "subtitle": "Linha de Montagem de Circuitos · Energia WFV · WSV:C06",
+      "description": ["Componentes principais: Conjunto de Processador de Computação de Finalidade × 2.", "Materiais auxiliares: Chip RAM de Continuidade Civilizacional × 256, Fio Fino Composto de Material de Invólucro de Contenção Estabilizado × 512, Backplane Multiaxial Tecemundo × 8.", "Uso: montagem final do Mainframe de Processador de Computação de Sequência Final."],
+      "dependencies": [
+        "4B59DB139B2F5210",
+        "4B5DA9F231445ED9",
+        "4B5EAB5D0766FEF5",
+        "4B508B22870E1F24"
+      ],
+      "tasks": [
+        {
+          "id": "4B58F9F51177D765",
+          "type": "item",
+          "item": "hk3gtl:terminal_computation_computer",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:terminal_computation_computer",
+      "x": 50,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B5949A42E56A093",
+      "title": "Conjunto de Processador de Continuidade da Civilização",
+      "subtitle": "Linha de Montagem de Circuitos · Energia WFV · WSV:C07",
+      "description": ["Componentes principais: Processador de Continuidade da Civilização × 2.", "Materiais complementares: Chip RAM de Continuidade da Civilização × 128, Chapa de Casca de Restrição Estável × 64, Placa de Roteamento Topológico Estrutural × 4.", "Uso: Montagem integrada do Motor Elétrico WSV e do Pistão Elétrico WSV."],
+      "dependencies": [
+        "4B5DA9F231445ED9",
+        "4B5EAB5D0766FEF5",
+        "4B508B22870E1F24"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D2EE0F667B4DB",
+          "type": "item",
+          "item": "hk3gtl:wsv_assembly",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:wsv_assembly",
+      "x": 54,
+      "y": 8,
+      "optional": false
+    },
+    {
+      "id": "4B55C1E63A21B3A4",
+      "title": "Motor Elétrico WSV",
+      "subtitle": "Montadora · Alimentada por WFV · WSV:C08",
+      "description": ["Componentes principais: Motor Elétrico WFV × 2, Conjunto de Processador de Continuidade Civilizacional × 2.", "Materiais auxiliares: Bloco de Circuito de Serviço Independente × 4, Fio Fino Compósito de Material de Invólucro de Restrição Estabilizadora × 512, Haste de Material de Invólucro de Restrição Estabilizadora × 32, Anel de Material de Invólucro de Restrição Estabilizadora × 32.", "Uso: Montagem Integrada de Pistão Elétrico WSV, Montagem Integrada de Bomba Elétrica WSV."],
+      "dependencies": [
+        "4B588D52C7941E89",
+        "4B525BAF22D76495",
+        "4B5949A42E56A093"
+      ],
+      "tasks": [
+        {
+          "id": "4B57636843D21FDF",
+          "type": "item",
+          "item": "hk3gtl:electric_motor_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_motor_wsv",
+      "x": 0,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B55FCCCC9EE2F63",
+      "title": "Pistão Elétrico WSV",
+      "subtitle": "Montadora · Alimentada por WFV · WSV:C09",
+      "description": ["Componentes principais: Conjunto Processador de Continuidade Civilizacional × 2, Motor Elétrico WSV × 1.", "Materiais auxiliares: Bloco de Circuito de Serviço Independente × 4, Barra de Material de Casca de Confinamento Estabilizado × 32, Placa de Material de Casca de Confinamento Estabilizado × 32, Anel de Material de Casca de Confinamento Estabilizado × 32.", "Uso: Montagem Integrada do Braço Robótico WSV, Montagem Integrada do Pistão Elétrico CIV."],
+      "dependencies": [
+        "4B5A4E71F28E7D7B",
+        "4B55C1E63A21B3A4"
+      ],
+      "tasks": [
+        {
+          "id": "4B58F3E6EFE27EE3",
+          "type": "item",
+          "item": "hk3gtl:electric_piston_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_piston_wsv",
+      "x": 12,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A9C26C12082CA",
+      "title": "Bomba Elétrica WSV",
+      "subtitle": "Montadora · Energia WFV · WSV:C10",
+      "description": ["Componentes principais: Bomba Elétrica WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2, Motor Elétrico WSV × 1.", "Materiais auxiliares: Votador de Isolamento de Falhas × 2, Placa de Material de Invólucro de Contenção Estabilizado × 32, Anel de Material de Invólucro de Contenção Estabilizado × 64, Folha de Material de Invólucro de Contenção Estabilizado × 256.", "Uso: Montagem integrada da Bomba Elétrica CIV e fabricação do Conjunto Independente de Comutação por Falha."],
+      "dependencies": [
+        "4B549F522A6157BB",
+        "4B55C1E63A21B3A4"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A3B11FF4D7900",
+          "type": "item",
+          "item": "hk3gtl:electric_pump_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:electric_pump_wsv",
+      "x": 16,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5564A4DB90FCDB",
+      "title": "Módulo de Esteira WSV",
+      "subtitle": "Montadora · Alimentada por WFV · WSV:C11",
+      "description": ["Componentes principais: Módulo de Esteira WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2, Motor Elétrico WSV × 2.", "Materiais complementares: Barramento de Fronteira de Restrição × 4, Árbitro de Isolamento de Falhas × 2, Chapa de Casca de Restrição Estável × 32, Folha de Casca de Restrição Estável × 256.", "Uso: Montagem Integrada do Módulo Transportador CIV."],
+      "dependencies": [
+        "4B5E9F7D1509AD77",
+        "4B55C1E63A21B3A4"
+      ],
+      "tasks": [
+        {
+          "id": "4B530120BCACB776",
+          "type": "item",
+          "item": "hk3gtl:conveyor_module_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:conveyor_module_wsv",
+      "x": 20,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5FC954E717BFB4",
+      "title": "Braço Robótico WSV",
+      "subtitle": "Montadora · Alimentada por WFV · WSV:C12",
+      "description": ["Componentes principais: Braço Robótico WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2, Motor Elétrico WSV × 2.", "Materiais auxiliares: Votador de Isolamento de Falhas × 4, Barramento de Fronteira de Restrição × 8, Armação de Material de Casca de Confinamento Estabilizado × 8, Barra de Material de Casca de Confinamento Estabilizado × 32.", "Uso: Montagem Integrada de Braço Robótico CIV, primeira construção do controlador da Cúpula de Cognição Civilizacional."],
+      "dependencies": [
+        "4B5E853D08F25D97",
+        "4B55FCCCC9EE2F63"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A1703F087B431",
+          "type": "item",
+          "item": "hk3gtl:robot_arm_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:robot_arm_wsv",
+      "x": 24,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B59AE764DF3481F",
+      "title": "Sensor WSV",
+      "subtitle": "Montadora · Alimentação WFV · WSV:C13",
+      "description": ["Componentes principais: Sensor WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2.", "Materiais complementares: Bloco de Circuito de Serviço Independente × 4, Placa de Material de Casca com Restrição de Limite Estável × 32, Anel de Material de Casca com Restrição de Limite Estável × 32, Folha de Material de Casca com Restrição de Limite Estável × 256.", "Uso: Montagem Integrada de Gerador de Campo WSV, Montagem Integrada de Sensor CIV."],
+      "dependencies": [
+        "4B56743739F941C6",
+        "4B5949A42E56A093"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F2538F1464153",
+          "type": "item",
+          "item": "hk3gtl:sensor_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:sensor_wsv",
+      "x": 4,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B558B1BB8FB35FA",
+      "title": "Emissor WSV",
+      "subtitle": "Montadora · Energia WFV · WSV:C14",
+      "description": ["Componentes principais: Emissor WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2.", "Materiais auxiliares: Votador de Isolamento de Falhas × 4, Bloco de Circuito de Serviço Independente × 4, Haste de Material de Invólucro de Restrição Estabilizadora × 32, Fio Fino Compósito de Material de Invólucro de Restrição Estabilizadora × 256.", "Uso: Montagem Integrada de Gerador de Campo de Força WSV, Montagem Integrada de Emissor CIV."],
+      "dependencies": [
+        "4B5C9068264A5507",
+        "4B5949A42E56A093"
+      ],
+      "tasks": [
+        {
+          "id": "4B5FE7064D5FDCAD",
+          "type": "item",
+          "item": "hk3gtl:emitter_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:emitter_wsv",
+      "x": 8,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5DD049049F9406",
+      "title": "Gerador de Campo de Força WSV",
+      "subtitle": "Montadora · Alimentação WFV · WSV:C15",
+      "description": ["Componentes principais: Gerador de Campo WFV × 2, Conjunto de Processador de Continuidade da Civilização × 2, Emissor WSV × 4, Sensor WSV × 2.", "Materiais complementares: Bloco de Circuito de Serviço Independente × 8, Estrutura de Casca de Restrição Estável × 16, Fio Fino Composto de Casca de Restrição Estável × 1024, Folha de Casca de Restrição Estável × 512.", "Uso: Montagem Integrada do Gerador de Campo CIV, fabricação do Conjunto Independente de Failover."],
+      "dependencies": [
+        "4B5189A9A37FFDAE",
+        "4B59AE764DF3481F",
+        "4B558B1BB8FB35FA"
+      ],
+      "tasks": [
+        {
+          "id": "4B55B2F3C5ACF903",
+          "type": "item",
+          "item": "hk3gtl:field_generator_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:field_generator_wsv",
+      "x": 24,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B52AF5EC4088E88",
+      "title": "Camada Intermediária de Contenção de Trincas",
+      "subtitle": "Confine as trincas localmente entre as camadas",
+      "description": ["Fabrique uma camada intermediária com material de fibra de gradiente estruturante e isolamento flexível, preparando a camada de ligação para vedação, prensagem escalonada e tratamento de fadiga."],
+      "dependencies": [
+        "4B52DF9964ED8F7C"
+      ],
+      "tasks": [
+        {
+          "id": "4B57589EECF24D33",
+          "type": "item",
+          "item": "hk3gtl:crack_arrest_isolation_interleaf",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:crack_arrest_isolation_interleaf",
+      "x": 30,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B543CAC364A7E4B",
+      "title": "Fluido de Encapsulamento de Isolamento de Fadiga",
+      "subtitle": "Prepare fluido fresco para o primeiro lote de materiais de vedação",
+      "description": ["Prepare o líquido de encapsulamento de isolamento à fadiga com fluido carreador novo e aditivos sólidos para revestimento do precursor, laminação com juntas desencontradas e resselagem de extremidades."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B57708D4B975FCB",
+          "type": "custom",
+          "title": "Conclua um lote: Fluido de Encapsulamento de Isolamento de Fadiga",
+          "tags": [
+            "hk3gtl_quest_wsv_n02"
+          ],
+          "icon": "hk3gtl:nano_ceramic"
+        }
+      ],
+      "icon": "hk3gtl:nano_ceramic",
+      "x": 34,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B527F8490E54262",
+      "title": "Precursor de Contenção de Restrição",
+      "subtitle": "Primeiro fabrique o isolamento segmentado e as interfaces antitrinca",
+      "description": ["Revista o Material de Fibra Gradiente Estrutural com uma camada isolante intermediária para formar o precursor de contenção segmentada. Colete o líquido transportador de interface usado descarregado nesta etapa."],
+      "dependencies": [
+        "4B52AF5EC4088E88",
+        "4B543CAC364A7E4B"
+      ],
+      "tasks": [
+        {
+          "id": "4B51618F357940FD",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_stage_1",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_stage_1",
+      "x": 38,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A907B4ED6B2ED",
+      "title": "Tarugo Multicamadas de Contenção por Fibra",
+      "subtitle": "Disponha as placas rígidas com juntas desencontradas e una-as com camadas flexíveis",
+      "description": ["Prensa o precursor de selagem e as folhas anteriores com juntas alternadas, unindo as camadas com filmes flexíveis e feixes em eixo Z para formar o tarugo de selagem multicamadas."],
+      "dependencies": [
+        "4B5E50CE2001967B",
+        "4B527F8490E54262"
+      ],
+      "tasks": [
+        {
+          "id": "4B5CA71A4BE3910A",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_stage_2",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_stage_2",
+      "x": 42,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5AE55938FFA23C",
+      "title": "Pré-Tratamento de Fadiga de Casca Multicamadas",
+      "subtitle": "Conclua o condicionamento por ciclo térmico antes da vedação final",
+      "description": ["Pré-condicione o tarugo multicamada com ciclos térmicos para aliviar tensões de interface. Colete separadamente o refrigerante quente e o líquido de alívio de tensão gasto e envie o tarugo verificado quanto à fadiga para resselagem."],
+      "dependencies": [
+        "4B5A907B4ED6B2ED"
+      ],
+      "tasks": [
+        {
+          "id": "4B528208CCB5DD8C",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_stage_3",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_stage_3",
+      "x": 46,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5A94746622AD6F",
+      "title": "Tarugo Padrão de Invólucro de Restrição de Estabilização do Mundo",
+      "subtitle": "Sele novamente as faces finais após o ciclo térmico",
+      "description": ["Após o tratamento de fadiga, adicione camadas intermediárias isolantes e material de vedação nas faces finais para selar as fronteiras entre camadas e obter o bloco bruto padrão de material de casca com restrição de limite estável."],
+      "dependencies": [
+        "4B5AE55938FFA23C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C1532EB15E458",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_billet",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_billet",
+      "x": 50,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B5BBBF746435F75",
+      "title": "Placa de Restrição Antitrinca de Juntas Desencontradas",
+      "subtitle": "Faça a trinca desviar de trajetória ao atravessar cada camada",
+      "description": ["Disponha as camadas intermediárias de isolamento com juntas desencontradas dentro da chapa, preservando o suporte estrutural anterior, para fabricar a Chapa de Casca de Restrição Estável."],
+      "dependencies": [
+        "4B5A94746622AD6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B5701950BBD8F55",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_plate",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_plate",
+      "x": 54,
+      "y": 18,
+      "optional": false
+    },
+    {
+      "id": "4B57C2F795B813DC",
+      "title": "Haste de Restrição Antitrinca Segmentada",
+      "subtitle": "Mantenha o núcleo contínuo da haste e aplique a camada intermediária em seções",
+      "description": ["Aplique camadas isolantes segmentadas sobre o núcleo contínuo da haste e encapsule para produzir hastes de restrição anticracking."],
+      "dependencies": [
+        "4B5AF78C0F07FAC8",
+        "4B5A94746622AD6F"
+      ],
+      "tasks": [
+        {
+          "id": "4B54060BC085C314",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_rod",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_rod",
+      "x": 54,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B508B22870E1F24",
+      "title": "Estrutura de Restrição de Nós Flexíveis",
+      "subtitle": "Adicione uma camada de amortecimento flexível entre os nós",
+      "description": ["Adicione camadas intermediárias flexíveis aos nós da armação para manter uma interface de amortecimento entre cada segmento de viga, formando a armação de confinamento."],
+      "dependencies": [
+        "4B558B4335018F20",
+        "4B57C2F795B813DC"
+      ],
+      "tasks": [
+        {
+          "id": "4B58E2650A7A3478",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_frame",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_frame",
+      "x": 50,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B56216F4E2D7726",
+      "title": "Anel de Isolamento Antitrinca Segmentado",
+      "subtitle": "Envolva com divisórias segmentadas de juntas desencontradas",
+      "description": ["Envolva as chapas isolantes com juntas alternadas mantendo um anel externo contínuo para suportar a carga circunferencial, formando o anel de isolamento antitrinca."],
+      "dependencies": [
+        "4B58EE50644340CB",
+        "4B57C2F795B813DC"
+      ],
+      "tasks": [
+        {
+          "id": "4B59062DCDF8BCA8",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_ring",
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_ring",
+      "x": 46,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B50212A69B5E25E",
+      "title": "Folha Antitrinca de Camada Flexível",
+      "subtitle": "Preserve uma camada intermediária tenaz dentro da folha fina",
+      "description": ["Lamine a camada intermediária fina com a folha-base tenaz e sele as bordas para fabricar a folha antitrinco de isolamento interlaminar."],
+      "dependencies": [
+        "4B5BBBF746435F75"
+      ],
+      "tasks": [
+        {
+          "id": "4B5183850909EFCE",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_foil",
+          "count": 32,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_foil",
+      "x": 42,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B588F9018481E6F",
+      "title": "Fio Fino de Restrição com Camada Isolante Fina",
+      "subtitle": "Aplique uma camada isolante flexível sobre o núcleo de fio contínuo",
+      "description": ["Mantenha o núcleo contínuo do fio, forme uma camada externa flexível de isolamento e encapsule para produzir fio fino de restrição."],
+      "dependencies": [
+        "4B583DDDF7D38C97",
+        "4B57C2F795B813DC"
+      ],
+      "tasks": [
+        {
+          "id": "4B50C7E0F38AA0D8",
+          "type": "item",
+          "item": "hk3gtl:worldstabilizing_confinement_shell_fine_wire",
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_fine_wire",
+      "x": 38,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B586D17875499F0",
+      "title": "Carcaça de Máquina WSV",
+      "subtitle": "Instale a estrutura de contenção antitrinca na nova carcaça",
+      "description": ["Usando um Bloco de Carcaça WFV como núcleo, adicione placas, estruturas e anéis de material de casca com restrição de limite estável e finalize portas e encapsulamento para produzir o primeiro lote de Blocos de Carcaça WSV. O regime inicial de fabricação é WFV."],
+      "dependencies": [
+        "4B580FDD510DA71E",
+        "4B5BBBF746435F75",
+        "4B508B22870E1F24",
+        "4B56216F4E2D7726"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E52897D4179DA",
+          "type": "item",
+          "item": "hk3gtl:voltage_machine_casing_wsv",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wsv",
+      "x": 34,
+      "y": 22,
+      "optional": false
+    },
+    {
+      "id": "4B542CCF25B0473F",
+      "title": "Desmonte a Carcaça de Máquina WSV",
+      "subtitle": "Recicle Casings WFV intactos",
+      "description": ["Desmonte a carcaça por camadas para recuperar metade das placas, estruturas e anéis intactos de revestimento de contenção. Partes danificadas viram sucata triada; peças funcionais dedicadas e materiais de encapsulamento são consumidos na desmontagem."],
+      "dependencies": [
+        "4B586D17875499F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B523BD2B5A96942",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wsv_n14"
+          ],
+          "item": "hk3gtl:voltage_machine_casing_wfv",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:voltage_machine_casing_wfv",
+      "x": 30,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B527B071B7AF4C7",
+      "title": "Separação de Resíduos de Invólucro de Restrição de Estabilização do Mundo",
+      "subtitle": "75% recuperado, 25% solidificado",
+      "description": ["Faça a eluição da sucata de invólucro de contenção com solvente de processo de aço-alma e centrifugue. Os recuperados podem refazer o precursor de selagem; colete o solvente usado à parte e envie o quarto restante de rejeitos para solidificação."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B5812F34C1855F1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wsv_n15"
+          ],
+          "item": "hk3gtl:worldstabilizing_confinement_shell_recovered_fraction",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_recovered_fraction",
+      "x": 34,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B5855ED5B444920",
+      "title": "Reconstrua o precursor de contenção de restrição",
+      "subtitle": "O precursor de contenção restrita pode ser refeito com componentes recuperados",
+      "description": ["A fração recuperada substitui apenas parte do material estrutural principal; material novo deve completar a receita e os aditivos funcionais continuam sendo exigidos integralmente. Próximo passo: prensar com fibras em tarugo multicamadas e fazer pré-tratamento contra fadiga."],
+      "dependencies": [
+        "4B52AF5EC4088E88",
+        "4B543CAC364A7E4B"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F52EB1B749E55",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wsv_n16"
+          ],
+          "item": "hk3gtl:worldstabilizing_confinement_shell_stage_1",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:worldstabilizing_confinement_shell_stage_1",
+      "x": 38,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B576A45F4448EA3",
+      "title": "Contenção de Rejeitos de Invólucro de Restrição de Estabilização do Mundo",
+      "subtitle": "Processe apenas rejeitos de casca de restrição não reconstruíveis",
+      "description": ["Solidifique os rejeitos separados em cinzas, utilizáveis como cinzas comuns. Envie a parte recuperável para refabricar precursores de contenção de restrição."],
+      "dependencies": [
+        "4B5793B57FF95411"
+      ],
+      "tasks": [
+        {
+          "id": "4B52ECE391E99CB5",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wsv_n17"
+          ],
+          "item": "gtceu:ash_dust",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "gtceu:ash_dust",
+      "x": 42,
+      "y": 52,
+      "optional": true
+    },
+    {
+      "id": "4B53CEEEDE2C55DA",
+      "title": "Conjunto de Isolamento de Tensão Térmica Zoneado",
+      "subtitle": "Transfira separadamente as cargas de expansão térmica, pressão diferencial e isolamento elétrico",
+      "description": ["Combine interfaces de expansão térmica, pressão diferencial e isolamento elétrico em um conjunto zoneado para uso nos controladores de reatores e instalações de engenharia posteriores."],
+      "dependencies": [
+        "4B59E2A5B60BA9E8",
+        "4B549F522A6157BB",
+        "4B5189A9A37FFDAE"
+      ],
+      "tasks": [
+        {
+          "id": "4B540C14923DF310",
+          "type": "item",
+          "item": "hk3gtl:segmented_thermal_barrier",
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:segmented_thermal_barrier",
+      "x": 0,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B55100945DBD11C",
+      "title": "Controlador do Reator Supremo de Energia Honkai",
+      "subtitle": "Conecte as cargas térmicas multizona e as interfaces de isolamento de emergência",
+      "description": ["Conclua a pesquisa RN-URE e use os conjuntos de isolamento e componentes preparados para montar o controlador do reator. A geração de energia segue o combustível real e o processo operacional do reator."],
+      "dependencies": [
+        "4B5C00437CD0C5D8",
+        "4B5E853D08F25D97",
+        "4B580FDD510DA71E",
+        "4B53CEEEDE2C55DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F5EDF0DCF35B5",
+          "type": "item",
+          "item": "hk3gtl:i22_ultimate_honkai_reactor",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i22_ultimate_honkai_reactor",
+      "x": 4,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5137DC6ACD7AAC",
+      "title": "Controlador do Centro de Aceitação de Engenharia da Civilização",
+      "subtitle": "Faça a amostragem separada de materiais, fluxos energéticos e registros de engenharia",
+      "description": ["Após concluir a pesquisa RN-CEE, monte o controlador do Centro de Homologação de Engenharia da Civilização e conecte as amostragens de materiais, fluxo de energia e registros às respectivas interfaces."],
+      "dependencies": [
+        "4B5D42853DBE1968",
+        "4B5E853D08F25D97",
+        "4B580FDD510DA71E",
+        "4B53CEEEDE2C55DA"
+      ],
+      "tasks": [
+        {
+          "id": "4B5EF7CD78B52502",
+          "type": "item",
+          "item": "hk3gtl:i43_civilization_engineering_acceptance_center",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:i43_civilization_engineering_acceptance_center",
+      "x": 8,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B5F14AA951C38A6",
+      "title": "Origem · Controlador Mestre da Corte do Concerto Estelar",
+      "subtitle": "Máquina de fabricação: Fábrica de Pré-fabricação de Componentes de Maravilhas",
+      "description": ["Após concluir RN-HCCO, fabrique o Controlador Principal Origem · Corte do Concerto Estelar na Fábrica de Pré-fabricação de Componentes de Maravilha. Monte a Corte pelo projeto e você poderá fabricar nela o Controlador Principal Herrscher da Razão · Miríade · Matriz Industrial Autônoma."],
+      "dependencies": [
+        "4B543D9716760D00"
+      ],
+      "tasks": [
+        {
+          "id": "4B5BCBBC99F57F2A",
+          "type": "item",
+          "item": "hk3gtl:w01_origin_stellar_concert_court",
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "icon": "hk3gtl:w01_origin_stellar_concert_court",
+      "x": 30,
+      "y": 32,
+      "optional": false
+    },
+    {
+      "id": "4B54661355BC87B1",
+      "title": "Herrscher da Razão · Miríade · Controlador Mestre da Matriz Industrial Autônoma",
+      "subtitle": "Máquina de fabricação: Origem · Corte da Sinfonia Estelar",
+      "description": ["Conclua primeiro RN-HCCO e RN-AIM, depois monte a Herrscher da Razão · Miríade · Matriz Industrial Autônoma seguindo o blueprint. Quando a matriz operar, ela gera registros de expansão e também pode montar o controlador principal da Herrscher do Vazio · Firmamento · Anel de Ancoragem Imaginário."],
+      "dependencies": [
+        "4B5D9AB5C693811A",
+        "4B5F14AA951C38A6"
+      ],
+      "tasks": [
+        {
+          "id": "4B5206F02623D861",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k02"
+          ],
+          "item": "hk3gtl:omnia_autonomous_industrial_matrix",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:omnia_autonomous_industrial_matrix",
+      "x": 0,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5ACDE76D49906A",
+      "title": "Herrscher do Vazio · Firmamento · Controlador Mestre do Anel de Ancoragem Imaginária",
+      "subtitle": "Máquina de fabricação: Herrscher da Razão · Miríade de Fenômenos · Matriz Industrial Autônoma",
+      "description": ["Após concluir o teste de perturbação local, verifique as pesquisas RN-AIM e RN-IAR. Construa o Herrscher do Vazio · Domínio Celeste · Anel de Ancoragem Imaginário segundo o projeto para realizar ancoragem em larga escala e fabricar dentro dele o controlador do Herrscher do Trovão · Trovão Ressonante · Pivô Eletromagnético Supercondutor."],
+      "dependencies": [
+        "4B5802E842FF9314",
+        "4B59DD5C06C14D59",
+        "4B54661355BC87B1",
+        "4B5FC954E717BFB4",
+        "4B586D17875499F0"
+      ],
+      "tasks": [
+        {
+          "id": "4B570D64AB9F178B",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k03"
+          ],
+          "item": "hk3gtl:void_anchor_ring",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:void_anchor_ring",
+      "x": 4,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5CAF3D1BC26045",
+      "title": "Herrscher do Trovão · Trovão Rugente · Controlador Mestre do Pivô Eletromagnético Supercondutor",
+      "subtitle": "Equipamento de fabricação: Herrscher do Vazio · Abóbada · Anel de Ancoragem Imaginária",
+      "description": ["Reúna as pesquisas RN-IAR e RN-SEM e construa a Herrscher do Trovão · Trovoada · Pivô Eletromagnético Supercondutor conforme o projeto. Ao homologar o regime eletromagnético, lembre-se de conferir os registros de energia e resfriamento. O controlador da Herrscher do Vento · Vendaval · Matriz de Circulação de Fluido Ideal também é fabricado no Pivô."],
+      "dependencies": [
+        "4B58AF9401EC1386",
+        "4B5ACDE76D49906A"
+      ],
+      "tasks": [
+        {
+          "id": "4B598979266BAAEB",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k04"
+          ],
+          "item": "hk3gtl:w04_thunder_superconducting_axis",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w04_thunder_superconducting_axis",
+      "x": 8,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5FCAEF25658770",
+      "title": "Herrscher do Vento · Vento Longo · Controlador Mestre da Matriz de Circulação de Fluido Ideal",
+      "subtitle": "Equipamento de fabricação: Herrscher do Trovão · Estrondo · Pivô Eletromagnético Supercondutor",
+      "description": ["A Herrscher do Vento · Vendaval Eterno · Matriz de Circulação de Fluido Ideal cuida do transporte de fluidos e troca térmica. Após concluir RN-SEM e RN-IFF, construa-a segundo o esquema; depois monte nela o controlador principal da Herrscher do Gelo · Geada Eterna · Fábrica de Condensado Criogênico."],
+      "dependencies": [
+        "4B513376AFB211D3",
+        "4B5CAF3D1BC26045"
+      ],
+      "tasks": [
+        {
+          "id": "4B51A996064A48A1",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k05"
+          ],
+          "item": "hk3gtl:w05_ideal_fluid_circulation_array",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w05_ideal_fluid_circulation_array",
+      "x": 12,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B594D940B461D0C",
+      "title": "Herrscher do Gelo · Geada Eterna · Controlador Mestre da Fábrica Condensada Criogênica",
+      "subtitle": "Equipamento de fabricação: Herrscher do Vento · Vendaval · Matriz de Circulação de Fluido Ideal",
+      "description": ["Após concluir RN-IFF e RN-CCF, construa a Fábrica Criogênica de Condensado Herrscher do Gelo · Geada Eterna pelo projeto. Ao conferir o regime criogênico, cheque os registros de temperatura e consumo de meio por lote. Ela também fabrica o Controlador Principal Herrscher da Morte · Vitalidade · Arca de Regeneração de Matéria."],
+      "dependencies": [
+        "4B5BCAEEE0929B4A",
+        "4B5FCAEF25658770"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E1EFB87AAB664",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_wonder_k06"
+          ],
+          "item": "hk3gtl:w06_cryogenic_condensed_factory",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:w06_cryogenic_condensed_factory",
+      "x": 16,
+      "y": 56,
+      "optional": true
+    },
+    {
+      "id": "4B5F2667B34BBF42",
+      "title": "Montagem do Dispositivo de Restrição de Combustível Contínuo",
+      "subtitle": "Ferramenta durável da Refinaria de Combustível Honkai Enriquecido",
+      "description": ["Ao preparar combustível Honkai de confinamento contínuo, coloque a ferramenta no slot de ferramenta da Refinaria de Combustível Honkai Enriquecido. Ela é mantida após cada lote e pode ser reutilizada continuamente."],
+      "dependencies": [
+        "4B5C00437CD0C5D8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5997D4FE889CDB",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_energy_t04"
+          ],
+          "item": "hk3gtl:continuity_fuel_confinement_fixture",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:continuity_fuel_confinement_fixture",
+      "x": 30,
+      "y": 62,
+      "optional": true
+    },
+    {
+      "id": "4B5780CFA496A087",
+      "title": "Preparação Fresca de Combustível Honkai de Restrição Contínua",
+      "subtitle": "Operação de alta energia do Reator Honkai Supremo",
+      "description": ["A Refinaria de Combustível Honkai Enriquecido produz 128.000 mB de Combustível Honkai de Restrição Contínua por lote. Conecte o resíduo de refino a uma saída separada.", "Prepare 8 mB de fluido de reposição por barra de combustível. Ao usar feixes múltiplos, calcule conforme o número real de barras no conjunto."],
+      "dependencies": [
+        "4B5F2667B34BBF42"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D3BE6D9A38606",
+          "type": "custom",
+          "title": "Conclua um lote: Preparação Fresca de Combustível Honkai de Contenção Contínua",
+          "tags": [
+            "hk3gtl_quest_energy_f04"
+          ],
+          "icon": "hk3gtl:continuity_fuel_confinement_fixture"
+        }
+      ],
+      "icon": "hk3gtl:continuity_fuel_confinement_fixture",
+      "x": 34,
+      "y": 62,
+      "optional": true
+    },
+    {
+      "id": "4B5674771C836BBE",
+      "title": "Reator Supremo de Energia Honkai · Haste de Combustível Honkai",
+      "subtitle": "Varetas comuns têm baixo custo e são ideais para a primeira geração",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de barras de combustível Honkai por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5130479FCA8A9B",
+          "type": "custom",
+          "title": "Concluir 1 lote: Reator de Energia Honkai Supremo · Barra de Combustível Honkai",
+          "tags": [
+            "hk3gtl_quest_energy_i22_01"
+          ],
+          "icon": "hk3gtl:honkai_fuel_rod"
+        }
+      ],
+      "icon": "hk3gtl:honkai_fuel_rod",
+      "x": 0,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B5EF80CFD842FDA",
+      "title": "Reator Supremo de Energia Honkai · Haste de Combustível Honkai Enriquecida",
+      "subtitle": "Varetas enriquecidas têm ciclo longo e a maior carga térmica",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de barras de combustível Honkai concentrado por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B570B4DA96B0129",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Vareta de Combustível Honkai Enriquecido",
+          "tags": [
+            "hk3gtl_quest_energy_i22_02"
+          ],
+          "icon": "hk3gtl:dense_honkai_fuel_rod"
+        }
+      ],
+      "icon": "hk3gtl:dense_honkai_fuel_rod",
+      "x": 4,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B54A1AF2237F26E",
+      "title": "Reator Supremo de Energia Honkai · Cartucho de Combustível Honkai de Núcleo de Carbono Adsorvido",
+      "subtitle": "O suporte de carbono poroso tem carga térmica menor",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de cartuchos de combustível Honkai com núcleo de carbono adsorvente por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5E41DBC95F1390",
+          "type": "custom",
+          "title": "Concluir 1 lote: Reator de Energia Honkai Supremo · Cartucho de Combustível Honkai de Núcleo de Carbono Adsorvente",
+          "tags": [
+            "hk3gtl_quest_energy_i22_03"
+          ],
+          "icon": "hk3gtl:honkai_carbon_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_carbon_fuel",
+      "x": 8,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B53417463EEAAA2",
+      "title": "Reator Supremo de Energia Honkai · Haste Direcional de Energia por Peneira Molecular",
+      "subtitle": "Peneiras moleculares têm potência menor e liberação de energia estável",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de varetas de energia direcional com peneira molecular por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B566DD8A610BD20",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Vareta Carregada Orientada por Peneira Molecular",
+          "tags": [
+            "hk3gtl_quest_energy_i22_04"
+          ],
+          "icon": "hk3gtl:honkai_zeolite_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_zeolite_fuel",
+      "x": 12,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B50F49CE18E4E19",
+      "title": "Reator Supremo de Energia Honkai · Grânulos de Combustível Honkai Solidificados em Sílica-Gel",
+      "subtitle": "Dispersão em gel uniforme, ideal para operação de longo ciclo",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de grânulos de combustível Honkai solidificados com gel de sílica por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F11B41ECF0D4C",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Grânulos de Combustível Honkai Solidificados em Sílica Gel",
+          "tags": [
+            "hk3gtl_quest_energy_i22_05"
+          ],
+          "icon": "hk3gtl:honkai_silica_gel_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_silica_gel_fuel",
+      "x": 16,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B5B39F50C5753C1",
+      "title": "Reator Supremo de Energia Honkai · Haste de Combustível Cerâmico Poroso de Carbeto de Silício",
+      "subtitle": "Cerâmica resistente ao calor equilibra potência e dissipação térmica",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de barras de combustível de cerâmica porosa de carbeto de silício por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B54EFFD2D0A64DF",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Vareta de Combustível Cerâmico Poroso de Carboneto de Silício",
+          "tags": [
+            "hk3gtl_quest_energy_i22_06"
+          ],
+          "icon": "hk3gtl:honkai_silicon_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_silicon_carbide_fuel",
+      "x": 20,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B54BA4BFE6514E8",
+      "title": "Reator Supremo de Energia Honkai · Cartucho de Combustível em Partículas Gradientes de Carbeto de Boro",
+      "subtitle": "Partículas em gradiente confinam energia localmente, resultando em maior produção de HW",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de cartuchos de combustível com partículas de gradiente de carbeto de boro por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F1B37DFBEF750",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Cartucho de Combustível de Grânulos em Gradiente de Carboneto de Boro",
+          "tags": [
+            "hk3gtl_quest_energy_i22_07"
+          ],
+          "icon": "hk3gtl:honkai_boron_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_boron_carbide_fuel",
+      "x": 24,
+      "y": 66,
+      "optional": true
+    },
+    {
+      "id": "4B5DCED2196296A4",
+      "title": "Reator Supremo de Energia Honkai · Esferas de Combustível Cerâmico Gradiente de Zircônia",
+      "subtitle": "Esferas cerâmicas suportam altas temperaturas, mas exigem resfriamento mais forte",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de esferas de combustível cerâmico de gradiente de zircônia por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5AF3F2A0AA1BFD",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Esferas de Combustível Cerâmico em Gradiente de Zircônia",
+          "tags": [
+            "hk3gtl_quest_energy_i22_08"
+          ],
+          "icon": "hk3gtl:honkai_zirconia_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_zirconia_fuel",
+      "x": 24,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B5951675108E6DE",
+      "title": "Reator Supremo de Energia Honkai · Núcleo de Combustível Honkai de Esqueleto de Diamante e Cobre",
+      "subtitle": "Estruturas de alta condutividade térmica reduzem o consumo de resfriamento",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de núcleos de combustível Honkai com estrutura de diamante e cobre por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5678ABDF658DDA",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Núcleo de Combustível Honkai com Esqueleto de Diamante-Cobre",
+          "tags": [
+            "hk3gtl_quest_energy_i22_09"
+          ],
+          "icon": "hk3gtl:honkai_diamond_copper_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_diamond_copper_fuel",
+      "x": 20,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B51503E4708C13C",
+      "title": "Reator Supremo de Energia Honkai · Folha de Combustível Honkai Intercalada em Grafeno",
+      "subtitle": "A malha termocondutora entre camadas equilibra geração de energia e fornecimento de HW",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de placas de combustível Honkai intercaladas com grafeno por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B54195957B0B700",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Placa de Combustível Honkai Intercalada com Grafeno",
+          "tags": [
+            "hk3gtl_quest_energy_i22_10"
+          ],
+          "icon": "hk3gtl:honkai_graphene_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_graphene_fuel",
+      "x": 16,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B532DEE8B706E28",
+      "title": "Reator Supremo de Energia Honkai · Bloco de Combustível Cermet de Carbeto de Titânio",
+      "subtitle": "Maior potência elétrica, ciclo curto e também o maior consumo de combustível e refrigeração",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de blocos de combustível cermet de carbeto de titânio por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B99353913CDC0",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Bloco de Combustível Cermet de Carboneto de Titânio",
+          "tags": [
+            "hk3gtl_quest_energy_i22_11"
+          ],
+          "icon": "hk3gtl:honkai_titanium_carbide_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_titanium_carbide_fuel",
+      "x": 12,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B5DFD1BB3C8DBFE",
+      "title": "Reator Supremo de Energia Honkai · Leito de Combustível de Microesferas Isoladas com Alumina",
+      "subtitle": "Microesferas cerâmicas oferecem alta saída com ciclo de operação mais longo",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de leitos de combustível com microesferas isolantes de alumina por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5285D7225D1295",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Leito de Combustível de Microesferas Isolantes de Alumina",
+          "tags": [
+            "hk3gtl_quest_energy_i22_12"
+          ],
+          "icon": "hk3gtl:honkai_alumina_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_alumina_fuel",
+      "x": 8,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B57F8D4FBEA7A34",
+      "title": "Reator Supremo de Energia Honkai · Cartucho de Combustível Honkai de Microcanais de Tungstênio",
+      "subtitle": "Esqueletos de tungstênio são ideais para geração de alta potência e também fornecem mais HW",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de cartuchos de combustível Honkai com microcanais de tungstênio por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5A4FD0C05BAB72",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Cartucho de Combustível Honkai com Microcanais de Tungstênio",
+          "tags": [
+            "hk3gtl_quest_energy_i22_13"
+          ],
+          "icon": "hk3gtl:honkai_tungsten_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_tungsten_fuel",
+      "x": 4,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B5BA96687894518",
+      "title": "Reator Supremo de Energia Honkai · Cartucho de Combustível de Membrana Fria de PTFE",
+      "subtitle": "O portador de filme de baixo calor prioriza a produção de HW com menor consumo de refrigeração",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de cartuchos de combustível de membrana PTFE para a extremidade fria por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D639B9F612D15",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Honkai Supremo · Cartucho de Combustível com Membrana Fria de PTFE",
+          "tags": [
+            "hk3gtl_quest_energy_i22_14"
+          ],
+          "icon": "hk3gtl:honkai_ptfe_membrane_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_ptfe_membrane_fuel",
+      "x": 0,
+      "y": 70,
+      "optional": true
+    },
+    {
+      "id": "4B5D282233023236",
+      "title": "Reator Supremo de Energia Honkai · Microcápsulas de Combustível de Extremidade Fria de PBI",
+      "subtitle": "As microcápsulas têm o ciclo mais longo e alta produção de HW",
+      "description": ["Configure o Circuito Programado nº 2 (não consumido) no Reator de Energia Honkai Supremo. Carregue 8 conjunto(s) de grânulos de combustível microencapsulados PBI para a extremidade fria por linha paralela; escolha qualquer variante para concluir um lote.", "Consumo por paralelo de combustível Honkai de Restrição Contínua: barra simples 64 mB, feixe de 4 = 256 mB, feixe de 8 = 512 mB, feixe de 16 = 1024 mB.", "O mesmo tipo de combustível usa automaticamente o máximo de paralelos permitido pelo estoque e espaço livre na saída de combustível gasto, sem overclock comum. O JEI já inclui o multiplicador de HW de 100.000×. Forneça líquido refrigerante suficiente para os paralelos e reserve uma saída para o fluido quente."],
+      "dependencies": [
+        "4B5780CFA496A087",
+        "4B55100945DBD11C"
+      ],
+      "tasks": [
+        {
+          "id": "4B5333F57C10CC22",
+          "type": "custom",
+          "title": "Conclua um lote: Reator Supremo de Energia Honkai · Grânulos de Combustível Microencapsulados PBI de Ponta Fria",
+          "tags": [
+            "hk3gtl_quest_energy_i22_15"
+          ],
+          "icon": "hk3gtl:honkai_pbi_microcapsule_fuel"
+        }
+      ],
+      "icon": "hk3gtl:honkai_pbi_microcapsule_fuel",
+      "x": 0,
+      "y": 74,
+      "optional": true
+    },
+    {
+      "id": "4B5511DDFAFAE31B",
+      "title": "Depuração Integrada de Interfaces do Instituto Grau 4",
+      "subtitle": "Confronte a execução da pesquisa com os dados dos três domínios",
+      "description": ["Primeiro obtenha o registro de um tópico efetivamente concluído no Instituto de Pesquisa de Nível 4; depois integre as interfaces e os dados dos três domínios no equipamento de testes de engenharia. Processe a amostra padrão, o substrato e o papel para gerar o comprovante real de integração de interfaces e seguir para a pesquisa do Domo Cognitivo da Civilização."],
+      "dependencies": [
+        "4B543D9716760D00",
+        "4B5BBAC5EA88F163"
+      ],
+      "tasks": [
+        {
+          "id": "4B59BCB21665FF23",
+          "type": "item",
+          "tags": [
+            "hk3gtl_quest_existing_lab_four_interface_analysis"
+          ],
+          "item": "hk3gtl:analyzed_honkai_sample",
+          "count": 1,
+          "consume_items": false,
+          "only_from_crafting": false
+        }
+      ],
+      "icon": "hk3gtl:analyzed_honkai_sample",
+      "x": 42,
+      "y": 42,
+      "optional": true
+    },
+    {
+      "id": "4B5D9AB5C693811A",
+      "title": "Matriz Industrial Autônoma Miríade",
+      "subtitle": "RN-AIM · Centro de Aceitação de Engenharia da Civilização · Circuito Programável 13 (não consumido)",
+      "description": ["Enviar para inspeção: Camada de Circuito Gravada × 1 (devolvida), Papel × 2. Amostras de referência são reutilizáveis.", "Confira entradas, saídas e origem de lote durante produção contínua. Relatórios duplicados e circuitos não desbloqueados não contam. Após a pesquisa, você poderá construir a Herrscher da Razão · Miríade · Matriz Industrial Autônoma e operá-la para obter o registro de expansão.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5912A409DAA962",
+          "type": "custom",
+          "title": "Concluir a Matriz Industrial Autônoma Miríade",
+          "tags": [
+            "hk3gtl_quest_rn_aim"
+          ],
+          "icon": "hk3gtl:imitation_reason_core"
+        }
+      ],
+      "icon": "hk3gtl:imitation_reason_core",
+      "x": 0,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5BCAEEE0929B4A",
+      "title": "Estado Condensado Criogênico Geada Eterna",
+      "subtitle": "RN-CCF · Centro de Aceitação de Engenharia da Civilização · Circuito Programado 16 (não consumido)",
+      "description": ["Inspeção: Material Condensado Criogênico × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Conclua o tratamento criogênico e vincule por lote a origem da amostra, os registros térmicos e o consumo de meios e energia. A pesquisa libera a construção da Herrscher do Gelo · Geada Eterna · Fábrica de Condensado Criogênico e a aceitação do regime criogênico.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B538067A289069C",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5D644A8260EACD",
+          "type": "custom",
+          "title": "Concluir o Estado Condensado Criogênico Geada Eterna",
+          "tags": [
+            "hk3gtl_quest_rn_ccf"
+          ],
+          "icon": "hk3gtl:cryogenic_condensed_material"
+        }
+      ],
+      "icon": "hk3gtl:cryogenic_condensed_material",
+      "x": 4,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B55EF1E9B3DACDA",
+      "title": "Projeto da Cúpula de Cognição da Civilização",
+      "subtitle": "RN-CLE · Centro de Homologação de Engenharia da Civilização · Circuito Programado nº 2 (não consumido)",
+      "description": ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Faça a depuração conjunta usando os corpos de prova de interface e dados fornecidos pelo Instituto de Pesquisa de Sustentação de Mundo. Quando o Centro de Aceitação emitir o registro de engenharia, volte ao Instituto para pagar a pesquisa. O Domo Cognitivo da Civilização Nível 5 possui 16 slots de pesquisa em paralelo.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5511DDFAFAE31B"
+      ],
+      "tasks": [
+        {
+          "id": "4B55FDA8E3D65727",
+          "type": "custom",
+          "title": "Concluir o Projeto da Cúpula de Cognição da Civilização",
+          "tags": [
+            "hk3gtl_quest_rn_cle"
+          ],
+          "icon": "hk3gtl:civilization_singularity"
+        }
+      ],
+      "icon": "hk3gtl:civilization_singularity",
+      "x": 8,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B543D9716760D00",
+      "title": "Projeto do Concerto Estelar da Origem",
+      "subtitle": "RN-HCCO · Centro de Aceitação de Engenharia da Civilização · Circuito Programado nº 1 (não consumido)",
+      "description": ["Enviar para inspeção: Substrato de Dados de Aço-Alma × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Verifique os registros de pesquisa e comunicação, informando a fonte dos dados. Pesquisas independentes ou recusas de cooperação também podem enviar registros elegíveis. A pesquisa libera construir Origem · Corte do Concerto Estelar e validar arquivos de colaboração.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5C798B2F1237AE",
+          "type": "custom",
+          "title": "Concluir o Projeto do Concerto Estelar da Origem",
+          "tags": [
+            "hk3gtl_quest_rn_hcco"
+          ],
+          "icon": "hk3gtl:civilization_singularity"
+        }
+      ],
+      "icon": "hk3gtl:civilization_singularity",
+      "x": 12,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5802E842FF9314",
+      "title": "Anel de Ancoragem Imaginária do Firmamento",
+      "subtitle": "RN-IAR · Centro de Aceitação de Engenharia da Civilização · Circuito Programado nº 5 (não consumido)",
+      "description": ["Inspeção: Conjunto de Ancoragem de Aço-Alma × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Use o equipamento de ancoragem existente para medir a resposta a perturbações locais. Após pesquisar, construa o Anel de Ancoragem Imaginário · Firmamento · Herrscher do Vazio para homologar a ancoragem em grande escala.", "Custo da pesquisa: 6.920 pontos de pesquisa, ou Circuito WSV × 8 e Chapa de Neutrônio × 136 (o Instituto Avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.840 ticks, 540.431.955.284.459.520 EU/t (soma das entradas de energia válidas)."],
+      "dependencies": [
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B539F1B1D234240",
+          "type": "custom",
+          "title": "Concluir o Anel de Ancoragem Imaginária do Firmamento",
+          "tags": [
+            "hk3gtl_quest_rn_iar"
+          ],
+          "icon": "hk3gtl:imitation_void_core"
+        }
+      ],
+      "icon": "hk3gtl:imitation_void_core",
+      "x": 16,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B513376AFB211D3",
+      "title": "Circulação de Fluido Ideal Vento Longo",
+      "subtitle": "RN-IFF · Centro de Aceitação de Engenharia da Civilização · Circuito Programável 15 (não consumido)",
+      "description": ["Enviar para inspeção: Cartucho de Filtro de Gás de Processo × 1 (devolvido), Papel × 2. Amostras de referência são reutilizáveis.", "Guarde os registros de entrada e saída de fluidos, reposição de ciclo, troca térmica e perdas — diferenças de estoque não explicam a origem. A pesquisa libera a aceitação de transporte e troca térmica da Herrscher do Vento · Vendaval Eterno · Matriz de Circulação de Fluido Ideal.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B528AA97B0DF3A7",
+        "4B582C794236C289",
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B5F18497B68FDA6",
+          "type": "custom",
+          "title": "Concluir a Circulação de Fluido Ideal Vento Longo",
+          "tags": [
+            "hk3gtl_quest_rn_iff"
+          ],
+          "icon": "hk3gtl:conducting_composite"
+        }
+      ],
+      "icon": "hk3gtl:conducting_composite",
+      "x": 20,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B58AF9401EC1386",
+      "title": "Pivô Eletromagnético Supercondutor Trovão Rugente",
+      "subtitle": "RN-SEM · Centro de Aceitação de Engenharia da Civilização · Circuito Programado nº 14 (não consumido)",
+      "description": ["Inspeção: Material Eletromagnético Polarizado × 1 (devolvido), Papel × 2. A amostra de referência é reutilizável.", "Verifique os registros de resposta eletromagnética, energia e resfriamento. Os corpos de prova servem apenas para teste. A pesquisa libera construir Herrscher do Trovão · Trovoada · Pivô Eletromagnético Supercondutor e validar o regime eletromagnético.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B5137DC6ACD7AAC"
+      ],
+      "tasks": [
+        {
+          "id": "4B57AC70B0CD314F",
+          "type": "custom",
+          "title": "Concluir o Pivô Eletromagnético Supercondutor Trovão Rugente",
+          "tags": [
+            "hk3gtl_quest_rn_sem"
+          ],
+          "icon": "hk3gtl:polarized_electromagnetic_material"
+        }
+      ],
+      "icon": "hk3gtl:polarized_electromagnetic_material",
+      "x": 24,
+      "y": 42,
+      "optional": false
+    },
+    {
+      "id": "4B5C00437CD0C5D8",
+      "title": "Engenharia do Reator Supremo",
+      "subtitle": "RN-URE · Laboratório de Engenharia Reversa de Tecnologia Legada · Circuito Programado nº 15 (não consumido)",
+      "description": ["Envio para inspeção: Material de Fundição Limite × 1 (devolvido) e Papel × 2. A ferramenta não é consumida.", "O reator grande conclui um lote e descarrega combustível gasto. Use o Circuito 1 para modo básico; use o Circuito 2 e abasteça Combustível Honkai com Acoplamento Imaginário para modo de alta energia.", "Vincule os registros de carga aos lotes de teste de segurança de materiais. Os testes também exigem consumíveis e energia; após a pesquisa, você poderá construir e energizar o Reator Honkai Supremo.", "Custo de pesquisa: 6120 pontos de pesquisa, ou Circuito WFV × 8 e Placa de Neutrônio × 128 (o instituto avançado ajusta conforme a pressão de materiais).", "Pesquisa formal: 3.600 ticks, 135.107.988.821.114.880 EU/t (soma das portas de energia ativas)."],
+      "dependencies": [
+        "4B5D8B4510122249",
+        "4B5C61FAC45F68A8"
+      ],
+      "tasks": [
+        {
+          "id": "4B5B32F126E3F952",
+          "type": "custom",
+          "title": "Concluir o Projeto do Reator Supremo",
+          "tags": [
+            "hk3gtl_quest_rn_ure"
+          ],
+          "icon": "hk3gtl:reactor_stabilizer"
+        }
+      ],
+      "icon": "hk3gtl:reactor_stabilizer",
+      "x": 24,
+      "y": 46,
+      "optional": false
+    }
+  ]
+}
