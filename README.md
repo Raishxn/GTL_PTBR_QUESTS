@@ -1,6 +1,6 @@
 # GregTech Leisure — Modpacks com quests em PT-BR, English e 中文
 
-Baixe o **GregTech Leisure (GTL)** com o idioma das quests já aplicado. Cada versão tem uma release própria, com três opções: **português do Brasil**, **inglês** ou **chinês original**.
+Este é um projeto comunitário não oficial de tradução e organização de pacotes, mantido por Raishxn/Raishxns. GregTech Leisure, Enhanced e os addons são dos respectivos criadores. Baixe o **GregTech Leisure (GTL)** com o idioma das quests já aplicado. Cada versão tem uma release própria, com três opções: **português do Brasil**, **inglês** ou **chinês original**.
 
 ## Downloads prontos para importar
 
@@ -8,6 +8,7 @@ Escolha **um arquivo de idioma** da versão desejada. Os pacotes incluem as ques
 
 | Versão | Português do Brasil | English | Chinês original | Detalhes |
 | --- | --- | --- | --- | --- |
+| GregTech Leisure Enhanced 4.4 (**RC1**, pré-release) | [PT-BR](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.4-rc1/GregTech-Leisure-Enhanced-4.4-pt_br-RC1.mrpack) | [English](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.4-rc1/GregTech-Leisure-Enhanced-4.4-en_us-RC1.mrpack) | [Chinês original](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.4-rc1/GregTech-Leisure-Enhanced-4.4-zh_cn-RC1.mrpack) | [Release](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.4-rc1) |
 | GregTech Leisure 增强版 4.0.2 (hotfix) | [PT-BR](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.2/GregTech-Leisure-Enhanced-4.0.2-pt_br.mrpack) | [English](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.2/GregTech-Leisure-Enhanced-4.0.2-en_us.mrpack) | [中文](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.2/GregTech-Leisure-Enhanced-4.0.2-zh_cn.mrpack) | [Release](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.0.2) |
 | GregTech Leisure 增强版 4.0.1 (histórico / legacy / 旧版) | [PT-BR](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.1/GregTech-Leisure-Enhanced-4.0.1-pt_br.mrpack) | [English](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.1/GregTech-Leisure-Enhanced-4.0.1-en_us.mrpack) | [中文](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.1/GregTech-Leisure-Enhanced-4.0.1-zh_cn.mrpack) | [Release](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.0.1) |
 | GregTech Leisure 增强版 4.0 (histórico / legacy / 旧版) | [PT-BR](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0/GregTech-Leisure-Enhanced-4.0-pt_br.mrpack) | [English](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0/GregTech-Leisure-Enhanced-4.0-en_us.mrpack) | [中文](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0/GregTech-Leisure-Enhanced-4.0-zh_cn.mrpack) | [Release](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.0) |
@@ -48,13 +49,13 @@ O **10th** usa o [pacote funcional fornecido pelo mantenedor](https://drive.goog
 
 ## Arquivos de tradução
 
-**Enhanced 4.4 (candidata em revisão; binários privados):** [instruções e fontes](tools/4.4/README.md). Os addons novos devem ser fornecidos localmente pelo usuário; sem alterações nas releases existentes.
+**Enhanced 4.4 RC1 (pré-release):** [downloads de cliente e servidor](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.4-rc1) e [instruções e fontes](tools/4.4/README.md). Java 21, Minecraft 1.20.1, Forge 47.4.16; GTL-EL 0.2.13 e HK3GTL 1.4.17-fix1. O servidor PT-BR passou três testes de fumaça; cliente gráfico, jogos existentes e variantes EN/ZH do servidor ainda não validados. A 4.0.2 permanece estável.
 
 Para quem já tem uma instância e deseja aplicar a tradução manualmente, os arquivos continuam disponíveis no repositório. Use somente a pasta correspondente à versão exata do seu modpack.
 
 | Versão | Português do Brasil | English |
 | --- | --- | --- |
-| GregTech Leisure Enhanced 4.4 (candidata) | [PT-BR](GregTech-Leisure-Enhanced-4.4/) | [English](en_us/GregTech-Leisure-Enhanced-4.4/) |
+| GregTech Leisure Enhanced 4.4 (RC1) | [PT-BR](GregTech-Leisure-Enhanced-4.4/) | [English](en_us/GregTech-Leisure-Enhanced-4.4/) |
 | GregTech Leisure 增强版 3.9.3 | [PT-BR](GregTech-Leisure-Enhanced-3.9.3/) | [English](en_us/GregTech-Leisure-Enhanced-3.9.3/) |
 | GregTech Leisure 增强版 3.8 | [PT-BR](GregTech-Leisure-Enhanced-3.8/) | [English](en_us/GregTech-Leisure-Enhanced-3.8/) |
 | GregTech Leisure 增强版 3.1 | [PT-BR](GregTech-Leisure-Enhanced-3.1/) | [English](en_us/GregTech-Leisure-Enhanced-3.1/) |

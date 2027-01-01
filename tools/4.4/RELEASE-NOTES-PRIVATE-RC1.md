@@ -1,3 +1,5 @@
+> **Registro histórico da candidata privada, anterior à autorização de 01/01/2027.** Os resultados de validação continuam válidos; as restrições de distribuição descritas abaixo refletem aquele momento. A mantenedora confirmou autorização para os pacotes completos da [4.4 RC1](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.4-rc1).
+
 # GregTech Leisure Enhanced 4.4 — candidata privada de localização / private localization candidate
 
 **Não publicar como versão estável. / Do not publish as stable. / 尚非稳定发布版。**

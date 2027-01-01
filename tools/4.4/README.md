@@ -1,6 +1,6 @@
 # GregTech Leisure Enhanced 4.4 — localização candidata
 
-Esta pasta contém somente fontes de localização, auditoria e o montador local; nenhum JAR ou modpack original. A candidata privada PT-BR passou por três testes de servidor dedicado isolado. Não substitui as releases 4.0.2 ou 4.2 RC1.
+Esta pasta contém somente fontes de localização, auditoria e o montador local; nenhum JAR ou modpack original no Git. A mantenedora confirmou autorização dos criadores para disponibilizar os pacotes completos em 01/01/2027. [4.4 RC1 — cliente e servidor](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/tag/gtl-enhanced-4.4-rc1). Projeto de tradução comunitária não oficial, com créditos aos criadores do modpack e addons. Não substitui a 4.0.2 estável nem a 4.2 RC1.
 
 ## Versões exatas
 
@@ -45,7 +45,7 @@ Os três testes registraram 62.892 receitas, 3 grupos, 39 capítulos, 2.179 ques
 
 ### English
 
-Private candidate, not an official public release. The local assembly tool requires the exact user-provided original archives, verifies SHA-256, applies only locale-specific text/template assets and leaves upstream files unchanged. Java 21 is required. Remove the obsolete separate HK3 relay patch, now built into HK3GTL. Three isolated PT-BR dedicated server smoke tests passed: new normal world, reopening and new Skyblock world. Full gameplay/client/authenticated multiplayer and EN/ZH runtime tests remain outstanding; redistribution permission is not established.
+Unofficial community localization prerelease; full bundles are available in the associated GitHub release. The local assembly tool requires the exact user-provided original archives, verifies SHA-256, applies only locale-specific text/template assets and leaves upstream files unchanged. Java 21 is required. Remove the obsolete separate HK3 relay patch, now built into HK3GTL. Three isolated PT-BR dedicated server smoke tests passed: new normal world, reopening and new Skyblock world. Full gameplay/client/authenticated multiplayer and EN/ZH runtime tests remain outstanding; redistribution permission for the bundles was confirmed by the localization maintainer on 2027-01-01.
 
 ### Chinês original
 
